@@ -11753,7 +11753,7 @@
   },
   {
     "id": "N222",
-    "reviewedOn": "2026-11-28",
+    "reviewedOn": "2026-11-29",
     "title": "Aegean · 27 November reported UAV activity",
     "recordClass": "event",
     "recordType": "reported_foreign_uav_activity",
@@ -11786,13 +11786,14 @@
     "response": "Greek reporting says the aircraft were identified and intercepted. No evidence of a kinetic engagement.",
     "uncertainty": "Press reproduction of the Greek military figures, not independently established individual tracks or crossing locations.",
     "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
-    "provenance": "Dated Greek table reviewed directly on 28 November.",
+    "provenance": "Dated Greek military figures as reproduced by Veteranos and ProtoThema; both refer to the same daily report.",
     "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
     "reported_UAVs": 7,
     "reported_airspace_violations": 5,
     "reported_FIR_infractions": 10,
     "sources": [
-      "U511"
+      "U511",
+      "U513"
     ]
   }
 ]

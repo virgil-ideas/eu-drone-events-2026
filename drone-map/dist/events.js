@@ -11991,14 +11991,15 @@ window.DRONE_DATA = {
       "response": "Greek reporting says the aircraft were identified and intercepted. No evidence of a kinetic engagement.",
       "uncertainty": "Press reproduction of the Greek military figures, not independently established individual tracks or crossing locations.",
       "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
-      "provenance": "Dated Greek table reviewed directly on 28 November.",
+      "provenance": "Dated Greek military figures as reproduced by Veteranos and ProtoThema; both refer to the same daily report.",
       "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
       "reported_UAVs": 7,
       "reported_airspace_violations": 5,
       "reported_FIR_infractions": 10,
-      "sourceReferences": "[U511][U511]",
+      "sourceReferences": "[U511][U511]; [U513][U513]",
       "sources": [
-        "U511"
+        "U511",
+        "U513"
       ],
       "page": "events/2026-11-27-reported-aegean-uav-activity-greece/"
     }
@@ -17226,6 +17227,14 @@ window.DRONE_DATA = {
       "url": "https://yle.fi/a/7-10109288",
       "dateLabel": "24 November 2026",
       "audit": "Border Guard officer Joni Sjöberg says authorities found no physical evidence in the surrounding water over the weekend, did not board the ship and did not interview the crew. This does not disprove the strike or resolve impact jurisdiction."
+    },
+    "U513": {
+      "id": "U513",
+      "publisher": "ProtoThema, citing Greek military figures",
+      "title": "Greek daily figures for UAV activity over the Aegean on 27 November",
+      "url": "https://www.protothema.gr/greece/article/1918399/me-auta-ta-drones-oi-tourkoi-paraviasan-htes-to-aigaio/",
+      "dateLabel": "28 November 2026; activity on 27 November",
+      "audit": "Matches the seven UAVs, five claimed national-airspace violations and ten separate Athens FIR infringements in the same Greek military daily report. No model, armament or individual track established."
     }
   },
   "cutoff": "2026-11-27",

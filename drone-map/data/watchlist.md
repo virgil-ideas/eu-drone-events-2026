@@ -1316,3 +1316,23 @@ that date. No additional occurrence is inferred from source follow-ups.
   does not attribute the earlier unknown sightings. The Ustka loss reported
   in September involved a test drone. No new qualifying underwater discovery
   was independently verified in the retrospective.
+
+## 29 November public-source check
+
+- Country-targeted screening covered all 27 EU states between 25 November
+  06:00 UTC and 29 November about 06:06 UTC, including aviation, surface and
+  underwater leads. No newly verified qualifying occurrence was found. No
+  new mapped record or cutoff change; the latest mapped date is 27 November.
+- Cologne/Bonn airport, Germany, 27–28 November: a reported drone sighting
+  prompted a suspension of flights about 22:00–00:30 CET. The interruption
+  does not establish drone identity, operator, or a cross-border flight.
+  Watchlist only; separate from older incidents at the same airport.
+  Sources: [WDR](https://www1.wdr.de/nrw/koeln/drohnensichtung-flughafen-koeln-bonn-100.html)
+  and [Deutschlandfunk](https://www.deutschlandfunk.de/flugbetrieb-in-koeln-bonn-nach-drohnensichtung-gestoppt-100.html).
+- A second press report corroborates the figures already cited for the
+  27 November Aegean N222 record, not independent flight tracks or a
+  28 November occurrence. The 23–24 November Greek daily figures and the
+  original Cyprus annexes remain unverified. Moldova's 28 November Crocmaz
+  crossing was reported in Moldovan airspace, with no Romanian entry in
+  the published account. GAS HUSKY's final hull status and actual arrival
+  of both repatriation groups remain unresolved.

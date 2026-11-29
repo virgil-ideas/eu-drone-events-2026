@@ -4947,5 +4947,13 @@
     "url": "https://yle.fi/a/7-10109288",
     "dateLabel": "24 November 2026",
     "audit": "Border Guard officer Joni Sjöberg says authorities found no physical evidence in the surrounding water over the weekend, did not board the ship and did not interview the crew. This does not disprove the strike or resolve impact jurisdiction."
+  },
+  "U513": {
+    "id": "U513",
+    "publisher": "ProtoThema, citing Greek military figures",
+    "title": "Greek daily figures for UAV activity over the Aegean on 27 November",
+    "url": "https://www.protothema.gr/greece/article/1918399/me-auta-ta-drones-oi-tourkoi-paraviasan-htes-to-aigaio/",
+    "dateLabel": "28 November 2026; activity on 27 November",
+    "audit": "Matches the seven UAVs, five claimed national-airspace violations and ten separate Athens FIR infringements in the same Greek military daily report. No model, armament or individual track established."
   }
 }
