@@ -2329,7 +2329,7 @@
       "NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism.",
       "Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review. This does not establish the vessel’s final condition or the original cause."
     ],
-    "basis": "6022d57d2cdefa58"
+    "basis": "a5b97a71028ff289"
   },
   "N179": {
     "slug": "2026-11-17-aegean-reported-turkish-uav-activity-greece",
@@ -2491,7 +2491,7 @@
       "Finland’s National Enforcement Authority said it assessed the ship as belonging to an EU-sanctioned company and imposed an interim transfer restriction after it entered Finnish territorial waters on 21 November. The restriction had rescue, safety and environmental exceptions. Final legal disposition was not established.",
       "In a Bloomberg interview published on 24 November, President Volodymyr Zelenskyy acknowledged Ukraine carried out the strike and claimed it occurred in Russian territorial waters. ERR reported the hit in Estonia’s EEZ; an Estonian rescue official placed the ship in that EEZ when fire and explosion occurred. Finland’s military characterized the strike area as international waters. The exact strike location and Zelenskyy’s claim about weapons aboard have not been independently verified. Finland’s later rescue is a separate documented fact."
     ],
-    "basis": "c7d972130b5016c5"
+    "basis": "0308dc05fe6c623a"
   },
   "N189": {
     "slug": "2026-11-21-northeastern-estonia-air-threat-warning",
@@ -2840,5 +2840,23 @@
       "The report lists 5 national-airspace violations and 10 separate Athens FIR infringements by UAVs."
     ],
     "basis": "f7fdd1e82949c1dc"
+  },
+  "N223": {
+    "slug": "2026-11-28-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: reported UAV activity on 28 November",
+    "description": "A Greek daily report listed 3 UAVs on 28 November.",
+    "summary": [
+      "The report lists 5 national-airspace violations and 5 separate Athens FIR infringements by UAVs."
+    ],
+    "basis": "2466e6ca25d7a7af"
+  },
+  "N224": {
+    "slug": "2026-11-29-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: reported UAV activity on 29 November",
+    "description": "A Greek daily report listed 5 UAVs on 29 November.",
+    "summary": [
+      "The report lists 7 national-airspace violations and 6 separate Athens FIR infringements by UAVs."
+    ],
+    "basis": "2b8cbecc833327db"
   }
 }

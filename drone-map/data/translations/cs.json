@@ -2595,5 +2595,21 @@
       "Hlášení uvádí 5 narušení národního vzdušného prostoru a samostatně 10 porušení pravidel v oblasti FIR Athény ze strany dronů."
     ],
     "basis": "68e220e24df9e069"
+  },
+  "N223": {
+    "headline": "Egejské moře: hlášená aktivita dronů 28. listopadu",
+    "description": "Řecké denní hlášení uvádí 3 dronů dne 28. listopadu.",
+    "summary": [
+      "Hlášení uvádí 5 narušení národního vzdušného prostoru a samostatně 5 porušení pravidel v oblasti FIR Athény ze strany dronů."
+    ],
+    "basis": "a407038b9c7cb501"
+  },
+  "N224": {
+    "headline": "Egejské moře: hlášená aktivita dronů 29. listopadu",
+    "description": "Řecké denní hlášení uvádí 5 dronů dne 29. listopadu.",
+    "summary": [
+      "Hlášení uvádí 7 narušení národního vzdušného prostoru a samostatně 6 porušení pravidel v oblasti FIR Athény ze strany dronů."
+    ],
+    "basis": "e08ca8b2fa73e536"
   }
 }

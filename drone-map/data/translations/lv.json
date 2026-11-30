@@ -2590,10 +2590,26 @@
   },
   "N222": {
     "headline": "Egejas jūra: ziņots par dronu aktivitāti 27. novembrī",
-    "description": "Grieķijas dienas ziņojumā par 27. augustu minēti 7 droni.",
+    "description": "Grieķijas dienas ziņojumā par 27. novembri minēti 7 droni.",
     "summary": [
       "Ziņojumā droniem piedēvēti 5 valsts gaisa telpas pārkāpumi un atsevišķi 10 Atēnu FIR noteikumu pārkāpumi."
     ],
     "basis": "68e220e24df9e069"
+  },
+  "N223": {
+    "headline": "Egejas jūra: ziņots par dronu aktivitāti 28. novembrī",
+    "description": "Grieķijas dienas ziņojumā par 28. novembri minēti 3 droni.",
+    "summary": [
+      "Ziņojumā droniem piedēvēti 5 valsts gaisa telpas pārkāpumi un atsevišķi 5 Atēnu FIR noteikumu pārkāpumi."
+    ],
+    "basis": "a407038b9c7cb501"
+  },
+  "N224": {
+    "headline": "Egejas jūra: ziņots par dronu aktivitāti 29. novembrī",
+    "description": "Grieķijas dienas ziņojumā par 29. novembri minēti 5 droni.",
+    "summary": [
+      "Ziņojumā droniem piedēvēti 7 valsts gaisa telpas pārkāpumi un atsevišķi 6 Atēnu FIR noteikumu pārkāpumi."
+    ],
+    "basis": "e08ca8b2fa73e536"
   }
 }

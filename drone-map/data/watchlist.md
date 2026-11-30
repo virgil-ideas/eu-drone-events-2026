@@ -1336,3 +1336,39 @@ that date. No additional occurrence is inferred from source follow-ups.
   crossing was reported in Moldovan airspace, with no Romanian entry in
   the published account. GAS HUSKY's final hull status and actual arrival
   of both repatriation groups remain unresolved.
+
+## 30 November public-source check
+
+- Country-targeted public-source screening covered the 27 EU states with
+  overlap back to 26 November 06:00 UTC, plus aviation, surface and underwater
+  leads. The two added Aegean daily reports, for 28 and 29 November, advance
+  the dated record cutoff to 29 November, not a claim of complete coverage.
+- Poland, parts of Lubelskie, 28 November: readiness notices ran 20:43–21:02
+  and 22:17–22:33 CET, with all-clears. The Government Security Centre (RCB)
+  cited air attacks in Ukraine; no Polish crossing or local drone was
+  established in that bulletin. [RCB](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-2811).
+- Poland, parts of Lubelskie and Podkarpackie, 29 November: RCB issued a
+  readiness notice at 18:49 CET, expanded it at 18:59 and gave the all-clear
+  at 19:29. Operational Command said it recorded no Polish airspace breach.
+  [RCB](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-2911)
+  and [Interfax quoting Operational Command](https://ru.interfax.com.ua/news/general/1244089.html).
+- Poland, parts of Lubelskie and Podkarpackie, 30 November: the military
+  described preventive action at 04:55 CET; RCB sent shelter messages in
+  parts of Lubelskie and a readiness update including parts of Podkarpackie.
+  RCB gave the all-clear about 05:31–05:32 CET. The checked statements did
+  not identify an airspace crossing. These dated warning sequences are
+  coverage notes, not mapped incidents, and separate from the 23 November
+  Dorohusk crossing. [Radio Lublin quoting RCB and Operational Command](https://radio.lublin.pl/2026/11/zagrozenie-atakiem-z-powietrza-alert-dla-czesci-regionu/).
+- The 23–24 November Greek daily counts and original Cyprus annexes remain
+  unverified. The 27 November navigation warning documents GAS HUSKY still
+  adrift at that observation; its eventual hull disposition and the actual
+  arrival of both repatriation groups remain unresolved. No qualifying new
+  surface or underwater occurrence was independently established.
+- KAIROS, Bulgaria, 28 November: the transport ministry confirms the tanker
+  drifted after its anchor failed to hold in Burgas Bay and grounded near
+  Cape Kolokita, southeast of Sozopol, at 19:55 local time. Its reported
+  drone damage dates to November 2025, before the vessel spent months at
+  anchorage. No new strike or continuous drift from the prior strike was
+  established. The 2026 grounding remains watchlist context.
+  [Transport ministry, grounding](https://www.mtc.government.bg/bg/category/1/tankert-kayros-zasedna-kray-sozopol)
+  and [Lloyd's List, 2025 strike](https://www.lloydslist.com/LL1155795/Sanctioned-tanker-stranded-off-Bulgarian-coast).

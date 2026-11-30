@@ -2595,5 +2595,21 @@
       "Raportul indică 5 încălcări ale spațiului aerian național și, separat, 10 încălcări ale regulilor FIR Atena atribuite dronelor."
     ],
     "basis": "68e220e24df9e069"
+  },
+  "N223": {
+    "headline": "Marea Egee: activitate raportată a dronelor pe 28 noiembrie",
+    "description": "Un raport zilnic elen a enumerat 3 drone pe 28 noiembrie.",
+    "summary": [
+      "Raportul indică 5 încălcări ale spațiului aerian național și, separat, 5 încălcări ale regulilor FIR Atena atribuite dronelor."
+    ],
+    "basis": "a407038b9c7cb501"
+  },
+  "N224": {
+    "headline": "Marea Egee: activitate raportată a dronelor pe 29 noiembrie",
+    "description": "Un raport zilnic elen a enumerat 5 drone pe 29 noiembrie.",
+    "summary": [
+      "Raportul indică 7 încălcări ale spațiului aerian național și, separat, 6 încălcări ale regulilor FIR Atena atribuite dronelor."
+    ],
+    "basis": "e08ca8b2fa73e536"
   }
 }

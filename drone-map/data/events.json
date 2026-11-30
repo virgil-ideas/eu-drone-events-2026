@@ -9779,11 +9779,11 @@
     "route": "Manager reports LPG loaded at Alexandria, Egypt, bound for Midia, Romania; no drone route established.",
     "circumstances": "Bulgarian authorities located an overturned vessel presumed to be GAS HUSKY and a nearby life raft. AP, citing Maritime.bg, reports the rescued captain saying four drones hit the vessel, while explicitly noting no official confirmation of the cause. Separate media attribute a drone-strike claim to the Romanian Naval Authority; its original statement was not located. Stealth Maritime, in a statement reproduced by Naftemporiki, says the vessel was struck early on 17 November in Bulgaria’s EEZ, without identifying the mechanism; its condition was unknown to the manager at the time. In an 18:06 report, Maritime.bg cites an unnamed source at the Greece-based management company alleging a combined surface- and aerial-drone attack; this more specific mechanism is not independently confirmed. In a bTV interview published 18 November, Varna governor Mario Smurkov asserted four impacts but described contradictory sailors’ accounts and said the drone types were not confirmed. Reuters’ 18 November dispatch additionally cites two unnamed maritime-security sources attributing the casualty to an unmanned-system strike; the governor reiterates four impacts without identifying drone types.",
     "payload": "Alleged drone payload unknown. Bulgarian transport ministry reports 3400 tonnes of propane-butane cargo; cargo is not a drone payload.",
-    "impact": "All 19 crew rescued. At 10:50 UTC the primary warning described 45-degree listing, submerged bridge and an unmanned drifting vessel. This does not establish complete sinking, despite early reports. BNR reports two sailors to hospital and no pollution recorded at the briefing. In the 18 November morning bTV report, the governor said the vessels had not yet sunk and no pollution had been detected; this is a dated assessment, not a guarantee of later condition. The 18 November Reuters report describes the vessel as sunk, without a newer observation timestamp to reconcile the earlier reports. Bulgarian NAVWARN 858/26 gives a later observation at 13:30 UTC on 19 November: the vessel was listing about 45 degrees, bridge submerged, drifting without crew or control. This is not a final-condition or cause determination. NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism.",
+    "impact": "All 19 crew rescued. At 10:50 UTC the primary warning described 45-degree listing, submerged bridge and an unmanned drifting vessel. This does not establish complete sinking, despite early reports. BNR reports two sailors to hospital and no pollution recorded at the briefing. In the 18 November morning bTV report, the governor said the vessels had not yet sunk and no pollution had been detected; this is a dated assessment, not a guarantee of later condition. The 18 November Reuters report describes the vessel as sunk, without a newer observation timestamp to reconcile the earlier reports. Bulgarian NAVWARN 858/26 gives a later observation at 13:30 UTC on 19 November: the vessel was listing about 45 degrees, bridge submerged, drifting without crew or control. This is not a final-condition or cause determination. NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism. Bulgarian NAVWARN 871/26 reports that at 11:00 UTC on 27 November the vessel was still adrift east of Cape Emine, listing 45 degrees with its bridge submerged, uncrewed and uncontrolled. That confirms a later navigation hazard, not complete sinking or drone causation.",
     "response": "Bulgarian air and maritime agencies mounted rescue; crew evacuated by helicopter to Chaika naval airbase. Transport ministry says search and rescue ended 13:15 local. Navigation warning remains distinct from rescue completion. Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review.",
     "uncertainty": "Drone involvement, weapon type, operator and precise attack time/location remain unconfirmed. No established link to BETUL 8 or other Black Sea casualties. EEZ is not equivalent to territorial waters; no EU territorial incursion established. The anonymous-source combined USV/UAV account is distinct from the public manager statement; neither drone types nor coordination are independently established. The governor’s four-impact account does not independently establish four drones or the anonymous-source combined mechanism.",
     "deduplication": "One separate GAS HUSKY casualty, not BETUL 8; beacon, rescue and later casualty observation are stages of one occurrence.",
-    "provenance": "Primary transport-ministry statements and VTMIS NAVWARN 854/26 read 17 November 2026; BNR updated briefing and media-attributed ANR claim separately reviewed. Updated AP account of captain’s four-drone claim reviewed 17 November; original Maritime.bg inaccessible. Primary NAVWARN854/26 rechecked unchanged. Manager statement reproduced by Naftemporiki reviewed 17 November; does not confirm drone mechanism or final condition. Maritime.bg18:06 anonymous management-source report read via indexed text; no independent corroboration of combined mechanism located. Governor interview reported by bTV18November reviewed as attributed follow-up, not a new occurrence. Reuters follow-up reviewed 19 November via The Star; same occurrence. Primary NAVWARN 858/26 read for its dated 19 November follow-up. Read issuer NAVWARN 865/26 and its dated archive on 22 November. Philippine crew-welfare reporting reviewed 24 November; not a newer hull observation. The 26 November Manila Times report supplies an attributed airport send-off and expected arrivals, not a new hull observation.",
+    "provenance": "Primary transport-ministry statements and VTMIS NAVWARN 854/26 read 17 November 2026; BNR updated briefing and media-attributed ANR claim separately reviewed. Updated AP account of captain’s four-drone claim reviewed 17 November; original Maritime.bg inaccessible. Primary NAVWARN854/26 rechecked unchanged. Manager statement reproduced by Naftemporiki reviewed 17 November; does not confirm drone mechanism or final condition. Maritime.bg18:06 anonymous management-source report read via indexed text; no independent corroboration of combined mechanism located. Governor interview reported by bTV18November reviewed as attributed follow-up, not a new occurrence. Reuters follow-up reviewed 19 November via The Star; same occurrence. Primary NAVWARN 858/26 read for its dated 19 November follow-up. Read issuer NAVWARN 865/26 and its dated archive on 22 November. Philippine crew-welfare reporting reviewed 24 November; not a newer hull observation. The 26 November Manila Times report supplies an attributed airport send-off and expected arrivals, not a new hull observation. Bulgarian-language VTMIS NAVWARN 871/26 and its dated archive were read on 30 November; condition dated 27 November, distinct from the casualty position.",
     "classificationNote": "Provisional offshore candidate, Alert/other; confirmed maritime casualty is not a confirmed drone strike.",
     "sources": [
       "U360",
@@ -9799,9 +9799,11 @@
       "U408",
       "U423",
       "U447",
-      "U488"
+      "U488",
+      "U517",
+      "U518"
     ],
-    "reviewedOn": "2026-11-26",
+    "reviewedOn": "2026-11-30",
     "casualties": true
   },
   {
@@ -10302,7 +10304,7 @@
     "payload": "Zelenskyy claimed the ship was carrying weapons; Bloomberg could not independently verify that claim. Drone payload not established.",
     "impact": "The Finnish Border Guard confirmed the crew was evacuated. Maritime operations director Jukka-Pekka Lumilahti reported one injured crew member at the 22 November briefing, superseding the earlier no-injury account. On 23 November Leningrad regional governor Alexander Drozdenko said the crew went ashore in St Petersburg at 20:00 Moscow time and claimed no injuries. The accounts differ; injury severity was not given in the Finnish briefing coverage.",
     "casualties": true,
-    "response": "Finland led the maritime rescue with Estonian assistance. The Gulf of Finland Coast Guard confirmed the crew evacuated to KAPITAN SAKHAROV. The Border Guard reported continued firefighting after suppression of visible flames and no oil observed as of its 22 November briefing. Helsinki ended precautionary oil-spill standby separately. By later on 22 November Finland confirmed the tow had left its EEZ and environmental-response area, ended its mission and lifted temporary restrictions. Svenska Yle reported that Russia assumed maritime rescue responsibility. On 23 November Drozdenko said SPARTA II reached St Petersburg afloat with its cargo, without giving the ship’s arrival time. Separately, Finland’s National Enforcement Authority said it assessed the ship as belonging to an EU-sanctioned company and imposed an interim transfer restriction after entry to Finnish territorial waters on 21 November, with rescue, safety and environmental exceptions.",
+    "response": "Finland led the maritime rescue with Estonian assistance. The Gulf of Finland Coast Guard confirmed the crew evacuated to KAPITAN SAKHAROV. The Border Guard reported continued firefighting after suppression of visible flames and no oil observed as of its 22 November briefing. Helsinki ended precautionary oil-spill standby separately. By later on 22 November Finland confirmed the tow had left its EEZ and environmental-response area, ended its mission and lifted temporary restrictions. Svenska Yle reported that Russia assumed maritime rescue responsibility. On 23 November Drozdenko said SPARTA II reached St Petersburg afloat with its cargo, without giving the ship’s arrival time. Separately, Finland’s National Enforcement Authority said it assessed the ship as belonging to an EU-sanctioned company and imposed an interim transfer restriction after entry to Finnish territorial waters on 21 November, with rescue, safety and environmental exceptions. In a 28 November ERR interview, Estonian navy commander Ivo Värk said Helsinki’s maritime rescue coordination centre requested assistance from Estonia’s Kindral Kurvits. He cited saving lives and preventing pollution as reasons to respond.",
     "uncertainty": "Zelenskyy claimed Russian territorial waters; ERR reported Estonia’s EEZ; Finland’s military described international waters and a Border Guard officer cited Russian territorial waters. Exact impact point, cargo and final legal disposition are unverified. No established link to separate alerts or the suspected manned helicopter episode. On 24 November a Finnish Border Guard officer told Svenska Yle that authorities found no physical evidence in the water around the ship, did not board it and did not interview the crew.",
     "deduplication": "One vessel strike and its subsequent rescue. Neither the ship’s drift nor the crew’s evacuation is a second strike or a drone incursion.",
     "provenance": "Reviewed against Finnish and Estonian official accounts and interviews and reporting by Reuters and Yle. Casualty and rescue account updated after the Finnish Border Guard’s 22 November briefing. Later 22 November response developments reviewed 23 November. Coast Guard week 47 bulletin and Finnish enforcement disclosure reviewed, alongside the regional governor’s arrival account as also reported by Reuters.",
@@ -10326,9 +10328,10 @@
       "U463",
       "U464",
       "U465",
-      "U512"
+      "U512",
+      "U519"
     ],
-    "reviewedOn": "2026-11-28"
+    "reviewedOn": "2026-11-30"
   },
   {
     "id": "N189",
@@ -11794,6 +11797,95 @@
     "sources": [
       "U511",
       "U513"
+    ]
+  },
+  {
+    "id": "N223",
+    "reviewedOn": "2026-11-30",
+    "title": "Aegean · 28 November reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-11-28",
+    "dateLabel": "28 November 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Central and southeastern Aegean, per Greek daily reporting.",
+    "status": "Greek military daily figures reproduced in the press",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "Three UAVs described as Turkish; models not reported.",
+    "attribution": "The Greek figures describe Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+    "route": "Not established.",
+    "circumstances": "Greek daily reporting lists three Turkish UAVs, five reported national-airspace violations and five separate Athens FIR infringements. No other aircraft type was listed.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "Greek reporting says the aircraft were identified and intercepted. No evidence of a kinetic engagement.",
+    "uncertainty": "Press reproduction of the Greek military figures, not independently established individual tracks or crossing locations.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Dated Greek military table reproduced by Veteranos.",
+    "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 5,
+    "reported_FIR_infractions": 5,
+    "sources": [
+      "U514"
+    ]
+  },
+  {
+    "id": "N224",
+    "reviewedOn": "2026-11-30",
+    "title": "Aegean · 29 November reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-11-29",
+    "dateLabel": "29 November 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Central and southeastern Aegean, per Greek daily reporting.",
+    "status": "Greek military daily figures reproduced in the press",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "Five UAVs described as Turkish; models not reported.",
+    "attribution": "The Greek figures describe Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+    "route": "Not established.",
+    "circumstances": "Greek daily reporting lists five Turkish UAVs, seven reported national-airspace violations and six separate Athens FIR infringements. No other aircraft type was listed.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "Greek reporting says the aircraft were identified and intercepted. No evidence of a kinetic engagement.",
+    "uncertainty": "Press reproduction of the Greek military figures, not independently established individual tracks or crossing locations.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Matching ANT1 News and Newshub accounts of the Greek daily figures, not independent tracking.",
+    "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+    "reported_UAVs": 5,
+    "reported_airspace_violations": 7,
+    "reported_FIR_infractions": 6,
+    "sources": [
+      "U515",
+      "U516"
     ]
   }
 ]

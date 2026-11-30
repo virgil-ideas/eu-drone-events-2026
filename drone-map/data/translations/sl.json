@@ -2595,5 +2595,21 @@
       "Poročilo navaja 5 kršitev nacionalnega zračnega prostora in posebej 10 kršitev pravil v atenskem FIR, pripisanih dronom."
     ],
     "basis": "68e220e24df9e069"
+  },
+  "N223": {
+    "headline": "Egejsko morje: poročana dejavnost dronov 28. novembra",
+    "description": "Grško dnevno poročilo je za 28. november navedlo 3 dronov.",
+    "summary": [
+      "Poročilo navaja 5 kršitev nacionalnega zračnega prostora in posebej 5 kršitev pravil v atenskem FIR, pripisanih dronom."
+    ],
+    "basis": "a407038b9c7cb501"
+  },
+  "N224": {
+    "headline": "Egejsko morje: poročana dejavnost dronov 29. novembra",
+    "description": "Grško dnevno poročilo je za 29. november navedlo 5 dronov.",
+    "summary": [
+      "Poročilo navaja 7 kršitev nacionalnega zračnega prostora in posebej 6 kršitev pravil v atenskem FIR, pripisanih dronom."
+    ],
+    "basis": "e08ca8b2fa73e536"
   }
 }

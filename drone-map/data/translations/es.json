@@ -2595,5 +2595,21 @@
       "El informe enumera 5 violaciones del espacio aéreo nacional y, por separado, 10 infracciones en la FIR de Atenas atribuidas a drones."
     ],
     "basis": "68e220e24df9e069"
+  },
+  "N223": {
+    "headline": "Egeo: actividad de drones notificada el 28 de noviembre",
+    "description": "Un informe diario griego registró 3 drones el 28 de noviembre.",
+    "summary": [
+      "El informe enumera 5 violaciones del espacio aéreo nacional y, por separado, 5 infracciones en la FIR de Atenas atribuidas a drones."
+    ],
+    "basis": "a407038b9c7cb501"
+  },
+  "N224": {
+    "headline": "Egeo: actividad de drones notificada el 29 de noviembre",
+    "description": "Un informe diario griego registró 5 drones el 29 de noviembre.",
+    "summary": [
+      "El informe enumera 7 violaciones del espacio aéreo nacional y, por separado, 6 infracciones en la FIR de Atenas atribuidas a drones."
+    ],
+    "basis": "e08ca8b2fa73e536"
   }
 }

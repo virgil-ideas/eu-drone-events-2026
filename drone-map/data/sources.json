@@ -4955,5 +4955,53 @@
     "url": "https://www.protothema.gr/greece/article/1918399/me-auta-ta-drones-oi-tourkoi-paraviasan-htes-to-aigaio/",
     "dateLabel": "28 November 2026; activity on 27 November",
     "audit": "Matches the seven UAVs, five claimed national-airspace violations and ten separate Athens FIR infringements in the same Greek military daily report. No model, armament or individual track established."
+  },
+  "U514": {
+    "id": "U514",
+    "publisher": "Veteranos, reproducing dated Greek military figures",
+    "title": "Greek daily Aegean UAV figures for 28 November",
+    "url": "https://veteranos.gr/kathimerines-oi-tourkikes-paraviaseis-se-kentriko-kai-notioanatoliko-aigaio-me-ta-uavs/",
+    "dateLabel": "28 November 2026",
+    "audit": "Dated table lists three UAVs, five national-airspace violations and five Athens FIR infringements, central and southeastern Aegean. No independent track evidence."
+  },
+  "U515": {
+    "id": "U515",
+    "publisher": "ANT1 News",
+    "title": "Five UAVs reported in the central and southeastern Aegean",
+    "url": "https://www.antenna.gr/Politics/article/4/g2bydowzz47rcxiuwgu8ofxz/nees-toyrkikes-parabiaseis-sto-aigaio-apo-pente-uav",
+    "dateLabel": "29 November 2026",
+    "audit": "Reports five Turkish UAVs, seven national-airspace violations and six separate Athens FIR infringements for 29 November."
+  },
+  "U516": {
+    "id": "U516",
+    "publisher": "Newshub.gr",
+    "title": "Greek daily figures for 29 November Aegean UAV activity",
+    "url": "https://www.newshub.gr/el/geopolitiki/nees-toyrkikes-paraviaseis-sto-aigaio-apo-pente-uav",
+    "dateLabel": "29 November 2026",
+    "audit": "Reports the same daily numbers as ANT1, identifies central and southeastern Aegean and reports no aircraft armed and no engagements. Not independent tracking of the aircraft."
+  },
+  "U517": {
+    "id": "U517",
+    "publisher": "Bulgarian Vessel Traffic Management and Information System (VTMIS)",
+    "title": "NAVWARN 871/26: GAS HUSKY adrift east of Cape Emine",
+    "url": "https://www.vtmis.bg/wx/wx_bg.htm",
+    "dateLabel": "27 November 2026 observation",
+    "audit": "Bulgarian text gives 11:00 UTC on 27 November. Vessel at 42°41.4′N 29°28.6′E, listing 45°, bridge submerged, uncrewed and uncontrolled. Dynamic bulletin; see the dated archived mirror separately. Not the original casualty or attack position."
+  },
+  "U518": {
+    "id": "U518",
+    "publisher": "SeaLagom, archiving Bulgarian coastal warning",
+    "title": "Dated archive of NAVWARN 871/26",
+    "url": "https://www.sealagom.com/coastal/127/message/60827/871-26-black-sea/",
+    "dateLabel": "27 November 2026, 17:38 UTC receipt",
+    "audit": "Archive of the same warning, not a separate observation. Its compact English date-time group is run together; use the unambiguous Bulgarian primary text for the observation time."
+  },
+  "U519": {
+    "id": "U519",
+    "publisher": "ERR, interview with Estonian navy commander Ivo Värk",
+    "title": "Estonian commander explains SPARTA II maritime-rescue coordination",
+    "url": "https://www.err.ee/1610209852/vark-kui-tahame-ennast-mereriigiks-pidada-siis-paastame-ka-vaenlase-elu",
+    "dateLabel": "28 November 2026",
+    "audit": "Värk says Helsinki’s maritime rescue coordination centre requested the Estonian vessel Kindral Kurvits and describes reasons for the response. This does not establish the strike point or weapon."
   }
 }
