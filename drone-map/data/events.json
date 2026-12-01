@@ -9777,13 +9777,13 @@
     "vehicle": "Liberian-flagged LPG carrier GAS HUSKY (IMO 9507764); four drones alleged by its rescued captain in Maritime.bg reporting cited by AP; type unestablished.",
     "attribution": "No drone operator, nationality or responsibility established.",
     "route": "Manager reports LPG loaded at Alexandria, Egypt, bound for Midia, Romania; no drone route established.",
-    "circumstances": "Bulgarian authorities located an overturned vessel presumed to be GAS HUSKY and a nearby life raft. AP, citing Maritime.bg, reports the rescued captain saying four drones hit the vessel, while explicitly noting no official confirmation of the cause. Separate media attribute a drone-strike claim to the Romanian Naval Authority; its original statement was not located. Stealth Maritime, in a statement reproduced by Naftemporiki, says the vessel was struck early on 17 November in Bulgaria’s EEZ, without identifying the mechanism; its condition was unknown to the manager at the time. In an 18:06 report, Maritime.bg cites an unnamed source at the Greece-based management company alleging a combined surface- and aerial-drone attack; this more specific mechanism is not independently confirmed. In a bTV interview published 18 November, Varna governor Mario Smurkov asserted four impacts but described contradictory sailors’ accounts and said the drone types were not confirmed. Reuters’ 18 November dispatch additionally cites two unnamed maritime-security sources attributing the casualty to an unmanned-system strike; the governor reiterates four impacts without identifying drone types.",
+    "circumstances": "Bulgarian authorities located an overturned vessel presumed to be GAS HUSKY and a nearby life raft. AP, citing Maritime.bg, reports the rescued captain saying four drones hit the vessel, while explicitly noting no official confirmation of the cause. Separate media attribute a drone-strike claim to the Romanian Naval Authority; its original statement was not located. Stealth Maritime, in a statement reproduced by Naftemporiki, says the vessel was struck early on 17 November in Bulgaria’s EEZ, without identifying the mechanism; its condition was unknown to the manager at the time. In an 18:06 report, Maritime.bg cites an unnamed source at the Greece-based management company alleging a combined surface- and aerial-drone attack; this more specific mechanism is not independently confirmed. In a bTV interview published 18 November, Varna governor Mario Smurkov asserted four impacts but described contradictory sailors’ accounts and said the drone types were not confirmed. Reuters’ 18 November dispatch additionally cites two unnamed maritime-security sources attributing the casualty to an unmanned-system strike; the governor reiterates four impacts without identifying drone types. In a signed 18 November SEC filing, owner StealthGas says its vessel was struck approximately 50 miles off Bulgaria; the filing does not identify a weapon. The owner’s 25 November results release reiterates that the ship was hit, crew evacuated and the company was cooperating with insurers. Separately, on the same day’s results call, CEO Harry Vafias described a drone as most likely, without establishing the cause.",
     "payload": "Alleged drone payload unknown. Bulgarian transport ministry reports 3400 tonnes of propane-butane cargo; cargo is not a drone payload.",
     "impact": "All 19 crew rescued. At 10:50 UTC the primary warning described 45-degree listing, submerged bridge and an unmanned drifting vessel. This does not establish complete sinking, despite early reports. BNR reports two sailors to hospital and no pollution recorded at the briefing. In the 18 November morning bTV report, the governor said the vessels had not yet sunk and no pollution had been detected; this is a dated assessment, not a guarantee of later condition. The 18 November Reuters report describes the vessel as sunk, without a newer observation timestamp to reconcile the earlier reports. Bulgarian NAVWARN 858/26 gives a later observation at 13:30 UTC on 19 November: the vessel was listing about 45 degrees, bridge submerged, drifting without crew or control. This is not a final-condition or cause determination. NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism. Bulgarian NAVWARN 871/26 reports that at 11:00 UTC on 27 November the vessel was still adrift east of Cape Emine, listing 45 degrees with its bridge submerged, uncrewed and uncontrolled. That confirms a later navigation hazard, not complete sinking or drone causation.",
     "response": "Bulgarian air and maritime agencies mounted rescue; crew evacuated by helicopter to Chaika naval airbase. Transport ministry says search and rescue ended 13:15 local. Navigation warning remains distinct from rescue completion. Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review.",
     "uncertainty": "Drone involvement, weapon type, operator and precise attack time/location remain unconfirmed. No established link to BETUL 8 or other Black Sea casualties. EEZ is not equivalent to territorial waters; no EU territorial incursion established. The anonymous-source combined USV/UAV account is distinct from the public manager statement; neither drone types nor coordination are independently established. The governor’s four-impact account does not independently establish four drones or the anonymous-source combined mechanism.",
     "deduplication": "One separate GAS HUSKY casualty, not BETUL 8; beacon, rescue and later casualty observation are stages of one occurrence.",
-    "provenance": "Primary transport-ministry statements and VTMIS NAVWARN 854/26 read 17 November 2026; BNR updated briefing and media-attributed ANR claim separately reviewed. Updated AP account of captain’s four-drone claim reviewed 17 November; original Maritime.bg inaccessible. Primary NAVWARN854/26 rechecked unchanged. Manager statement reproduced by Naftemporiki reviewed 17 November; does not confirm drone mechanism or final condition. Maritime.bg18:06 anonymous management-source report read via indexed text; no independent corroboration of combined mechanism located. Governor interview reported by bTV18November reviewed as attributed follow-up, not a new occurrence. Reuters follow-up reviewed 19 November via The Star; same occurrence. Primary NAVWARN 858/26 read for its dated 19 November follow-up. Read issuer NAVWARN 865/26 and its dated archive on 22 November. Philippine crew-welfare reporting reviewed 24 November; not a newer hull observation. The 26 November Manila Times report supplies an attributed airport send-off and expected arrivals, not a new hull observation. Bulgarian-language VTMIS NAVWARN 871/26 and its dated archive were read on 30 November; condition dated 27 November, distinct from the casualty position.",
+    "provenance": "Primary transport-ministry statements and VTMIS NAVWARN 854/26 read 17 November 2026; BNR updated briefing and media-attributed ANR claim separately reviewed. Updated AP account of captain’s four-drone claim reviewed 17 November; original Maritime.bg inaccessible. Primary NAVWARN854/26 rechecked unchanged. Manager statement reproduced by Naftemporiki reviewed 17 November; does not confirm drone mechanism or final condition. Maritime.bg18:06 anonymous management-source report read via indexed text; no independent corroboration of combined mechanism located. Governor interview reported by bTV18November reviewed as attributed follow-up, not a new occurrence. Reuters follow-up reviewed 19 November via The Star; same occurrence. Primary NAVWARN 858/26 read for its dated 19 November follow-up. Read issuer NAVWARN 865/26 and its dated archive on 22 November. Philippine crew-welfare reporting reviewed 24 November; not a newer hull observation. The 26 November Manila Times report supplies an attributed airport send-off and expected arrivals, not a new hull observation. Bulgarian-language VTMIS NAVWARN 871/26 and its dated archive were read on 30 November; condition dated 27 November, distinct from the casualty position. The owner’s signed 18 November filing, 25 November release and 25 November earnings-call remarks were reviewed on 1 December; the company’s exclusion of the ship from fleet employment does not establish sinking.",
     "classificationNote": "Provisional offshore candidate, Alert/other; confirmed maritime casualty is not a confirmed drone strike.",
     "sources": [
       "U360",
@@ -9801,9 +9801,12 @@
       "U447",
       "U488",
       "U517",
-      "U518"
+      "U518",
+      "U521",
+      "U522",
+      "U523"
     ],
-    "reviewedOn": "2026-11-30",
+    "reviewedOn": "2026-12-01",
     "casualties": true
   },
   {
@@ -11434,21 +11437,22 @@
     ],
     "positionNote": "Representative regional anchor, not an exact crossing point or reconstructed route.",
     "vehicle": "One unidentified unmanned aircraft; model not reported.",
-    "attribution": "Operator, origin, target and intent unknown.",
+    "attribution": "Latvia’s National Armed Forces assessed the aircraft as likely of Ukrainian origin on 30 November, as reported by LETA via LSM. This was not conclusive. Ownership, operator, launch site, target and intent are not established.",
     "route": "Exact route unknown.",
     "circumstances": "Latvia’s National Armed Forces said one unmanned aircraft was briefly inside Latvian territory during the night of 27 November. No second entry was confirmed in Balvi.",
     "payload": "Unknown.",
     "impact": "No injury or damage established in reviewed sources.",
     "response": "Ludza’s orange warning ran 02:30–02:55 EET. Balvi’s yellow warning began at 02:55 and ended around 03:30. NATO fighters were activated and a Latvian interceptor drone was deployed and returned.",
-    "uncertainty": "Origin, operator, payload and intent unknown. Exact crossing location, duration and track were not released. No shoot-down reported.",
+    "uncertainty": "The origin assessment is provisional; operator, payload and intent remain unknown. Exact crossing location, duration and track were not released. No shoot-down reported.",
     "deduplication": "One confirmed brief entry. Balvi’s yellow warning is not a second confirmed incursion.",
-    "provenance": "Full 27 November Latvian National Armed Forces release read directly.",
+    "provenance": "Full 27 November Latvian National Armed Forces release and 30 November LETA follow-up published by LSM read directly.",
     "sources": [
-      "U496"
+      "U496",
+      "U520"
     ],
     "dateBasis": "27 November EET. The first warning at 02:30 and the all-clears are civil-warning times, not exact crossing times.",
     "classificationNote": "Confirmed brief incursion; unknown intent and operator.",
-    "reviewedOn": "2026-11-27"
+    "reviewedOn": "2026-12-01"
   },
   {
     "id": "N215",

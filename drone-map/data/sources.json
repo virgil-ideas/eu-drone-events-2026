@@ -5003,5 +5003,37 @@
     "url": "https://www.err.ee/1610209852/vark-kui-tahame-ennast-mereriigiks-pidada-siis-paastame-ka-vaenlase-elu",
     "dateLabel": "28 November 2026",
     "audit": "Värk says Helsinki’s maritime rescue coordination centre requested the Estonian vessel Kindral Kurvits and describes reasons for the response. This does not establish the strike point or weapon."
+  },
+  "U520": {
+    "id": "U520",
+    "publisher": "LETA via Latvian public broadcaster LSM",
+    "title": "Military gives preliminary assessment of Ludza drone origin",
+    "url": "https://www.lsm.lv/raksts/zinas/latvija/30.11.2026-ludzas-novada-aizvaditaja-nedela-ielidojusais-drons-visticamak-bija-no-ukrainas.a674107/",
+    "dateLabel": "30 November 2026, 17:56 EET",
+    "audit": "LETA reports the Latvian National Armed Forces assessed likely Ukrainian origin, without conclusively identifying ownership. The 27 November entry is unchanged; this is not independent attribution."
+  },
+  "U521": {
+    "id": "U521",
+    "publisher": "StealthGas Inc., Form 6-K filed with the U.S. SEC",
+    "title": "Signed owner statement on GAS HUSKY",
+    "url": "https://www.sec.gov/Archives/edgar/data/1328919/000119312526466263/d185301d6k.htm",
+    "dateLabel": "18 November 2026",
+    "audit": "Owner says the ship was struck about 50 miles off the Bulgarian coast and all 19 were brought ashore following rescue. The filing does not identify what hit it, and at that point the owner did not know its condition."
+  },
+  "U522": {
+    "id": "U522",
+    "publisher": "StealthGas Inc., results release filed with the U.S. SEC",
+    "title": "Owner confirms cooperation with the vessel’s insurers",
+    "url": "https://www.sec.gov/Archives/edgar/data/1328919/000119312526478516/d106109dex991.htm",
+    "dateLabel": "25 November 2026",
+    "audit": "Repeats the 17 November hit and safe evacuation, without identifying the cause. The ECO WIZARD settlement in the same release relates to a different vessel."
+  },
+  "U523": {
+    "id": "U523",
+    "publisher": "StealthGas Q3 results call via Stock Analysis transcript",
+    "title": "CEO gives qualified assessment of what hit GAS HUSKY",
+    "url": "https://stockanalysis.com/stocks/gass/transcripts/738379-q3-2026/",
+    "dateLabel": "25 November 2026",
+    "audit": "CEO Harry Vafias describes a drone as most likely, not confirmed. The ship is excluded from fleet employment; that does not verify physical sinking."
   }
 }

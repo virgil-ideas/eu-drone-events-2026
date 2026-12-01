@@ -1355,10 +1355,14 @@ that date. No additional occurrence is inferred from source follow-ups.
 - Poland, parts of Lubelskie and Podkarpackie, 30 November: the military
   described preventive action at 04:55 CET; RCB sent shelter messages in
   parts of Lubelskie and a readiness update including parts of Podkarpackie.
-  RCB gave the all-clear about 05:31–05:32 CET. The checked statements did
-  not identify an airspace crossing. These dated warning sequences are
-  coverage notes, not mapped incidents, and separate from the 23 November
-  Dorohusk crossing. [Radio Lublin quoting RCB and Operational Command](https://radio.lublin.pl/2026/11/zagrozenie-atakiem-z-powietrza-alert-dla-czesci-regionu/).
+  RCB gave the all-clear about 05:31–05:32 CET. In a later assessment the
+  Operational Command said it recorded no Polish airspace breach; the
+  closest UAV impact it reported was on Ukrainian territory, about 7 km
+  from Dorohusk. These warning sequences are coverage notes, not mapped
+  incidents, and are separate from the 23 November Dorohusk crossing.
+  [Radio Lublin quoting RCB and Operational Command](https://radio.lublin.pl/2026/11/zagrozenie-atakiem-z-powietrza-alert-dla-czesci-regionu/);
+  [later Operational Command statement](https://x.com/DowOperSZ/status/2127286465335808017)
+  and [WP/PAP report](https://wiadomosci.wp.pl/7-km-od-dorohuska-dron-uderzyl-blisko-polskiej-granicy-7356503824033888a).
 - The 23–24 November Greek daily counts and original Cyprus annexes remain
   unverified. The 27 November navigation warning documents GAS HUSKY still
   adrift at that observation; its eventual hull disposition and the actual
@@ -1372,3 +1376,31 @@ that date. No additional occurrence is inferred from source follow-ups.
   established. The 2026 grounding remains watchlist context.
   [Transport ministry, grounding](https://www.mtc.government.bg/bg/category/1/tankert-kayros-zasedna-kray-sozopol)
   and [Lloyd's List, 2025 strike](https://www.lloydslist.com/LL1155795/Sanctioned-tanker-stranded-off-Bulgarian-coast).
+
+## 1 December public-source check
+
+- Targeted EU27 public-source screen with overlap from 27 November 06:00 UTC
+  to 1 December 06:06 UTC, including aerial, maritime and underwater leads.
+  No additional qualifying occurrence verified in this pass. The inclusive
+  dated record cutoff remains 29 November. The Ludza attribution and GAS
+  HUSKY ownership statements update existing entries, not the count.
+- Lithuania’s defence ministry announced a temporary NATO AWACS mission on
+  30 November. This is surveillance context, not a new drone occurrence;
+  the release does not link it to Ludza.
+  [Lithuanian Ministry of National Defence](https://kam.lt/en/nato-strengthens-airspace-surveillance-capabilities-in-lithuania/).
+- No usable original Cyprus annexes or 23–24 November dated Greek tables
+  recovered. For 30 November, the Greek military table reproduced by
+  [Veteranos](https://veteranos.gr/tourkikes-paraviaseis-sto-aigaio-dyo-elikoptera-paraviasan-5-fores-ton-elliniko-enaerio-choro/)
+  lists two helicopters and no UAVs for the central Aegean reporting
+  area; no drone row added. No newer confirmed GAS HUSKY hull
+  observation or completed repatriation for both groups located.
+- KAIROS: the Bulgarian transport minister said the crew was safe and no
+  fuel leak had been reported at the 29 November briefing. An order to remove
+  the vessel within 30 days was planned, not completed. The grounding is
+  not a new drone strike.
+  [Transport ministry briefing](https://www.mtc.government.bg/bg/category/1/ministr-peev-drzhavata-kontrolira-situaciyata-s-tankera-kayros-i-predpriema-merki-za-normalizirane-na-transporta).
+- Ludza follow-up: the [full LETA report as reproduced by NRA](https://nra.lv/latvija/regionos/535575-nbs-sniedz-skaidro-no-kurienes-ludzas-novada-ielidoja-drons.htm)
+  attributes the provisional origin assessment to a brief visual identification
+  and says the Latvian military detected no violation during the Balvi warning.
+  This is the same military assessment as the LSM report on N214, not a
+  second witness or a second crossing.
