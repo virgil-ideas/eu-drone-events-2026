@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Naton espanjalainen kone ampuu alas venäläiseksi ilmoitetun droonin Galațin lähellä Romaniassa",
-    "description": "Naton alaisuudessa toiminut espanjalainen F/A-18 ampui 16. elokuuta 2026 alas droonin Bălenin ja Cudalbin välillä Galațin piirikunnassa Romaniassa. Se ilmoitettiin venäläiseksi.",
+    "headline": "Espanjalainen F-18 ampui droonin alas Galațin lähellä",
+    "description": "Romania vahvisti ilmatilaan saapumisen ja alasampumisen 16. elokuuta.",
     "summary": [
-      "Drooni ammuttiin alas 16. elokuuta 2026 Bălenin ja Cudalbin välillä Galațin piirikunnassa Romaniassa, noin 24 km:n päässä Galațista. Se oli kuulemma tullut Romanian ilmatilaan Moldovan kautta. Naton alaisuudessa toiminut espanjalainen F/A-18-hävittäjä torjui sen asumattoman alueen yllä.",
-      "Drooni ilmoitettiin venäläiseksi, ja Naton selostuksessa sen alkuperää kuvattiin ilmeisen venäläiseksi. Aiempi raportointi mainitsi sen tyypiksi Geran-2:n, mutta sen tarkkaa tyyppiä ei ole varmennettu riippumattomasti. Itse alasampuminen on vahvistettu.",
-      "Uhreista ei ilmoitettu, eikä hyötykuormasta annettu tietoja. Hylky otettiin talteen ja tutkittiin."
+      "Romania vahvisti ilmatilaan saapumisen ja alasampumisen 16. elokuuta. Tutkijat löysivät droonin ja torjuntaohjuksen osia; koko lentoreittiä ja operaattoria ei ole vahvistettu."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Romaniaan tulleeksi seurattu drooni putoaa Grindun koillispuolelle Tulcean piirikunnassa",
@@ -2611,5 +2609,21 @@
       "Raportissa luetellaan 7 kansallisen ilmatilan loukkausta ja erikseen 6 Ateenan FIR-alueen sääntöjen rikkomusta, jotka liitettiin drooneihin."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Salakuljetusdroonin talteenotto Žąsinain lähellä",
+    "description": "Liettuan rajavartiosto kertoi ottaneensa yöoperaation jälkeen Žąsinain lähellä talteen Valko-Venäjältä tulleen droonin ja 1 000 savukeaskia.",
+    "summary": [
+      "Liettuan rajavartiosto kertoi ottaneensa yöoperaation jälkeen Žąsinain lähellä talteen Valko-Venäjältä tulleen droonin ja 1 000 savukeaskia."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Salakuljetus kahdella droonilla Sakalinėn lähellä",
+    "description": "Liettuan rajavartiosto ilmoitti kahdesta Valko-Venäjältä tulleesta droonista ja takavarikoi 1 500 savukeaskia.",
+    "summary": [
+      "Liettuan rajavartiosto ilmoitti kahdesta Valko-Venäjältä tulleesta droonista ja takavarikoi 1 500 savukeaskia. Droonien talteenotosta ei ilmoitettu."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

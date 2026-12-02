@@ -3413,23 +3413,26 @@ window.DRONE_DATA = {
       "dateLabel": "2026-08-16",
       "dateBasis": "16 August; EEST",
       "countries": "Romania",
-      "location": "Between Băleni and Cudalbi, Galați County, about 24 km from Galați; EU airspace/land",
-      "status": "Reported foreign",
-      "categories": "Incursion via Moldova; NATO shoot-down; debris recovery",
-      "vehicle": "1 UAV; Geran-2 designation reported in prior chronology",
-      "attribution": "Reported Russian; rechecked NATO account described apparent Russian origin",
-      "route": "Reported entry through Moldovan airspace",
-      "circumstances": "Drone engaged above an uninhabited area.",
+      "location": "Entry reported north of Galați; fragments recovered between Băleni and Cudalbi, Galați County; Romanian airspace and land.",
+      "status": "Romania and Spain confirm entry and shoot-down",
+      "categories": "Airspace incursion; NATO shoot-down; debris recovery",
+      "vehicle": "One UAV. Moldova assessed a Shahed-136 (Geran-2) type; no forensic model confirmation in the Romanian recovery release.",
+      "attribution": "Earlier coverage reported apparent Russian origin. The operator, launch point and intended target remain unconfirmed.",
+      "route": "Romania reported entry from the direction of Moldova; Moldova reported an overflight, while Spain described initial tracking from the Black Sea. The public accounts do not establish a single track.",
+      "circumstances": "Romania reported entry detection at 04:44 and downing at 05:01 EEST. Moldova’s reported 04:49 local exit does not line up with Romania’s entry time. Spain described the first drone shoot-down in Romania by an allied air force other than Romania’s.",
       "payload": "Not reported",
       "impact": "No casualties reported",
-      "response": "Spanish F/A-18 assigned to NATO shot it down; wreckage investigated.",
-      "uncertainty": "Shoot-down confirmed in rechecked reporting; exact type not independently forensically verified in this export.",
+      "response": "A Spanish F-18 shot down the drone. Romanian teams recovered drone and interceptor fragments between Băleni and Cudalbi.",
+      "uncertainty": "Occurrence and recovery confirmed. Full track, precise crossing sequence, model, launch point, operator and intended target are not independently established.",
       "deduplication": "One incident record; no duplicate stages added.",
-      "provenance": "Prior research; relevant event source rechecked during export",
-      "sourceReferences": "[S43][S43]; [S32][S32]",
+      "provenance": "Original Romanian, Spanish and Moldovan releases rechecked 2 December 2026; prior reporting retained separately.",
+      "sourceReferences": "[U526][U526]; [U527][U527]; [U528][U528]; [U529][U529]; [S43][S43]",
       "sources": [
-        "S43",
-        "S32"
+        "U526",
+        "U527",
+        "U528",
+        "U529",
+        "S43"
       ],
       "startDate": "2026-08-16",
       "title": "Băleni · Cudalbi",
@@ -12056,6 +12059,49 @@ window.DRONE_DATA = {
       "page": "events/2026-11-28-reported-aegean-uav-activity-greece/"
     },
     {
+      "id": "N225",
+      "title": "Žąsinai · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-11-28",
+      "dateLabel": "2026-11-28",
+      "dateBasis": "Saturday overnight in the 30 November release; 28 November is the weekday reference in EET, not a confirmed hour or midnight boundary.",
+      "countries": "Lithuania",
+      "location": "Near Žąsinai, Švenčionys district; Lithuanian territory",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; criminal cargo operation; seizure",
+      "category": "flight",
+      "stages": [
+        "flight",
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 55.12,
+          "lng": 26.25,
+          "precision": "locality",
+          "label": "Žąsinai"
+        }
+      ],
+      "positionNote": "Approximate village reference, not the exact incident site or a flight path.",
+      "vehicle": "One cargo drone; model not reported.",
+      "attribution": "VSAT reports criminal smuggling from Belarus; aircraft operators, nationality and any state role are not established.",
+      "route": "Reported entry from Belarus; full route and launch location not established.",
+      "circumstances": "VSAT says an incoming drone came down in Lithuania after counter-drone intervention. It was found near Žąsinai after dawn.",
+      "payload": "1,000 packs of cigarettes.",
+      "impact": "One drone and its cargo recovered; no injury or third-party damage reported.",
+      "response": "Border guards recovered the aircraft and its cargo.",
+      "uncertainty": "Exact hour unknown. Forced descent is not a kinetic shoot-down.",
+      "deduplication": "One operation; flight and enforcement outcomes are not separate records. Cumulative VSAT figures are non-additive.",
+      "provenance": "Original VSAT release read 2 December 2026.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U524][U524]",
+      "sources": [
+        "U524"
+      ],
+      "page": "events/2026-11-28-smuggling-drone-recovered-zasinai-lithuania/"
+    },
+    {
       "id": "N224",
       "title": "Aegean · 29 November reported UAV activity",
       "recordClass": "event",
@@ -12100,6 +12146,48 @@ window.DRONE_DATA = {
         "U516"
       ],
       "page": "events/2026-11-29-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N226",
+      "title": "Sakalinė · two-drone smuggling operation",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-11-29",
+      "dateLabel": "2026-11-29",
+      "dateBasis": "Late Sunday evening in the 30 November release; 29 November inferred from weekday, EET.",
+      "countries": "Lithuania",
+      "location": "Sakalinė area, Šalčininkai district; Lithuanian territory",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; criminal cargo operation; seizure",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 54.3,
+          "lng": 25.47,
+          "precision": "locality",
+          "label": "Sakalinė"
+        }
+      ],
+      "positionNote": "Approximate village reference, not the exact incident site or a flight path.",
+      "vehicle": "Two reported drones in one operation; models not reported.",
+      "attribution": "VSAT reports criminal smuggling from Belarus; aircraft operators, nationality and any state role are not established.",
+      "route": "VSAT reported arrival from Belarus in close succession; the first returned.",
+      "circumstances": "VSAT saw the first drone drop a package and return, then saw a second pass in the same direction.",
+      "payload": "1,500 packs of cigarettes seized in the operation; the second drone’s load was not directly verified.",
+      "impact": "Cargo seized; no injury or property damage reported.",
+      "response": "VSAT detained a local resident; no aircraft recovered according to the published account.",
+      "uncertainty": "Exact tracks and operator identities not established; the detained person is not identified as a pilot.",
+      "deduplication": "One operation; flight and enforcement outcomes are not separate records. Cumulative VSAT figures are non-additive.",
+      "provenance": "Original VSAT release read 2 December 2026.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U525][U525]",
+      "sources": [
+        "U525"
+      ],
+      "page": "events/2026-11-29-two-drone-smuggling-operation-sakaline-lithuania/"
     }
   ],
   "contexts": [
@@ -12373,6 +12461,20 @@ window.DRONE_DATA = {
       "sourceReferences": "[U411][U411]",
       "sources": [
         "U411"
+      ]
+    },
+    {
+      "id": "NA011",
+      "dateLabel": "First eleven months of 2026 (release 30 November)",
+      "countries": "Lithuania",
+      "status": "Non-additive VSAT aggregate",
+      "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
+      "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
+      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks.",
+      "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
+      "sourceReferences": "[U524][U524]",
+      "sources": [
+        "U524"
       ]
     }
   ],
@@ -17413,6 +17515,54 @@ window.DRONE_DATA = {
       "url": "https://stockanalysis.com/stocks/gass/transcripts/738379-q3-2026/",
       "dateLabel": "25 November 2026",
       "audit": "CEO Harry Vafias describes a drone as most likely, not confirmed. The ship is excluded from fleet employment; that does not verify physical sinking."
+    },
+    "U524": {
+      "id": "U524",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "VSAT reports a smuggling drone downed and recovered near Žąsinai",
+      "url": "https://vsat.lrv.lt/lt/naujienos/skraidykle-is-baltarusijos-gabentos-dvi-dezes-kontrabandiniu-cigareciu-foto-Cs4/",
+      "dateLabel": "2026-11-30",
+      "audit": "Original release read 2 December. Saturday overnight and recovery after dawn. One aircraft and 1,000 packs. Separately gives the first eleven months’ cumulative aircraft count."
+    },
+    "U525": {
+      "id": "U525",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "VSAT reports a two-drone smuggling operation near Sakalinė",
+      "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciai-priciupo-salcininkieti-susijusi-su-dronais-is-baltarusijos-skraidinamais-rukalais-foto/",
+      "dateLabel": "2026-11-30",
+      "audit": "Original release read 2 December. Late Sunday, two drones in close succession, 1,500 packs seized. No aircraft recovery reported."
+    },
+    "U526": {
+      "id": "U526",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Spanish F-18 downs a drone that entered Romanian airspace near Galați",
+      "url": "https://www.mapn.ro/cpresa/19351_informa%C8%9Bie-de-presa",
+      "dateLabel": "2026-08-16",
+      "audit": "Contemporaneous Romanian account. Reports entry at 04:44 EEST from the direction of Moldova and downing at 05:01 EEST; not an operator identification."
+    },
+    "U527": {
+      "id": "U527",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Drone and interceptor fragments recovered between Băleni and Cudalbi",
+      "url": "https://www.mapn.ro/cpresa/19355_update-%E2%80%93-informa%C8%9Bie-de-presa",
+      "dateLabel": "2026-08-16",
+      "audit": "Contemporaneous recovery update, not an additional occurrence. No forensic model or operator determination in this release."
+    },
+    "U528": {
+      "id": "U528",
+      "publisher": "Spanish Defence Staff (EMAD)",
+      "title": "Spanish Paznic detachment confirms its F-18 downed a drone in Romania",
+      "url": "https://emad.defensa.gob.es/operaciones/operaciones-en-el-exterior/36_Persistent_Effort/36.4_Enhanced_Air_Policing/noticias/listado/260816-ni-DATPaznic-activacion.html",
+      "dateLabel": "2026-08-16",
+      "audit": "Contemporaneous Spanish account. Describes initial tracking from the Black Sea and entry near the Danube Delta; not reconciled with Romania’s route account. Describes the first such downing in Romania by an allied air force other than Romania’s."
+    },
+    "U529": {
+      "id": "U529",
+      "publisher": "Moldovan Ministry of Defence",
+      "title": "Moldovan military reports a Shahed-type overflight on 16 August",
+      "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-3",
+      "dateLabel": "2026-08-16",
+      "audit": "Official detection assessment; gives 04:31 local detection and 04:49 exit toward Romania. The exit time is five minutes after Romania’s reported entry time; no single track or time sequence inferred."
     }
   },
   "cutoff": "2026-11-29",

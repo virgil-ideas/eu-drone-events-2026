@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Spānijas NATO lidmašīna notriec dronu, par kuru ziņots kā par Krievijas, pie Galați Rumānijā",
-    "description": "2026. gada 16. augustā NATO uzdevumā esošs Spānijas F/A-18 notrieca dronu starp Băleni un Cudalbi Galați apriņķī, Rumānijā. Par to ziņots kā par Krievijas dronu.",
+    "headline": "Spānijas F-18 notrieca dronu pie Galacas",
+    "description": "Rumānija apstiprināja ielidošanu tās gaisa telpā un notriekšanu 16. augustā.",
     "summary": [
-      "2026. gada 16. augustā drons tika notriekts starp Băleni un Cudalbi Rumānijas Galați apriņķī, aptuveni 24 km no Galați. Pēc ziņām, tas Rumānijas gaisa telpā bija ielidojis caur Moldovu. Spānijas F/A-18 iznīcinātājs, kas bija norīkots NATO, veica pretdarbību pret to virs neapdzīvota apvidus.",
-      "Par dronu tika ziņots kā par Krievijas dronu, un kāds NATO ziņojums tā izcelsmi raksturoja kā acīmredzami Krievijas. Agrāki ziņojumi tā tipu norādīja kā Geran-2, taču tā precīzs tips nav neatkarīgi pārbaudīts. Pati notriekšana ir apstiprināta.",
-      "Par cietušajiem netika ziņots, un informācija par kravas lādiņu netika sniegta. Atlūzas tika atgūtas un izmeklētas."
+      "Rumānija apstiprināja ielidošanu tās gaisa telpā un notriekšanu 16. augustā. Izmeklētāji savāca drona un pārtvērējraķetes atlūzas; pilns maršruts un operators nav apstiprināti."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Rumānijā izsekots drons avarē uz ziemeļaustrumiem no Grindu Tulcea apriņķī",
@@ -2611,5 +2609,21 @@
       "Ziņojumā droniem piedēvēti 7 valsts gaisa telpas pārkāpumi un atsevišķi 6 Atēnu FIR noteikumu pārkāpumi."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Pie Žąsinai atrasts kontrabandas drons",
+    "description": "Lietuvas robežsardze ziņoja, ka pēc nakts operācijas pie Žąsinai atrada dronu no Baltkrievijas un 1 000 cigarešu paciņu.",
+    "summary": [
+      "Lietuvas robežsardze ziņoja, ka pēc nakts operācijas pie Žąsinai atrada dronu no Baltkrievijas un 1 000 cigarešu paciņu."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Kontrabanda ar diviem droniem pie Sakalinė",
+    "description": "Lietuvas robežsardze ziņoja par diviem droniem no Baltkrievijas un konfiscēja 1 500 cigarešu paciņu.",
+    "summary": [
+      "Lietuvas robežsardze ziņoja par diviem droniem no Baltkrievijas un konfiscēja 1 500 cigarešu paciņu. Par dronu atrašanu netika ziņots."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

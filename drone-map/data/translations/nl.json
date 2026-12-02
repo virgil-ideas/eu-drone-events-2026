@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Spaans NATO-gevechtsvliegtuig haalt als Russisch gemelde drone neer bij Galați, Roemenië",
-    "description": "Op 16 augustus 2026 schoot een Spaanse F/A-18, toegewezen aan NATO, een drone neer tussen Băleni en Cudalbi, district Galați, Roemenië. Hij werd als Russisch gemeld.",
+    "headline": "Spaanse F-18 schiet drone bij Galați neer",
+    "description": "Roemenië bevestigde de binnenkomst in zijn luchtruim en het neerhalen op 16 augustus.",
     "summary": [
-      "Op 16 augustus 2026 werd een drone neergeschoten tussen Băleni en Cudalbi in het district Galați, Roemenië, ongeveer 24 km van Galați. Hij was naar verluidt via Moldavië het Roemeense luchtruim binnengekomen. Een Spaanse F/A-18-jager, toegewezen aan NATO, bestreed hem boven een onbewoond gebied.",
-      "De drone werd als Russisch gemeld en een NATO-bericht omschreef zijn herkomst als kennelijk Russisch. Eerdere berichtgeving noemde als type Geran-2, maar het exacte type is niet onafhankelijk geverifieerd. Het neerschieten zelf is bevestigd.",
-      "Er werden geen slachtoffers gemeld en er werden geen details over de lading gegeven. De wrakstukken werden geborgen en onderzocht."
+      "Roemenië bevestigde de binnenkomst in zijn luchtruim en het neerhalen op 16 augustus. Onderzoekers borgen stukken van de drone en de onderscheppingsraket; de volledige route en de operator zijn niet bevestigd."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Drone gevolgd tot in Roemenië stort neer ten noordoosten van Grindu, district Tulcea",
@@ -2611,5 +2609,21 @@
       "Het rapport vermeldt 7 schendingen van het nationale luchtruim en apart 6 overtredingen van de regels in de FIR Athene door drones."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Smokkeldrone bij Žąsinai geborgen",
+    "description": "De Litouwse grenswacht meldde dat zij na een nachtelijke actie bij Žąsinai een drone uit Belarus en 1.000 pakjes sigaretten had geborgen.",
+    "summary": [
+      "De Litouwse grenswacht meldde dat zij na een nachtelijke actie bij Žąsinai een drone uit Belarus en 1.000 pakjes sigaretten had geborgen."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Smokkel met twee drones bij Sakalinė",
+    "description": "De Litouwse grenswacht meldde twee drones uit Belarus en nam 1.500 pakjes sigaretten in beslag.",
+    "summary": [
+      "De Litouwse grenswacht meldde twee drones uit Belarus en nam 1.500 pakjes sigaretten in beslag. De berging van een drone is niet gemeld."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

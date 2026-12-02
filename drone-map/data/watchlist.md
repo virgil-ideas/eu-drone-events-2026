@@ -1404,3 +1404,34 @@ that date. No additional occurrence is inferred from source follow-ups.
   and says the Latvian military detected no violation during the Balvi warning.
   This is the same military assessment as the LSM report on N214, not a
   second witness or a second crossing.
+
+## 2 December public-source check
+
+- Targeted EU27 screen, 28 November 06:00 UTC to 2 December 06:04 UTC,
+  including aerial, surface and underwater leads. This is not an exhaustive
+  incident census. The two VSAT releases of 30 November document separate
+  operations: Žąsinai (N225, Saturday overnight) and Sakalinė (N226, late
+  Sunday). They are criminal smuggling records, not attacks. NA011 is the
+  dated 75-aircraft enforcement total, not another occurrence count. The
+  inclusive cutoff stays 29 November. Four primary reports strengthen the
+  existing 16 August Galați record E045 without establishing a single track.
+- GAS HUSKY (N178): Türkiye’s [NAVTEX 1201/26](https://www.kiyiemniyeti.gov.tr/turkish_radio_navtex_broadcasts?page=4)
+  ([archived transmission](https://www.sealagom.com/coastal/31/message/61760/1201-26-numarasi/))
+  reports an unnamed drifting Black Sea vessel at 17:45 UTC on 30 November.
+  Cancellation was scheduled for 3 December at 17:45 UTC.
+  [Maritime.bg](https://www.maritime.bg/158979/) suggests a possible match,
+  but there is no positive identification. A [separate Karacaköy report](https://www.dha.com.tr/yerel-haberler/istanbul/karadenizde-firtina-alabora-olan-gemi-catalca-sahiline-suruklendi-2992208)
+  concerns an unidentified capsized hull with no established link to the
+  warning, GAS HUSKY or BETUL 8. The 27 November named sighting remains the
+  latest verified hull status; no new mapped occurrence or sinking established.
+- Poland: the [RCB bulletin](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-3011)
+  lists 30 November shelter at 04:57 CET, readiness at 05:00 CET, and
+  a follow-up shelter bulletin and all-clear both stamped 05:13 CET. The
+  later social and news timestamps above are separate publication times.
+  The final command statement found no Polish breach.
+- The dated 28 November Greek table still supports three UAVs; a later
+  retrospective gives five for the day of the presidential meeting, without
+  equivalent dated tabular evidence. No dated tables for 23–24 November or
+  usable primary Cyprus annexes recovered. Existing unresolved leads stay open.
+  Moldova’s November air-incident aggregate concerns Moldova and does not add
+  an EU occurrence.

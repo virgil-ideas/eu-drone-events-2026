@@ -5035,5 +5035,53 @@
     "url": "https://stockanalysis.com/stocks/gass/transcripts/738379-q3-2026/",
     "dateLabel": "25 November 2026",
     "audit": "CEO Harry Vafias describes a drone as most likely, not confirmed. The ship is excluded from fleet employment; that does not verify physical sinking."
+  },
+  "U524": {
+    "id": "U524",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "VSAT reports a smuggling drone downed and recovered near Žąsinai",
+    "url": "https://vsat.lrv.lt/lt/naujienos/skraidykle-is-baltarusijos-gabentos-dvi-dezes-kontrabandiniu-cigareciu-foto-Cs4/",
+    "dateLabel": "2026-11-30",
+    "audit": "Original release read 2 December. Saturday overnight and recovery after dawn. One aircraft and 1,000 packs. Separately gives the first eleven months’ cumulative aircraft count."
+  },
+  "U525": {
+    "id": "U525",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "VSAT reports a two-drone smuggling operation near Sakalinė",
+    "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciai-priciupo-salcininkieti-susijusi-su-dronais-is-baltarusijos-skraidinamais-rukalais-foto/",
+    "dateLabel": "2026-11-30",
+    "audit": "Original release read 2 December. Late Sunday, two drones in close succession, 1,500 packs seized. No aircraft recovery reported."
+  },
+  "U526": {
+    "id": "U526",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Spanish F-18 downs a drone that entered Romanian airspace near Galați",
+    "url": "https://www.mapn.ro/cpresa/19351_informa%C8%9Bie-de-presa",
+    "dateLabel": "2026-08-16",
+    "audit": "Contemporaneous Romanian account. Reports entry at 04:44 EEST from the direction of Moldova and downing at 05:01 EEST; not an operator identification."
+  },
+  "U527": {
+    "id": "U527",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Drone and interceptor fragments recovered between Băleni and Cudalbi",
+    "url": "https://www.mapn.ro/cpresa/19355_update-%E2%80%93-informa%C8%9Bie-de-presa",
+    "dateLabel": "2026-08-16",
+    "audit": "Contemporaneous recovery update, not an additional occurrence. No forensic model or operator determination in this release."
+  },
+  "U528": {
+    "id": "U528",
+    "publisher": "Spanish Defence Staff (EMAD)",
+    "title": "Spanish Paznic detachment confirms its F-18 downed a drone in Romania",
+    "url": "https://emad.defensa.gob.es/operaciones/operaciones-en-el-exterior/36_Persistent_Effort/36.4_Enhanced_Air_Policing/noticias/listado/260816-ni-DATPaznic-activacion.html",
+    "dateLabel": "2026-08-16",
+    "audit": "Contemporaneous Spanish account. Describes initial tracking from the Black Sea and entry near the Danube Delta; not reconciled with Romania’s route account. Describes the first such downing in Romania by an allied air force other than Romania’s."
+  },
+  "U529": {
+    "id": "U529",
+    "publisher": "Moldovan Ministry of Defence",
+    "title": "Moldovan military reports a Shahed-type overflight on 16 August",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-3",
+    "dateLabel": "2026-08-16",
+    "audit": "Official detection assessment; gives 04:31 local detection and 04:49 exit toward Romania. The exit time is five minutes after Romania’s reported entry time; no single track or time sequence inferred."
   }
 }

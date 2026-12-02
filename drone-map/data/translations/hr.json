@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Španjolski zrakoplov NATO-a obara dron za koji se navodi da je ruski kod Galați u Rumunjskoj",
-    "description": "Dana 16. kolovoza 2026. španjolski F/A-18 dodijeljen NATO-u oborio je dron između Băleni i Cudalbi u županiji Galați u Rumunjskoj. Prijavljen je kao ruski.",
+    "headline": "Španjolski F-18 oborio dron kod Galațija",
+    "description": "Rumunjska je potvrdila ulazak u zračni prostor i obaranje 16. kolovoza.",
     "summary": [
-      "Dana 16. kolovoza 2026. dron je oboren između Băleni i Cudalbi u županiji Galați u Rumunjskoj, oko 24 km od Galați. Prema izvješćima, u rumunjski je zračni prostor ušao preko Moldove. Španjolski borbeni zrakoplov F/A-18 dodijeljen NATO-u djelovao je protiv njega iznad nenaseljenog područja.",
-      "Dron je prijavljen kao ruski, a izvješće NATO-a opisalo je njegovo podrijetlo kao po svemu sudeći rusko. Ranija izvješća navodila su Geran-2 kao njegov tip, ali njegov točan tip nije neovisno provjeren. Samo obaranje je potvrđeno.",
-      "Nisu prijavljene žrtve, a pojedinosti o teretu nisu dane. Olupina je prikupljena i istražena."
+      "Rumunjska je potvrdila ulazak u zračni prostor i obaranje 16. kolovoza. Istražitelji su pronašli dijelove drona i presretačke rakete; puna ruta i operater nisu potvrđeni."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Dron praćen do Rumunjske pada sjeveroistočno od Grindu u županiji Tulcea",
@@ -2611,5 +2609,21 @@
       "Izvješće navodi 7 povreda nacionalnog zračnog prostora i zasebno 6 kršenja pravila u atenskom FIR-u koja su počinili dronovi."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Pronađen krijumčarski dron kod Žąsinai",
+    "description": "Litavska granična služba izvijestila je da je nakon noćne akcije kod Žąsinai pronašla dron iz Bjelorusije i 1 000 kutija cigareta.",
+    "summary": [
+      "Litavska granična služba izvijestila je da je nakon noćne akcije kod Žąsinai pronašla dron iz Bjelorusije i 1 000 kutija cigareta."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Krijumčarenje s dva drona kod Sakalinė",
+    "description": "Litavska granična služba prijavila je dva drona iz Bjelorusije i zaplijenila 1 500 kutija cigareta.",
+    "summary": [
+      "Litavska granična služba prijavila je dva drona iz Bjelorusije i zaplijenila 1 500 kutija cigareta. Nije prijavljeno da je pronađena ijedna letjelica."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

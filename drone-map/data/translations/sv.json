@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Spanskt NATO-plan skjuter ned drönare som uppges vara rysk nära Galați i Rumänien",
-    "description": "Den 16 augusti 2026 sköt ett spanskt F/A-18 som tilldelats NATO ned en drönare mellan Băleni och Cudalbi i distriktet Galați i Rumänien. Den uppgavs vara rysk.",
+    "headline": "Spansk F-18 sköt ner drönare nära Galați",
+    "description": "Rumänien bekräftade intrånget i sitt luftrum och nedskjutningen den 16 augusti.",
     "summary": [
-      "Den 16 augusti 2026 sköts en drönare ned mellan Băleni och Cudalbi i distriktet Galați i Rumänien, omkring 24 km från Galați. Den hade enligt uppgift flugit in i rumänskt luftrum via Moldavien. Ett spanskt F/A-18-stridsflygplan som tilldelats NATO bekämpade den ovanför ett obebott område.",
-      "Drönaren uppgavs vara rysk, och en NATO-redogörelse beskrev dess ursprung som uppenbart ryskt. Tidigare rapportering angav dess typ som Geran-2, men dess exakta typ har inte oberoende verifierats. Själva nedskjutningen har bekräftats.",
-      "Inga offer rapporterades, och inga uppgifter om nyttolast lämnades. Vrakdelarna bärgades och utreddes."
+      "Rumänien bekräftade intrånget i sitt luftrum och nedskjutningen den 16 augusti. Utredarna hittade delar av drönaren och jaktroboten; hela flygvägen och operatören är inte bekräftade."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Drönare som följts in i Rumänien störtar nordost om Grindu i distriktet Tulcea",
@@ -2611,5 +2609,21 @@
       "Rapporten listar 7 kränkningar av nationellt luftrum och separat 6 överträdelser av reglerna i Atens FIR av drönare."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Smugglardrönare bärgad nära Žąsinai",
+    "description": "Litauens gränsbevakning uppgav att en drönare från Belarus och 1 000 cigarettpaket togs om hand nära Žąsinai efter en nattlig insats.",
+    "summary": [
+      "Litauens gränsbevakning uppgav att en drönare från Belarus och 1 000 cigarettpaket togs om hand nära Žąsinai efter en nattlig insats."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Smuggling med två drönare nära Sakalinė",
+    "description": "Litauens gränsbevakning rapporterade två drönare från Belarus och beslagtog 1 500 cigarettpaket.",
+    "summary": [
+      "Litauens gränsbevakning rapporterade två drönare från Belarus och beslagtog 1 500 cigarettpaket. Ingen bärgning av någon drönare rapporterades."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

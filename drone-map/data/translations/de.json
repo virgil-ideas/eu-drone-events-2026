@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Spanisches NATO-Flugzeug schießt als russisch gemeldete Drohne bei Galați in Rumänien ab",
-    "description": "Am 16. August 2026 schoss eine der NATO unterstellte spanische F/A-18 zwischen Băleni und Cudalbi im Kreis Galați in Rumänien eine Drohne ab. Sie wurde als russisch gemeldet.",
+    "headline": "Spanische F-18 schießt Drohne bei Galați ab",
+    "description": "Rumänien bestätigte den Einflug und Abschuss am 16. August.",
     "summary": [
-      "Am 16. August 2026 wurde zwischen Băleni und Cudalbi im Kreis Galați in Rumänien, etwa 24 km von Galați entfernt, eine Drohne abgeschossen. Sie war Berichten zufolge über Moldau in den rumänischen Luftraum eingeflogen. Eine der NATO unterstellte spanische F/A-18 bekämpfte sie über einem unbewohnten Gebiet.",
-      "Die Drohne wurde als russisch gemeldet, und ein Bericht der NATO beschrieb ihre Herkunft als offenbar russisch. Frühere Berichte nannten ihren Typ Geran-2, ihr genauer Typ wurde jedoch nicht unabhängig verifiziert. Der Abschuss selbst wurde bestätigt.",
-      "Opfer wurden nicht gemeldet, und es wurden keine Angaben zur Nutzlast gemacht. Die Wrackteile wurden geborgen und untersucht."
+      "Rumänien bestätigte den Einflug und Abschuss am 16. August. Ermittler bargen Teile der Drohne und der Abfangrakete; die gesamte Flugroute und der Betreiber bleiben unbestätigt."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Nach Rumänien verfolgte Drohne stürzt nordöstlich von Grindu im Kreis Tulcea ab",
@@ -2611,5 +2609,21 @@
       "Der Bericht nennt 7 Verletzungen des nationalen Luftraums und gesondert 6 Regelverstöße in der FIR Athen durch Drohnen."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Schmuggeldrohne bei Žąsinai geborgen",
+    "description": "Litauens Grenzschutz meldete nach einem nächtlichen Einsatz die Bergung einer Drohne aus Belarus und von 1.000 Zigarettenpackungen bei Žąsinai.",
+    "summary": [
+      "Litauens Grenzschutz meldete nach einem nächtlichen Einsatz die Bergung einer Drohne aus Belarus und von 1.000 Zigarettenpackungen bei Žąsinai."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Schmuggel mit zwei Drohnen bei Sakalinė",
+    "description": "Litauens Grenzschutz meldete zwei Drohnen aus Belarus und beschlagnahmte 1.500 Zigarettenpackungen.",
+    "summary": [
+      "Litauens Grenzschutz meldete zwei Drohnen aus Belarus und beschlagnahmte 1.500 Zigarettenpackungen. Die Bergung einer Drohne wurde nicht gemeldet."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

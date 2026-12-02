@@ -482,14 +482,12 @@
   },
   "E045": {
     "slug": "2026-08-16-drone-shot-down-baleni-cudalbi-galati-romania",
-    "headline": "Spanish NATO jet downs drone reported as Russian near Galați, Romania",
-    "description": "On 16 August 2026 a Spanish F/A-18 assigned to NATO shot down a drone between Băleni and Cudalbi, Galați County, Romania. It was reported as Russian.",
+    "headline": "Spanish F-18 downs drone near Galați",
+    "description": "Romania confirmed the entry and shoot-down on 16 August.",
     "summary": [
-      "On 16 August 2026 a drone was shot down between Băleni and Cudalbi in Galați County, Romania, about 24 km from Galați. It had reportedly entered Romanian airspace through Moldova. A Spanish F/A-18 fighter assigned to NATO engaged it above an uninhabited area.",
-      "The drone was reported as Russian, and a NATO account described its origin as apparently Russian. Earlier reporting gave its type as Geran-2, but its exact type has not been independently verified. The shoot-down itself has been confirmed.",
-      "No casualties were reported, and no payload details were given. The wreckage was recovered and investigated."
+      "Romania confirmed the entry and shoot-down on 16 August. Investigators recovered fragments of the drone and interceptor missile; the full route and operator remain unconfirmed."
     ],
-    "basis": "ed487c71a6ea2b37"
+    "basis": "71ba07c5ca0a40d4"
   },
   "E046": {
     "slug": "2026-08-20-drone-crash-grindu-tulcea-romania",
@@ -2858,5 +2856,23 @@
       "The report lists 7 national-airspace violations and 6 separate Athens FIR infringements by UAVs."
     ],
     "basis": "2b8cbecc833327db"
+  },
+  "N225": {
+    "slug": "2026-11-28-smuggling-drone-recovered-zasinai-lithuania",
+    "basis": "e5c0b37fa839a376",
+    "headline": "Smuggling drone recovered near Žąsinai",
+    "description": "Lithuania’s border guard reported recovering a drone from Belarus and 1,000 cigarette packs near Žąsinai after an overnight operation.",
+    "summary": [
+      "Lithuania’s border guard reported recovering a drone from Belarus and 1,000 cigarette packs near Žąsinai after an overnight operation."
+    ]
+  },
+  "N226": {
+    "slug": "2026-11-29-two-drone-smuggling-operation-sakaline-lithuania",
+    "basis": "d121b0bfef800d67",
+    "headline": "Two-drone smuggling operation near Sakalinė",
+    "description": "Lithuania’s border guard reported two drones from Belarus and seized 1,500 cigarette packs.",
+    "summary": [
+      "Lithuania’s border guard reported two drones from Belarus and seized 1,500 cigarette packs. No aircraft recovery was reported."
+    ]
   }
 }

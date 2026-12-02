@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Ajruplan Spanjol tan-NATO iwaqqa’ drone irrappurtat bħala Russu ħdejn Galați, ir-Rumanija",
-    "description": "Fis-16 ta’ Awwissu 2026 F/A-18 Spanjol assenjat man-NATO waqqa’ drone bejn Băleni u Cudalbi, il-Kontea ta’ Galați, ir-Rumanija. Ġie rrappurtat bħala Russu.",
+    "headline": "F-18 Spanjol iwaqqa’ drone qrib Galați",
+    "description": "Ir-Rumanija kkonfermat li d-drone daħal fl-ispazju tal-ajru tagħha u twaqqa’ fis-16 ta’ Awwissu.",
     "summary": [
-      "Fis-16 ta’ Awwissu 2026 drone twaqqa’ bejn Băleni u Cudalbi fil-Kontea ta’ Galați, ir-Rumanija, madwar 24 km minn Galați. Skont ir-rapporti kien daħal fl-ispazju tal-ajru Rumen permezz tal-Moldova. Ajruplan tal-ġlied F/A-18 Spanjol assenjat man-NATO ngaġġah fuq żona mhux abitata.",
-      "Id-drone ġie rrappurtat bħala Russu, u rakkont min-NATO iddeskriva l-oriġini tiegħu bħala apparentement Russa. Rapportar preċedenti semma t-tip tiegħu bħala Geran-2, iżda t-tip eżatt tiegħu ma ġiex ivverifikat b’mod indipendenti. It-twaqqigħ innifsu ġie kkonfermat.",
-      "Ma ġiet irrappurtata l-ebda vittma, u ma ngħataw l-ebda dettalji dwar it-tagħbija. Il-fdalijiet ġew irkuprati u investigati."
+      "Ir-Rumanija kkonfermat li d-drone daħal fl-ispazju tal-ajru tagħha u twaqqa’ fis-16 ta’ Awwissu. L-investigaturi sabu frammenti tad-drone u tal-missila ta’ interċettazzjoni; ir-rotta sħiħa u l-operatur għadhom mhux ikkonfermati."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Drone segwit fir-Rumanija jaqa’ fil-grigal ta’ Grindu, il-Kontea ta’ Tulcea",
@@ -2611,5 +2609,21 @@
       "Ir-rapport jelenka 7 ksur tal-ispazju tal-ajru nazzjonali u, separatament, 6 ksur tar-regoli tal-FIR ta’ Ateni attribwiti lid-droni."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Drone tal-kuntrabandu rkuprat qrib Žąsinai",
+    "description": "Il-gwardja tal-fruntiera Litwana rrappurtat li wara operazzjoni billejl irkuprat drone mill-Belarussja u 1,000 pakkett sigaretti qrib Žąsinai.",
+    "summary": [
+      "Il-gwardja tal-fruntiera Litwana rrappurtat li wara operazzjoni billejl irkuprat drone mill-Belarussja u 1,000 pakkett sigaretti qrib Žąsinai."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Kuntrabandu b’żewġ drones qrib Sakalinė",
+    "description": "Il-gwardja tal-fruntiera Litwana rrappurtat żewġ drones mill-Belarussja u kkonfiskat 1,500 pakkett sigaretti.",
+    "summary": [
+      "Il-gwardja tal-fruntiera Litwana rrappurtat żewġ drones mill-Belarussja u kkonfiskat 1,500 pakkett sigaretti. Ma ġie rrappurtat l-irkupru tal-ebda inġenju tal-ajru."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

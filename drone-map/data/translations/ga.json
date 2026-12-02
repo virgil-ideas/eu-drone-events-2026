@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Scaoileann scairdeitleán Spáinneach de chuid NATO drón a tuairiscíodh a bheith Rúiseach anuas in aice le Galați, sa Rómáin",
-    "description": "Ar an 16 Lúnasa 2026 scaoil F/A-18 Spáinneach a bhí sannta do NATO drón anuas idir Băleni agus Cudalbi, Contae Galați, sa Rómáin. Tuairiscíodh gur drón Rúiseach a bhí ann.",
+    "headline": "Scaoil F-18 Spáinneach drón anuas gar do Galați",
+    "description": "Dheimhnigh an Rómáin an teacht isteach ina haerspás agus an lámhach anuas an 16 Lúnasa.",
     "summary": [
-      "Ar an 16 Lúnasa 2026 scaoileadh drón anuas idir Băleni agus Cudalbi i gContae Galați, sa Rómáin, thart ar 24 km ó Galați. Tuairiscíodh go ndeachaigh sé isteach i spás aeir na Rómáine tríd an Moldóiv. Chuaigh scairdeitleán comhraic F/A-18 Spáinneach a bhí sannta do NATO i ngleic leis os cionn limistéar neamhchónaithe.",
-      "Tuairiscíodh gur drón Rúiseach a bhí ann, agus chuir cuntas de chuid NATO síos ar a bhunús mar bhunús a bhí Rúiseach de réir cosúlachta. Thug tuairisciú níos luaithe Geran-2 mar chineál air, ach níor fíoraíodh a chineál beacht go neamhspleách. Deimhníodh an scaoileadh anuas féin.",
-      "Níor tuairiscíodh aon taismigh, agus níor tugadh aon sonraí faoin lasta. Aisghabhadh an raic agus rinneadh imscrúdú uirthi."
+      "Dheimhnigh an Rómáin an teacht isteach ina haerspás agus an lámhach anuas an 16 Lúnasa. D’aisghabh imscrúdaitheoirí blúirí den drón agus den diúracán idircheaptha; níl an bealach iomlán ná an t-oibreoir deimhnithe."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Tuairteálann drón a rianaíodh isteach sa Rómáin soir ó thuaidh de Grindu, Contae Tulcea",
@@ -2611,5 +2609,21 @@
       "Liostaítear 7 sárú ar an aerspás náisiúnta agus, ar leithligh, 6 sárú ar rialacha FIR na hAithne a cuireadh i leith drón."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Drón smuigleála aisghafa gar do Žąsinai",
+    "description": "Thuairiscigh garda teorann na Liotuáine gur aisghabh siad drón ón mBealarúis agus 1,000 paicéad toitíní gar do Žąsinai tar éis oibríocht oíche.",
+    "summary": [
+      "Thuairiscigh garda teorann na Liotuáine gur aisghabh siad drón ón mBealarúis agus 1,000 paicéad toitíní gar do Žąsinai tar éis oibríocht oíche."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Smuigleáil le dhá dhrón gar do Sakalinė",
+    "description": "Thuairiscigh garda teorann na Liotuáine dhá dhrón ón mBealarúis agus ghabh siad 1,500 paicéad toitíní.",
+    "summary": [
+      "Thuairiscigh garda teorann na Liotuáine dhá dhrón ón mBealarúis agus ghabh siad 1,500 paicéad toitíní. Níor tuairiscíodh gur aisghabhadh aon aerárthach."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

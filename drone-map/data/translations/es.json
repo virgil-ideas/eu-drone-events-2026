@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Un caza español de la OTAN derriba un dron notificado como ruso cerca de Galați, en Rumanía",
-    "description": "El 16 de agosto de 2026 un F/A-18 español asignado a la OTAN derribó un dron entre Băleni y Cudalbi, distrito de Galați (Rumanía). Se notificó como ruso.",
+    "headline": "Un F-18 español derriba un dron cerca de Galați",
+    "description": "Rumanía confirmó la entrada y el derribo el 16 de agosto.",
     "summary": [
-      "El 16 de agosto de 2026 un dron fue derribado entre Băleni y Cudalbi, en el distrito de Galați (Rumanía), a unos 24 km de Galați. Según se informó, había entrado en el espacio aéreo rumano a través de Moldavia. Un caza F/A-18 español asignado a la OTAN actuó contra él sobre una zona deshabitada.",
-      "El dron fue notificado como ruso, y un relato de la OTAN describió su origen como aparentemente ruso. Informaciones anteriores daban su tipo como Geran-2, pero su tipo exacto no se ha verificado de forma independiente. El derribo en sí está confirmado.",
-      "No se notificaron víctimas ni se dieron detalles de la carga. Se recuperaron e investigaron los restos."
+      "Rumanía confirmó la entrada y el derribo el 16 de agosto. Los investigadores recuperaron fragmentos del dron y del misil interceptor; la ruta completa y el operador siguen sin confirmarse."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Un dron seguido hasta Rumanía se estrella al noreste de Grindu, distrito de Tulcea",
@@ -2611,5 +2609,21 @@
       "El informe enumera 7 violaciones del espacio aéreo nacional y, por separado, 6 infracciones en la FIR de Atenas atribuidas a drones."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Recuperado un dron de contrabando cerca de Žąsinai",
+    "description": "La guardia fronteriza lituana informó de que recuperó cerca de Žąsinai un dron procedente de Bielorrusia y 1.000 paquetes de cigarrillos tras una operación nocturna.",
+    "summary": [
+      "La guardia fronteriza lituana informó de que recuperó cerca de Žąsinai un dron procedente de Bielorrusia y 1.000 paquetes de cigarrillos tras una operación nocturna."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Contrabando con dos drones cerca de Sakalinė",
+    "description": "La guardia fronteriza lituana informó de dos drones procedentes de Bielorrusia e incautó 1.500 paquetes de cigarrillos.",
+    "summary": [
+      "La guardia fronteriza lituana informó de dos drones procedentes de Bielorrusia e incautó 1.500 paquetes de cigarrillos. No se informó de la recuperación de ninguna aeronave."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

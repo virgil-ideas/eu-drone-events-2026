@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Spansk NATO-fly skyder drone rapporteret som russisk ned nær Galați i Rumænien",
-    "description": "Den 16. august 2026 skød et spansk F/A-18, tilknyttet NATO, en drone ned mellem Băleni og Cudalbi i Galați-distriktet i Rumænien. Den blev rapporteret som russisk.",
+    "headline": "Spansk F-18 skyder drone ned nær Galați",
+    "description": "Rumænien bekræftede indflyvningen og nedskydningen den 16. august.",
     "summary": [
-      "Den 16. august 2026 blev en drone skudt ned mellem Băleni og Cudalbi i Galați-distriktet i Rumænien, omkring 24 km fra Galați. Den var ifølge rapporter kommet ind i rumænsk luftrum gennem Moldova. Et spansk F/A-18-jagerfly, tilknyttet NATO, bekæmpede den over et ubeboet område.",
-      "Dronen blev rapporteret som russisk, og en NATO-beretning beskrev dens oprindelse som tilsyneladende russisk. Tidligere rapportering angav dens type som Geran-2, men dens nøjagtige type er ikke verificeret uafhængigt. Selve nedskydningen er bekræftet.",
-      "Der blev ikke rapporteret om tilskadekomne, og der blev ikke givet oplysninger om nyttelast. Vragdelene blev bjærget og undersøgt."
+      "Rumænien bekræftede indflyvningen og nedskydningen den 16. august. Efterforskere fandt fragmenter af dronen og afskæringsmissilet; den fulde rute og operatøren er ikke bekræftet."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Drone, der blev sporet ind i Rumænien, styrter ned nordøst for Grindu i Tulcea-distriktet",
@@ -2611,5 +2609,21 @@
       "Rapporten oplister 7 krænkelser af nationalt luftrum og særskilt 6 overtrædelser af reglerne i Athens FIR begået af droner."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Smuglerdrone fundet ved Žąsinai",
+    "description": "Litauens grænsevagt oplyste, at den efter en natlig aktion fandt en drone fra Belarus og 1.000 cigaretpakker nær Žąsinai.",
+    "summary": [
+      "Litauens grænsevagt oplyste, at den efter en natlig aktion fandt en drone fra Belarus og 1.000 cigaretpakker nær Žąsinai."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Smugling med to droner ved Sakalinė",
+    "description": "Litauens grænsevagt meldte om to droner fra Belarus og beslaglagde 1.500 cigaretpakker.",
+    "summary": [
+      "Litauens grænsevagt meldte om to droner fra Belarus og beslaglagde 1.500 cigaretpakker. Der blev ikke meldt om fund af nogen drone."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

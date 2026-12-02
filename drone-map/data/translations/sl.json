@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Španski lovec zveze NATO sestrelil dron, ki naj bi bil ruski, blizu kraja Galați v Romuniji",
-    "description": "16. avgusta 2026 je španski F/A-18 v sestavi zveze NATO sestrelil dron med krajema Băleni in Cudalbi v okrožju Galați v Romuniji. Poročali so, da je ruski.",
+    "headline": "Španski F-18 sestrelil dron pri Galațiju",
+    "description": "Romunija je potrdila vstop v njen zračni prostor in sestrelitev 16. avgusta.",
     "summary": [
-      "16. avgusta 2026 je bil med krajema Băleni in Cudalbi v okrožju Galați v Romuniji, približno 24 km od kraja Galați, sestreljen dron. Po poročilih je v romunski zračni prostor vstopil prek Moldavije. Španski lovec F/A-18, dodeljen zvezi NATO, je ukrepal proti njemu nad nenaseljenim območjem.",
-      "Za dron so poročali, da je ruski, poročilo zveze NATO pa je njegov izvor opisalo kot očitno ruski. V prejšnjem poročanju je bil kot tip naveden Geran-2, vendar njegov natančen tip ni bil neodvisno preverjen. Sama sestrelitev je potrjena.",
-      "O žrtvah niso poročali, podrobnosti o tovoru pa niso bile podane. Razbitine so prevzeli in preiskali."
+      "Romunija je potrdila vstop v njen zračni prostor in sestrelitev 16. avgusta. Preiskovalci so našli dele drona in prestrezne rakete; celotna pot in upravljavec nista potrjena."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Dron, ki so mu sledili v Romunijo, strmoglavil severovzhodno od kraja Grindu v okrožju Tulcea",
@@ -2611,5 +2609,21 @@
       "Poročilo navaja 7 kršitev nacionalnega zračnega prostora in posebej 6 kršitev pravil v atenskem FIR, pripisanih dronom."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Pri Žąsinai našli tihotapski dron",
+    "description": "Litovska mejna straža je sporočila, da je po nočni akciji pri Žąsinai našla dron iz Belorusije in 1.000 zavojčkov cigaret.",
+    "summary": [
+      "Litovska mejna straža je sporočila, da je po nočni akciji pri Žąsinai našla dron iz Belorusije in 1.000 zavojčkov cigaret."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Tihotapljenje z dvema dronoma pri Sakalinė",
+    "description": "Litovska mejna straža je poročala o dveh dronih iz Belorusije in zasegla 1.500 zavojčkov cigaret.",
+    "summary": [
+      "Litovska mejna straža je poročala o dveh dronih iz Belorusije in zasegla 1.500 zavojčkov cigaret. O najdbi katerega koli zrakoplova ni poročala."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

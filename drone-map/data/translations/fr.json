@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Un avion espagnol de l’OTAN abat un drone signalé comme russe près de Galați, en Roumanie",
-    "description": "Le 16 août 2026, un F/A-18 espagnol affecté à l’OTAN a abattu un drone entre Băleni et Cudalbi, dans le département de Galați, en Roumanie. Il a été signalé comme russe.",
+    "headline": "Un F-18 espagnol abat un drone près de Galați",
+    "description": "La Roumanie a confirmé l’entrée dans son espace aérien et la destruction du drone le 16 août.",
     "summary": [
-      "Le 16 août 2026, un drone a été abattu entre Băleni et Cudalbi, dans le département de Galați, en Roumanie, à environ 24 km de Galați. Il serait entré dans l’espace aérien roumain par la Moldavie. Un chasseur F/A-18 espagnol affecté à l’OTAN l’a engagé au-dessus d’une zone inhabitée.",
-      "Le drone a été signalé comme russe, et un compte rendu de l’OTAN a décrit son origine comme apparemment russe. Des articles antérieurs indiquaient qu’il s’agissait d’un Geran-2, mais son type exact n’a pas été vérifié de façon indépendante. L’abattage lui-même a été confirmé.",
-      "Aucune victime n’a été signalée, et aucun détail sur la charge n’a été donné. Les débris ont été récupérés et ont fait l’objet d’une enquête."
+      "La Roumanie a confirmé l’entrée dans son espace aérien et la destruction du drone le 16 août. Les enquêteurs ont récupéré des fragments du drone et du missile d’interception ; le trajet complet et l’opérateur restent non confirmés."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Un drone suivi jusqu’en Roumanie s’écrase au nord-est de Grindu, dans le département de Tulcea",
@@ -2611,5 +2609,21 @@
       "Le rapport liste 7 violations de l’espace aérien national et, séparément, 6 infractions aux règles de la FIR d’Athènes imputées à des drones."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Drone de contrebande récupéré près de Žąsinai",
+    "description": "Les gardes-frontières lituaniens ont déclaré avoir récupéré près de Žąsinai un drone venu du Bélarus et 1 000 paquets de cigarettes après une opération nocturne.",
+    "summary": [
+      "Les gardes-frontières lituaniens ont déclaré avoir récupéré près de Žąsinai un drone venu du Bélarus et 1 000 paquets de cigarettes après une opération nocturne."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Contrebande par deux drones près de Sakalinė",
+    "description": "Les gardes-frontières lituaniens ont signalé deux drones venus du Bélarus et saisi 1 500 paquets de cigarettes.",
+    "summary": [
+      "Les gardes-frontières lituaniens ont signalé deux drones venus du Bélarus et saisi 1 500 paquets de cigarettes. Aucune récupération d’appareil n’a été signalée."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Caça espanhol da NATO abate drone indicado como russo perto de Galați, na Roménia",
-    "description": "Em 16 de agosto de 2026, um F/A-18 espanhol afeto à NATO abateu um drone entre Băleni e Cudalbi, condado de Galați, na Roménia. Foi indicado como russo.",
+    "headline": "F-18 espanhol abate drone perto de Galați",
+    "description": "A Roménia confirmou a entrada no seu espaço aéreo e o abate a 16 de agosto.",
     "summary": [
-      "Em 16 de agosto de 2026, um drone foi abatido entre Băleni e Cudalbi, no condado de Galați, na Roménia, a cerca de 24 km de Galați. Tinha, segundo foi noticiado, entrado no espaço aéreo romeno através da Moldávia. Um caça F/A-18 espanhol afeto à NATO interveio contra ele sobre uma zona desabitada.",
-      "O drone foi indicado como russo, e um relato da NATO descreveu a sua origem como aparentemente russa. Notícias anteriores indicavam o tipo como Geran-2, mas o tipo exato não foi verificado de forma independente. O próprio abate foi confirmado.",
-      "Não foram comunicadas vítimas, e não foram fornecidos pormenores sobre a carga. Os destroços foram recuperados e investigados."
+      "A Roménia confirmou a entrada no seu espaço aéreo e o abate a 16 de agosto. Os investigadores recuperaram fragmentos do drone e do míssil intercetor; a rota completa e o operador não foram confirmados."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Drone seguido até à Roménia cai a nordeste de Grindu, no condado de Tulcea",
@@ -2611,5 +2609,21 @@
       "O relatório enumera 7 violações do espaço aéreo nacional e, em separado, 6 infrações às regras da FIR de Atenas atribuídas a drones."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Drone de contrabando recuperado perto de Žąsinai",
+    "description": "A guarda fronteiriça lituana informou que recuperou perto de Žąsinai um drone vindo da Bielorrússia e 1.000 maços de cigarros após uma operação noturna.",
+    "summary": [
+      "A guarda fronteiriça lituana informou que recuperou perto de Žąsinai um drone vindo da Bielorrússia e 1.000 maços de cigarros após uma operação noturna."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Contrabando com dois drones perto de Sakalinė",
+    "description": "A guarda fronteiriça lituana comunicou a presença de dois drones vindos da Bielorrússia e apreendeu 1.500 maços de cigarros.",
+    "summary": [
+      "A guarda fronteiriça lituana comunicou a presença de dois drones vindos da Bielorrússia e apreendeu 1.500 maços de cigarros. Não foi comunicada a recuperação de nenhuma aeronave."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

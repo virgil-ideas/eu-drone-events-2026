@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Un avion NATO spaniol doboară lângă Galați, România, o dronă raportată ca rusă",
-    "description": "La 16 august 2026, un F/A-18 spaniol alocat NATO a doborât o dronă între Băleni și Cudalbi, județul Galați, România. A fost raportată ca fiind rusă.",
+    "headline": "Un F-18 spaniol doboară o dronă lângă Galați",
+    "description": "România a confirmat pătrunderea în spațiul său aerian și doborârea din 16 august.",
     "summary": [
-      "La 16 august 2026, o dronă a fost doborâtă între Băleni și Cudalbi, în județul Galați, România, la circa 24 km de Galați. Se spune că intrase în spațiul aerian românesc prin Moldova. Un avion de vânătoare F/A-18 spaniol alocat NATO a angajat-o deasupra unei zone nelocuite.",
-      "Drona a fost raportată ca fiind rusă, iar o relatare a NATO a descris originea ei ca aparent rusă. Relatări anterioare indicau tipul ca fiind Geran-2, dar tipul exact nu a fost verificat independent. Doborârea în sine a fost confirmată.",
-      "Nu au fost raportate victime și nu au fost oferite detalii despre încărcătură. Epava a fost recuperată și investigată."
+      "România a confirmat pătrunderea în spațiul său aerian și doborârea din 16 august. Anchetatorii au recuperat fragmente ale dronei și ale rachetei interceptoare; traseul complet și operatorul rămân neconfirmați."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "O dronă urmărită spre România se prăbușește la nord-est de Grindu, județul Tulcea",
@@ -2611,5 +2609,21 @@
       "Raportul indică 7 încălcări ale spațiului aerian național și, separat, 6 încălcări ale regulilor FIR Atena atribuite dronelor."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Dronă de contrabandă recuperată lângă Žąsinai",
+    "description": "Poliția de frontieră lituaniană a anunțat că a recuperat lângă Žąsinai, după o operațiune nocturnă, o dronă venită din Belarus și 1.000 de pachete de țigări.",
+    "summary": [
+      "Poliția de frontieră lituaniană a anunțat că a recuperat lângă Žąsinai, după o operațiune nocturnă, o dronă venită din Belarus și 1.000 de pachete de țigări."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Contrabandă cu două drone lângă Sakalinė",
+    "description": "Poliția de frontieră lituaniană a semnalat două drone venite din Belarus și a confiscat 1.500 de pachete de țigări.",
+    "summary": [
+      "Poliția de frontieră lituaniană a semnalat două drone venite din Belarus și a confiscat 1.500 de pachete de țigări. Nu a fost raportată recuperarea vreunui aparat."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

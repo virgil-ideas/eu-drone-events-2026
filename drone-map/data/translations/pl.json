@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Hiszpański samolot NATO zestrzeliwuje dron wskazywany jako rosyjski koło Galați w Rumunii",
-    "description": "16 sierpnia 2026 r. hiszpański F/A-18 przydzielony do NATO zestrzelił dron między Băleni a Cudalbi w okręgu Galați w Rumunii. Wskazywano go jako rosyjski.",
+    "headline": "Hiszpański F-18 zestrzelił drona koło Gałacza",
+    "description": "Rumunia potwierdziła wlot w jej przestrzeń powietrzną i zestrzelenie 16 sierpnia.",
     "summary": [
-      "16 sierpnia 2026 r. dron został zestrzelony między Băleni a Cudalbi w okręgu Galați w Rumunii, około 24 km od Galați. Według doniesień wleciał w rumuńską przestrzeń powietrzną przez Mołdawię. Hiszpański myśliwiec F/A-18 przydzielony do NATO zwalczył go nad terenem niezamieszkanym.",
-      "Dron wskazywano jako rosyjski, a relacja NATO opisywała jego pochodzenie jako najwyraźniej rosyjskie. Wcześniejsze doniesienia podawały jego typ jako Geran-2, ale dokładny typ nie został niezależnie zweryfikowany. Samo zestrzelenie zostało potwierdzone.",
-      "Nie zgłoszono ofiar ani nie podano szczegółów dotyczących ładunku. Szczątki odzyskano i zbadano."
+      "Rumunia potwierdziła wlot w jej przestrzeń powietrzną i zestrzelenie 16 sierpnia. Śledczy odzyskali fragmenty drona i pocisku przechwytującego; pełna trasa i operator pozostają niepotwierdzeni."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Dron śledzony w Rumunii rozbija się na północny wschód od Grindu w okręgu Tulcea",
@@ -2611,5 +2609,21 @@
       "Raport wymienia 7 naruszeń krajowej przestrzeni powietrznej oraz osobno 6 naruszeń przepisów w FIR Ateny przypisanych dronom."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Odnaleziono drona przemytniczego koło Žąsinai",
+    "description": "Litewska straż graniczna poinformowała, że po nocnej akcji koło Žąsinai odnalazła drona z Białorusi i 1 000 paczek papierosów.",
+    "summary": [
+      "Litewska straż graniczna poinformowała, że po nocnej akcji koło Žąsinai odnalazła drona z Białorusi i 1 000 paczek papierosów."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Przemyt dwoma dronami koło Sakalinė",
+    "description": "Litewska straż graniczna zgłosiła dwa drony z Białorusi i zajęła 1 500 paczek papierosów.",
+    "summary": [
+      "Litewska straż graniczna zgłosiła dwa drony z Białorusi i zajęła 1 500 paczek papierosów. Nie poinformowano o odzyskaniu żadnego drona."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

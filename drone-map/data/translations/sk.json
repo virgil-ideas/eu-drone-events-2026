@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Španielska stíhačka NATO zostrelila dron hlásený ako ruský pri Galați v Rumunsku",
-    "description": "Dňa 16. augusta 2026 španielska stíhačka F/A-18 pridelená NATO zostrelila dron medzi Băleni a Cudalbi v župe Galați v Rumunsku. Bol hlásený ako ruský.",
+    "headline": "Španielska F-18 zostrelila dron pri Galați",
+    "description": "Rumunsko potvrdilo vstup do svojho vzdušného priestoru a zostrelenie 16. augusta.",
     "summary": [
-      "Dňa 16. augusta 2026 bol dron zostrelený medzi Băleni a Cudalbi v župe Galați v Rumunsku, asi 24 km od Galați. Podľa správ vstúpil do rumunského vzdušného priestoru cez Moldavsko. Španielska stíhačka F/A-18 pridelená NATO ho zasiahla nad neobývanou oblasťou.",
-      "Dron bol hlásený ako ruský a správa NATO opísala jeho pôvod ako zjavne ruský. Skoršie správy uvádzali jeho typ ako Geran-2, jeho presný typ však nebol nezávisle overený. Samotné zostrelenie bolo potvrdené.",
-      "Neboli hlásené žiadne obete a neboli poskytnuté žiadne podrobnosti o náloži. Trosky boli zaistené a vyšetrené."
+      "Rumunsko potvrdilo vstup do svojho vzdušného priestoru a zostrelenie 16. augusta. Vyšetrovatelia našli úlomky dronu a záchytnej strely; celá trasa ani operátor nie sú potvrdení."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Dron sledovaný do Rumunska spadol severovýchodne od Grindu v župe Tulcea",
@@ -2611,5 +2609,21 @@
       "Hlásenie uvádza 7 narušení národného vzdušného priestoru a samostatne 6 porušení pravidiel v oblasti FIR Atény zo strany dronov."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Pri Žąsinai našli pašerácky dron",
+    "description": "Litovská pohraničná stráž oznámila, že po nočnej akcii pri Žąsinai našla dron z Bieloruska a 1 000 balíčkov cigariet.",
+    "summary": [
+      "Litovská pohraničná stráž oznámila, že po nočnej akcii pri Žąsinai našla dron z Bieloruska a 1 000 balíčkov cigariet."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Pašovanie dvoma dronmi pri Sakalinė",
+    "description": "Litovská pohraničná stráž hlásila dva drony z Bieloruska a zhabala 1 500 balíčkov cigariet.",
+    "summary": [
+      "Litovská pohraničná stráž hlásila dva drony z Bieloruska a zhabala 1 500 balíčkov cigariet. Nález žiadneho dronu nebol hlásený."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

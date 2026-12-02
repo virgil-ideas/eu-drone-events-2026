@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Spanyol NATO-gép lelőtt egy orosznak jelentett drónt Galac közelében, Romániában",
-    "description": "2026. augusztus 16-án egy NATO-hoz rendelt spanyol F/A-18-as lelőtt egy drónt Băleni és Cudalbi között, a romániai Galac megyében. Orosznak jelentették.",
+    "headline": "Spanyol F-18-as lőtt le egy drónt Galați közelében",
+    "description": "Románia megerősítette az augusztus 16-i légtérbe lépést és lelövést.",
     "summary": [
-      "2026. augusztus 16-án lelőttek egy drónt Băleni és Cudalbi között, a romániai Galac megyében, Galactól mintegy 24 km-re. A jelentések szerint Moldován keresztül lépett be a román légtérbe. Egy NATO-hoz rendelt spanyol F/A-18-as vadászgép lakatlan terület felett beavatkozott ellene.",
-      "A drónt orosznak jelentették, és egy NATO-beszámoló eredetét láthatóan oroszként írta le. Korábbi jelentések típusát Geran-2-nek adták meg, de pontos típusát nem ellenőrizték függetlenül. Maga a lelövés megerősített.",
-      "Áldozatokról nem számoltak be, és a hasznos teherről részleteket nem közöltek. A roncsot begyűjtötték és megvizsgálták."
+      "Románia megerősítette az augusztus 16-i légtérbe lépést és lelövést. A nyomozók megtalálták a drón és az elfogórakéta darabjait; a teljes útvonal és az üzemeltető nem megerősített."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "A román légtérbe követett drón lezuhant Grindutól északkeletre, Tulcea megyében",
@@ -2611,5 +2609,21 @@
       "A jelentés szerint drónok 7 alkalommal sértették meg a nemzeti légteret, és ettől elkülönítve 6 alkalommal az athéni FIR szabályait."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Csempészdrónt találtak Žąsinai közelében",
+    "description": "A litván határőrség közlése szerint egy éjszakai művelet után Žąsinai közelében megtaláltak egy Belaruszból érkező drónt és 1 000 doboz cigarettát.",
+    "summary": [
+      "A litván határőrség közlése szerint egy éjszakai művelet után Žąsinai közelében megtaláltak egy Belaruszból érkező drónt és 1 000 doboz cigarettát."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Két drónnal csempésztek Sakalinė közelében",
+    "description": "A litván határőrség két Belaruszból érkező drónról számolt be, és 1 500 doboz cigarettát foglalt le.",
+    "summary": [
+      "A litván határőrség két Belaruszból érkező drónról számolt be, és 1 500 doboz cigarettát foglalt le. Egyik eszköz megtalálásáról sem számoltak be."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

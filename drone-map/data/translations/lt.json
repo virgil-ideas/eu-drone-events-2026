@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Ispanijos NATO naikintuvas numušė droną, apie kurį pranešta kaip apie rusišką, netoli Galaco Rumunijoje",
-    "description": "2026 m. rugpjūčio 16 d. NATO priskirtas Ispanijos F/A-18 numušė droną tarp Băleni ir Cudalbi Galaco apskrityje (Rumunija). Pranešta, kad jis rusiškas.",
+    "headline": "Ispanijos F-18 numušė droną prie Galați",
+    "description": "Rumunija patvirtino, kad rugpjūčio 16 d. dronas įskrido į jos oro erdvę ir buvo numuštas.",
     "summary": [
-      "2026 m. rugpjūčio 16 d. dronas numuštas tarp Băleni ir Cudalbi Rumunijos Galaco apskrityje, maždaug 24 km nuo Galaco. Pranešama, kad jis į Rumunijos oro erdvę įskrido per Moldovą. NATO priskirtas Ispanijos naikintuvas F/A-18 jį numušė virš negyvenamos vietovės.",
-      "Pranešta, kad dronas rusiškas, o NATO pranešime jo kilmė apibūdinta kaip, atrodo, rusiška. Ankstesniuose pranešimuose jo tipas nurodytas kaip Geran-2, tačiau tikslus tipas nepriklausomai nepatikrintas. Pats numušimas patvirtintas.",
-      "Nukentėjusiųjų nepranešta ir krovinio duomenų nepateikta. Nuolaužos paimtos ir ištirtos."
+      "Rumunija patvirtino, kad rugpjūčio 16 d. dronas įskrido į jos oro erdvę ir buvo numuštas. Tyrėjai rado drono ir perėmimo raketos nuolaužų; visas maršrutas ir operatorius nepatvirtinti."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Į Rumuniją stebėtas dronas sudužo į šiaurės rytus nuo Grindu Tulčėjos apskrityje",
@@ -2611,5 +2609,21 @@
       "Ataskaitoje nurodyta, kad dronai 7 kartus pažeidė nacionalinę oro erdvę ir atskirai 6 kartus pažeidė Atėnų FIR taisykles."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Prie Žąsinų rastas kontrabandos dronas",
+    "description": "Lietuvos pasieniečiai pranešė, kad po naktinės operacijos prie Žąsinų rado iš Baltarusijos atskridusį droną ir 1 000 pakelių cigarečių.",
+    "summary": [
+      "Lietuvos pasieniečiai pranešė, kad po naktinės operacijos prie Žąsinų rado iš Baltarusijos atskridusį droną ir 1 000 pakelių cigarečių."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Kontrabanda dviem dronais prie Sakalinės",
+    "description": "Lietuvos pasieniečiai pranešė apie du dronus iš Baltarusijos ir konfiskavo 1 500 pakelių cigarečių.",
+    "summary": [
+      "Lietuvos pasieniečiai pranešė apie du dronus iš Baltarusijos ir konfiskavo 1 500 pakelių cigarečių. Apie rastą orlaivį nepranešta."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }

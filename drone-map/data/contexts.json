@@ -264,5 +264,19 @@
       "U411"
     ],
     "reviewedOn": "2026-11-21"
+  },
+  {
+    "id": "NA011",
+    "dateLabel": "First eleven months of 2026 (release 30 November)",
+    "countries": "Lithuania",
+    "status": "Non-additive VSAT aggregate",
+    "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
+    "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
+    "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks.",
+    "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
+    "sources": [
+      "U524"
+    ],
+    "reviewedOn": "2026-12-02"
   }
 ]

@@ -435,14 +435,12 @@
     "basis": "28486825b811217d"
   },
   "E045": {
-    "headline": "Hispaania NATO hävitaja tulistas alla teadete kohaselt Vene drooni Galați lähedal Rumeenias",
-    "description": "16. augustil 2026 tulistas NATO alluvuses olev Hispaania F/A-18 alla drooni Băleni ja Cudalbi vahel Rumeenia Galați maakonnas. Droonist teatati kui Vene droonist.",
+    "headline": "Hispaania F-18 tulistas Galați lähedal drooni alla",
+    "description": "Rumeenia kinnitas 16. augusti õhuruumi sisenemist ja allatulistamist.",
     "summary": [
-      "16. augustil 2026 tulistati alla droon Băleni ja Cudalbi vahel Rumeenia Galați maakonnas, umbes 24 km Galațist. See oli teadete kohaselt sisenenud Rumeenia õhuruumi Moldova kaudu. NATO alluvuses olev Hispaania F/A-18 hävitaja sekkus sellele asustamata ala kohal.",
-      "Droonist teatati kui Vene droonist ning NATO kirjeldus nimetas selle päritolu ilmselt Vene omaks. Varasemad teated nimetasid selle tüübiks Geran-2, kuid selle täpset tüüpi ei ole sõltumatult kontrollitud. Allatulistamine ise on kinnitatud.",
-      "Kannatanuid ei teatatud ja lasti kohta üksikasju ei antud. Rusud toodi ära ja uuriti."
+      "Rumeenia kinnitas 16. augusti õhuruumi sisenemist ja allatulistamist. Uurijad leidsid drooni ja tõrjeraketi tükke; täielik lennutee ja operaator pole kinnitatud."
     ],
-    "basis": "d43f26755c75b070"
+    "basis": "c1bbbe317e477655"
   },
   "E046": {
     "headline": "Rumeeniasse jälgitud droon kukkus alla Grindust kirdes Tulcea maakonnas",
@@ -2611,5 +2609,21 @@
       "Ülevaade nimetab 7 riigi õhuruumi rikkumist ja eraldi 6 Ateena FIR-i reeglite rikkumist droonide poolt."
     ],
     "basis": "e08ca8b2fa73e536"
+  },
+  "N225": {
+    "headline": "Žąsinai lähedal leiti salakaubadroon",
+    "description": "Leedu piirivalve teatas, et leidis pärast öist operatsiooni Žąsinai lähedalt Valgevenest tulnud drooni ja 1 000 pakki sigarette.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis pärast öist operatsiooni Žąsinai lähedalt Valgevenest tulnud drooni ja 1 000 pakki sigarette."
+    ],
+    "basis": "6c4dd86a15318313"
+  },
+  "N226": {
+    "headline": "Kahe drooniga salakaubavedu Sakalinė lähedal",
+    "description": "Leedu piirivalve teatas kahest Valgevenest tulnud droonist ja konfiskeeris 1 500 pakki sigarette.",
+    "summary": [
+      "Leedu piirivalve teatas kahest Valgevenest tulnud droonist ja konfiskeeris 1 500 pakki sigarette. Droonide leidmisest ei teatatud."
+    ],
+    "basis": "4e7b6cc123ccfda4"
   }
 }
