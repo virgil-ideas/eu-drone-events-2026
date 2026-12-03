@@ -2625,5 +2625,37 @@
       "Litavska granična služba prijavila je dva drona iz Bjelorusije i zaplijenila 1 500 kutija cigareta. Nije prijavljeno da je pronađena ijedna letjelica."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egejsko more: Grčka izvještava o dva drona 2. prosinca",
+    "description": "Podaci grčke vojske preneseni u medijima navode dva turska drona u Egejskom moru.",
+    "summary": [
+      "Izvješće dronovima pripisuje dvije povrede nacionalnog zračnog prostora i dva zasebna prekršaja u atenskom FIR-u. Jedan helikopter broji se odvojeno."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Prijavljeni dijelovi drona na obali između Shable i Ezeretsa",
+    "description": "Bugarski inspektorat potvrdio je da je more izbacilo dijelove drona nakon prijave od 9. listopada.",
+    "summary": [
+      "Među dijelovima bili su motor i propeler. Izvješće ne utvrđuje model, operatera ni vrijeme pada drona."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estonija izvještava o kratkom ulasku drona 27. ožujka",
+    "description": "Estonski ministar obrane naknadno je potvrdio kratku povredu zračnog prostora.",
+    "summary": [
+      "Točna lokacija, vrijeme i broj dronova za taj datum nisu navedeni. Javno upozorenje nije izdano."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estonija izvještava o kratkom ulasku drona 18. srpnja",
+    "description": "Estonski ministar obrane naknadno je potvrdio kratku povredu zračnog prostora.",
+    "summary": [
+      "Točna lokacija, vrijeme i broj dronova za taj datum nisu navedeni. Javno upozorenje nije izdano."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

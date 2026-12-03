@@ -2625,5 +2625,37 @@
       "Les gardes-frontières lituaniens ont signalé deux drones venus du Bélarus et saisi 1 500 paquets de cigarettes. Aucune récupération d’appareil n’a été signalée."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Égée : la Grèce signale deux drones le 2 décembre",
+    "description": "Les chiffres militaires grecs repris dans la presse font état de deux drones turcs en mer Égée.",
+    "summary": [
+      "Le rapport attribue aux drones deux violations de l’espace aérien national et deux infractions distinctes dans la FIR d’Athènes. Un hélicoptère est compté séparément."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Des débris de drone signalés sur le littoral entre Shabla et Ezerets",
+    "description": "Une inspection bulgare a confirmé que des pièces de drone s’étaient échouées après un signalement du 9 octobre.",
+    "summary": [
+      "Parmi les pièces figuraient un moteur et une hélice. Le rapport n’établit ni le modèle, ni l’opérateur, ni la date de la chute du drone."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "L’Estonie signale une brève incursion de drone le 27 mars",
+    "description": "Le ministre estonien de la Défense a confirmé après coup une brève violation de l’espace aérien.",
+    "summary": [
+      "Le lieu précis, l’heure et le nombre de drones pour cette date n’ont pas été communiqués. Aucune alerte publique n’a été émise."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "L’Estonie signale une brève incursion de drone le 18 juillet",
+    "description": "Le ministre estonien de la Défense a confirmé après coup une brève violation de l’espace aérien.",
+    "summary": [
+      "Le lieu précis, l’heure et le nombre de drones pour cette date n’ont pas été communiqués. Aucune alerte publique n’a été émise."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

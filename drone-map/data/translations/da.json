@@ -2625,5 +2625,37 @@
       "Litauens grænsevagt meldte om to droner fra Belarus og beslaglagde 1.500 cigaretpakker. Der blev ikke meldt om fund af nogen drone."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Det Ægæiske Hav: Grækenland melder om to droner den 2. december",
+    "description": "Græske militærtal gengivet i pressen angiver to tyrkiske droner i Det Ægæiske Hav.",
+    "summary": [
+      "Rapporten tilskriver dronerne to krænkelser af nationalt luftrum og to særskilte overtrædelser i Athens FIR. En helikopter tælles særskilt."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Dronevragdele meldt fundet på kysten mellem Shabla og Ezerets",
+    "description": "Et bulgarsk inspektorat bekræftede ilanddrevne dronedele efter en anmeldelse den 9. oktober.",
+    "summary": [
+      "Blandt delene var en motor og en propel. Rapporten fastslår ikke modellen, operatøren eller tidspunktet for styrtet."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estland melder om en kortvarig droneindtrængen den 27. marts",
+    "description": "Estlands forsvarsminister bekræftede i en efterfølgende udtalelse en kortvarig krænkelse af luftrummet.",
+    "summary": [
+      "Det præcise sted, tidspunkt og antal droner denne dag blev ikke oplyst. Der blev ikke udsendt en offentlig advarsel."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estland melder om en kortvarig droneindtrængen den 18. juli",
+    "description": "Estlands forsvarsminister bekræftede i en efterfølgende udtalelse en kortvarig krænkelse af luftrummet.",
+    "summary": [
+      "Det præcise sted, tidspunkt og antal droner denne dag blev ikke oplyst. Der blev ikke udsendt en offentlig advarsel."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

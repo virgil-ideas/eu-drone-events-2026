@@ -2625,5 +2625,37 @@
       "Lietuvos pasieniečiai pranešė apie du dronus iš Baltarusijos ir konfiskavo 1 500 pakelių cigarečių. Apie rastą orlaivį nepranešta."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egėjo jūra: Graikija praneša apie du dronus gruodžio 2 d.",
+    "description": "Spaudoje paskelbtais Graikijos kariuomenės duomenimis, Egėjo jūroje užfiksuoti du Turkijos dronai.",
+    "summary": [
+      "Ataskaitoje dronams priskiriami du nacionalinės oro erdvės pažeidimai ir du atskiri pažeidimai Atėnų skrydžių informacijos regione. Vienas sraigtasparnis skaičiuojamas atskirai."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Pranešta apie drono nuolaužas Šablos ir Ezereco pakrantėje",
+    "description": "Bulgarijos inspekcija po spalio 9 d. pranešimo patvirtino, kad į krantą išplauta drono dalių.",
+    "summary": [
+      "Tarp dalių buvo variklis ir sraigtas. Ataskaitoje nenustatyta, koks tai modelis, kas jį valdė ar kada dronas nukrito."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estija praneša apie trumpą drono įskridimą kovo 27 d.",
+    "description": "Estijos gynybos ministras vėlesniame pareiškime patvirtino trumpą oro erdvės pažeidimą.",
+    "summary": [
+      "Tiksli tos dienos vieta, laikas ir dronų skaičius neskelbti. Viešas perspėjimas nebuvo paskelbtas."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estija praneša apie trumpą drono įskridimą liepos 18 d.",
+    "description": "Estijos gynybos ministras vėlesniame pareiškime patvirtino trumpą oro erdvės pažeidimą.",
+    "summary": [
+      "Tiksli tos dienos vieta, laikas ir dronų skaičius neskelbti. Viešas perspėjimas nebuvo paskelbtas."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

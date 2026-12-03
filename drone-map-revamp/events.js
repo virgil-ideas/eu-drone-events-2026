@@ -702,6 +702,48 @@ window.DRONE_DATA = {
       "page": "events/2026-03-26-drone-incursion-crash-parches-romania/"
     },
     {
+      "id": "N229",
+      "title": "Eastern Estonia · brief drone entry",
+      "startDate": "2026-03-27",
+      "dateLabel": "27 March 2026",
+      "dateBasis": "Occurrence date in a retrospective public statement by Estonia’s defence minister, published by ERR on 2 December.",
+      "countries": "Estonia",
+      "location": "Eastern Estonia, broad regional reference. The minister named Lake Peipus and Narva Bay collectively for two dates, not one site per date.",
+      "status": "Brief Estonian airspace violation reported by defence minister",
+      "categories": "National-airspace entry; retrospective authority statement",
+      "vehicle": "Drone activity; per-day number and models unspecified.",
+      "attribution": "The defence minister discussed these dates in an aggregate attributed to Ukrainian drones; model, operator, launch point and intent are not independently established for this record.",
+      "route": "No specific track or crossing point reported.",
+      "circumstances": "In a 2 December report quoting the defence minister, drones briefly violated Estonian national airspace on 27 March. The minister grouped this date and the other dated episode geographically and said no alert was issued for either.",
+      "payload": "Unknown.",
+      "impact": "No injury or damage specified for this date.",
+      "response": "No public air-threat warning was issued, according to the minister.",
+      "uncertainty": "Exact location, time, duration, aircraft count and route on this date are not established by the retrospective. No evidence it was an attack on Estonia.",
+      "deduplication": "One dated group for each of two separately named days, not a count of airframes. Minister’s overlapping total is kept separately as NA012.",
+      "provenance": "Defence minister’s statement as directly quoted by ERR; Estonian and English versions read 3 December.",
+      "classificationNote": "Brief territorial airspace violation confirmed by a competent authority; no hostility established.",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 58.97,
+          "lng": 27.18,
+          "precision": "region",
+          "label": "Eastern Estonia — broad regional reference"
+        }
+      ],
+      "positionNote": "Illustrative regional anchor only. Not a crossing point, flight track or separate assignment to Peipus or Narva Bay.",
+      "recordType": "confirmed_drone_incursion",
+      "recordClass": "event",
+      "sourceReferences": "[U535][U535]",
+      "sources": [
+        "U535"
+      ],
+      "page": "events/2026-03-27-reported-brief-drone-incursion-estonia/"
+    },
+    {
       "id": "E009",
       "dateLabel": "2026-03-29",
       "dateBasis": "Both crashes dated 29 March by the final investigation release of 9 September; earlier reporting spanned 29–30 March.",
@@ -2421,6 +2463,48 @@ window.DRONE_DATA = {
         "U476"
       ],
       "page": "events/2026-07-17-smuggling-drone-siulgiai-sumskas-lithuania/"
+    },
+    {
+      "id": "N230",
+      "title": "Eastern Estonia · brief drone entry",
+      "startDate": "2026-07-18",
+      "dateLabel": "18 July 2026",
+      "dateBasis": "Occurrence date in a retrospective public statement by Estonia’s defence minister, published by ERR on 2 December.",
+      "countries": "Estonia",
+      "location": "Eastern Estonia, broad regional reference. The minister named Lake Peipus and Narva Bay collectively for two dates, not one site per date.",
+      "status": "Brief Estonian airspace violation reported by defence minister",
+      "categories": "National-airspace entry; retrospective authority statement",
+      "vehicle": "Drone activity; per-day number and models unspecified.",
+      "attribution": "The defence minister discussed these dates in an aggregate attributed to Ukrainian drones; model, operator, launch point and intent are not independently established for this record.",
+      "route": "No specific track or crossing point reported.",
+      "circumstances": "In a 2 December report quoting the defence minister, drones briefly violated Estonian national airspace on 18 July. The minister grouped this date and the other dated episode geographically and said no alert was issued for either.",
+      "payload": "Unknown.",
+      "impact": "No injury or damage specified for this date.",
+      "response": "No public air-threat warning was issued, according to the minister.",
+      "uncertainty": "Exact location, time, duration, aircraft count and route on this date are not established by the retrospective. No evidence it was an attack on Estonia.",
+      "deduplication": "One dated group for each of two separately named days, not a count of airframes. Minister’s overlapping total is kept separately as NA012.",
+      "provenance": "Defence minister’s statement as directly quoted by ERR; Estonian and English versions read 3 December.",
+      "classificationNote": "Brief territorial airspace violation confirmed by a competent authority; no hostility established.",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 58.97,
+          "lng": 27.18,
+          "precision": "region",
+          "label": "Eastern Estonia — broad regional reference"
+        }
+      ],
+      "positionNote": "Illustrative regional anchor only. Not a crossing point, flight track or separate assignment to Peipus or Narva Bay.",
+      "recordType": "confirmed_drone_incursion",
+      "recordClass": "event",
+      "sourceReferences": "[U535][U535]",
+      "sources": [
+        "U535"
+      ],
+      "page": "events/2026-07-18-reported-brief-drone-incursion-estonia/"
     },
     {
       "id": "E033",
@@ -7352,6 +7436,48 @@ window.DRONE_DATA = {
       "page": "events/2026-10-09-adutiskis-smuggling-drone-lithuania/"
     },
     {
+      "id": "N228",
+      "title": "Shabla–Ezerets coast · drone debris found",
+      "recordClass": "event",
+      "recordType": "coastal_aerial_drone_recovery",
+      "startDate": "2026-10-09",
+      "dateLabel": "9 October 2026 (report date)",
+      "dateBasis": "Complaint and referral are dated 9 October. The register does not give a separate inspection time or original fall date.",
+      "countries": "Bulgaria",
+      "location": "Coast between Shabla Residence and the beach at Ezerets, as described in the public register.",
+      "status": "Drone debris verified by on-site inspection",
+      "categories": "Coastal debris discovery; official inspection",
+      "category": "recovery",
+      "stages": [
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 43.57,
+          "lng": 28.57,
+          "precision": "region",
+          "label": "Shabla–Ezerets coast — approximate area"
+        }
+      ],
+      "positionNote": "Broad coastal reference, not a find coordinate or a flight path.",
+      "vehicle": "Drone parts, including an engine and propeller; model not identified.",
+      "attribution": "No operator, origin or intended target established.",
+      "route": "Debris on shore; prior route and time of fall unknown.",
+      "circumstances": "The Varna environmental inspectorate register logs a 9 October report and says an on-site inspection found washed-up drone parts.",
+      "payload": "Not reported.",
+      "impact": "No injuries reported in the register; no breach of the listed protected-area regimes found.",
+      "response": "The Varna inspectorate and Ministry of Defence are listed; removal or disposal is not described.",
+      "uncertainty": "No established model, operator, original crash date, flight path or relation to a shipping incident.",
+      "deduplication": "Distinct date and find location from the August and November Shabla records and the separate 9 October Sinemorets offshore disposal. A distinct original airframe is not established.",
+      "provenance": "Varna Regional Inspectorate of Environment and Water October public register, entry 36, read 3 December.",
+      "classificationNote": "Confirmed debris discovery, not a verified aerial incursion or attack.",
+      "sourceReferences": "[U532][U532]",
+      "sources": [
+        "U532"
+      ],
+      "page": "events/2026-10-09-drone-debris-shabla-ezerets-bulgaria/"
+    },
+    {
       "id": "N078",
       "dateLabel": "2026-10-10",
       "startDate": "2026-10-10",
@@ -12188,6 +12314,52 @@ window.DRONE_DATA = {
         "U525"
       ],
       "page": "events/2026-11-29-two-drone-smuggling-operation-sakaline-lithuania/"
+    },
+    {
+      "id": "N227",
+      "title": "Aegean · 2 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-02",
+      "dateLabel": "2 December 2026",
+      "dateBasis": "Greek local date in the dated report.",
+      "countries": "Greece",
+      "location": "Central and southeastern Aegean, per Greek daily reporting.",
+      "status": "Greek military daily figures reproduced in the press",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 37.5,
+          "lng": 26.0,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Two UAVs described as Turkish; models not reported.",
+      "attribution": "The Greek figures describe Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+      "route": "Not established.",
+      "circumstances": "The reproduced Greek military table assigns two reported national-airspace violations and two separate Athens FIR infringements to two UAVs. It separately lists one helicopter, with three national-airspace violations and one FIR infringement; those are not UAV figures.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "Greek reporting says the aircraft were identified and intercepted under standard practice. The table reports no engagements.",
+      "uncertainty": "Two press reproductions of the same Greek military report; individual tracks, locations and timings not independently verified.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Dated GEETHA table as reproduced by OnAlert and Thestival; not independent tracking.",
+      "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+      "reported_UAVs": 2,
+      "reported_airspace_violations": 2,
+      "reported_FIR_infractions": 2,
+      "sourceReferences": "[U530][U530]; [U531][U531]",
+      "sources": [
+        "U530",
+        "U531"
+      ],
+      "page": "events/2026-12-02-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -12402,19 +12574,21 @@ window.DRONE_DATA = {
     {
       "id": "NA007",
       "countries": "Romania; Bulgaria",
-      "dateLabel": "Announcements 2026-11-10 and 2026-11-17; Neacșu projects partial operation around summer 2027, full operation in early 2028",
+      "dateLabel": "Announcements 10, 17 and 20 November and 2 December 2026; facility and operational milestones are prospective",
       "vehicle": "No aircraft or incident count.",
       "status": "Planned regional security response — NOT an incident",
-      "attribution": "European Commission announcement and deputy prime minister Marian Neacșu interview.",
-      "circumstances": "The Commission announced up to EUR 50 million for a Black Sea Maritime Security Hub, with a joint working group to develop its concept and work plan. Romania and Bulgaria are intended co-hosts, across Constanța and Varna facilities. In his 17 November interview, Neacșu said a building had been identified and projected partial operation around summer 2027 and full operation in early 2028. On 20 November Bulgaria’s Defence Ministry said a bilateral memorandum was still due to be signed; no signing date or operational launch was reported.",
-      "uncertainty": "Both timetables are prospective, not evidence of an operational system. The Commission’s 2027 objective and Neacșu’s phased milestones are not explicitly reconciled; a confirmed delay cannot be inferred.",
+      "attribution": "European Commission, deputy prime minister Marian Neacșu, Bulgarian Defence Ministry, Romanian President Nicușor Dan and Romanian Interior Ministry.",
+      "circumstances": "The Commission announced up to EUR 50 million for a Black Sea Maritime Security Hub, with a joint working group to develop its concept and work plan. Romania and Bulgaria are intended co-hosts, across Constanța and Varna facilities. In his 17 November interview, Neacșu said a building had been identified and projected partial operation around summer 2027 and full operation in early 2028. On 20 November Bulgaria’s Defence Ministry said a bilateral memorandum was still due to be signed; no signing date or operational launch was reported. On 2 December, President Nicușor Dan said Romania and Bulgaria were drafting a memorandum to divide responsibilities and aimed to sign it toward year-end. He projected activity from a provisional Romanian facility in spring 2027 and committed to a permanent Constanța site in autumn 2028. Romania’s Interior Ministry separately said the presidents visited the existing Coast Guard SCOMAR centre and watched a maritime exercise, not an opening of the planned hub.",
+      "uncertainty": "Dan’s provisional and permanent facility milestones are distinct from Neacșu’s November estimates for partial and full operation and from the Commission’s 2027 objective. The announcements establish neither a completed bilateral signature, an operational launch nor a confirmed delay.",
       "deduplication": "Non-additive policy context. Predates 14–15 November Sulina vessel reports; no causal link to those later occurrences or common attacker inferred.",
-      "sourceReferences": "[U323][U323]; [U324][U324]; [U383][U383]; [U410][U410]",
+      "sourceReferences": "[U323][U323]; [U324][U324]; [U383][U383]; [U410][U410]; [U533][U533]; [U534][U534]",
       "sources": [
         "U323",
         "U324",
         "U383",
-        "U410"
+        "U410",
+        "U533",
+        "U534"
       ]
     },
     {
@@ -12475,6 +12649,20 @@ window.DRONE_DATA = {
       "sourceReferences": "[U524][U524]",
       "sources": [
         "U524"
+      ]
+    },
+    {
+      "id": "NA012",
+      "countries": "Estonia",
+      "dateLabel": "2026 aggregate reported 2 December; retrospective includes entries through 27 November",
+      "status": "Non-additive authority aggregate",
+      "vehicle": "39 drones described as Ukrainian, entering on 12 days, and six falls in the minister’s summary.",
+      "attribution": "Estonian Defence Minister Martin Herem, quoted by ERR.",
+      "uncertainty": "The aggregate is not a day-by-day register. Its end date alone does not match an individual aircraft to the 27 November warning. The undated-year Aakre reference may refer to the documented August 2025 case; the reported six is retained as stated, not presented as a reconciled 2026 tally.",
+      "deduplication": "Overlaps existing and newly backfilled records. Do not add the 39 drones, 12 days or six falls to the mapped record count.",
+      "sourceReferences": "[U535][U535]",
+      "sources": [
+        "U535"
       ]
     }
   ],
@@ -17563,9 +17751,57 @@ window.DRONE_DATA = {
       "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-3",
       "dateLabel": "2026-08-16",
       "audit": "Official detection assessment; gives 04:31 local detection and 04:49 exit toward Romania. The exit time is five minutes after Romania’s reported entry time; no single track or time sequence inferred."
+    },
+    "U530": {
+      "id": "U530",
+      "publisher": "OnAlert",
+      "title": "Greek military daily figures for Aegean UAV activity on 2 December",
+      "url": "https://www.onalert.gr/ellinotourkika/ena-tourkiko-elikoptero-kai-dyo-drones-paraviasan-ton-elliniko-enaerio-xoro-sto-aigaio/837556/",
+      "dateLabel": "2026-12-02",
+      "audit": "Reproduces the dated GEETHA table. UAV-only: two UAVs, two national-airspace violations and two Athens FIR infringements. Helicopter figures are separate."
+    },
+    "U531": {
+      "id": "U531",
+      "publisher": "Thestival",
+      "title": "Greek military table reproduced for 2 December Aegean activity",
+      "url": "https://www.thestival.gr/eidiseis/ethnika/nees-paraviaseis-apo-toyrkiko-elikop/",
+      "dateLabel": "2026-12-02",
+      "audit": "Same underlying Greek military table as OnAlert, not independent tracking."
+    },
+    "U532": {
+      "id": "U532",
+      "publisher": "Varna Regional Inspectorate of Environment and Water",
+      "title": "October 2026 public complaints register, entry 36: drone debris between Shabla and Ezerets",
+      "url": "https://riosv-varna.bg/docs/signali/2026/10octomvri.pdf#page=3",
+      "dateLabel": "October 2026 register; precise release date not stated",
+      "audit": "Official public register, complaint C-10429 of 9 October. On-site inspection found washed-up drone parts, including an engine and propeller. No flight date or origin given."
+    },
+    "U533": {
+      "id": "U533",
+      "publisher": "AGERPRES",
+      "title": "President Dan outlines the Black Sea Maritime Security Hub memorandum and Romanian facility milestones",
+      "url": "https://agerpres.ro/politic/2026/12/02/video-nicusor-dan-despre-hub-ul-de-securitate-maritima-se-lucreaza-la-un-memorandum-privind-impartir--1618636",
+      "dateLabel": "2026-12-02",
+      "audit": "Direct remarks at the joint Constanța press conference. Signature and facility milestones are prospective."
+    },
+    "U534": {
+      "id": "U534",
+      "publisher": "Romanian Ministry of Internal Affairs via AGERPRES",
+      "title": "Presidents visit the existing Coast Guard SCOMAR centre and observe a maritime exercise",
+      "url": "https://agerpres.ro/politic/2026/12/02/ministrul-de-interne-le-a-prezentat-presedintilor-iliana-iotova-si-nicusor-dan-capabilitatile-politi--1618637",
+      "dateLabel": "2026-12-02",
+      "audit": "Ministry statement supplied to the agency. Existing Coast Guard facility and exercise are distinct from the planned hub."
+    },
+    "U535": {
+      "id": "U535",
+      "publisher": "ERR (Estonian Public Broadcasting)",
+      "title": "Estonian defence minister reports 39 Ukrainian drone entries on 12 days",
+      "url": "https://www.err.ee/1610212717/ukraina-droone-on-eesti-ohuruumi-sisenenud-39",
+      "dateLabel": "2026-12-02",
+      "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation."
     }
   },
-  "cutoff": "2026-11-29",
+  "cutoff": "2026-12-02",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

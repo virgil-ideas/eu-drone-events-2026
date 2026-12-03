@@ -2625,5 +2625,37 @@
       "Litauens Grenzschutz meldete zwei Drohnen aus Belarus und beschlagnahmte 1.500 Zigarettenpackungen. Die Bergung einer Drohne wurde nicht gemeldet."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Ägäis: Griechenland meldet zwei Drohnen am 2. Dezember",
+    "description": "In der Presse wiedergegebene griechische Militärangaben nennen zwei türkische Drohnen in der Ägäis.",
+    "summary": [
+      "Der Bericht schreibt den Drohnen zwei Verletzungen des nationalen Luftraums und zwei getrennte Verstöße in der Athener FIR zu. Ein Hubschrauber wird getrennt gezählt."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Drohnentrümmer an der Küste zwischen Schabla und Ezerets gemeldet",
+    "description": "Eine bulgarische Aufsichtsbehörde bestätigte nach einer Meldung vom 9. Oktober angespülte Drohnenteile.",
+    "summary": [
+      "Unter den Teilen waren ein Motor und ein Propeller. Der Bericht klärt weder Modell und Betreiber noch den Zeitpunkt des Absturzes."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estland meldet einen kurzen Drohneneinflug am 27. März",
+    "description": "Estlands Verteidigungsminister bestätigte rückblickend eine kurze Luftraumverletzung.",
+    "summary": [
+      "Der genaue Ort, die Uhrzeit und die Zahl der Drohnen an diesem Tag wurden nicht genannt. Eine öffentliche Warnung wurde nicht ausgegeben."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estland meldet einen kurzen Drohneneinflug am 18. Juli",
+    "description": "Estlands Verteidigungsminister bestätigte rückblickend eine kurze Luftraumverletzung.",
+    "summary": [
+      "Der genaue Ort, die Uhrzeit und die Zahl der Drohnen an diesem Tag wurden nicht genannt. Eine öffentliche Warnung wurde nicht ausgegeben."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

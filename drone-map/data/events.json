@@ -11978,5 +11978,173 @@
       "U525"
     ],
     "reviewedOn": "2026-12-02"
+  },
+  {
+    "id": "N227",
+    "reviewedOn": "2026-12-03",
+    "title": "Aegean · 2 December reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-12-02",
+    "dateLabel": "2 December 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Central and southeastern Aegean, per Greek daily reporting.",
+    "status": "Greek military daily figures reproduced in the press",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "Two UAVs described as Turkish; models not reported.",
+    "attribution": "The Greek figures describe Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+    "route": "Not established.",
+    "circumstances": "The reproduced Greek military table assigns two reported national-airspace violations and two separate Athens FIR infringements to two UAVs. It separately lists one helicopter, with three national-airspace violations and one FIR infringement; those are not UAV figures.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "Greek reporting says the aircraft were identified and intercepted under standard practice. The table reports no engagements.",
+    "uncertainty": "Two press reproductions of the same Greek military report; individual tracks, locations and timings not independently verified.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Dated GEETHA table as reproduced by OnAlert and Thestival; not independent tracking.",
+    "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+    "reported_UAVs": 2,
+    "reported_airspace_violations": 2,
+    "reported_FIR_infractions": 2,
+    "sources": [
+      "U530",
+      "U531"
+    ]
+  },
+  {
+    "id": "N228",
+    "reviewedOn": "2026-12-03",
+    "title": "Shabla–Ezerets coast · drone debris found",
+    "recordClass": "event",
+    "recordType": "coastal_aerial_drone_recovery",
+    "startDate": "2026-10-09",
+    "dateLabel": "9 October 2026 (report date)",
+    "dateBasis": "Complaint and referral are dated 9 October. The register does not give a separate inspection time or original fall date.",
+    "countries": "Bulgaria",
+    "location": "Coast between Shabla Residence and the beach at Ezerets, as described in the public register.",
+    "status": "Drone debris verified by on-site inspection",
+    "categories": "Coastal debris discovery; official inspection",
+    "category": "recovery",
+    "stages": [
+      "recovery"
+    ],
+    "positions": [
+      {
+        "lat": 43.57,
+        "lng": 28.57,
+        "precision": "region",
+        "label": "Shabla–Ezerets coast — approximate area"
+      }
+    ],
+    "positionNote": "Broad coastal reference, not a find coordinate or a flight path.",
+    "vehicle": "Drone parts, including an engine and propeller; model not identified.",
+    "attribution": "No operator, origin or intended target established.",
+    "route": "Debris on shore; prior route and time of fall unknown.",
+    "circumstances": "The Varna environmental inspectorate register logs a 9 October report and says an on-site inspection found washed-up drone parts.",
+    "payload": "Not reported.",
+    "impact": "No injuries reported in the register; no breach of the listed protected-area regimes found.",
+    "response": "The Varna inspectorate and Ministry of Defence are listed; removal or disposal is not described.",
+    "uncertainty": "No established model, operator, original crash date, flight path or relation to a shipping incident.",
+    "deduplication": "Distinct date and find location from the August and November Shabla records and the separate 9 October Sinemorets offshore disposal. A distinct original airframe is not established.",
+    "provenance": "Varna Regional Inspectorate of Environment and Water October public register, entry 36, read 3 December.",
+    "classificationNote": "Confirmed debris discovery, not a verified aerial incursion or attack.",
+    "sources": [
+      "U532"
+    ]
+  },
+  {
+    "id": "N229",
+    "title": "Eastern Estonia · brief drone entry",
+    "startDate": "2026-03-27",
+    "dateLabel": "27 March 2026",
+    "dateBasis": "Occurrence date in a retrospective public statement by Estonia’s defence minister, published by ERR on 2 December.",
+    "countries": "Estonia",
+    "location": "Eastern Estonia, broad regional reference. The minister named Lake Peipus and Narva Bay collectively for two dates, not one site per date.",
+    "status": "Brief Estonian airspace violation reported by defence minister",
+    "categories": "National-airspace entry; retrospective authority statement",
+    "vehicle": "Drone activity; per-day number and models unspecified.",
+    "attribution": "The defence minister discussed these dates in an aggregate attributed to Ukrainian drones; model, operator, launch point and intent are not independently established for this record.",
+    "route": "No specific track or crossing point reported.",
+    "circumstances": "In a 2 December report quoting the defence minister, drones briefly violated Estonian national airspace on 27 March. The minister grouped this date and the other dated episode geographically and said no alert was issued for either.",
+    "payload": "Unknown.",
+    "impact": "No injury or damage specified for this date.",
+    "response": "No public air-threat warning was issued, according to the minister.",
+    "uncertainty": "Exact location, time, duration, aircraft count and route on this date are not established by the retrospective. No evidence it was an attack on Estonia.",
+    "deduplication": "One dated group for each of two separately named days, not a count of airframes. Minister’s overlapping total is kept separately as NA012.",
+    "provenance": "Defence minister’s statement as directly quoted by ERR; Estonian and English versions read 3 December.",
+    "classificationNote": "Brief territorial airspace violation confirmed by a competent authority; no hostility established.",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 58.97,
+        "lng": 27.18,
+        "precision": "region",
+        "label": "Eastern Estonia — broad regional reference"
+      }
+    ],
+    "positionNote": "Illustrative regional anchor only. Not a crossing point, flight track or separate assignment to Peipus or Narva Bay.",
+    "recordType": "confirmed_drone_incursion",
+    "recordClass": "event",
+    "sources": [
+      "U535"
+    ],
+    "reviewedOn": "2026-12-03"
+  },
+  {
+    "id": "N230",
+    "title": "Eastern Estonia · brief drone entry",
+    "startDate": "2026-07-18",
+    "dateLabel": "18 July 2026",
+    "dateBasis": "Occurrence date in a retrospective public statement by Estonia’s defence minister, published by ERR on 2 December.",
+    "countries": "Estonia",
+    "location": "Eastern Estonia, broad regional reference. The minister named Lake Peipus and Narva Bay collectively for two dates, not one site per date.",
+    "status": "Brief Estonian airspace violation reported by defence minister",
+    "categories": "National-airspace entry; retrospective authority statement",
+    "vehicle": "Drone activity; per-day number and models unspecified.",
+    "attribution": "The defence minister discussed these dates in an aggregate attributed to Ukrainian drones; model, operator, launch point and intent are not independently established for this record.",
+    "route": "No specific track or crossing point reported.",
+    "circumstances": "In a 2 December report quoting the defence minister, drones briefly violated Estonian national airspace on 18 July. The minister grouped this date and the other dated episode geographically and said no alert was issued for either.",
+    "payload": "Unknown.",
+    "impact": "No injury or damage specified for this date.",
+    "response": "No public air-threat warning was issued, according to the minister.",
+    "uncertainty": "Exact location, time, duration, aircraft count and route on this date are not established by the retrospective. No evidence it was an attack on Estonia.",
+    "deduplication": "One dated group for each of two separately named days, not a count of airframes. Minister’s overlapping total is kept separately as NA012.",
+    "provenance": "Defence minister’s statement as directly quoted by ERR; Estonian and English versions read 3 December.",
+    "classificationNote": "Brief territorial airspace violation confirmed by a competent authority; no hostility established.",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 58.97,
+        "lng": 27.18,
+        "precision": "region",
+        "label": "Eastern Estonia — broad regional reference"
+      }
+    ],
+    "positionNote": "Illustrative regional anchor only. Not a crossing point, flight track or separate assignment to Peipus or Narva Bay.",
+    "recordType": "confirmed_drone_incursion",
+    "recordClass": "event",
+    "sources": [
+      "U535"
+    ],
+    "reviewedOn": "2026-12-03"
   }
 ]

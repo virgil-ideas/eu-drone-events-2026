@@ -2625,5 +2625,37 @@
       "Litauens gränsbevakning rapporterade två drönare från Belarus och beslagtog 1 500 cigarettpaket. Ingen bärgning av någon drönare rapporterades."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egeiska havet: Grekland rapporterar två drönare den 2 december",
+    "description": "Grekiska militära uppgifter återgivna i pressen listar två turkiska drönare i Egeiska havet.",
+    "summary": [
+      "Rapporten tillskriver drönarna två kränkningar av nationellt luftrum och två separata regelöverträdelser i Atens FIR. En helikopter räknas separat."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Drönarvrakdelar rapporterade på kusten mellan Sjabla och Ezerets",
+    "description": "En bulgarisk tillsynsmyndighet bekräftade efter en rapport den 9 oktober att drönardelar hade spolats iland.",
+    "summary": [
+      "Bland delarna fanns en motor och en propeller. Rapporten fastställer inte modell, operatör eller när drönaren föll."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estland rapporterar ett kortvarigt drönarintrång den 27 mars",
+    "description": "Estlands försvarsminister bekräftade i efterhand en kortvarig kränkning av luftrummet.",
+    "summary": [
+      "Exakt plats, tid och antal drönare den dagen uppgavs inte. Ingen offentlig varning utfärdades."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estland rapporterar ett kortvarigt drönarintrång den 18 juli",
+    "description": "Estlands försvarsminister bekräftade i efterhand en kortvarig kränkning av luftrummet.",
+    "summary": [
+      "Exakt plats, tid och antal drönare den dagen uppgavs inte. Ingen offentlig varning utfärdades."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

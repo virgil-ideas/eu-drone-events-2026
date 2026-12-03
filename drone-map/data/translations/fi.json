@@ -2625,5 +2625,37 @@
       "Liettuan rajavartiosto ilmoitti kahdesta Valko-Venäjältä tulleesta droonista ja takavarikoi 1 500 savukeaskia. Droonien talteenotosta ei ilmoitettu."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egeanmeri: Kreikka ilmoittaa kahdesta droonista 2. joulukuuta",
+    "description": "Lehdistössä julkaistuissa Kreikan asevoimien luvuissa mainitaan kaksi turkkilaista droonia Egeanmerellä.",
+    "summary": [
+      "Raportin mukaan droonit rikkoivat kansallista ilmatilaa kahdesti ja Ateenan lentotiedotusalueen sääntöjä kahdesti erikseen. Yksi helikopteri lasketaan erikseen."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Droonin osia löytyi Shablan ja Ezeretsin väliseltä rannikolta",
+    "description": "Bulgarian tarkastusviranomainen vahvisti 9. lokakuuta tehdyn ilmoituksen jälkeen, että droonin osia oli ajautunut rantaan.",
+    "summary": [
+      "Osien joukossa oli moottori ja potkuri. Raportti ei vahvista mallia, käyttäjää eikä droonin putoamisajankohtaa."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Viro kertoo droonin käyneen lyhyesti ilmatilassaan 27. maaliskuuta",
+    "description": "Viron puolustusministeri vahvisti myöhemmässä lausunnossaan lyhyen ilmatilaloukkauksen.",
+    "summary": [
+      "Tarkkaa sijaintia, kellonaikaa ja droonien määrää ei ilmoitettu tältä päivältä. Julkista varoitusta ei annettu."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Viro kertoo droonin käyneen lyhyesti ilmatilassaan 18. heinäkuuta",
+    "description": "Viron puolustusministeri vahvisti myöhemmässä lausunnossaan lyhyen ilmatilaloukkauksen.",
+    "summary": [
+      "Tarkkaa sijaintia, kellonaikaa ja droonien määrää ei ilmoitettu tältä päivältä. Julkista varoitusta ei annettu."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

@@ -2625,5 +2625,37 @@
       "Poliția de frontieră lituaniană a semnalat două drone venite din Belarus și a confiscat 1.500 de pachete de țigări. Nu a fost raportată recuperarea vreunui aparat."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Marea Egee: Grecia raportează două drone pe 2 decembrie",
+    "description": "Datele militare grecești reproduse în presă indică două drone turcești în Marea Egee.",
+    "summary": [
+      "Raportul atribuie dronelor două încălcări ale spațiului aerian național și două încălcări distincte în FIR Atena. Un elicopter este numărat separat."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Resturi de dronă semnalate pe coasta dintre Șabla și Ezereț",
+    "description": "Un inspectorat bulgar a confirmat că părți de dronă au fost aduse de valuri la mal, după o sesizare din 9 octombrie.",
+    "summary": [
+      "Printre piese se aflau un motor și o elice. Raportul nu stabilește modelul, operatorul sau când a căzut drona."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estonia raportează o scurtă incursiune de dronă pe 27 martie",
+    "description": "Ministrul eston al apărării a confirmat retrospectiv o scurtă încălcare a spațiului aerian.",
+    "summary": [
+      "Locul exact, ora și numărul de drone din acea zi nu au fost comunicate. Nu a fost emisă o avertizare publică."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estonia raportează o scurtă incursiune de dronă pe 18 iulie",
+    "description": "Ministrul eston al apărării a confirmat retrospectiv o scurtă încălcare a spațiului aerian.",
+    "summary": [
+      "Locul exact, ora și numărul de drone din acea zi nu au fost comunicate. Nu a fost emisă o avertizare publică."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

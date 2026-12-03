@@ -2625,5 +2625,37 @@
       "Litewska straż graniczna zgłosiła dwa drony z Białorusi i zajęła 1 500 paczek papierosów. Nie poinformowano o odzyskaniu żadnego drona."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Morze Egejskie: Grecja informuje o dwóch dronach 2 grudnia",
+    "description": "Dane greckiego wojska przytoczone w prasie wymieniają dwa tureckie drony nad Morzem Egejskim.",
+    "summary": [
+      "Raport przypisuje dronom dwa naruszenia krajowej przestrzeni powietrznej i dwa odrębne naruszenia przepisów w FIR Ateny. Jeden śmigłowiec ujęto osobno."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Zgłoszono szczątki drona na wybrzeżu między Szabłą a Ezerecem",
+    "description": "Bułgarski inspektorat potwierdził wyrzucone na brzeg części drona po zgłoszeniu z 9 października.",
+    "summary": [
+      "Wśród części był silnik i śmigło. Raport nie ustala modelu, operatora ani czasu upadku drona."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estonia informuje o krótkim wtargnięciu drona 27 marca",
+    "description": "Estoński minister obrony potwierdził po fakcie krótkie naruszenie przestrzeni powietrznej.",
+    "summary": [
+      "Nie podano dokładnego miejsca, czasu ani liczby dronów tego dnia. Nie wydano publicznego ostrzeżenia."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estonia informuje o krótkim wtargnięciu drona 18 lipca",
+    "description": "Estoński minister obrony potwierdził po fakcie krótkie naruszenie przestrzeni powietrznej.",
+    "summary": [
+      "Nie podano dokładnego miejsca, czasu ani liczby dronów tego dnia. Nie wydano publicznego ostrzeżenia."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

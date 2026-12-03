@@ -2625,5 +2625,37 @@
       "Thuairiscigh garda teorann na Liotuáine dhá dhrón ón mBealarúis agus ghabh siad 1,500 paicéad toitíní. Níor tuairiscíodh gur aisghabhadh aon aerárthach."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "An Mhuir Aeigéach: tuairiscíonn an Ghréig dhá dhrón an 2 Nollaig",
+    "description": "Luaitear dhá dhrón Turcacha sa Mhuir Aeigéach i bhfigiúirí míleata na Gréige a foilsíodh sna meáin.",
+    "summary": [
+      "Cuireann an tuairisc dhá shárú ar aerspás náisiúnta agus dhá shárú ar leith i FIR na hAithne i leith na ndrón. Áirítear héileacaptar amháin ar leithligh."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Tuairiscíodh smionagar dróin ar chósta Shabla–Ezerets",
+    "description": "Dheimhnigh cigireacht Bhulgárach go raibh páirteanna dróin tagtha i dtír tar éis tuairisce an 9 Deireadh Fómhair.",
+    "summary": [
+      "Bhí inneall agus lián i measc na bpáirteanna. Ní shainaithnítear sa tuairisc an tsamhail, an t-oibreoir ná cathain a thit an drón."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Tuairiscíonn an Eastóin gur tháinig drón isteach go gairid an 27 Márta",
+    "description": "Dheimhnigh aire cosanta na hEastóine sárú gairid ar an aerspás i ráiteas siarghabhálach.",
+    "summary": [
+      "Níor tuairiscíodh an láthair bheacht, an t-am ná líon na ndrón don dáta seo. Níor eisíodh rabhadh poiblí."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Tuairiscíonn an Eastóin gur tháinig drón isteach go gairid an 18 Iúil",
+    "description": "Dheimhnigh aire cosanta na hEastóine sárú gairid ar an aerspás i ráiteas siarghabhálach.",
+    "summary": [
+      "Níor tuairiscíodh an láthair bheacht, an t-am ná líon na ndrón don dáta seo. Níor eisíodh rabhadh poiblí."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

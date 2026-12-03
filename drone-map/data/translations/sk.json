@@ -2625,5 +2625,37 @@
       "Litovská pohraničná stráž hlásila dva drony z Bieloruska a zhabala 1 500 balíčkov cigariet. Nález žiadneho dronu nebol hlásený."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egejské more: Grécko hlási dva drony 2. decembra",
+    "description": "Údaje gréckej armády zverejnené v tlači uvádzajú dva turecké drony v Egejskom mori.",
+    "summary": [
+      "Správa pripisuje dronom dve narušenia národného vzdušného priestoru a dve samostatné porušenia pravidiel v aténskej FIR. Jeden vrtuľník je započítaný osobitne."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Hlásené trosky dronu na pobreží medzi Šablou a Ezerecom",
+    "description": "Bulharský inšpektorát po hlásení z 9. októbra potvrdil, že more vyplavilo časti dronu.",
+    "summary": [
+      "Medzi časťami bol motor a vrtuľa. Správa neurčuje model, prevádzkovateľa ani čas pádu dronu."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estónsko hlási krátky vstup dronu 27. marca",
+    "description": "Estónsky minister obrany spätne potvrdil krátke narušenie vzdušného priestoru.",
+    "summary": [
+      "Presné miesto, čas ani počet dronov pre tento deň neboli uvedené. Verejná výstraha nebola vydaná."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estónsko hlási krátky vstup dronu 18. júla",
+    "description": "Estónsky minister obrany spätne potvrdil krátke narušenie vzdušného priestoru.",
+    "summary": [
+      "Presné miesto, čas ani počet dronov pre tento deň neboli uvedené. Verejná výstraha nebola vydaná."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

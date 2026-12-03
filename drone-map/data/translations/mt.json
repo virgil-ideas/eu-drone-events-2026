@@ -2625,5 +2625,37 @@
       "Il-gwardja tal-fruntiera Litwana rrappurtat żewġ drones mill-Belarussja u kkonfiskat 1,500 pakkett sigaretti. Ma ġie rrappurtat l-irkupru tal-ebda inġenju tal-ajru."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Il-Baħar Eġew: il-Greċja tirrapporta żewġ droni fit-2 ta’ Diċembru",
+    "description": "Ċifri militari Griegi ppubblikati fl-istampa jsemmu żewġ droni Torok fil-Baħar Eġew.",
+    "summary": [
+      "Ir-rapport jattribwixxi lid-droni żewġ ksur tal-ispazju tal-ajru nazzjonali u żewġ ksur separati fil-FIR ta’ Ateni. Ħelikopter wieħed jingħadd separatament."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Fdalijiet ta’ dron irrappurtati fuq il-kosta ta’ Shabla–Ezerets",
+    "description": "Spettorat Bulgaru kkonferma li partijiet ta’ dron inġarru max-xatt wara rapport tad-9 ta’ Ottubru.",
+    "summary": [
+      "Fost il-partijiet kien hemm magna u skrun. Ir-rapport ma jistabbilixxix il-mudell, l-operatur jew meta waqa’ d-dron."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "L-Estonja tirrapporta dħul qasir ta’ dron fis-27 ta’ Marzu",
+    "description": "Il-ministru tad-difiża tal-Estonja kkonferma fi stqarrija retrospettiva ksur qasir tal-ispazju tal-ajru.",
+    "summary": [
+      "Il-post eżatt, il-ħin u l-għadd ta’ droni għal dik id-data ma ġewx irrappurtati. Ma nħariġx avviż pubbliku."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "L-Estonja tirrapporta dħul qasir ta’ dron fit-18 ta’ Lulju",
+    "description": "Il-ministru tad-difiża tal-Estonja kkonferma fi stqarrija retrospettiva ksur qasir tal-ispazju tal-ajru.",
+    "summary": [
+      "Il-post eżatt, il-ħin u l-għadd ta’ droni għal dik id-data ma ġewx irrappurtati. Ma nħariġx avviż pubbliku."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

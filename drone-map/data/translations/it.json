@@ -2625,5 +2625,37 @@
       "La guardia di frontiera lituana ha segnalato due droni dalla Bielorussia e sequestrato 1.500 pacchetti di sigarette. Non è stato segnalato il recupero di alcun velivolo."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egeo: la Grecia segnala due droni il 2 dicembre",
+    "description": "I dati militari greci ripresi dalla stampa indicano due droni turchi nell’Egeo.",
+    "summary": [
+      "Il rapporto attribuisce ai droni due violazioni dello spazio aereo nazionale e due infrazioni distinte nella FIR di Atene. Un elicottero è conteggiato separatamente."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Segnalati rottami di un drone sulla costa tra Shabla ed Ezerets",
+    "description": "Un ispettorato bulgaro ha confermato il ritrovamento di parti di un drone portate a riva dopo una segnalazione del 9 ottobre.",
+    "summary": [
+      "Tra i pezzi c’erano un motore e un’elica. Il rapporto non stabilisce il modello, l’operatore né quando il drone sia caduto."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "L’Estonia segnala un breve ingresso di un drone il 27 marzo",
+    "description": "Il ministro della Difesa estone ha confermato a posteriori una breve violazione dello spazio aereo.",
+    "summary": [
+      "Il luogo preciso, l’orario e il numero di droni per quella data non sono stati comunicati. Non è stata diramata alcuna allerta pubblica."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "L’Estonia segnala un breve ingresso di un drone il 18 luglio",
+    "description": "Il ministro della Difesa estone ha confermato a posteriori una breve violazione dello spazio aereo.",
+    "summary": [
+      "Il luogo preciso, l’orario e il numero di droni per quella data non sono stati comunicati. Non è stata diramata alcuna allerta pubblica."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

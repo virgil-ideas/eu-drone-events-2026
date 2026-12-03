@@ -2625,5 +2625,37 @@
       "Lietuvas robežsardze ziņoja par diviem droniem no Baltkrievijas un konfiscēja 1 500 cigarešu paciņu. Par dronu atrašanu netika ziņots."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egejas jūra: Grieķija ziņo par diviem droniem 2. decembrī",
+    "description": "Presē pārpublicētajos Grieķijas militārajos datos minēti divi Turcijas droni Egejas jūrā.",
+    "summary": [
+      "Ziņojumā droniem piedēvēti divi valsts gaisa telpas pārkāpumi un divi atsevišķi pārkāpumi Atēnu lidojumu informācijas rajonā. Viens helikopters uzskaitīts atsevišķi."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Ziņots par drona atlūzām piekrastē starp Šablu un Ezerecu",
+    "description": "Bulgārijas inspekcija pēc 9. oktobra ziņojuma apstiprināja, ka krastā izskalotas drona daļas.",
+    "summary": [
+      "Starp detaļām bija dzinējs un propellers. Ziņojumā nav noteikts modelis, operators vai drona nokrišanas laiks."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Igaunija ziņo par īslaicīgu drona ielidošanu 27. martā",
+    "description": "Igaunijas aizsardzības ministrs vēlākā paziņojumā apstiprināja īslaicīgu gaisa telpas pārkāpumu.",
+    "summary": [
+      "Precīza vieta, laiks un dronu skaits šajā datumā nav norādīti. Publisks brīdinājums netika izplatīts."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Igaunija ziņo par īslaicīgu drona ielidošanu 18. jūlijā",
+    "description": "Igaunijas aizsardzības ministrs vēlākā paziņojumā apstiprināja īslaicīgu gaisa telpas pārkāpumu.",
+    "summary": [
+      "Precīza vieta, laiks un dronu skaits šajā datumā nav norādīti. Publisks brīdinājums netika izplatīts."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

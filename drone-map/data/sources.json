@@ -5083,5 +5083,53 @@
     "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-3",
     "dateLabel": "2026-08-16",
     "audit": "Official detection assessment; gives 04:31 local detection and 04:49 exit toward Romania. The exit time is five minutes after Romania’s reported entry time; no single track or time sequence inferred."
+  },
+  "U530": {
+    "id": "U530",
+    "publisher": "OnAlert",
+    "title": "Greek military daily figures for Aegean UAV activity on 2 December",
+    "url": "https://www.onalert.gr/ellinotourkika/ena-tourkiko-elikoptero-kai-dyo-drones-paraviasan-ton-elliniko-enaerio-xoro-sto-aigaio/837556/",
+    "dateLabel": "2026-12-02",
+    "audit": "Reproduces the dated GEETHA table. UAV-only: two UAVs, two national-airspace violations and two Athens FIR infringements. Helicopter figures are separate."
+  },
+  "U531": {
+    "id": "U531",
+    "publisher": "Thestival",
+    "title": "Greek military table reproduced for 2 December Aegean activity",
+    "url": "https://www.thestival.gr/eidiseis/ethnika/nees-paraviaseis-apo-toyrkiko-elikop/",
+    "dateLabel": "2026-12-02",
+    "audit": "Same underlying Greek military table as OnAlert, not independent tracking."
+  },
+  "U532": {
+    "id": "U532",
+    "publisher": "Varna Regional Inspectorate of Environment and Water",
+    "title": "October 2026 public complaints register, entry 36: drone debris between Shabla and Ezerets",
+    "url": "https://riosv-varna.bg/docs/signali/2026/10octomvri.pdf#page=3",
+    "dateLabel": "October 2026 register; precise release date not stated",
+    "audit": "Official public register, complaint C-10429 of 9 October. On-site inspection found washed-up drone parts, including an engine and propeller. No flight date or origin given."
+  },
+  "U533": {
+    "id": "U533",
+    "publisher": "AGERPRES",
+    "title": "President Dan outlines the Black Sea Maritime Security Hub memorandum and Romanian facility milestones",
+    "url": "https://agerpres.ro/politic/2026/12/02/video-nicusor-dan-despre-hub-ul-de-securitate-maritima-se-lucreaza-la-un-memorandum-privind-impartir--1618636",
+    "dateLabel": "2026-12-02",
+    "audit": "Direct remarks at the joint Constanța press conference. Signature and facility milestones are prospective."
+  },
+  "U534": {
+    "id": "U534",
+    "publisher": "Romanian Ministry of Internal Affairs via AGERPRES",
+    "title": "Presidents visit the existing Coast Guard SCOMAR centre and observe a maritime exercise",
+    "url": "https://agerpres.ro/politic/2026/12/02/ministrul-de-interne-le-a-prezentat-presedintilor-iliana-iotova-si-nicusor-dan-capabilitatile-politi--1618637",
+    "dateLabel": "2026-12-02",
+    "audit": "Ministry statement supplied to the agency. Existing Coast Guard facility and exercise are distinct from the planned hub."
+  },
+  "U535": {
+    "id": "U535",
+    "publisher": "ERR (Estonian Public Broadcasting)",
+    "title": "Estonian defence minister reports 39 Ukrainian drone entries on 12 days",
+    "url": "https://www.err.ee/1610212717/ukraina-droone-on-eesti-ohuruumi-sisenenud-39",
+    "dateLabel": "2026-12-02",
+    "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation."
   }
 }

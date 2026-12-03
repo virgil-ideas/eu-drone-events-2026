@@ -2625,5 +2625,37 @@
       "Leedu piirivalve teatas kahest Valgevenest tulnud droonist ja konfiskeeris 1 500 pakki sigarette. Droonide leidmisest ei teatatud."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egeuse meri: Kreeka teatel 2. detsembril kaks drooni",
+    "description": "Ajakirjanduses avaldatud Kreeka sõjaväe andmetes on kirjas kaks Türgi drooni Egeuse merel.",
+    "summary": [
+      "Raport omistab droonidele kaks riikliku õhuruumi rikkumist ja kaks eraldi rikkumist Ateena lennuinfopiirkonnas. Üks helikopter on arvestatud eraldi."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Shabla ja Ezeretsi rannikul teatati droonirusudest",
+    "description": "Bulgaaria inspektsioon kinnitas 9. oktoobri teate järel, et randa oli uhutud drooni osi.",
+    "summary": [
+      "Osade hulgas olid mootor ja propeller. Raport ei tuvasta mudelit, käitajat ega drooni kukkumise aega."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Eesti teatel toimus 27. märtsil lühiajaline drooni sisenemine õhuruumi",
+    "description": "Eesti kaitseminister kinnitas tagasivaatavas avalduses lühiajalist õhuruumi rikkumist.",
+    "summary": [
+      "Selle kuupäeva täpset asukohta, kellaaega ja droonide arvu ei avaldatud. Avalikku hoiatust ei antud."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Eesti teatel toimus 18. juulil lühiajaline drooni sisenemine õhuruumi",
+    "description": "Eesti kaitseminister kinnitas tagasivaatavas avalduses lühiajalist õhuruumi rikkumist.",
+    "summary": [
+      "Selle kuupäeva täpset asukohta, kellaaega ja droonide arvu ei avaldatud. Avalikku hoiatust ei antud."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

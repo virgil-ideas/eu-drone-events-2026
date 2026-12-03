@@ -2625,5 +2625,37 @@
       "A guarda fronteiriça lituana comunicou a presença de dois drones vindos da Bielorrússia e apreendeu 1.500 maços de cigarros. Não foi comunicada a recuperação de nenhuma aeronave."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Egeu: Grécia comunica dois drones a 2 de dezembro",
+    "description": "Os dados militares gregos reproduzidos na imprensa indicam dois drones turcos no mar Egeu.",
+    "summary": [
+      "O relatório atribui aos drones duas violações do espaço aéreo nacional e duas infrações distintas na FIR de Atenas. Um helicóptero é contabilizado separadamente."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Destroços de drone assinalados na costa entre Shabla e Ezerets",
+    "description": "Uma inspeção búlgara confirmou que partes de um drone deram à costa após um alerta de 9 de outubro.",
+    "summary": [
+      "Entre as peças havia um motor e uma hélice. O relatório não estabelece o modelo, o operador nem quando o drone caiu."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Estónia comunica breve incursão de um drone a 27 de março",
+    "description": "O ministro da Defesa da Estónia confirmou retrospetivamente uma breve violação do espaço aéreo.",
+    "summary": [
+      "Não foram divulgados o local exato, a hora nem o número de drones nessa data. Não foi emitido qualquer aviso público."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Estónia comunica breve incursão de um drone a 18 de julho",
+    "description": "O ministro da Defesa da Estónia confirmou retrospetivamente uma breve violação do espaço aéreo.",
+    "summary": [
+      "Não foram divulgados o local exato, a hora nem o número de drones nessa data. Não foi emitido qualquer aviso público."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }

@@ -1435,3 +1435,43 @@ that date. No additional occurrence is inferred from source follow-ups.
   usable primary Cyprus annexes recovered. Existing unresolved leads stay open.
   Moldova’s November air-incident aggregate concerns Moldova and does not add
   an EU occurrence.
+
+## 3 December public-source check
+
+- Targeted public-source screen for each EU member state with aerial, surface
+  and underwater searches, 29 November 06:04 UTC to 3 December 06:06 UTC.
+  This is a bounded screen, not an exhaustive census. The inclusive cutoff
+  advances to 2 December for Greece's N227. The matching OnAlert and Thestival
+  tables reproduce one Greek military report; they are not independently
+  observed tracks. The 30 November and 1 December reports located described
+  crewed helicopters. Exact 23–24 November UAV tables and original Cyprus
+  annexes still not recovered.
+- October backfill N228: Varna's inspectorate logged Shabla–Ezerets beach
+  debris separately from the 9 October Sinemorets offshore disposal. No
+  inference of a separate original aircraft, an attack or a flight date.
+- Estonia: the [defence minister's retrospective via ERR](https://www.err.ee/1610212717/ukraina-droone-on-eesti-ohuruumi-sisenenud-39)
+  dates brief entries to 27 March and 18 July (N229 and N230); the minister
+  does not give counts or exact locations for each date. NA012 preserves
+  the minister's aggregate, not additional mapped occurrences. The Aakre
+  reference gives no year and requires reconciliation with the documented
+  2025 case. The aggregate does not resolve the exact relationship to the
+  27 November warning N215. Detailed counts and event-level attribution
+  remain unresolved.
+- Black Sea: NA007 records the 2 December hub memorandum and Romanian
+  facility projections. This is policy context, not a new incident, completed
+  opening, or confirmed delay. Turkish reporting still describes the
+  Karacaköy hull as unidentified. Do not tie it to GAS HUSKY or BETUL 8.
+  Recheck for a NAVTEX 1201/26 successor after the scheduled 3 December
+  17:45 UTC cancellation. Cancellation alone would not establish salvage,
+  sinking or identity.
+- Poland: on 1 December, precautionary flight suspensions at Lublin and
+  Rzeszów ended, and Operational Command reported no airspace breach
+  ([Lublin112 quoting the command](https://www.lublin112.pl/rosyjskie-uderzenia-na-ukraine-wojsko-zakonczylo-dzialania-lotniska-w-lublinie-i-rzeszowie-wznowily-operacje/)).
+  Separate from the 30 November RCB sequence; not a mapped crossing.
+- Paris: [AFP via Le Parisien](https://www.leparisien.fr/faits-divers/paris-deux-ressortissants-russes-interpelles-et-expulses-pour-avoir-fait-voler-un-drone-au-dessus-des-invalides-02-12-2026-OUSLOFWTUFBPPBBUXV7NJS27EQ.php)
+  reports an unauthorized drone overflight of Les Invalides and detention,
+  confiscation and expulsion of two Russian nationals. The report does not
+  establish the specific day of flight, cross-border origin, official
+  mission, or state direction. Keep as a dated publication lead, not a
+  verified foreign incursion. Do not use nationality as evidence of
+  sponsorship.

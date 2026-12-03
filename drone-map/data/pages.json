@@ -2874,5 +2874,41 @@
     "summary": [
       "Lithuania’s border guard reported two drones from Belarus and seized 1,500 cigarette packs. No aircraft recovery was reported."
     ]
+  },
+  "N227": {
+    "slug": "2026-12-02-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: Greece reports two UAVs on 2 December",
+    "description": "Greek military figures reproduced in the press list two Turkish UAVs in the Aegean.",
+    "summary": [
+      "The report attributes two national-airspace violations and two separate Athens FIR infringements to the UAVs. A helicopter is counted separately."
+    ],
+    "basis": "e2b99e521916021f"
+  },
+  "N228": {
+    "slug": "2026-10-09-drone-debris-shabla-ezerets-bulgaria",
+    "headline": "Drone debris reported on the Shabla–Ezerets coast",
+    "description": "A Bulgarian inspectorate confirmed washed-up drone parts after a 9 October report.",
+    "summary": [
+      "The parts included an engine and propeller. The report does not establish the model, operator or when the drone fell."
+    ],
+    "basis": "4f2329043ef7dbfa"
+  },
+  "N229": {
+    "slug": "2026-03-27-reported-brief-drone-incursion-estonia",
+    "headline": "Estonia reports a brief drone entry on 27 March",
+    "description": "Estonia’s defence minister confirmed a brief airspace violation in a retrospective statement.",
+    "summary": [
+      "The precise location, time and number of drones for this date were not reported. No public warning was issued."
+    ],
+    "basis": "ca9d2b33fcae14f0"
+  },
+  "N230": {
+    "slug": "2026-07-18-reported-brief-drone-incursion-estonia",
+    "headline": "Estonia reports a brief drone entry on 18 July",
+    "description": "Estonia’s defence minister confirmed a brief airspace violation in a retrospective statement.",
+    "summary": [
+      "The precise location, time and number of drones for this date were not reported. No public warning was issued."
+    ],
+    "basis": "884f6c6d22a444a9"
   }
 }

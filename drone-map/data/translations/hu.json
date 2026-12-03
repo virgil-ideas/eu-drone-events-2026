@@ -2625,5 +2625,37 @@
       "A litván határőrség két Belaruszból érkező drónról számolt be, és 1 500 doboz cigarettát foglalt le. Egyik eszköz megtalálásáról sem számoltak be."
     ],
     "basis": "4e7b6cc123ccfda4"
+  },
+  "N227": {
+    "headline": "Égei-tenger: Görögország két drónról számol be december 2-án",
+    "description": "A sajtó által közölt görög katonai adatok két török drónt említenek az Égei-tengeren.",
+    "summary": [
+      "A jelentés két nemzeti légtérsértést és két külön szabálysértést tulajdonít a drónoknak az athéni FIR-ben. Egy helikoptert külön számoltak."
+    ],
+    "basis": "a6d305000965de6d"
+  },
+  "N228": {
+    "headline": "Drónmaradványokat jelentettek Sabla és Ezerec partvidékén",
+    "description": "Egy bolgár felügyelőség az október 9-i bejelentés után megerősítette, hogy drónalkatrészek sodródtak partra.",
+    "summary": [
+      "Az alkatrészek között motor és légcsavar volt. A jelentés nem állapítja meg a modellt, az üzemeltetőt vagy a lezuhanás idejét."
+    ],
+    "basis": "b57dd7322d65dcb3"
+  },
+  "N229": {
+    "headline": "Észtország rövid drónbehatolásról számol be március 27-én",
+    "description": "Észtország védelmi minisztere utólagos nyilatkozatában megerősített egy rövid légtérsértést.",
+    "summary": [
+      "Az adott nap pontos helyszínét, időpontját és a drónok számát nem közölték. Nem adtak ki nyilvános figyelmeztetést."
+    ],
+    "basis": "bdf365a67c261610"
+  },
+  "N230": {
+    "headline": "Észtország rövid drónbehatolásról számol be július 18-án",
+    "description": "Észtország védelmi minisztere utólagos nyilatkozatában megerősített egy rövid légtérsértést.",
+    "summary": [
+      "Az adott nap pontos helyszínét, időpontját és a drónok számát nem közölték. Nem adtak ki nyilvános figyelmeztetést."
+    ],
+    "basis": "a38eab6640ee7708"
   }
 }
