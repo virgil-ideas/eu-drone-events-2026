@@ -92,9 +92,10 @@
     "description": "La 31 martie–1 aprilie 2026 au fost raportate drone și resturi în județul Tartu, Estonia, iar o descoperire separată în Finlanda. Estonia și-a evaluat cazurile ca fiind ucrainene.",
     "summary": [
       "Acest grup păstrat combină activitatea și relatările despre resturi din Estonia cu recuperarea unei drone în Finlanda, la 31 martie 2026. Ancheta finală finlandeză plasează recuperarea la Pyhäjärvi, în Parikkala, și stabilește originea ucraineană și intrarea neautorizată.",
-      "Recuperarea din Finlanda este distinctă de cele două prăbușiri din 29 martie și de descoperirea ulterioară de la Iitti. Ora intrării rămâne necunoscută. Componenta estonă rămâne un grup nerezolvat; observările și obiectele ei nu sunt transformate în înregistrări suplimentare."
+      "Recuperarea din Finlanda este distinctă de cele două prăbușiri din 29 martie și de descoperirea ulterioară de la Iitti. Ora intrării rămâne necunoscută. Componenta estonă rămâne un grup nerezolvat; observările și obiectele ei nu sunt transformate în înregistrări suplimentare.",
+      "Pe 31 martie, autoritățile estone au raportat resturi la Hammaste, în comuna Kastre. Ministrul eston al apărării a menționat ulterior o cădere lângă lacul Peipus în aceeași zi; nu s-a stabilit nicio legătură între relatări sau cu Finlanda."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "O dronă raportată ca fiind rusă se prăbușește la Galați, România, și provoacă pagube materiale",
@@ -280,10 +281,10 @@
     "description": "În cursul nopții, la 3 iunie 2026, drone suspectate au declanșat alerte în regiunile de graniță estice ale Letoniei și Estoniei. Au intervenit avioane NATO; originea este neconfirmată.",
     "summary": [
       "În cursul nopții, la 3 iunie 2026, o activitate suspectată cu drone (UAV) a declanșat alerte în regiunile de graniță estice atât ale Letoniei, cât și ale Estoniei. Au fost emise avertismente pentru populație, iar avioane de vânătoare NATO au intervenit. Traseele precise de zbor nu au fost publicate.",
-      "Numărul și identitatea obiectelor rămân nerezolvate. O origine străină a fost suspectată, dar nu a fost stabilită pentru fiecare obiect, și nu au fost raportate nici epave, nici o atribuire definitivă.",
+      "Originea și numărul obiectelor rămân neclare. Verificările imediate nu au găsit resturi. Autoritățile estone au confirmat ulterior descoperirea unor resturi în Rõuge; legătura cu alertele din 3 iunie nu este confirmată.",
       "Niciun impact și nicio victimă nu au fost confirmate. Alertele din cele două țări sunt tratate ca un singur grup transfrontalier, deoarece traseele individuale nu pot fi numărate în mod fiabil."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "O dronă maritimă ajunge în portul Constanța din România și se autodetonează ulterior",
@@ -2196,9 +2197,10 @@
       "Reuters a relatat la 18 noiembrie că două surse nenumite din domeniul securității maritime au atribuit lovitura unui sistem fără echipaj. Agenția a reluat relatarea guvernatorului despre patru impacturi, fără a stabili tipul dronei sau operatorul. Reuters a descris nava ca scufundată, dar nu a furnizat o oră de observație mai recentă care să lămurească relatările anterioare privind starea ei.",
       "NAVWARN 858/26 bulgar indică o observație ulterioară, la ora 13:30 UTC, la 19 noiembrie: nava era înclinată la aproximativ 45 de grade, cu puntea de comandă scufundată, în derivă, fără echipaj și fără control. Aceasta nu este o determinare a stării finale sau a cauzei.",
       "NAVWARN 865/26 raportează că, la ora 12:38 UTC, la 21 noiembrie, GAS HUSKY era încă fără echipaj și în derivă, puternic înclinată și cu puntea de comandă scufundată. Observația nu stabilește o scufundare sau mecanismul inițial.",
-      "Autoritățile filipineze raportaseră că doi membri răniți ai echipajului se refăceau după tratament. The Manila Times, citând Departamentul filipinez al Lucrătorilor Migranți, a relatat despre rămas-bunul de pe aeroportul din Varna pentru cei 19 membri filipinezi ai echipajului, la 25 noiembrie. Două grupuri erau așteptate să ajungă la Manila la 26 noiembrie, ora Filipinelor; sosirea lor nu fusese confirmată independent la momentul acestei verificări. Aceasta nu stabilește starea finală a navei sau cauza inițială."
+      "Autoritățile filipineze raportaseră că doi membri răniți ai echipajului se refăceau după tratament. The Manila Times, citând Departamentul filipinez al Lucrătorilor Migranți, a relatat despre rămas-bunul de pe aeroportul din Varna pentru cei 19 membri filipinezi ai echipajului, la 25 noiembrie. Două grupuri erau așteptate să ajungă la Manila la 26 noiembrie, ora Filipinelor; sosirea lor nu fusese confirmată independent la momentul acestei verificări. Aceasta nu stabilește starea finală a navei sau cauza inițială.",
+      "În interviuri publicate de POLITICO pe 2 decembrie, membri ai echipajului au spus că, în opinia lor, patru drone maritime au lovit GAS HUSKY. Relatările nu confirmă cauza și nu identifică un operator."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Marea Egee · Șase UAV-uri în registrul grecesc pentru 17 noiembrie",
@@ -2657,5 +2659,13 @@
       "Locul exact, ora și numărul de drone din acea zi nu au fost comunicate. Nu a fost emisă o avertizare publică."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Marea Egee: un raport grec indică trei UAV-uri pe 3 decembrie",
+    "description": "Un raport grec indică 3 UAV-uri descrise ca turcești, 4 încălcări ale spațiului aerian național și 5 abateri distincte în FIR Atena. Nu s-a raportat nicio confruntare.",
+    "summary": [
+      "Un raport grec indică 3 UAV-uri descrise ca turcești, 4 încălcări ale spațiului aerian național și 5 abateri distincte în FIR Atena. Nu s-a raportat nicio confruntare."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

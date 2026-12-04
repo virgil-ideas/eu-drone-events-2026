@@ -92,9 +92,10 @@
     "description": "Du 31 mars au 1er avril 2026, des drones et des débris ont été signalés dans le comté de Tartu, en Estonie, ainsi qu’une découverte distincte en Finlande. L’Estonie a évalué ses cas comme ukrainiens.",
     "summary": [
       "Ce groupe conservé réunit des signalements estoniens d’activité et de débris et la récupération d’un drone en Finlande le 31 mars 2026. L’enquête finale finlandaise situe cette récupération à Pyhäjärvi, à Parikkala, et établit une origine ukrainienne et une entrée non autorisée.",
-      "La récupération en Finlande est distincte des deux écrasements du 29 mars et de la découverte ultérieure d’Iitti. L’heure de son entrée reste inconnue. La composante estonienne reste un groupe non résolu ; ses observations et objets ne sont pas convertis en fiches supplémentaires."
+      "La récupération en Finlande est distincte des deux écrasements du 29 mars et de la découverte ultérieure d’Iitti. L’heure de son entrée reste inconnue. La composante estonienne reste un groupe non résolu ; ses observations et objets ne sont pas convertis en fiches supplémentaires.",
+      "Le 31 mars, les autorités estoniennes ont signalé des débris à Hammaste, dans la commune de Kastre. Le ministre estonien de la Défense a ensuite évoqué une chute près du lac Peïpous ce jour-là ; aucun lien entre les récits ni avec la Finlande n’est établi."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Un drone signalé comme russe s’écrase à Galați, en Roumanie, et endommage des biens",
@@ -280,10 +281,10 @@
     "description": "Dans la nuit du 3 juin 2026, des drones présumés ont déclenché des alertes dans les régions frontalières orientales de la Lettonie et de l’Estonie. Des chasseurs de l’OTAN sont intervenus ; l’origine n’est pas confirmée.",
     "summary": [
       "Dans la nuit du 3 juin 2026, une activité présumée de drones (UAV) a déclenché des alertes dans les régions frontalières orientales de la Lettonie comme de l’Estonie. Des avertissements à la population ont été émis et des chasseurs de l’OTAN sont intervenus. Les trajectoires précises n’ont pas été publiées.",
-      "Le nombre et l’identité des objets restent non résolus. Une origine étrangère était soupçonnée, mais elle n’a pas été établie pour chaque objet, et aucun débris ni aucune attribution définitive n’ont été signalés.",
+      "L’origine et le nombre d’objets restent indéterminés. Les premières vérifications n’ont révélé aucun débris. Les autorités estoniennes ont ensuite confirmé une découverte de débris à Rõuge ; le lien avec les alertes du 3 juin n’est pas confirmé.",
       "Aucun impact ni aucune victime n’ont été confirmés. Les alertes dans les deux pays sont traitées comme un seul groupe transfrontalier, car les trajectoires individuelles ne peuvent pas être comptées de façon fiable."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Un drone maritime atteint le port de Constanța, en Roumanie, puis explose de lui-même",
@@ -2196,9 +2197,10 @@
       "Reuters a rapporté le 18 novembre que deux sources anonymes de la sécurité maritime attribuaient la frappe à un système sans équipage. L’agence a repris le récit du gouverneur sur les quatre impacts sans établir le type de drone ni l’opérateur. Reuters a décrit le navire comme ayant coulé, mais n’a fourni aucune heure d’observation plus récente permettant de trancher entre les signalements antérieurs sur son état.",
       "L’avertissement bulgare NAVWARN 858/26 donne une observation ultérieure à 13:30 UTC le 19 novembre : le navire gîtait d’environ 45 degrés, passerelle immergée, et dérivait sans équipage ni contrôle. Il ne s’agit pas d’une détermination de l’état final ou de la cause.",
       "Le NAVWARN 865/26 indique qu’à 12:38 UTC le 21 novembre, le GAS HUSKY était toujours sans équipage et à la dérive, fortement gîté et la passerelle immergée. L’observation n’établit ni un naufrage ni le mécanisme initial.",
-      "Les autorités philippines avaient signalé que deux membres d’équipage blessés se rétablissaient après avoir été soignés. The Manila Times, citant le ministère philippin des Travailleurs migrants, a rapporté le départ, à l’aéroport de Varna, des 19 membres d’équipage philippins le 25 novembre. Deux groupes devaient arriver à Manille le 26 novembre, heure des Philippines ; leur arrivée n’avait pas été confirmée de façon indépendante lors de cet examen. Cela n’établit ni l’état final du navire ni la cause initiale."
+      "Les autorités philippines avaient signalé que deux membres d’équipage blessés se rétablissaient après avoir été soignés. The Manila Times, citant le ministère philippin des Travailleurs migrants, a rapporté le départ, à l’aéroport de Varna, des 19 membres d’équipage philippins le 25 novembre. Deux groupes devaient arriver à Manille le 26 novembre, heure des Philippines ; leur arrivée n’avait pas été confirmée de façon indépendante lors de cet examen. Cela n’établit ni l’état final du navire ni la cause initiale.",
+      "Dans des entretiens publiés par POLITICO le 2 décembre, des membres de l’équipage ont dit penser que quatre drones maritimes avaient touché le GAS HUSKY. Ces témoignages ne confirment pas la cause et n’identifient pas d’opérateur."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Mer Égée · Six UAV dans le registre grec pour le 17 novembre",
@@ -2657,5 +2659,13 @@
       "Le lieu précis, l’heure et le nombre de drones pour cette date n’ont pas été communiqués. Aucune alerte publique n’a été émise."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Égée : un rapport grec signale trois drones le 3 décembre",
+    "description": "Un rapport grec mentionne 3 drones décrits comme turcs, 4 violations de l’espace aérien national et 5 infractions distinctes dans la FIR d’Athènes. Aucun engagement n’a été signalé.",
+    "summary": [
+      "Un rapport grec mentionne 3 drones décrits comme turcs, 4 violations de l’espace aérien national et 5 infractions distinctes dans la FIR d’Athènes. Aucun engagement n’a été signalé."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

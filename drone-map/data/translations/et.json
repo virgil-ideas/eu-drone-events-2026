@@ -92,9 +92,10 @@
     "description": "31. märtsil–1. aprillil 2026 teatati droonidest ja rusudest Eestis Tartumaal ning eraldi leiust Soomes. Eesti hindas oma juhtumid Ukraina omadeks.",
     "summary": [
       "See säilitatud klaster ühendab Eesti tegevuse ja rusude kohta esitatud teated Soome drooni äratoomisega 31. märtsil 2026. Soome lõplik uurimine paigutab selle äratoomise Parikkala Pyhäjärvele ning tuvastab Ukraina päritolu ja loata sisenemise.",
-      "Soome äratoomine on eraldi 29. märtsi kahest allakukkumisest ja hilisemast Iitti leiust. Selle sisenemisaeg on teadmata. Eesti osa jääb lahendamata klastriks; selle vaatlusi ja objekte ei muudeta täiendavateks kirjeteks."
+      "Soome äratoomine on eraldi 29. märtsi kahest allakukkumisest ja hilisemast Iitti leiust. Selle sisenemisaeg on teadmata. Eesti osa jääb lahendamata klastriks; selle vaatlusi ja objekte ei muudeta täiendavateks kirjeteks.",
+      "Eesti ametivõimud teatasid 31. märtsil rusudest Hammaste külas Kastre vallas. Eesti kaitseminister viitas hiljem samal päeval Peipsi järve ääres toimunud kukkumisele; teadete omavaheline seos ja seos Soomega ei ole kindlaks tehtud."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Teadete kohaselt Vene droon kukkus alla Galațis Rumeenias ja kahjustas vara",
@@ -280,10 +281,10 @@
     "description": "3. juuni 2026 öösel tekitasid kahtlustatavad droonid häireid Läti ja Eesti idapiiripiirkondades. NATO hävitajad reageerisid; päritolu on kinnitamata.",
     "summary": [
       "3. juuni 2026 öösel vallandas kahtlustatav droonitegevus (UAV) häired nii Läti kui ka Eesti idapiiripiirkondades. Anti välja tsiviilhoiatusi ja NATO hävitajad reageerisid. Täpseid lennuteid ei avaldatud.",
-      "Objektide arv ja identiteet jäävad lahendamata. Kahtlustati välismaist päritolu, kuid seda ei ole iga objekti puhul kindlaks tehtud ning rususid ega lõplikku omistamist ei teatatud.",
+      "Objektide päritolu ja arv pole teada. Esmastel kontrollidel rususid ei leitud. Eesti ametivõimud kinnitasid hiljem rusude leiu Rõuge vallas; seos 3. juuni hoiatustega pole kinnitatud.",
       "Tabamust ega kannatanuid ei kinnitatud. Kahe riigi häireid käsitletakse ühe piiriülese klastrina, sest üksikuid lennuteid ei saa usaldusväärselt kokku lugeda."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Meredroon jõuab Constanța sadamasse Rumeenias ja plahvatab hiljem ise",
@@ -2196,9 +2197,10 @@
       "Reuters teatas 18. novembril, et kaks nimetamata merejulgeoleku allikat omistasid tabamuse mehitamata süsteemile. Reuters kordas kuberneri kirjeldust neljast tabamusest, tegemata kindlaks droonitüüpi ega käitajat. Reuters kirjeldas laeva uppununa, kuid ei esitanud uuemat vaatlusaega, mis lahendaks vastuolu varasemate seisukorrateadetega.",
       "Bulgaaria NAVWARN 858/26 annab hilisema vaatluse 19. novembril kell 13:30 UTC: laev oli umbes 45-kraadises kreenis, kaptenisild vee all, ning triivis ilma meeskonna ja juhtimiseta. See ei ole lõpliku seisukorra ega põhjuse kindlaksmääramine.",
       "NAVWARN 865/26 teatab, et 21. novembril kell 12:38 UTC oli GAS HUSKY endiselt meeskonnata ja triivis tugevas kreenis, kaptenisild vee all. Vaatlus ei tee kindlaks uppumist ega algset mehhanismi.",
-      "Filipiinide ametiasutused olid teatanud, et kaks vigastatud meeskonnaliiget paranevad pärast ravi. The Manila Times teatas Filipiinide rändtöötajate ministeeriumile viidates 19 Filipiinide meeskonnaliikme ärasaatmisest Varna lennujaamas 25. novembril. Kaks gruppi pidid jõudma Manilasse 26. novembril Filipiinide aja järgi; nende saabumist ei olnud selle läbivaatuse ajal sõltumatult kinnitatud. See ei tee kindlaks laeva lõplikku seisukorda ega algset põhjust."
+      "Filipiinide ametiasutused olid teatanud, et kaks vigastatud meeskonnaliiget paranevad pärast ravi. The Manila Times teatas Filipiinide rändtöötajate ministeeriumile viidates 19 Filipiinide meeskonnaliikme ärasaatmisest Varna lennujaamas 25. novembril. Kaks gruppi pidid jõudma Manilasse 26. novembril Filipiinide aja järgi; nende saabumist ei olnud selle läbivaatuse ajal sõltumatult kinnitatud. See ei tee kindlaks laeva lõplikku seisukorda ega algset põhjust.",
+      "POLITICO 2. detsembril avaldatud intervjuudes ütlesid meeskonnaliikmed, et nende arvates tabas GAS HUSKYT neli meredrooni. Ütlused ei kinnita põhjust ega tuvasta käitajat."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeuse meri · Kreeka registris kuus UAV-d 17. novembri kohta",
@@ -2657,5 +2659,13 @@
       "Selle kuupäeva täpset asukohta, kellaaega ja droonide arvu ei avaldatud. Avalikku hoiatust ei antud."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egeuse meri: Kreeka teatel 3. detsembril kolm drooni",
+    "description": "Kreeka teates on 3 Türgi droonina kirjeldatud UAV-d, 4 riigi õhuruumi rikkumist ja 5 eraldi Ateena FIR-i rikkumist. Kokkupõrkest ei teatatud.",
+    "summary": [
+      "Kreeka teates on 3 Türgi droonina kirjeldatud UAV-d, 4 riigi õhuruumi rikkumist ja 5 eraldi Ateena FIR-i rikkumist. Kokkupõrkest ei teatatud."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

@@ -92,9 +92,10 @@
     "description": "Od 31. ožujka do 1. travnja 2026. prijavljeni su dronovi i krhotine u županiji Tartu u Estoniji, uz zaseban nalaz u Finskoj. Estonija je svoje slučajeve ocijenila ukrajinskima.",
     "summary": [
       "Ovaj zadržani skup objedinjuje estonska izvješća o aktivnosti i krhotinama s finskim prikupljanjem drona 31. ožujka 2026. Završna finska istraga smješta to prikupljanje u Pyhäjärvi u Parikkali i utvrđuje ukrajinsko podrijetlo i neovlašteni ulazak.",
-      "Finsko prikupljanje odvojeno je od dvaju padova 29. ožujka i kasnijeg nalaza u Iittiju. Vrijeme njegova ulaska ostaje nepoznato. Estonska komponenta ostaje nerazjašnjen skup; njezina opažanja i objekti ne pretvaraju se u dodatne zapise."
+      "Finsko prikupljanje odvojeno je od dvaju padova 29. ožujka i kasnijeg nalaza u Iittiju. Vrijeme njegova ulaska ostaje nepoznato. Estonska komponenta ostaje nerazjašnjen skup; njezina opažanja i objekti ne pretvaraju se u dodatne zapise.",
+      "Estonske vlasti 31. ožujka izvijestile su o ostacima u naselju Hammaste, općina Kastre. Estonski ministar obrane poslije je spomenuo pad kod Čudskog jezera istog dana; veza između tih izvješća ili s Finskom nije utvrđena."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Dron za koji se navodi da je ruski pada u Galați u Rumunjskoj i oštećuje imovinu",
@@ -280,10 +281,10 @@
     "description": "U noći 3. lipnja 2026. sumnjivi dronovi izazvali su uzbune u istočnim pograničnim regijama Latvije i Estonije. Borbeni zrakoplovi NATO-a odgovorili su; podrijetlo nije potvrđeno.",
     "summary": [
       "U noći 3. lipnja 2026. sumnja na aktivnost dronova (UAV) izazvala je uzbune u istočnim pograničnim regijama Latvije i Estonije. Izdana su civilna upozorenja, a odgovorili su borbeni zrakoplovi NATO-a. Precizne putanje leta nisu objavljene.",
-      "Broj i identitet objekata ostaju nerazjašnjeni. Sumnjalo se na strano podrijetlo, ali ono nije utvrđeno za svaki objekt, a nije prijavljena ni olupina ni konačno pripisivanje.",
+      "Podrijetlo i broj objekata i dalje nisu poznati. U neposrednim provjerama nisu pronađene olupine. Estonske vlasti naknadno su potvrdile pronalazak olupine u Rõugeu; veza s upozorenjima od 3. lipnja nije potvrđena.",
       "Nijedan udar ni žrtve nisu potvrđeni. Uzbune u dvjema zemljama tretiraju se kao jedan prekogranični skup jer se pojedinačne putanje ne mogu pouzdano brojati."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Pomorski dron stiže u luku Constanța u Rumunjskoj i kasnije se sam detonira",
@@ -2196,9 +2197,10 @@
       "Reuters je 18. studenoga izvijestio da su dva neimenovana izvora iz područja pomorske sigurnosti udar pripisala bespilotnom sustavu. Ponovio je guvernerov iskaz o četiri udara, ne utvrđujući tip drona ni operatera. Reuters je brod opisao kao potopljen, ali nije naveo novije vrijeme opažanja koje bi razriješilo ranija izvješća o stanju.",
       "Bugarski NAVWARN 858/26 navodi kasnije opažanje u 13:30 UTC 19. studenoga: plovilo je bilo nagnuto oko 45 stupnjeva, s potopljenim zapovjednim mostom, i zanosilo je bez posade i upravljanja. To nije utvrđivanje konačnog stanja ni uzroka.",
       "NAVWARN 865/26 izvješćuje da je u 12:38 UTC 21. studenoga GAS HUSKY i dalje bio bez posade i zanosio, jako nagnut i s potopljenim zapovjednim mostom. Opažanje ne utvrđuje potonuće ni izvorni mehanizam.",
-      "Filipinske vlasti izvijestile su da se dva ozlijeđena člana posade oporavljaju nakon liječenja. The Manila Times, pozivajući se na filipinsko Ministarstvo za radnike migrante, izvijestio je o ispraćaju 19 filipinskih članova posade u zračnoj luci u Varni 25. studenoga. Očekivalo se da dvije skupine stignu u Manilu 26. studenoga po filipinskom vremenu; njihov dolazak nije bio neovisno potvrđen u trenutku ovog pregleda. To ne utvrđuje konačno stanje plovila ni izvorni uzrok."
+      "Filipinske vlasti izvijestile su da se dva ozlijeđena člana posade oporavljaju nakon liječenja. The Manila Times, pozivajući se na filipinsko Ministarstvo za radnike migrante, izvijestio je o ispraćaju 19 filipinskih članova posade u zračnoj luci u Varni 25. studenoga. Očekivalo se da dvije skupine stignu u Manilu 26. studenoga po filipinskom vremenu; njihov dolazak nije bio neovisno potvrđen u trenutku ovog pregleda. To ne utvrđuje konačno stanje plovila ni izvorni uzrok.",
+      "U intervjuima koje je POLITICO objavio 2. prosinca članovi posade rekli su da vjeruju da su četiri pomorska drona pogodila GAS HUSKY. Iskazi ne potvrđuju uzrok niti identificiraju operatera."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egejsko more · šest UAV-a u grčkom registru za 17. studenoga",
@@ -2657,5 +2659,13 @@
       "Točna lokacija, vrijeme i broj dronova za taj datum nisu navedeni. Javno upozorenje nije izdano."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egejsko more: grčko izvješće navodi tri UAV-a 3. prosinca",
+    "description": "Grčko izvješće navodi 3 UAV-a opisana kao turska, 4 povrede nacionalnog zračnog prostora i 5 zasebnih prekršaja u atenskom FIR-u. Nije prijavljen sukob.",
+    "summary": [
+      "Grčko izvješće navodi 3 UAV-a opisana kao turska, 4 povrede nacionalnog zračnog prostora i 5 zasebnih prekršaja u atenskom FIR-u. Nije prijavljen sukob."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

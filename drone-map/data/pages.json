@@ -102,9 +102,10 @@
     "description": "On 31 March–1 April 2026 drones and debris were reported in Tartu County, Estonia, with a separate find in Finland. Estonia assessed its cases as Ukrainian.",
     "summary": [
       "This retained cluster combines Estonian activity and debris reporting with a Finnish drone recovery on 31 March 2026. The Finnish final investigation locates that recovery at Pyhäjärvi in Parikkala and establishes Ukrainian origin and unauthorized entry.",
-      "The Finnish recovery is distinct from the two 29 March crashes and the later Iitti find. Its entry time remains unknown. The Estonian component remains an unresolved cluster; its sightings and objects are not converted into additional records."
+      "The Finnish recovery is distinct from the two 29 March crashes and the later Iitti find. Its entry time remains unknown. The Estonian component remains an unresolved cluster; its sightings and objects are not converted into additional records.",
+      "Estonian authorities reported debris at Hammaste, Kastre municipality, on 31 March. The Estonian defence minister later referred to a fall at Lake Peipus that day; no link between the accounts or to Finland is established."
     ],
-    "basis": "10c9661328e69b5a"
+    "basis": "fa89362007c0a782"
   },
   "E011": {
     "slug": "2026-04-25-drone-crash-bariera-traian-galati-romania",
@@ -309,10 +310,10 @@
     "description": "Overnight on 3 June 2026 suspected drones triggered alerts in eastern border regions of Latvia and Estonia. NATO fighters responded; origin is unconfirmed.",
     "summary": [
       "Overnight on 3 June 2026 suspected drone (UAV) activity triggered alerts in the eastern border regions of both Latvia and Estonia. Civil warnings were issued and NATO fighters responded. Precise flight tracks were not published.",
-      "The number and identity of the objects remain unresolved. A foreign origin was suspected but has not been established for each object, and no wreckage or definitive attribution has been reported.",
+      "The origin and number of objects remain unresolved. Immediate checks found no wreckage. Estonian authorities later confirmed a wreckage find in Rõuge; a link to the 3 June alerts remains unconfirmed.",
       "No impact or casualties were confirmed. The alerts in the two countries are treated as one cross-border cluster, because individual tracks cannot be counted reliably."
     ],
-    "basis": "48b756d5ef78beb7"
+    "basis": "2eae898b701e8028"
   },
   "E030": {
     "slug": "2026-06-05-naval-drone-constanta-port-romania",
@@ -1323,7 +1324,7 @@
       "Casualty accounts conflict. Romania’s Interior Ministry initially reported two dead and eleven rescued; on 6 October Azerbaijan’s Foreign Ministry said the captain had been killed and another Azerbaijani crew member was missing. India’s embassy said three Indian crew members survived, one of them injured. An initial report that the ship sank was corrected on 6 October, when it was reported afloat and awaiting a tow to Midia. Petrom said the Pescăruș platform was unaffected.",
       "Romania issued a danger-of-sinking warning on 7 October. Notice to Mariners 10/65/26, in the chart revision dated 22 October, later listed the ship as a dangerous wreck. This establishes its later condition, not when it sank, whether a tow occurred, or the exact strike point."
     ],
-    "basis": "04b9e2043c5d0d0f"
+    "basis": "17993083ff04d9b5"
   },
   "N073": {
     "slug": "2026-10-06-drone-attack-alfa-watan-able-ships-bulgaria",
@@ -2325,9 +2326,10 @@
       "Reuters reported on 18 November that two unnamed maritime-security sources attributed the strike to an unmanned system. It repeated the governor’s four-impact account without establishing drone type or operator. Reuters described the ship as sunk but provided no newer observation time to resolve the earlier condition reports.",
       "Bulgarian NAVWARN 858/26 gives a later observation at 13:30 UTC on 19 November: the vessel was listing about 45 degrees, bridge submerged, drifting without crew or control. This is not a final-condition or cause determination.",
       "NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism.",
-      "Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review. This does not establish the vessel’s final condition or the original cause."
+      "Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review. This does not establish the vessel’s final condition or the original cause.",
+      "In interviews published by POLITICO on 2 December, crew members said they believed four maritime drones hit GAS HUSKY. The accounts do not confirm the cause or identify an operator."
     ],
-    "basis": "8c687ba28e70670c"
+    "basis": "b4bbe19d7aa6dd65"
   },
   "N179": {
     "slug": "2026-11-17-aegean-reported-turkish-uav-activity-greece",
@@ -2910,5 +2912,14 @@
       "The precise location, time and number of drones for this date were not reported. No public warning was issued."
     ],
     "basis": "884f6c6d22a444a9"
+  },
+  "N231": {
+    "slug": "2026-12-03-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: Greek report lists three UAVs on 3 December",
+    "description": "A Greek report lists 3 UAVs described as Turkish, 4 national-airspace violations and 5 separate Athens FIR infringements. No engagement was reported.",
+    "summary": [
+      "A Greek report lists 3 UAVs described as Turkish, 4 national-airspace violations and 5 separate Athens FIR infringements. No engagement was reported."
+    ],
+    "basis": "a1939d9a7e91f437"
   }
 }

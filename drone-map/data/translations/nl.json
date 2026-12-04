@@ -92,9 +92,10 @@
     "description": "Op 31 maart–1 april 2026 werden drones en brokstukken gemeld in de provincie Tartu in Estland, met een aparte vondst in Finland. Estland beoordeelde zijn gevallen als Oekraïens.",
     "summary": [
       "Deze behouden cluster combineert Estse activiteit en meldingen van brokstukken met de berging van een drone in Finland op 31 maart 2026. Het definitieve Finse onderzoek plaatst die berging in Pyhäjärvi in Parikkala en stelt Oekraïense herkomst en ongeoorloofde binnenkomst vast.",
-      "De Finse berging staat los van de twee neerstortingen van 29 maart en de latere vondst in Iitti. Het tijdstip van binnenkomst blijft onbekend. Het Estse onderdeel blijft een onopgehelderde cluster; de waarnemingen en voorwerpen ervan worden niet omgezet in extra registraties."
+      "De Finse berging staat los van de twee neerstortingen van 29 maart en de latere vondst in Iitti. Het tijdstip van binnenkomst blijft onbekend. Het Estse onderdeel blijft een onopgehelderde cluster; de waarnemingen en voorwerpen ervan worden niet omgezet in extra registraties.",
+      "Estse autoriteiten meldden op 31 maart wrakstukken in Hammaste, gemeente Kastre. De Estse minister van Defensie verwees later naar een neerstorting bij het Peipusmeer op diezelfde dag; een verband tussen de berichten of met Finland is niet vastgesteld."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Als Russisch gemelde drone stort neer in Galați, Roemenië, en veroorzaakt schade",
@@ -280,10 +281,10 @@
     "description": "In de nacht op 3 juni 2026 leidden vermoede drones tot alarm in oostelijke grensregio’s van Letland en Estland. NATO-gevechtsvliegtuigen reageerden; herkomst onbevestigd.",
     "summary": [
       "In de nacht op 3 juni 2026 leidde vermoede drone-activiteit (UAV) tot alarm in de oostelijke grensregio’s van zowel Letland als Estland. Er werden waarschuwingen aan burgers afgegeven en NATO-gevechtsvliegtuigen reageerden. Precieze vliegtrajecten werden niet gepubliceerd.",
-      "Het aantal en de identiteit van de objecten blijven onopgehelderd. Een buitenlandse herkomst werd vermoed, maar is niet voor elk object vastgesteld, en er zijn geen wrakstukken of definitieve toeschrijving gemeld.",
+      "De herkomst en het aantal objecten zijn nog onduidelijk. De eerste controles leverden geen wrakstukken op. Estse autoriteiten bevestigden later een vondst in Rõuge; een verband met de waarschuwingen van 3 juni is niet bevestigd.",
       "Er werden geen inslag of slachtoffers bevestigd. De alarmen in de twee landen worden behandeld als één grensoverschrijdende cluster, omdat afzonderlijke trajecten niet betrouwbaar te tellen zijn."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Zeedrone bereikt haven van Constanța in Roemenië en ontploft later uit zichzelf",
@@ -2196,9 +2197,10 @@
       "Reuters meldde op 18 november dat twee niet bij naam genoemde bronnen uit de maritieme beveiliging de aanval toeschreven aan een onbemand systeem. Het persbureau herhaalde het relaas van de gouverneur over vier inslagen, zonder het type drone of de operator vast te stellen. Reuters beschreef het schip als gezonken, maar gaf geen recenter tijdstip van waarneming om de eerdere berichten over de toestand op te helderen.",
       "Het Bulgaarse NAVWARN 858/26 geeft een latere waarneming om 13:30 UTC op 19 november: het schip maakte ongeveer 45 graden slagzij, de brug lag onder water en het dreef zonder bemanning of besturing. Dit is geen vaststelling van de uiteindelijke toestand of de oorzaak.",
       "NAVWARN 865/26 meldt dat GAS HUSKY om 12:38 UTC op 21 november nog altijd onbemand ronddreef, met zware slagzij en de brug onder water. De waarneming stelt geen zinken of het oorspronkelijke mechanisme vast.",
-      "De Filipijnse autoriteiten hadden gemeld dat twee gewonde bemanningsleden na behandeling herstelden. The Manila Times meldde, met verwijzing naar het Filipijnse ministerie voor Migrerende Werknemers, dat de 19 Filipijnse bemanningsleden op 25 november op de luchthaven van Varna werden uitgezwaaid. Twee groepen werden op 26 november, Filipijnse tijd, in Manilla verwacht; hun aankomst was bij deze beoordeling niet onafhankelijk bevestigd. Dit stelt de uiteindelijke toestand van het schip of de oorspronkelijke oorzaak niet vast."
+      "De Filipijnse autoriteiten hadden gemeld dat twee gewonde bemanningsleden na behandeling herstelden. The Manila Times meldde, met verwijzing naar het Filipijnse ministerie voor Migrerende Werknemers, dat de 19 Filipijnse bemanningsleden op 25 november op de luchthaven van Varna werden uitgezwaaid. Twee groepen werden op 26 november, Filipijnse tijd, in Manilla verwacht; hun aankomst was bij deze beoordeling niet onafhankelijk bevestigd. Dit stelt de uiteindelijke toestand van het schip of de oorspronkelijke oorzaak niet vast.",
+      "In interviews die POLITICO op 2 december publiceerde, zeiden bemanningsleden te denken dat vier zeedrones de GAS HUSKY troffen. Hun verklaringen bevestigen de oorzaak niet en identificeren geen operator."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeïsche Zee · zes UAV’s in Grieks register voor 17 november",
@@ -2657,5 +2659,13 @@
       "De precieze locatie, het tijdstip en het aantal drones op die datum zijn niet gemeld. Er is geen openbare waarschuwing gegeven."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egeïsche Zee: Grieks rapport noemt drie UAV’s op 3 december",
+    "description": "Een Grieks rapport noemt 3 als Turks omschreven UAV’s, 4 schendingen van het nationale luchtruim en 5 afzonderlijke overtredingen in de FIR Athene. Er is geen treffen gemeld.",
+    "summary": [
+      "Een Grieks rapport noemt 3 als Turks omschreven UAV’s, 4 schendingen van het nationale luchtruim en 5 afzonderlijke overtredingen in de FIR Athene. Er is geen treffen gemeld."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

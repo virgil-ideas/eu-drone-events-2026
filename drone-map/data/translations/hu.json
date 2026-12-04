@@ -92,9 +92,10 @@
     "description": "2026. március 31. – április 1. között drónokat és törmeléket jelentettek az észtországi Tartu megyében, külön leletet pedig Finnországban. Észtország ukránnak értékelte az eseteit.",
     "summary": [
       "Ez a megtartott csoportos bejegyzés az észtországi tevékenységről és törmelékekről szóló jelentéseket egyesíti egy 2026. március 31-i finnországi drónbegyűjtéssel. A finn záró vizsgálat a begyűjtés helyét a parikkalai Pyhäjärvire teszi, és megállapítja az ukrán eredetet és a jogosulatlan belépést.",
-      "A finnországi begyűjtés különbözik a két március 29-i lezuhanástól és a későbbi iittii lelettől. A belépés időpontja továbbra sem ismert. Az észt rész tisztázatlan csoport marad; észlelései és tárgyai nem alakulnak át további bejegyzésekké."
+      "A finnországi begyűjtés különbözik a két március 29-i lezuhanástól és a későbbi iittii lelettől. A belépés időpontja továbbra sem ismert. Az észt rész tisztázatlan csoport marad; észlelései és tárgyai nem alakulnak át további bejegyzésekké.",
+      "Az észt hatóságok március 31-én roncsokról számoltak be a Kastre községbeli Hammastéban. Az észt védelmi miniszter később egy aznapi, Peipus-tónál történt lezuhanást említett; a beszámolók közötti és a Finnországhoz fűződő kapcsolat nem bizonyított."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Orosznak jelentett drón zuhant le a romániai Galacon, kárt okozva",
@@ -280,10 +281,10 @@
     "description": "2026. június 3-án éjjel feltételezett drónok riasztást váltottak ki Lettország és Észtország keleti határ menti régióiban. NATO-vadászgépek reagáltak; eredetük nem megerősített.",
     "summary": [
       "2026. június 3-án éjjel feltételezett drónműködés (UAV) riasztást váltott ki Lettország és Észtország keleti határ menti régióiban egyaránt. Polgári figyelmeztetéseket adtak ki, és NATO-vadászgépek reagáltak. A pontos repülési útvonalakat nem tették közzé.",
-      "Az objektumok száma és azonossága tisztázatlan marad. Külföldi eredetet feltételeztek, de azt nem állapították meg minden egyes objektumra, és roncsról vagy végleges tulajdonításról nem számoltak be.",
+      "Az objektumok eredete és száma továbbra sem tisztázott. Az azonnali ellenőrzések során nem találtak roncsokat. Az észt hatóságok később megerősítették, hogy Rõuge területén roncsot találtak; a június 3-i riasztásokkal való kapcsolat nem igazolt.",
       "Becsapódást vagy áldozatokat nem erősítettek meg. A két ország riasztásait egyetlen országhatárokon átnyúló csoportként kezelik, mert az egyes útvonalak nem számolhatók meg megbízhatóan."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Tengeri drón ér el a romániai Konstanca kikötőjébe, majd felrobban",
@@ -2196,9 +2197,10 @@
       "A Reuters november 18-án arról számolt be, hogy két meg nem nevezett tengerbiztonsági forrás pilóta nélküli rendszernek tulajdonította a csapást. Megismételte a kormányzó négy becsapódásról szóló beszámolóját, a drón típusának vagy üzemeltetőjének megállapítása nélkül. A Reuters elsüllyedtként írta le a hajót, de nem adott meg újabb megfigyelési időpontot, amely tisztázná a korábbi, állapotra vonatkozó jelentéseket.",
       "A bolgár NAVWARN 858/26 egy későbbi, november 19-én 13:30 UTC-kor tett megfigyelést közöl: a hajó mintegy 45 fokos dőlésben, víz alá merült parancsnoki híddal, legénység és irányítás nélkül sodródott. Ez nem a végső állapot vagy az ok megállapítása.",
       "A NAVWARN 865/26 szerint november 21-én 12:38 UTC-kor a GAS HUSKY még mindig személyzet nélkül sodródott, erősen megdőlve, víz alá merült parancsnoki híddal. A megfigyelés nem állapít meg elsüllyedést vagy az eredeti mechanizmust.",
-      "A Fülöp-szigeteki hatóságok korábban arról számoltak be, hogy két sérült legénységi tag a kezelés után lábadozik. A Manila Times a Fülöp-szigeteki Migráns Munkavállalók Minisztériumára hivatkozva beszámolt arról, hogy november 25-én Várnában a repülőtéren búcsúztatták a 19 filippínó legénységi tagot. Két csoport érkezését Manilába november 26-ra, Fülöp-szigeteki idő szerint várták; megérkezésüket e felülvizsgálat idején nem erősítették meg függetlenül. Ez nem állapítja meg a hajó végső állapotát vagy az eredeti okot."
+      "A Fülöp-szigeteki hatóságok korábban arról számoltak be, hogy két sérült legénységi tag a kezelés után lábadozik. A Manila Times a Fülöp-szigeteki Migráns Munkavállalók Minisztériumára hivatkozva beszámolt arról, hogy november 25-én Várnában a repülőtéren búcsúztatták a 19 filippínó legénységi tagot. Két csoport érkezését Manilába november 26-ra, Fülöp-szigeteki idő szerint várták; megérkezésüket e felülvizsgálat idején nem erősítették meg függetlenül. Ez nem állapítja meg a hajó végső állapotát vagy az eredeti okot.",
+      "A POLITICO december 2-án közzétett interjúiban a legénység tagjai úgy vélték, hogy négy tengeri drón találta el a GAS HUSKY-t. A beszámolók nem igazolják az okot, és nem azonosítanak üzemeltetőt."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Égei-tenger · Hat UAV a görög nyilvántartásban november 17-re",
@@ -2657,5 +2659,13 @@
       "Az adott nap pontos helyszínét, időpontját és a drónok számát nem közölték. Nem adtak ki nyilvános figyelmeztetést."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Égei-tenger: görög jelentés három UAV-ról december 3-án",
+    "description": "Egy görög jelentés 3 töröknek mondott UAV-t, 4 nemzeti légtérsértést és 5 különálló athéni FIR-szabálysértést sorol fel. Összecsapásról nem érkezett jelentés.",
+    "summary": [
+      "Egy görög jelentés 3 töröknek mondott UAV-t, 4 nemzeti légtérsértést és 5 különálló athéni FIR-szabálysértést sorol fel. Összecsapásról nem érkezett jelentés."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

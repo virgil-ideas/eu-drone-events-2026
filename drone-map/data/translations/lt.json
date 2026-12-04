@@ -92,9 +92,10 @@
     "description": "2026 m. kovo 31 d.–balandžio 1 d. Estijos Tartu apskrityje pranešta apie dronus ir nuolaužas, o Suomijoje – atskiras radinys. Estija savo atvejus įvertino kaip ukrainietiškus.",
     "summary": [
       "Ši paliekama grupė jungia Estijos veiklos ir nuolaužų pranešimus su Suomijos drono paėmimu 2026 m. kovo 31 d. Galutinis Suomijos tyrimas šį paėmimą lokalizuoja Pyhäjärvi vietovėje Parikkalos savivaldybėje ir nustato ukrainietišką kilmę bei neleistiną įskridimą.",
-      "Suomijos paėmimas yra atskiras nuo dviejų kovo 29 d. sudužimų ir vėlesnio radinio Iitti. Jo įskridimo laikas lieka nežinomas. Estijos dalis tebėra neišspręsta grupė; jos pastebėjimai ir objektai nepaverčiami papildomais įrašais."
+      "Suomijos paėmimas yra atskiras nuo dviejų kovo 29 d. sudužimų ir vėlesnio radinio Iitti. Jo įskridimo laikas lieka nežinomas. Estijos dalis tebėra neišspręsta grupė; jos pastebėjimai ir objektai nepaverčiami papildomais įrašais.",
+      "Kovo 31 d. Estijos institucijos pranešė apie nuolaužas Hammaste, Kastre savivaldybėje. Estijos gynybos ministras vėliau minėjo tą pačią dieną prie Peipaus ežero įvykusį kritimą; sąsaja tarp pranešimų ar su Suomija nenustatyta."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Dronas, apie kurį pranešta kaip apie rusišką, sudužo Galace Rumunijoje ir apgadino turtą",
@@ -280,10 +281,10 @@
     "description": "2026 m. birželio 3 d. per naktį įtariami dronai sukėlė pavojų rytiniuose Latvijos ir Estijos pasienio regionuose. NATO naikintuvai sureagavo; kilmė nepatvirtinta.",
     "summary": [
       "2026 m. birželio 3 d. per naktį įtariama dronų (bepiločių orlaivių) veikla sukėlė pavojų rytiniuose Latvijos ir Estijos pasienio regionuose. Paskelbti civiliniai perspėjimai, o NATO naikintuvai sureagavo. Tikslūs skrydžio takai neskelbti.",
-      "Objektų skaičius ir tapatybė lieka neišaiškinti. Įtarta užsienio kilmė, tačiau ji nenustatyta kiekvienam objektui, ir apie nuolaužas ar galutinį priskyrimą nepranešta.",
+      "Objektų kilmė ir skaičius tebėra neaiškūs. Per pirmines patikras nuolaužų nerasta. Vėliau Estijos institucijos patvirtino nuolaužų radinį Rõuge; sąsaja su birželio 3 d. perspėjimais nepatvirtinta.",
       "Smūgio ar nukentėjusiųjų nepatvirtinta. Abiejų šalių pavojai laikomi viena tarpvalstybine grupe, nes atskirų takų patikimai suskaičiuoti neįmanoma."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Jūrų dronas pasiekė Konstancos uostą Rumunijoje ir vėliau susisprogdino",
@@ -2185,7 +2186,7 @@
     ]
   },
   "N178": {
-    "basis": "2e8a41b9e0e20de5",
+    "basis": "08080195b957d3aa",
     "headline": "Po avarijos jūroje išgelbėta GAS HUSKY įgula; dronų kaip priežastis nepatvirtinta",
     "description": "Lapkričio 17 d. prie Bulgarijos išgelbėti visi 19 GAS HUSKY įgulos narių. Oficialus įspėjimas aprašo pasvirusį, dreifuojantį laivą; teiginiai apie dronus nepatvirtinti.",
     "summary": [
@@ -2197,7 +2198,8 @@
       "Lapkričio 18 d. Reuters pranešė, kad du neįvardyti jūrų saugumo šaltiniai smūgį priskyrė bepilotei sistemai. Agentūra pakartojo gubernatoriaus versiją apie keturis pataikymus, nenustatydama drono tipo ar operatoriaus. Reuters laivą apibūdino kaip nuskendusį, tačiau nepateikė naujesnio stebėjimo laiko, kuris išspręstų ankstesnių pranešimų apie būklę prieštaravimus.",
       "Bulgarijos NAVWARN 858/26 pateikia vėlesnį stebėjimą lapkričio 19 d. 13:30 UTC: laivas buvo pasviręs maždaug 45 laipsniais, kapitono tiltelis apsemtas, jis dreifavo be įgulos ir nevaldomas. Tai nėra galutinės būklės ar priežasties nustatymas.",
       "NAVWARN 865/26 praneša, kad lapkričio 21 d. 12:38 UTC GAS HUSKY vis dar buvo be įgulos ir dreifavo, smarkiai pasviręs, su apsemtu kapitono tilteliu. Šis stebėjimas nenustato nei nuskendimo, nei pirminio mechanizmo.",
-      "Filipinų institucijos buvo pranešusios, kad du sužeisti įgulos nariai po gydymo sveiksta. The Manila Times, remdamasis Filipinų migrantų darbuotojų departamentu, pranešė apie 19 filipiniečių įgulos narių išlydėjimą Varnos oro uoste lapkričio 25 d. Tikėtasi, kad dvi grupės Manilą pasieks lapkričio 26 d. Filipinų laiku; šios peržiūros metu jų atvykimas nepriklausomai nepatvirtintas. Tai nenustato nei galutinės laivo būklės, nei pirminės priežasties."
+      "Filipinų institucijos buvo pranešusios, kad du sužeisti įgulos nariai po gydymo sveiksta. The Manila Times, remdamasis Filipinų migrantų darbuotojų departamentu, pranešė apie 19 filipiniečių įgulos narių išlydėjimą Varnos oro uoste lapkričio 25 d. Tikėtasi, kad dvi grupės Manilą pasieks lapkričio 26 d. Filipinų laiku; šios peržiūros metu jų atvykimas nepriklausomai nepatvirtintas. Tai nenustato nei galutinės laivo būklės, nei pirminės priežasties.",
+      "Gruodžio 2 d. POLITICO paskelbtuose interviu įgulos nariai sakė manantys, kad į GAS HUSKY pataikė keturi jūriniai dronai. Šie pasakojimai nepatvirtina priežasties ir nenustato operatoriaus."
     ]
   },
   "N179": {
@@ -2657,5 +2659,13 @@
       "Tiksli tos dienos vieta, laikas ir dronų skaičius neskelbti. Viešas perspėjimas nebuvo paskelbtas."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egėjo jūra: Graikijos pranešime gruodžio 3 d. nurodyti trys UAV",
+    "description": "Graikijos pranešime nurodyti 3 turkiškais įvardyti UAV, 4 nacionalinės oro erdvės pažeidimai ir 5 atskiri pažeidimai Atėnų FIR. Apie susirėmimą nepranešta.",
+    "summary": [
+      "Graikijos pranešime nurodyti 3 turkiškais įvardyti UAV, 4 nacionalinės oro erdvės pažeidimai ir 5 atskiri pažeidimai Atėnų FIR. Apie susirėmimą nepranešta."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

@@ -92,9 +92,10 @@
     "description": "Ar an 31 Márta–1 Aibreán 2026 tuairiscíodh dróin agus smionagar i gContae Tartu, san Eastóin, agus fionnachtain ar leith san Fhionlainn. Mheas an Eastóin gur Úcránach a cásanna.",
     "summary": [
       "Comhcheanglaíonn an bhraisle choinnithe seo gníomhaíocht agus tuairisciú smionagair san Eastóin le haisghabháil dróin san Fhionlainn an 31 Márta 2026. Aimsíonn imscrúdú deiridh na Fionlainne an aisghabháil sin ag Pyhäjärvi i bParikkala agus bunaíonn sé bunús Úcránach agus iontráil gan údarás.",
-      "Tá aisghabháil na Fionlainne scartha ón dá thuairteáil an 29 Márta agus ón bhfionnachtain níos déanaí in Iitti. Fanann a am iontrála anaithnid. Fanann an chomhpháirt Eastóineach ina braisle gan réiteach; ní dhéantar taifid bhreise de na radhairc ná de na réada."
+      "Tá aisghabháil na Fionlainne scartha ón dá thuairteáil an 29 Márta agus ón bhfionnachtain níos déanaí in Iitti. Fanann a am iontrála anaithnid. Fanann an chomhpháirt Eastóineach ina braisle gan réiteach; ní dhéantar taifid bhreise de na radhairc ná de na réada.",
+      "Thuairiscigh údaráis na hEastóine smionagar in Hammaste, i mbardas Kastre, an 31 Márta. Luaigh aire cosanta na hEastóine níos déanaí gur thit réad ag Loch Peipus an lá sin; níor bunaíodh nasc idir na tuairiscí ná leis an bhFionlainn."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Tuairteálann drón a tuairiscíodh a bheith Rúiseach i nGalați, sa Rómáin, agus déanann sé damáiste do mhaoin",
@@ -280,10 +281,10 @@
     "description": "Thar oíche an 3 Meitheamh 2026 spreag dróin amhrasta foláirimh i réigiúin theorann oirthir na Laitvia agus na hEastóine. D’fhreagair scairdeitleáin chomhraic NATO; tá an bunús gan deimhniú.",
     "summary": [
       "Thar oíche an 3 Meitheamh 2026 spreag gníomhaíocht dróin (UAV) amhrasta foláirimh i réigiúin theorann oirthir na Laitvia agus na hEastóine araon. Eisíodh rabhaidh shibhialta agus d’fhreagair scairdeitleáin chomhraic NATO. Níor foilsíodh rianta beachta eitilte.",
-      "Fanann líon agus céannacht na réad gan réiteach. Bhí amhras ann faoi bhunús coigríche ach níor bunaíodh é do gach réad, agus níor tuairiscíodh aon raic ná aon chur i leith críochnaitheach.",
+      "Níl bunús ná líon na réad soiléir fós. Níor aimsíodh raic sna seiceálacha láithreacha. Dheimhnigh údaráis na hEastóine ina dhiaidh sin gur aimsíodh raic in Rõuge; níor deimhníodh nasc le foláirimh an 3 Meitheamh.",
       "Níor deimhníodh aon tionchar ná taismigh. Déileáiltear leis na foláirimh sa dá thír mar bhraisle thrasteorann amháin, toisc nach féidir rianta aonair a chomhaireamh go hiontaofa."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Sroicheann drón muirí calafort Constanța sa Rómáin agus féinphléascann sé níos déanaí",
@@ -2196,9 +2197,10 @@
       "Thuairiscigh Reuters an 18 Samhain gur chuir dhá fhoinse slándála muirí gan ainm an buille i leith córais gan foireann. D’athluaigh sé cuntas an ghobharnóra ar cheithre bhuille gan cineál ná oibreoir an dróin a bhunú. Dúirt Reuters go raibh an long imithe go tóin poill ach níor thug sé am breathnaithe níos nuaí chun na tuairiscí níos luaithe ar a riocht a réiteach.",
       "Tugann NAVWARN 858/26 na Bulgáire breathnú níos déanaí ag 13:30 UTC an 19 Samhain: bhí an soitheach ar sceabha thart ar 45 céim, an droichead faoi uisce, ag imeacht le sruth gan chriú ná smacht. Ní cinneadh ar an riocht deiridh ná ar an gcúis é seo.",
       "Tuairiscíonn NAVWARN 865/26 go raibh GAS HUSKY, ag 12:38 UTC an 21 Samhain, fós gan chriú agus ag imeacht le sruth, ar sceabha mór agus a droichead faoi uisce. Ní bhunaíonn an breathnú go ndeachaigh sí go tóin poill ná an mheicníocht bhunaidh.",
-      "Bhí údaráis na nOileán Filipíneach tar éis a thuairisciú go raibh beirt den chriú a gortaíodh ag teacht chucu féin tar éis cóireála. Thuairiscigh The Manila Times, ag lua Roinn Oibrithe Imirceacha na nOileán Filipíneach, an slán a fágadh ag an aerfort in Varna leis an 19 ball criú Filipíneach an 25 Samhain. Bhíothas ag súil go sroichfeadh dhá ghrúpa Mainile an 26 Samhain, am na nOileán Filipíneach; níor deimhníodh a dteacht go neamhspleách tráth an athbhreithnithe seo. Ní bhunaíonn sé seo riocht deiridh an tsoithigh ná an chúis bhunaidh."
+      "Bhí údaráis na nOileán Filipíneach tar éis a thuairisciú go raibh beirt den chriú a gortaíodh ag teacht chucu féin tar éis cóireála. Thuairiscigh The Manila Times, ag lua Roinn Oibrithe Imirceacha na nOileán Filipíneach, an slán a fágadh ag an aerfort in Varna leis an 19 ball criú Filipíneach an 25 Samhain. Bhíothas ag súil go sroichfeadh dhá ghrúpa Mainile an 26 Samhain, am na nOileán Filipíneach; níor deimhníodh a dteacht go neamhspleách tráth an athbhreithnithe seo. Ní bhunaíonn sé seo riocht deiridh an tsoithigh ná an chúis bhunaidh.",
+      "In agallaimh a d’fhoilsigh POLITICO an 2 Nollaig, dúirt baill den chriú gur chreid siad gur bhuail ceithre dhrón mhuirí GAS HUSKY. Ní dheimhníonn na cuntais an chúis ná ní aithníonn siad oibreoir."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "An Mhuir Éigéach · Sé UAV i gclár na Gréige don 17 Samhain",
@@ -2657,5 +2659,13 @@
       "Níor tuairiscíodh an láthair bheacht, an t-am ná líon na ndrón don dáta seo. Níor eisíodh rabhadh poiblí."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "An Mhuir Aeigéach: trí UAV i dtuairisc Ghréagach an 3 Nollaig",
+    "description": "Luaitear i dtuairisc Ghréagach 3 UAV ar cuireadh síos orthu mar aerárthaí Turcacha, 4 shárú ar an aerspás náisiúnta agus 5 shárú ar leith i FIR na hAithne. Níor tuairiscíodh aon chomhrac.",
+    "summary": [
+      "Luaitear i dtuairisc Ghréagach 3 UAV ar cuireadh síos orthu mar aerárthaí Turcacha, 4 shárú ar an aerspás náisiúnta agus 5 shárú ar leith i FIR na hAithne. Níor tuairiscíodh aon chomhrac."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

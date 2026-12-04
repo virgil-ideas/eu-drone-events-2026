@@ -92,9 +92,10 @@
     "description": "Od 31. marca do 1. aprila 2026 so poročali o dronih in ostankih v okrožju Tartu v Estoniji ter o ločeni najdbi na Finskem. Estonija je svoje primere ocenila kot ukrajinske.",
     "summary": [
       "Ta ohranjeni sklop združuje estonsko poročanje o dejavnosti in ostankih s finskim prevzemom drona 31. marca 2026. Končna finska preiskava prevzem umešča v kraj Pyhäjärvi v občini Parikkala ter ugotavlja ukrajinski izvor in nedovoljen vstop.",
-      "Finski prevzem se razlikuje od dveh strmoglavljenj 29. marca in poznejše najdbe v kraju Iitti. Čas vstopa ostaja neznan. Estonski del ostaja nerazrešen sklop; njegove zaznave in predmeti se ne pretvarjajo v dodatne zapise."
+      "Finski prevzem se razlikuje od dveh strmoglavljenj 29. marca in poznejše najdbe v kraju Iitti. Čas vstopa ostaja neznan. Estonski del ostaja nerazrešen sklop; njegove zaznave in predmeti se ne pretvarjajo v dodatne zapise.",
+      "Estonske oblasti so 31. marca poročale o ostankih v Hammasteju v občini Kastre. Estonski obrambni minister je pozneje omenil padec pri Čudskem jezeru istega dne; povezava med poročili ali s Finsko ni ugotovljena."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Dron, ki naj bi bil ruski, strmoglavil v kraju Galați v Romuniji in poškodoval premoženje",
@@ -280,10 +281,10 @@
     "description": "V noči na 3. junij 2026 so domnevni droni sprožili opozorila v vzhodnih obmejnih regijah Latvije in Estonije. Odzvali so se lovci zveze NATO; izvor ni potrjen.",
     "summary": [
       "V noči na 3. junij 2026 je domnevna dejavnost dronov (UAV) sprožila opozorila v vzhodnih obmejnih regijah Latvije in Estonije. Izdana so bila civilna opozorila, odzvali pa so se lovci zveze NATO. Natančne poti letov niso bile objavljene.",
-      "Število in identiteta predmetov ostajata nerazrešena. Za tuj izvor se je sumilo, vendar ni bil ugotovljen za vsak predmet; o razbitinah ali dokončnem pripisovanju niso poročali.",
+      "Izvor in število predmetov ostajata nejasna. Pri takojšnjih preverjanjih niso našli razbitin. Estonske oblasti so pozneje potrdile najdbo razbitin v Rõugeju; povezava z opozorili 3. junija ni potrjena.",
       "Udar ali žrtve niso bili potrjeni. Opozorila v obeh državah se obravnavajo kot en čezmejni sklop, ker posameznih poti ni mogoče zanesljivo prešteti."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Morski dron prispel v pristanišče Konstanca v Romuniji in pozneje sam eksplodiral",
@@ -2196,9 +2197,10 @@
       "Reuters je 18. novembra poročal, da sta dva neimenovana vira s področja pomorske varnosti udar pripisala brezpilotnemu sistemu. Ponovil je guvernerjevo navedbo o štirih zadetkih, ne da bi ugotovil tip drona ali upravljavca. Reuters je ladjo opisal kot potopljeno, vendar ni navedel novejšega časa opazovanja, ki bi razrešil prejšnja poročila o stanju.",
       "Bolgarski NAVWARN 858/26 navaja poznejše opazovanje 19. novembra ob 13:30 UTC: plovilo je bilo nagnjeno za približno 45 stopinj, s potopljenim poveljniškim mostom, in je plavalo brez posadke ali nadzora. To ni ugotovitev končnega stanja ali vzroka.",
       "NAVWARN 865/26 poroča, da je bila GAS HUSKY 21. novembra ob 12:38 UTC še vedno brez posadke in jo je nosil tok, močno nagnjena in s potopljenim poveljniškim mostom. Opazovanje ne ugotavlja potopitve ali prvotnega mehanizma.",
-      "Filipinske oblasti so poročale, da si dva poškodovana člana posadke po zdravljenju opomoreta. The Manila Times je, sklicujoč se na filipinsko ministrstvo za delavce migrante, poročal o odhodu 19 filipinskih članov posadke z letališča v Varni 25. novembra. Dve skupini naj bi v Manilo prispeli 26. novembra po filipinskem času; njunega prihoda ob tem pregledu niso neodvisno potrdili. To ne ugotavlja končnega stanja plovila ali prvotnega vzroka."
+      "Filipinske oblasti so poročale, da si dva poškodovana člana posadke po zdravljenju opomoreta. The Manila Times je, sklicujoč se na filipinsko ministrstvo za delavce migrante, poročal o odhodu 19 filipinskih članov posadke z letališča v Varni 25. novembra. Dve skupini naj bi v Manilo prispeli 26. novembra po filipinskem času; njunega prihoda ob tem pregledu niso neodvisno potrdili. To ne ugotavlja končnega stanja plovila ali prvotnega vzroka.",
+      "V intervjujih, ki jih je POLITICO objavil 2. decembra, so člani posadke povedali, da menijo, da so GAS HUSKY zadeli štirje morski droni. Izjave ne potrjujejo vzroka niti ne identificirajo upravljavca."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egejsko morje · šest UAV v grškem registru za 17. november",
@@ -2657,5 +2659,13 @@
       "Natančna lokacija, ura in število dronov za ta datum niso bili navedeni. Javno opozorilo ni bilo izdano."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egejsko morje: grško poročilo 3. decembra navaja tri UAV",
+    "description": "Grško poročilo navaja 3 UAV, opisane kot turške, 4 kršitve nacionalnega zračnega prostora in 5 ločenih kršitev v atenskem FIR. O spopadu niso poročali.",
+    "summary": [
+      "Grško poročilo navaja 3 UAV, opisane kot turške, 4 kršitve nacionalnega zračnega prostora in 5 ločenih kršitev v atenskem FIR. O spopadu niso poročali."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

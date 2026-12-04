@@ -5131,5 +5131,69 @@
     "url": "https://www.err.ee/1610212717/ukraina-droone-on-eesti-ohuruumi-sisenenud-39",
     "dateLabel": "2026-12-02",
     "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation."
+  },
+  "U536": {
+    "id": "U536",
+    "publisher": "Veteranos",
+    "title": "3 December southeastern Aegean daily UAV activity",
+    "url": "https://veteranos.gr/aigaio-tria-tourkika-uav-prochorisan-se-4-paraviaseis-tou-ethnikou-enaeriou-chorou/",
+    "dateLabel": "2026-12-03",
+    "audit": "Dated daily table read 4 December: 3 UAVs, 4 national-airspace violations, 5 Athens FIR infringements, no engagements. Individual tracks and original military release were not independently available."
+  },
+  "U537": {
+    "id": "U537",
+    "publisher": "ERR, quoting the Estonian Internal Security Service",
+    "title": "Drone wreckage found in Rõuge municipality",
+    "url": "https://www.err.ee/1610060914/kohalik-elanik-leidis-rouge-vallas-pollult-lohkeainega-drooni",
+    "dateLabel": "2026-06-22",
+    "audit": "Confirms a wreckage discovery; date of fall and match to 3 June are not established."
+  },
+  "U538": {
+    "id": "U538",
+    "publisher": "Estonian Ministry of Defence, signed parliamentary reply KK569, via document registry mirror",
+    "title": "Reply to Riigikogu questions on the Rõuge wreckage",
+    "url": "https://dokumendiregistrid.karlerss.com/dokumendid/1089365/vastuskiri-riigikogu-liikme-aleksandr-tsaplogini-kusimustele-kk569",
+    "dateLabel": "2026-07-10",
+    "audit": "Signed reply describes a possible match with the 3 June radar detection, pending the prosecutor-led investigation. It also confirms that immediate checks found no wreckage."
+  },
+  "U539": {
+    "id": "U539",
+    "publisher": "ERR, quoting Estonian authorities",
+    "title": "Drone parts found in southern Estonia following air threat alerts",
+    "url": "https://news.err.ee/1609982562/drone-parts-found-in-southern-estonia-following-air-threat-alerts",
+    "dateLabel": "2026-03-31",
+    "audit": "Locates the reported Estonian debris in Hammaste, Kastre municipality; no airframe or track match inferred."
+  },
+  "U540": {
+    "id": "U540",
+    "publisher": "Estonian Internal Security Service",
+    "title": "Annual Review 2025–2026: Aakre drone wreckage",
+    "url": "https://kapo.ee/sites/default/files/content_page_attachments/annual-review-2025-2026.pdf#page=52",
+    "dateLabel": "2026 annual review",
+    "audit": "The review expressly dates the documented Aakre case to 24 August 2025. It does not reconcile the 2026 aggregate."
+  },
+  "U541": {
+    "id": "U541",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Drone and naval-mine incident dashboard, 2 December snapshot",
+    "url": "https://www.mapn.ro/",
+    "dateLabel": "2026-12-02 dashboard update",
+    "audit": "Romanian dashboard and its category definitions read on 4 December. 2026 values 124/101/39/6/44/2; only the nearby attack category changed from 24 November. No event date is supplied."
+  },
+  "U542": {
+    "id": "U542",
+    "publisher": "Antoaneta Roussi, POLITICO Europe, English extract republished by Sözaltı",
+    "title": "GAS HUSKY crew interviews in Varna",
+    "url": "https://soz6.com/news/putin-s-hybrid-war-has-already-turned-kinetic-in-this-corner-of-europe",
+    "dateLabel": "2026-12-02",
+    "audit": "Linked extract and credited Bulgarian reproduction read; original POLITICO page could not be opened. Firsthand accounts are attributed; they do not independently establish cause or operator."
+  },
+  "U543": {
+    "id": "U543",
+    "publisher": "Permanent Representative of Ukraine to the UN",
+    "title": "Letter A/81/472–S/2026/882, page 2: October Black Sea shipping casualties",
+    "url": "https://digitallibrary.un.org/record/4132352/files/A_81_472--S_2026_882-EN.pdf#page=2",
+    "dateLabel": "2026-11-02",
+    "audit": "Identifies Royad Mammadov as IMO 9356969, also reported by Lloyd’s List. Ukraine describes the underlying operational reports as subject to verification; not a reconciliation of conflicting casualty reports."
   }
 }

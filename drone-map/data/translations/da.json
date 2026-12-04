@@ -92,9 +92,10 @@
     "description": "Den 31. marts–1. april 2026 blev der rapporteret om droner og vragdele i Tartu amt i Estland, med et særskilt fund i Finland. Estland vurderede sine tilfælde som ukrainske.",
     "summary": [
       "Denne bevarede gruppe samler estisk aktivitet og rapportering om vragdele med en finsk bjærgning af en drone den 31. marts 2026. Den finske endelige efterforskning placerer bjærgningen ved Pyhäjärvi i Parikkala og fastslår ukrainsk oprindelse og uautoriseret indtrængning.",
-      "Den finske bjærgning er adskilt fra de to nedstyrtninger den 29. marts og det senere fund i Iitti. Tidspunktet for indtrængningen er fortsat ukendt. Den estiske del er fortsat en uafklaret gruppe; dens observationer og genstande omdannes ikke til yderligere registreringer."
+      "Den finske bjærgning er adskilt fra de to nedstyrtninger den 29. marts og det senere fund i Iitti. Tidspunktet for indtrængningen er fortsat ukendt. Den estiske del er fortsat en uafklaret gruppe; dens observationer og genstande omdannes ikke til yderligere registreringer.",
+      "Estiske myndigheder meldte den 31. marts om vragrester i Hammaste, Kastre kommune. Estlands forsvarsminister omtalte senere et nedstyrt ved Peipussøen samme dag; ingen forbindelse mellem beretningerne eller til Finland er fastslået."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Drone rapporteret som russisk styrter ned i Galați i Rumænien og beskadiger ejendom",
@@ -280,10 +281,10 @@
     "description": "Natten til den 3. juni 2026 udløste formodede droner alarmer i de østlige grænseregioner i Letland og Estland. NATO-jagerfly reagerede; oprindelsen er ubekræftet.",
     "summary": [
       "Natten til den 3. juni 2026 udløste formodet droneaktivitet (UAV) alarmer i de østlige grænseregioner i både Letland og Estland. Der blev udstedt advarsler til befolkningen, og NATO-jagerfly reagerede. Præcise flyveruter blev ikke offentliggjort.",
-      "Objekternes antal og identitet er fortsat uafklaret. En udenlandsk oprindelse var mistænkt, men er ikke fastslået for hvert enkelt objekt, og der er hverken rapporteret om vragdele eller en endelig tilskrivning.",
+      "Genstandenes oprindelse og antal er stadig uafklaret. De første kontroller fandt ingen vragrester. Estiske myndigheder bekræftede senere et fund af vragrester i Rõuge; en forbindelse til varslerne den 3. juni er ikke bekræftet.",
       "Intet nedslag eller nogen tilskadekomne blev bekræftet. Alarmerne i de to lande behandles som én grænseoverskridende gruppe, fordi de enkelte ruter ikke kan tælles pålideligt."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Havdrone når havnen i Constanța i Rumænien og detonerer senere af sig selv",
@@ -2196,9 +2197,10 @@
       "Reuters rapporterede den 18. november, at to unavngivne kilder inden for maritim sikkerhed tilskrev angrebet et ubemandet system. Reuters gentog guvernørens beretning om fire nedslag uden at fastslå dronetype eller operatør. Reuters beskrev skibet som sunket, men angav intet nyere observationstidspunkt, der kunne afklare de tidligere rapporter om skibets tilstand.",
       "Den bulgarske NAVWARN 858/26 angiver en senere observation kl. 13:30 UTC den 19. november: fartøjet havde omkring 45 graders slagside, kommandobroen var neddykket, og det drev uden besætning eller styring. Dette er ikke en afgørelse af den endelige tilstand eller årsagen.",
       "NAVWARN 865/26 rapporterer, at GAS HUSKY kl. 12:38 UTC den 21. november stadig var ubemandet og på drift med kraftig slagside og neddykket kommandobro. Observationen fastslår ikke et forlis eller den oprindelige mekanisme.",
-      "Filippinske myndigheder havde rapporteret, at to tilskadekomne besætningsmedlemmer var ved at komme sig efter behandling. The Manila Times rapporterede med henvisning til det filippinske ministerium for migrantarbejdere om afskeden i lufthavnen i Varna for de 19 filippinske besætningsmedlemmer den 25. november. To grupper forventedes at nå Manila den 26. november, filippinsk tid; deres ankomst var ikke bekræftet uafhængigt ved denne gennemgang. Dette fastslår ikke fartøjets endelige tilstand eller den oprindelige årsag."
+      "Filippinske myndigheder havde rapporteret, at to tilskadekomne besætningsmedlemmer var ved at komme sig efter behandling. The Manila Times rapporterede med henvisning til det filippinske ministerium for migrantarbejdere om afskeden i lufthavnen i Varna for de 19 filippinske besætningsmedlemmer den 25. november. To grupper forventedes at nå Manila den 26. november, filippinsk tid; deres ankomst var ikke bekræftet uafhængigt ved denne gennemgang. Dette fastslår ikke fartøjets endelige tilstand eller den oprindelige årsag.",
+      "I interviews offentliggjort af POLITICO den 2. december sagde besætningsmedlemmer, at de mente, fire maritime droner ramte GAS HUSKY. Beretningerne bekræfter ikke årsagen eller identificerer en operatør."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Det Ægæiske Hav · Seks UAV’er i græsk register for den 17. november",
@@ -2657,5 +2659,13 @@
       "Det præcise sted, tidspunkt og antal droner denne dag blev ikke oplyst. Der blev ikke udsendt en offentlig advarsel."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Det Ægæiske Hav: Græsk rapport angiver tre UAV'er den 3. december",
+    "description": "En græsk rapport angiver 3 UAV'er beskrevet som tyrkiske, 4 krænkelser af nationalt luftrum og 5 særskilte overtrædelser i Athens FIR. Ingen kampkontakt blev rapporteret.",
+    "summary": [
+      "En græsk rapport angiver 3 UAV'er beskrevet som tyrkiske, 4 krænkelser af nationalt luftrum og 5 særskilte overtrædelser i Athens FIR. Ingen kampkontakt blev rapporteret."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

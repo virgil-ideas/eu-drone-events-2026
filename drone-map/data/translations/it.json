@@ -92,9 +92,10 @@
     "description": "Il 31 marzo–1° aprile 2026 sono stati segnalati droni e detriti nella contea di Tartu, in Estonia, con un ritrovamento separato in Finlandia. L’Estonia ha valutato i suoi casi come ucraini.",
     "summary": [
       "Questo raggruppamento conservato riunisce l’attività e le segnalazioni di detriti in Estonia con il recupero di un drone in Finlandia il 31 marzo 2026. L’indagine finale finlandese colloca il recupero a Pyhäjärvi, a Parikkala, e accerta l’origine ucraina e l’ingresso non autorizzato.",
-      "Il recupero finlandese è distinto dai due schianti del 29 marzo e dal successivo ritrovamento di Iitti. L’ora d’ingresso resta ignota. La componente estone resta un raggruppamento irrisolto; i suoi avvistamenti e oggetti non vengono convertiti in schede aggiuntive."
+      "Il recupero finlandese è distinto dai due schianti del 29 marzo e dal successivo ritrovamento di Iitti. L’ora d’ingresso resta ignota. La componente estone resta un raggruppamento irrisolto; i suoi avvistamenti e oggetti non vengono convertiti in schede aggiuntive.",
+      "Il 31 marzo le autorità estoni hanno segnalato rottami a Hammaste, nel comune di Kastre. Il ministro della Difesa estone ha poi menzionato una caduta presso il lago Peipus quello stesso giorno; non è accertato alcun nesso tra i resoconti né con la Finlandia."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Drone segnalato come russo precipita a Galați, in Romania, danneggiando beni",
@@ -280,10 +281,10 @@
     "description": "Nella notte del 3 giugno 2026 sospetti droni hanno fatto scattare allerte nelle regioni di confine orientali di Lettonia ed Estonia. Caccia NATO sono intervenuti; origine non confermata.",
     "summary": [
       "Nella notte del 3 giugno 2026 una sospetta attività di droni (UAV) ha fatto scattare allerte nelle regioni di confine orientali sia della Lettonia sia dell’Estonia. Sono stati emessi avvisi alla popolazione e caccia NATO sono intervenuti. I tracciati di volo precisi non sono stati pubblicati.",
-      "Il numero e l’identità degli oggetti restano irrisolti. Si sospettava un’origine straniera, ma non è stata accertata per ciascun oggetto, e non sono stati segnalati né rottami né un’attribuzione definitiva.",
+      "L’origine e il numero degli oggetti restano incerti. Le verifiche immediate non hanno trovato rottami. Le autorità estoni hanno poi confermato un ritrovamento a Rõuge; il legame con le allerte del 3 giugno non è confermato.",
       "Non sono stati confermati impatti né vittime. Le allerte nei due paesi sono trattate come un unico raggruppamento transfrontaliero, perché i singoli tracciati non possono essere contati in modo affidabile."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Drone marino raggiunge il porto di Constanța, in Romania, e poi si autodetona",
@@ -2196,9 +2197,10 @@
       "Il 18 novembre Reuters ha riferito che due fonti anonime della sicurezza marittima hanno attribuito l’attacco a un sistema senza equipaggio. Ha ripreso la versione del governatore sui quattro impatti senza accertare il tipo di drone né l’operatore. Reuters ha descritto la nave come affondata, ma non ha fornito un orario di osservazione più recente che risolva i precedenti resoconti sulle sue condizioni.",
       "Il NAVWARN bulgaro 858/26 riporta un’osservazione successiva alle 13:30 UTC del 19 novembre: la nave era sbandata di circa 45 gradi, con il ponte di comando sommerso, alla deriva senza equipaggio e senza controllo. Non si tratta di una determinazione della condizione finale né della causa.",
       "Il NAVWARN 865/26 riferisce che alle 12:38 UTC del 21 novembre la GAS HUSKY era ancora senza equipaggio e alla deriva, fortemente sbandata e con il ponte di comando sommerso. L’osservazione non stabilisce un affondamento né il meccanismo originario.",
-      "Le autorità filippine avevano riferito che due membri dell’equipaggio feriti si stavano riprendendo dopo le cure. The Manila Times, citando il Dipartimento dei lavoratori migranti filippino, ha riferito del saluto in aeroporto a Varna per i 19 membri filippini dell’equipaggio il 25 novembre. Due gruppi erano attesi a Manila il 26 novembre, ora delle Filippine; il loro arrivo non era stato confermato in modo indipendente al momento di questa revisione. Ciò non stabilisce la condizione finale della nave né la causa originaria."
+      "Le autorità filippine avevano riferito che due membri dell’equipaggio feriti si stavano riprendendo dopo le cure. The Manila Times, citando il Dipartimento dei lavoratori migranti filippino, ha riferito del saluto in aeroporto a Varna per i 19 membri filippini dell’equipaggio il 25 novembre. Due gruppi erano attesi a Manila il 26 novembre, ora delle Filippine; il loro arrivo non era stato confermato in modo indipendente al momento di questa revisione. Ciò non stabilisce la condizione finale della nave né la causa originaria.",
+      "In interviste pubblicate da POLITICO il 2 dicembre, membri dell’equipaggio hanno detto di ritenere che quattro droni marittimi abbiano colpito la GAS HUSKY. Le testimonianze non confermano la causa né identificano un operatore."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeo · sei UAV nel registro greco per il 17 novembre",
@@ -2657,5 +2659,13 @@
       "Il luogo preciso, l’orario e il numero di droni per quella data non sono stati comunicati. Non è stata diramata alcuna allerta pubblica."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egeo: un rapporto greco segnala tre UAV il 3 dicembre",
+    "description": "Un rapporto greco indica 3 UAV descritti come turchi, 4 violazioni dello spazio aereo nazionale e 5 distinte infrazioni nella FIR di Atene. Non è stato segnalato alcuno scontro.",
+    "summary": [
+      "Un rapporto greco indica 3 UAV descritti come turchi, 4 violazioni dello spazio aereo nazionale e 5 distinte infrazioni nella FIR di Atene. Non è stato segnalato alcuno scontro."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

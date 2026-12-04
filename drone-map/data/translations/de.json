@@ -92,9 +92,10 @@
     "description": "Vom 31. März bis 1. April 2026 wurden im Kreis Tartu in Estland Drohnen und Trümmer gemeldet, dazu ein separater Fund in Finnland. Estland stufte seine Fälle als ukrainisch ein.",
     "summary": [
       "Dieser beibehaltene Cluster fasst estnische Drohnenaktivität und Trümmermeldungen mit einer finnischen Drohnenbergung am 31. März 2026 zusammen. Die abschließende finnische Untersuchung verortet diese Bergung bei Pyhäjärvi in Parikkala und stellt ukrainische Herkunft und unbefugten Einflug fest.",
-      "Die finnische Bergung ist von den beiden Abstürzen vom 29. März und dem späteren Fund in Iitti zu unterscheiden. Der Zeitpunkt ihres Einflugs bleibt unbekannt. Der estnische Teil bleibt ein ungeklärter Cluster; seine Sichtungen und Objekte werden nicht in zusätzliche Einträge umgewandelt."
+      "Die finnische Bergung ist von den beiden Abstürzen vom 29. März und dem späteren Fund in Iitti zu unterscheiden. Der Zeitpunkt ihres Einflugs bleibt unbekannt. Der estnische Teil bleibt ein ungeklärter Cluster; seine Sichtungen und Objekte werden nicht in zusätzliche Einträge umgewandelt.",
+      "Estnische Behörden meldeten am 31. März Trümmer in Hammaste, Gemeinde Kastre. Estlands Verteidigungsminister erwähnte später einen Absturz am Peipussee am selben Tag; ein Zusammenhang zwischen den Berichten oder mit Finnland ist nicht belegt."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Als russisch gemeldete Drohne stürzt in Galați in Rumänien ab und richtet Sachschaden an",
@@ -280,10 +281,10 @@
     "description": "In der Nacht zum 3. Juni 2026 lösten mutmaßliche Drohnen Alarm in den östlichen Grenzregionen Lettlands und Estlands aus. NATO-Kampfflugzeuge reagierten; die Herkunft ist unbestätigt.",
     "summary": [
       "In der Nacht zum 3. Juni 2026 löste mutmaßliche Drohnenaktivität (UAV) in den östlichen Grenzregionen sowohl Lettlands als auch Estlands Alarm aus. Es wurden zivile Warnungen ausgegeben, und NATO-Kampfflugzeuge reagierten. Genaue Flugrouten wurden nicht veröffentlicht.",
-      "Zahl und Identität der Objekte bleiben ungeklärt. Eine ausländische Herkunft wurde vermutet, ist aber nicht für jedes Objekt festgestellt, und weder Wrackteile noch eine endgültige Zuschreibung wurden gemeldet.",
+      "Herkunft und Zahl der Objekte bleiben ungeklärt. Bei den ersten Kontrollen wurden keine Trümmer gefunden. Estnische Behörden bestätigten später einen Trümmerfund in Rõuge; ein Zusammenhang mit den Warnungen vom 3. Juni ist unbestätigt.",
       "Ein Einschlag oder Opfer wurden nicht bestätigt. Die Alarme in den beiden Ländern werden als ein grenzüberschreitender Cluster behandelt, weil einzelne Flugrouten nicht verlässlich gezählt werden können."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Seedrohne erreicht Hafen Constanța in Rumänien und detoniert später selbst",
@@ -2196,9 +2197,10 @@
       "Reuters berichtete am 18. November, zwei ungenannte Quellen aus der maritimen Sicherheit hätten den Treffer einem unbemannten System zugeschrieben. Reuters wiederholte die Darstellung des Gouverneurs von vier Einschlägen, ohne Drohnentyp oder Betreiber festzustellen. Reuters beschrieb das Schiff als gesunken, nannte aber keinen neueren Beobachtungszeitpunkt, der die früheren Zustandsberichte klären würde.",
       "Die bulgarische NAVWARN 858/26 nennt eine spätere Beobachtung am 19. November um 13:30 UTC: Das Schiff hatte etwa 45 Grad Schlagseite, die Brücke lag unter Wasser, und es trieb ohne Besatzung und Steuerung. Dies ist keine Feststellung des endgültigen Zustands oder der Ursache.",
       "NAVWARN 865/26 meldet, dass die GAS HUSKY am 21. November um 12:38 UTC weiterhin unbemannt trieb, mit starker Schlagseite und unter Wasser liegender Brücke. Die Beobachtung stellt weder ein Sinken noch den ursprünglichen Mechanismus fest.",
-      "Philippinische Behörden hatten gemeldet, dass sich zwei verletzte Besatzungsmitglieder nach der Behandlung erholten. Die Manila Times berichtete unter Berufung auf das philippinische Ministerium für Arbeitsmigranten von der Verabschiedung der 19 philippinischen Besatzungsmitglieder am Flughafen Warna am 25. November. Zwei Gruppen sollten Manila am 26. November philippinischer Zeit erreichen; ihre Ankunft war zum Zeitpunkt dieser Prüfung nicht unabhängig bestätigt. Dies stellt weder den endgültigen Zustand des Schiffes noch die ursprüngliche Ursache fest."
+      "Philippinische Behörden hatten gemeldet, dass sich zwei verletzte Besatzungsmitglieder nach der Behandlung erholten. Die Manila Times berichtete unter Berufung auf das philippinische Ministerium für Arbeitsmigranten von der Verabschiedung der 19 philippinischen Besatzungsmitglieder am Flughafen Warna am 25. November. Zwei Gruppen sollten Manila am 26. November philippinischer Zeit erreichen; ihre Ankunft war zum Zeitpunkt dieser Prüfung nicht unabhängig bestätigt. Dies stellt weder den endgültigen Zustand des Schiffes noch die ursprüngliche Ursache fest.",
+      "In von POLITICO am 2. Dezember veröffentlichten Interviews sagten Besatzungsmitglieder, sie gingen davon aus, dass vier Seedrohnen die GAS HUSKY trafen. Die Aussagen bestätigen weder die Ursache noch einen Betreiber."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Ägäis · sechs UAVs im griechischen Register für den 17. November",
@@ -2657,5 +2659,13 @@
       "Der genaue Ort, die Uhrzeit und die Zahl der Drohnen an diesem Tag wurden nicht genannt. Eine öffentliche Warnung wurde nicht ausgegeben."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Ägäis: Griechischer Bericht nennt drei UAV am 3. Dezember",
+    "description": "Ein griechischer Bericht nennt 3 als türkisch bezeichnete UAV, 4 Verletzungen des nationalen Luftraums und 5 gesonderte Verstöße im FIR Athen. Es wurde kein Gefecht gemeldet.",
+    "summary": [
+      "Ein griechischer Bericht nennt 3 als türkisch bezeichnete UAV, 4 Verletzungen des nationalen Luftraums und 5 gesonderte Verstöße im FIR Athen. Es wurde kein Gefecht gemeldet."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

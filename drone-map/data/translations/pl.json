@@ -92,9 +92,10 @@
     "description": "Od 31 marca do 1 kwietnia 2026 r. zgłoszono drony i szczątki w prowincji Tartu w Estonii, a odrębne znalezisko w Finlandii. Estonia oceniła swoje przypadki jako ukraińskie.",
     "summary": [
       "To zachowane zgrupowanie łączy estońskie doniesienia o aktywności dronów i szczątkach z odzyskaniem drona w Finlandii 31 marca 2026 r. Końcowe fińskie śledztwo lokalizuje to odzyskanie w Pyhäjärvi w gminie Parikkala i ustala ukraińskie pochodzenie oraz nieuprawniony wlot.",
-      "Fińskie odzyskanie drona jest odrębne od dwóch rozbić z 29 marca i od późniejszego znaleziska w Iitti. Czas wlotu pozostaje nieznany. Element estoński pozostaje nierozstrzygniętym zgrupowaniem; jego obserwacje i obiekty nie są przekształcane w dodatkowe wpisy."
+      "Fińskie odzyskanie drona jest odrębne od dwóch rozbić z 29 marca i od późniejszego znaleziska w Iitti. Czas wlotu pozostaje nieznany. Element estoński pozostaje nierozstrzygniętym zgrupowaniem; jego obserwacje i obiekty nie są przekształcane w dodatkowe wpisy.",
+      "31 marca estońskie władze poinformowały o szczątkach w Hammaste, w gminie Kastre. Estoński minister obrony wspomniał później o upadku w rejonie jeziora Pejpus tego samego dnia; związku między doniesieniami ani z Finlandią nie ustalono."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Dron wskazywany jako rosyjski rozbija się w Galați w Rumunii, uszkadzając mienie",
@@ -280,10 +281,10 @@
     "description": "W nocy 3 czerwca 2026 r. podejrzewane drony wywołały alarmy we wschodnich regionach przygranicznych Łotwy i Estonii. Zareagowały myśliwce NATO; pochodzenie jest niepotwierdzone.",
     "summary": [
       "W nocy 3 czerwca 2026 r. podejrzewana aktywność dronów (BSP) wywołała alarmy we wschodnich regionach przygranicznych zarówno Łotwy, jak i Estonii. Wydano ostrzeżenia dla ludności cywilnej, a myśliwce NATO zareagowały. Dokładnych tras lotu nie opublikowano.",
-      "Liczba i tożsamość obiektów pozostają nierozstrzygnięte. Podejrzewano pochodzenie zagraniczne, ale nie ustalono go dla każdego obiektu, a nie zgłoszono ani szczątków, ani ostatecznego przypisania.",
+      "Pochodzenie i liczba obiektów pozostają nieustalone. Podczas pierwszych kontroli nie znaleziono szczątków. Estońskie władze później potwierdziły znalezisko szczątków w Rõuge; związku z ostrzeżeniami z 3 czerwca nie potwierdzono.",
       "Nie potwierdzono uderzenia ani ofiar. Alarmy w obu krajach traktuje się jako jedno zgrupowanie transgraniczne, ponieważ poszczególnych tras nie da się wiarygodnie policzyć."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Dron morski dociera do portu w Konstancy w Rumunii i później sam się detonuje",
@@ -2196,9 +2197,10 @@
       "Reuters podał 18 listopada, że dwa nienazwane źródła z zakresu bezpieczeństwa morskiego przypisały uderzenie systemowi bezzałogowemu. Powtórzył relację gubernatora o czterech uderzeniach, nie ustalając typu drona ani operatora. Reuters napisał, że statek zatonął, ale nie podał nowszego czasu obserwacji, który rozstrzygałby wcześniejsze doniesienia o jego stanie.",
       "Bułgarski NAVWARN 858/26 podaje późniejszą obserwację z 19 listopada, godz. 13:30 UTC: jednostka miała przechył około 45 stopni i zanurzony mostek oraz dryfowała bez załogi i bez sterowania. Nie jest to ustalenie stanu końcowego ani przyczyny.",
       "NAVWARN 865/26 podaje, że 21 listopada o 12:38 UTC GAS HUSKY nadal był bez załogi i dryfował, mocno przechylony, z zanurzonym mostkiem. Obserwacja nie ustala zatonięcia ani pierwotnego mechanizmu.",
-      "Filipińskie władze informowały wcześniej, że dwóch rannych członków załogi wraca do zdrowia po leczeniu. The Manila Times, powołując się na filipiński Departament Pracowników Migrujących, opisał pożegnanie 19 filipińskich członków załogi na lotnisku w Warnie 25 listopada. Dwie grupy miały dotrzeć do Manili 26 listopada czasu filipińskiego; ich przylotu nie potwierdzono niezależnie w chwili tego przeglądu. Nie ustala to stanu końcowego jednostki ani pierwotnej przyczyny."
+      "Filipińskie władze informowały wcześniej, że dwóch rannych członków załogi wraca do zdrowia po leczeniu. The Manila Times, powołując się na filipiński Departament Pracowników Migrujących, opisał pożegnanie 19 filipińskich członków załogi na lotnisku w Warnie 25 listopada. Dwie grupy miały dotrzeć do Manili 26 listopada czasu filipińskiego; ich przylotu nie potwierdzono niezależnie w chwili tego przeglądu. Nie ustala to stanu końcowego jednostki ani pierwotnej przyczyny.",
+      "W wywiadach opublikowanych przez POLITICO 2 grudnia członkowie załogi powiedzieli, że ich zdaniem w GAS HUSKY uderzyły cztery drony morskie. Relacje nie potwierdzają przyczyny ani nie wskazują operatora."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Morze Egejskie · sześć BSP w greckim rejestrze za 17 listopada",
@@ -2657,5 +2659,13 @@
       "Nie podano dokładnego miejsca, czasu ani liczby dronów tego dnia. Nie wydano publicznego ostrzeżenia."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Morze Egejskie: grecki raport wymienia trzy UAV 3 grudnia",
+    "description": "Grecki raport wymienia 3 UAV określone jako tureckie, 4 naruszenia krajowej przestrzeni powietrznej i 5 odrębnych naruszeń w ateńskim FIR. Nie zgłoszono starcia.",
+    "summary": [
+      "Grecki raport wymienia 3 UAV określone jako tureckie, 4 naruszenia krajowej przestrzeni powietrznej i 5 odrębnych naruszeń w ateńskim FIR. Nie zgłoszono starcia."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

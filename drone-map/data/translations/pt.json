@@ -92,9 +92,10 @@
     "description": "Entre 31 de março e 1 de abril de 2026, foram comunicados drones e destroços no condado de Tartu, na Estónia, e um achado separado na Finlândia. A Estónia avaliou os seus casos como ucranianos.",
     "summary": [
       "Este agrupamento mantido reúne a atividade e os destroços comunicados na Estónia com a recuperação de um drone na Finlândia em 31 de março de 2026. A investigação final finlandesa situa essa recuperação em Pyhäjärvi, em Parikkala, e estabelece a origem ucraniana e a entrada não autorizada.",
-      "A recuperação na Finlândia é distinta das duas quedas de 29 de março e do achado posterior em Iitti. A hora da entrada continua desconhecida. A componente estónia continua a ser um agrupamento por esclarecer; os avistamentos e os objetos que o compõem não são convertidos em registos adicionais."
+      "A recuperação na Finlândia é distinta das duas quedas de 29 de março e do achado posterior em Iitti. A hora da entrada continua desconhecida. A componente estónia continua a ser um agrupamento por esclarecer; os avistamentos e os objetos que o compõem não são convertidos em registos adicionais.",
+      "Em 31 de março, as autoridades estónias comunicaram a descoberta de destroços em Hammaste, no município de Kastre. O ministro da Defesa da Estónia referiu mais tarde uma queda junto ao lago Peipus nesse dia; não foi estabelecida ligação entre os relatos nem com a Finlândia."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Drone indicado como russo cai em Galați, na Roménia, e causa danos materiais",
@@ -280,10 +281,10 @@
     "description": "Durante a noite de 3 de junho de 2026, suspeitas de drones desencadearam alertas nas regiões fronteiriças orientais da Letónia e da Estónia. Caças da NATO responderam; a origem não está confirmada.",
     "summary": [
       "Durante a noite de 3 de junho de 2026, a suspeita de atividade de drones (UAV) desencadeou alertas nas regiões fronteiriças orientais da Letónia e da Estónia. Foram emitidos avisos à população e caças da NATO responderam. As trajetórias de voo exatas não foram publicadas.",
-      "O número e a identidade dos objetos continuam por esclarecer. Suspeitou-se de uma origem estrangeira, mas esta não foi estabelecida para cada objeto, e não foram comunicados destroços nem uma atribuição definitiva.",
+      "A origem e o número de objetos continuam por esclarecer. As primeiras verificações não encontraram destroços. As autoridades estónias confirmaram mais tarde a descoberta de destroços em Rõuge; não foi confirmada uma ligação aos alertas de 3 de junho.",
       "Não foram confirmados impactos nem vítimas. Os alertas nos dois países são tratados como um único agrupamento transfronteiriço, porque as trajetórias individuais não podem ser contadas de forma fiável."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Drone marítimo chega ao porto de Constanța, na Roménia, e mais tarde autodetona-se",
@@ -2196,9 +2197,10 @@
       "A Reuters noticiou em 18 de novembro que duas fontes não identificadas da segurança marítima atribuíram o ataque a um sistema não tripulado. Repetiu o relato do governador sobre os quatro impactos sem estabelecer o tipo de drone nem o operador. A Reuters descreveu o navio como afundado, mas não forneceu uma hora de observação mais recente que resolvesse os relatos anteriores sobre o seu estado.",
       "O NAVWARN 858/26 búlgaro indica uma observação posterior às 13:30 UTC de 19 de novembro: o navio estava inclinado cerca de 45 graus, com a ponte submersa, à deriva sem tripulação nem controlo. Isto não constitui uma determinação do estado final nem da causa.",
       "O NAVWARN 865/26 comunica que, às 12:38 UTC de 21 de novembro, o GAS HUSKY continuava sem tripulação e à deriva, muito inclinado e com a ponte submersa. A observação não estabelece um afundamento nem o mecanismo original.",
-      "As autoridades filipinas tinham comunicado que dois tripulantes feridos estavam a recuperar após tratamento. O Manila Times, citando o Departamento de Trabalhadores Migrantes das Filipinas, noticiou a despedida no aeroporto de Varna dos 19 tripulantes filipinos em 25 de novembro. Esperava-se que dois grupos chegassem a Manila em 26 de novembro, hora das Filipinas; a sua chegada não tinha sido confirmada de forma independente à data desta revisão. Isto não estabelece o estado final do navio nem a causa original."
+      "As autoridades filipinas tinham comunicado que dois tripulantes feridos estavam a recuperar após tratamento. O Manila Times, citando o Departamento de Trabalhadores Migrantes das Filipinas, noticiou a despedida no aeroporto de Varna dos 19 tripulantes filipinos em 25 de novembro. Esperava-se que dois grupos chegassem a Manila em 26 de novembro, hora das Filipinas; a sua chegada não tinha sido confirmada de forma independente à data desta revisão. Isto não estabelece o estado final do navio nem a causa original.",
+      "Em entrevistas publicadas pelo POLITICO em 2 de dezembro, tripulantes disseram acreditar que quatro drones marítimos atingiram o GAS HUSKY. Os relatos não confirmam a causa nem identificam um operador."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeu · Seis UAV no registo grego de 17 de novembro",
@@ -2657,5 +2659,13 @@
       "Não foram divulgados o local exato, a hora nem o número de drones nessa data. Não foi emitido qualquer aviso público."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Mar Egeu: relatório grego indica três UAV em 3 de dezembro",
+    "description": "Um relatório grego indica 3 UAV descritos como turcos, 4 violações do espaço aéreo nacional e 5 infrações distintas na FIR de Atenas. Não foi reportado qualquer confronto.",
+    "summary": [
+      "Um relatório grego indica 3 UAV descritos como turcos, 4 violações do espaço aéreo nacional e 5 infrações distintas na FIR de Atenas. Não foi reportado qualquer confronto."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

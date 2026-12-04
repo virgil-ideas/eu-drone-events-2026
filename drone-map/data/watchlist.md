@@ -1475,3 +1475,41 @@ that date. No additional occurrence is inferred from source follow-ups.
   mission, or state direction. Keep as a dated publication lead, not a
   verified foreign incursion. Do not use nationality as evidence of
   sponsorship.
+
+## 4 December public-source check
+
+- Targeted country-by-country screening of all 27 EU states, covering aerial,
+  surface and underwater notices and public reporting, 30 November 06:06 UTC
+  to 4 December 06:08 UTC. This is a bounded search, not a census. Cutoff moves
+  to 3 December because of N231, one separately labelled Greek daily report:
+  three UAVs described as Turkish, four national-airspace violations and five
+  distinct Athens FIR infringements. These are non-additive. The primary
+  Greek military table and individual tracks were not available. The 23–24
+  November Greek tables and original Cyprus annexes remain unresolved.
+- Estonia: E029 retains the 3 June alert group and notes the confirmed later
+  Rõuge wreckage find, with its link to 3 June still unconfirmed. E010 names
+  Hammaste and keeps the distinct Finnish recovery in the same grouped
+  record; no match is inferred with the retrospective Lake Peipus reference.
+  NA012 now cites the official annual review documenting Aakre in 2025.
+- Romania: A003 reflects the ministry dashboard's 2 December increase from
+  123 to 124 attacks against targets in Ukraine near the border. The 39
+  unauthorized entries and other counters did not change. Not a new dated
+  occurrence. N072 adds the vessel identifier without revising the disputed
+  casualty reports.
+- GAS HUSKY: N178 adds attributed crew interviews, not proof of cause or
+  operator. In the [archive of NAVWARN 873/26](https://www.sealagom.com/coastal/127/message/62420/873-26-black-sea/)
+  the observed gas tank is not identified by source vessel. The named
+  GAS HUSKY notice 871/26 is also marked archived; neither archive establishes
+  a final hull outcome. [Turkish NAVTEX 1201/26](https://www.sealagom.com/coastal/31/message/61760/1201-26-numarasi/)
+  was scheduled to expire 3 December at 17:45 UTC and is marked archived.
+  No successor identifying that vessel was located in the reviewed notices.
+  The Karacaköy hull remains unidentified; do not conflate the three leads.
+- KAIROS remains watchlist only: [NOVA citing the ministry](https://nova.bg/news/view/2026/12/03/561525/)
+  reports the two remaining crew evacuated by helicopter on 3 December.
+  The [official salvage plan](https://www.mtc.government.bg/en/category/1/five-step-plan-outlined-safe-towing-tanker-kairos)
+  gives the owner until 30 December to move the ship. The grounding is not
+  a new strike; removal has not been established.
+- Lithuania's 30 November VSAT Žąsinai and Sakalinė releases are already
+  N225 and N226. Malta A2442/26 described a scheduled UAV operation, not
+  a reported incursion. The Paris and Sigonella leads did not produce
+  verified cross-border attribution in the reviewed reporting.

@@ -92,9 +92,10 @@
     "description": "No 2026. gada 31. marta līdz 1. aprīlim Igaunijas Tartu apriņķī tika ziņots par dronu un atlūzām, bet Somijā — par atsevišķu atradumu. Igaunija savus gadījumus novērtēja kā Ukrainas.",
     "summary": [
       "Šī saglabātā kopa apvieno Igaunijas darbības un atlūzu ziņojumus ar Somijas drona atgūšanu 2026. gada 31. martā. Somijas galīgā izmeklēšana šo atgūšanu lokalizē Pyhäjärvi Parikkalā un konstatē Ukrainas izcelsmi un neatļautu ielidošanu.",
-      "Somijas atgūšanas gadījums ir atšķirīgs no abām 29. marta avārijām un vēlākā Iitti atraduma. Tā ielidošanas laiks joprojām nav zināms. Igaunijas komponente joprojām ir neatrisināta kopa; tās novērojumi un objekti netiek pārveidoti papildu ierakstos."
+      "Somijas atgūšanas gadījums ir atšķirīgs no abām 29. marta avārijām un vēlākā Iitti atraduma. Tā ielidošanas laiks joprojām nav zināms. Igaunijas komponente joprojām ir neatrisināta kopa; tās novērojumi un objekti netiek pārveidoti papildu ierakstos.",
+      "Igaunijas iestādes 31. martā ziņoja par atlūzām Hammaste ciemā, Kastre pašvaldībā. Igaunijas aizsardzības ministrs vēlāk minēja kritienu pie Peipusa ezera tajā pašā dienā; saistība starp ziņojumiem vai ar Somiju nav konstatēta."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Pēc ziņām Krievijas drons avarē Galați Rumānijā, sabojājot īpašumu",
@@ -280,10 +281,10 @@
     "description": "2026. gada 3. jūnija naktī iespējami droni izraisīja trauksmi Latvijas un Igaunijas austrumu pierobežas reģionos. Reaģēja NATO iznīcinātāji; izcelsme nav apstiprināta.",
     "summary": [
       "2026. gada 3. jūnija naktī iespējama dronu (bezpilota lidaparātu) darbība izraisīja trauksmi gan Latvijas, gan Igaunijas austrumu pierobežas reģionos. Tika izsludināti civilie brīdinājumi, un reaģēja NATO iznīcinātāji. Precīzi lidojumu maršruti netika publicēti.",
-      "Objektu skaits un identitāte joprojām nav noskaidrota. Tika izteikts pieņēmums par ārvalstu izcelsmi, taču tā nav konstatēta attiecībā uz katru objektu, un netika ziņots ne par atlūzām, ne par galīgu attiecināšanu.",
+      "Objektu izcelsme un skaits joprojām nav zināms. Tūlītējās pārbaudēs atlūzas neatrada. Igaunijas iestādes vēlāk apstiprināja atlūzu atradumu Rõuge; saistība ar 3. jūnija brīdinājumiem nav apstiprināta.",
       "Trieciens vai cietušie netika apstiprināti. Trauksmes abās valstīs tiek uzskatītas par vienu pārrobežu kopu, jo atsevišķus maršrutus nevar droši saskaitīt."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Jūras drons nonāk Konstancas ostā Rumānijā un vēlāk pašsprāgst",
@@ -2196,9 +2197,10 @@
       "Reuters 18. novembrī ziņoja, ka divi nenosaukti jūras drošības avoti triecienu attiecināja uz bezpilota sistēmu. Tas atkārtoja gubernatora stāstījumu par četriem trāpījumiem, nenosakot drona tipu vai operatoru. Reuters aprakstīja kuģi kā nogrimušu, taču nesniedza jaunāku novērojuma laiku, kas atrisinātu agrākos ziņojumus par stāvokli.",
       "Bulgārijas NAVWARN 858/26 norāda vēlāku novērojumu 19. novembrī plkst. 13:30 UTC: kuģis bija sasvēries aptuveni par 45 grādiem, ar komandtiltiņu zem ūdens, un dreifēja bez apkalpes un vadības. Tā nav galīgā stāvokļa vai cēloņa noteikšana.",
       "NAVWARN 865/26 ziņo, ka 21. novembrī plkst. 12:38 UTC GAS HUSKY joprojām bija bez apkalpes un dreifēja, stipri sasvēries un ar komandtiltiņu zem ūdens. Novērojums nekonstatē nogrimšanu vai sākotnējo mehānismu.",
-      "Filipīnu iestādes bija ziņojušas, ka divi ievainotie apkalpes locekļi pēc ārstēšanas atveseļojas. The Manila Times, atsaucoties uz Filipīnu Migrējošo darbinieku departamentu, ziņoja par 19 filipīniešu apkalpes locekļu izvadīšanu Varnas lidostā 25. novembrī. Bija paredzēts, ka divas grupas sasniegs Manilu 26. novembrī pēc Filipīnu laika; to ierašanās šīs pārskatīšanas brīdī netika neatkarīgi apstiprināta. Tas nenosaka kuģa galīgo stāvokli vai sākotnējo cēloni."
+      "Filipīnu iestādes bija ziņojušas, ka divi ievainotie apkalpes locekļi pēc ārstēšanas atveseļojas. The Manila Times, atsaucoties uz Filipīnu Migrējošo darbinieku departamentu, ziņoja par 19 filipīniešu apkalpes locekļu izvadīšanu Varnas lidostā 25. novembrī. Bija paredzēts, ka divas grupas sasniegs Manilu 26. novembrī pēc Filipīnu laika; to ierašanās šīs pārskatīšanas brīdī netika neatkarīgi apstiprināta. Tas nenosaka kuģa galīgo stāvokli vai sākotnējo cēloni.",
+      "POLITICO 2. decembrī publicētajās intervijās apkalpes locekļi sacīja, ka, viņuprāt, GAS HUSKY trāpījuši četri jūras droni. Liecības neapstiprina cēloni un nenosaka operatoru."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egejas jūra · seši BLA Grieķijas reģistrā par 17. novembri",
@@ -2657,5 +2659,13 @@
       "Precīza vieta, laiks un dronu skaits šajā datumā nav norādīti. Publisks brīdinājums netika izplatīts."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egejas jūra: Grieķijas ziņojumā minēti trīs UAV 3. decembrī",
+    "description": "Grieķijas ziņojumā minēti 3 par Turcijas UAV dēvēti lidaparāti, 4 nacionālās gaisa telpas pārkāpumi un 5 atsevišķi pārkāpumi Atēnu FIR. Par sadursmi nav ziņots.",
+    "summary": [
+      "Grieķijas ziņojumā minēti 3 par Turcijas UAV dēvēti lidaparāti, 4 nacionālās gaisa telpas pārkāpumi un 5 atsevišķi pārkāpumi Atēnu FIR. Par sadursmi nav ziņots."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

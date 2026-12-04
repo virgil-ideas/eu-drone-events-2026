@@ -92,9 +92,10 @@
     "description": "31. maaliskuuta–1. huhtikuuta 2026 Viron Tartumaalla ilmoitettiin droonista ja jäänteistä, ja Suomessa tehtiin erillinen löytö. Viro arvioi omat tapauksensa ukrainalaisiksi.",
     "summary": [
       "Tähän säilytettyyn ryhmään kuuluvat Viron droonitoimintaa ja jäänteitä koskeva raportointi sekä suomalainen droonin talteenotto 31. maaliskuuta 2026. Suomen lopullisen tutkinnan mukaan talteenotto tapahtui Parikkalan Pyhäjärvellä, ja tutkinta toteaa droonin ukrainalaiseksi ja maahantulon luvattomaksi.",
-      "Suomen talteenotto on eri tapaus kuin 29. maaliskuuta tapahtuneet kaksi putoamista ja myöhempi Iitin löytö. Sen maahantuloaika on edelleen tuntematon. Viron osuus on edelleen ratkaisematon ryhmä; sen havaintoja ja kohteita ei muunneta lisämerkinnöiksi."
+      "Suomen talteenotto on eri tapaus kuin 29. maaliskuuta tapahtuneet kaksi putoamista ja myöhempi Iitin löytö. Sen maahantuloaika on edelleen tuntematon. Viron osuus on edelleen ratkaisematon ryhmä; sen havaintoja ja kohteita ei muunneta lisämerkinnöiksi.",
+      "Viron viranomaiset ilmoittivat 31. maaliskuuta hylkyjäänteistä Kastren kunnan Hammastessa. Viron puolustusministeri viittasi myöhemmin samana päivänä Peipsijärven luona tapahtuneeseen putoamiseen; kertomusten välistä yhteyttä tai yhteyttä Suomeen ei ole osoitettu."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Venäläiseksi ilmoitettu drooni putoaa Galațissa Romaniassa ja vahingoittaa omaisuutta",
@@ -280,10 +281,10 @@
     "description": "Yöllä 3. kesäkuuta 2026 epäillyt droonit laukaisivat hälytyksiä Latvian ja Viron itäisillä raja-alueilla. Naton hävittäjät reagoivat; alkuperä on vahvistamaton.",
     "summary": [
       "Yöllä 3. kesäkuuta 2026 epäilty droonitoiminta (UAV) laukaisi hälytyksiä sekä Latvian että Viron itäisillä raja-alueilla. Siviilivaroituksia annettiin, ja Naton hävittäjät reagoivat. Tarkkoja lentoratoja ei julkaistu.",
-      "Kohteiden lukumäärä ja henkilöllisyys ovat edelleen selvittämättä. Ulkomaista alkuperää epäiltiin, mutta sitä ei ole todettu jokaisen kohteen osalta, eikä hylystä tai lopullisesta vastuun osoittamisesta ole ilmoitettu.",
+      "Kohteiden alkuperä ja lukumäärä ovat selvittämättä. Välittömissä tarkastuksissa ei löytynyt hylkyjäänteitä. Viron viranomaiset vahvistivat myöhemmin löydön Rõugessa; yhteyttä 3. kesäkuuta annettuihin varoituksiin ei ole vahvistettu.",
       "Osumasta tai uhreista ei vahvistettu mitään. Kahden maan hälytyksiä käsitellään yhtenä rajat ylittävänä ryhmänä, koska yksittäisiä lentoratoja ei voi laskea luotettavasti."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Meridrooni saapuu Constanțan satamaan Romaniassa ja räjäyttää myöhemmin itsensä",
@@ -2196,9 +2197,10 @@
       "Reuters kertoi 18. marraskuuta, että kaksi nimeämätöntä merenkulun turvallisuuslähdettä katsoi iskun miehittämättömän järjestelmän tekemäksi. Se toisti kuvernöörin kertomuksen neljästä osumasta osoittamatta droonityyppiä tai operaattoria. Reuters kuvasi aluksen uponneeksi, mutta ei esittänyt uudempaa havaintoaikaa, joka ratkaisisi aiemmat kuntoa koskevat ilmoitukset.",
       "Bulgarian NAVWARN 858/26 antaa myöhemmän havainnon 19. marraskuuta kello 13:30 UTC: alus oli noin 45 asteen kallistumassa, komentosilta veden alla, ja se ajelehti ilman miehistöä ja ohjausta. Tämä ei ole lopullisen tilan tai syyn määritys.",
       "NAVWARN 865/26 ilmoittaa, että 21. marraskuuta kello 12:38 UTC GAS HUSKY oli yhä miehittämätön ja ajelehti voimakkaasti kallistuneena komentosilta veden alla. Havainto ei osoita uppoamista eikä alkuperäistä mekanismia.",
-      "Filippiinien viranomaiset olivat ilmoittaneet kahden loukkaantuneen miehistön jäsenen toipuvan hoidon jälkeen. The Manila Times kertoi Filippiinien siirtotyöläisministeriöön viitaten 19 filippiiniläisen miehistön jäsenen saattamisesta lentoasemalla Varnassa 25. marraskuuta. Kahden ryhmän odotettiin saapuvan Manilaan 26. marraskuuta Filippiinien aikaa; heidän saapumistaan ei ollut vahvistettu riippumattomasti tämän tarkastelun aikaan. Tämä ei osoita aluksen lopullista tilaa eikä alkuperäistä syytä."
+      "Filippiinien viranomaiset olivat ilmoittaneet kahden loukkaantuneen miehistön jäsenen toipuvan hoidon jälkeen. The Manila Times kertoi Filippiinien siirtotyöläisministeriöön viitaten 19 filippiiniläisen miehistön jäsenen saattamisesta lentoasemalla Varnassa 25. marraskuuta. Kahden ryhmän odotettiin saapuvan Manilaan 26. marraskuuta Filippiinien aikaa; heidän saapumistaan ei ollut vahvistettu riippumattomasti tämän tarkastelun aikaan. Tämä ei osoita aluksen lopullista tilaa eikä alkuperäistä syytä.",
+      "POLITICOn 2. joulukuuta julkaisemissa haastatteluissa miehistön jäsenet kertoivat uskovansa neljän meridroonin osuneen GAS HUSKYyn. Kertomukset eivät vahvista syytä eivätkä tunnista operaattoria."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeanmeri · kuusi UAV:ta Kreikan rekisterissä 17. marraskuuta",
@@ -2657,5 +2659,13 @@
       "Tarkkaa sijaintia, kellonaikaa ja droonien määrää ei ilmoitettu tältä päivältä. Julkista varoitusta ei annettu."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egeanmeri: Kreikan raportissa kolme UAV:ta 3. joulukuuta",
+    "description": "Kreikan raportissa mainitaan 3 turkkilaisiksi kuvattua UAV:ta, 4 kansallisen ilmatilan loukkausta ja 5 erillistä rikkomusta Ateenan FIR-alueella. Yhteenottoa ei raportoitu.",
+    "summary": [
+      "Kreikan raportissa mainitaan 3 turkkilaisiksi kuvattua UAV:ta, 4 kansallisen ilmatilan loukkausta ja 5 erillistä rikkomusta Ateenan FIR-alueella. Yhteenottoa ei raportoitu."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

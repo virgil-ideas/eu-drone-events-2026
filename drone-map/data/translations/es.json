@@ -92,9 +92,10 @@
     "description": "Entre el 31 de marzo y el 1 de abril de 2026 se notificaron drones y restos en el condado de Tartu (Estonia), con un hallazgo aparte en Finlandia. Estonia valoró sus casos como ucranianos.",
     "summary": [
       "Esta agrupación conservada combina la actividad y los restos notificados en Estonia con la recuperación de un dron en Finlandia el 31 de marzo de 2026. La investigación final finlandesa sitúa esa recuperación en Pyhäjärvi, en Parikkala, y establece el origen ucraniano y la entrada no autorizada.",
-      "La recuperación en Finlandia es distinta de las dos caídas del 29 de marzo y del hallazgo posterior de Iitti. Se desconoce la hora de su entrada. El componente estonio sigue siendo una agrupación sin resolver; sus avistamientos y objetos no se convierten en registros adicionales."
+      "La recuperación en Finlandia es distinta de las dos caídas del 29 de marzo y del hallazgo posterior de Iitti. Se desconoce la hora de su entrada. El componente estonio sigue siendo una agrupación sin resolver; sus avistamientos y objetos no se convierten en registros adicionales.",
+      "El 31 de marzo las autoridades estonias informaron de restos en Hammaste, municipio de Kastre. El ministro de Defensa estonio aludió después a una caída en el lago Peipus ese mismo día; no se ha establecido relación entre los relatos ni con Finlandia."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Un dron notificado como ruso se estrella en Galați (Rumanía) y causa daños materiales",
@@ -280,10 +281,10 @@
     "description": "Durante la noche del 3 de junio de 2026 presuntos drones activaron alertas en regiones fronterizas orientales de Letonia y Estonia. Respondieron cazas de la OTAN; el origen no está confirmado.",
     "summary": [
       "Durante la noche del 3 de junio de 2026 una presunta actividad de drones (UAV) activó alertas en las regiones fronterizas orientales de Letonia y de Estonia. Se emitieron avisos a la población y respondieron cazas de la OTAN. No se publicaron las trayectorias de vuelo precisas.",
-      "El número y la identidad de los objetos siguen sin resolverse. Se sospechó un origen extranjero, pero no se ha establecido para cada objeto, y no se han notificado restos ni una atribución definitiva.",
+      "El origen y el número de objetos siguen sin aclararse. Las primeras comprobaciones no hallaron restos. Las autoridades estonias confirmaron después un hallazgo en Rõuge; no se ha confirmado su vínculo con las alertas del 3 de junio.",
       "No se confirmaron impactos ni víctimas. Las alertas en los dos países se tratan como una única agrupación transfronteriza, porque las trayectorias individuales no pueden contarse de forma fiable."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Un dron marino llega al puerto de Constanza, en Rumanía, y más tarde se autodetona",
@@ -2196,9 +2197,10 @@
       "Reuters informó el 18 de noviembre de que dos fuentes anónimas de seguridad marítima atribuyeron el ataque a un sistema no tripulado. Repitió el relato del gobernador sobre cuatro impactos sin establecer el tipo de dron ni el operador. Reuters describió el buque como hundido, pero no aportó ninguna hora de observación más reciente que resolviera los informes anteriores sobre su estado.",
       "El NAVWARN 858/26 búlgaro da una observación posterior, a las 13:30 UTC del 19 de noviembre: el buque estaba escorado unos 45 grados, con el puente sumergido, a la deriva sin tripulación ni gobierno. No es una determinación del estado final ni de la causa.",
       "El NAVWARN 865/26 informa de que a las 12:38 UTC del 21 de noviembre el GAS HUSKY seguía sin tripulación y a la deriva, muy escorado y con el puente sumergido. La observación no establece un hundimiento ni el mecanismo original.",
-      "Las autoridades filipinas habían informado de que dos tripulantes heridos se recuperaban tras recibir tratamiento. The Manila Times, citando al Departamento de Trabajadores Migrantes de Filipinas, informó de la despedida en el aeropuerto de Varna de los 19 tripulantes filipinos el 25 de noviembre. Se esperaba que dos grupos llegaran a Manila el 26 de noviembre, hora de Filipinas; su llegada no se había confirmado de forma independiente en el momento de esta revisión. Esto no establece el estado final del buque ni la causa original."
+      "Las autoridades filipinas habían informado de que dos tripulantes heridos se recuperaban tras recibir tratamiento. The Manila Times, citando al Departamento de Trabajadores Migrantes de Filipinas, informó de la despedida en el aeropuerto de Varna de los 19 tripulantes filipinos el 25 de noviembre. Se esperaba que dos grupos llegaran a Manila el 26 de noviembre, hora de Filipinas; su llegada no se había confirmado de forma independiente en el momento de esta revisión. Esto no establece el estado final del buque ni la causa original.",
+      "En entrevistas publicadas por POLITICO el 2 de diciembre, tripulantes dijeron creer que cuatro drones marítimos alcanzaron al GAS HUSKY. Sus testimonios no confirman la causa ni identifican a un operador."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeo · Seis UAV en el registro griego del 17 de noviembre",
@@ -2657,5 +2659,13 @@
       "No se informó del lugar exacto, la hora ni el número de drones de ese día. No se emitió un aviso público."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egeo: un informe griego registra tres UAV el 3 de diciembre",
+    "description": "Un informe griego registra 3 UAV descritos como turcos, 4 violaciones del espacio aéreo nacional y 5 infracciones distintas en la FIR de Atenas. No se notificó ningún enfrentamiento.",
+    "summary": [
+      "Un informe griego registra 3 UAV descritos como turcos, 4 violaciones del espacio aéreo nacional y 5 infracciones distintas en la FIR de Atenas. No se notificó ningún enfrentamiento."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }

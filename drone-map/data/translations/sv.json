@@ -92,9 +92,10 @@
     "description": "Den 31 mars–1 april 2026 rapporterades drönare och vrakdelar i Tartu län i Estland, med ett separat fynd i Finland. Estland bedömde sina fall som ukrainska.",
     "summary": [
       "Det här bibehållna klustret kombinerar estnisk aktivitet och rapportering om vrakdelar med ett finskt drönarfynd den 31 mars 2026. Den finska slutliga utredningen förlägger fyndet till Pyhäjärvi i Parikkala och fastställer ukrainskt ursprung och otillåten inflygning.",
-      "Det finska fyndet är skilt från de två nedstörtningarna den 29 mars och det senare fyndet i Iitti. Tidpunkten för inflygningen är fortfarande okänd. Den estniska delen kvarstår som ett olöst kluster; dess observationer och föremål omvandlas inte till ytterligare registreringar."
+      "Det finska fyndet är skilt från de två nedstörtningarna den 29 mars och det senare fyndet i Iitti. Tidpunkten för inflygningen är fortfarande okänd. Den estniska delen kvarstår som ett olöst kluster; dess observationer och föremål omvandlas inte till ytterligare registreringar.",
+      "Estniska myndigheter rapporterade den 31 mars om vrakdelar i Hammaste, Kastre kommun. Estlands försvarsminister nämnde senare ett nedslag vid Peipussjön samma dag; inget samband mellan uppgifterna eller med Finland har fastställts."
     ],
-    "basis": "c4799b66463e3aa8"
+    "basis": "a44b3ff97ebbb5c8"
   },
   "E011": {
     "headline": "Drönare som uppges vara rysk störtar i Galați i Rumänien och skadar egendom",
@@ -280,10 +281,10 @@
     "description": "Under natten den 3 juni 2026 utlöste misstänkta drönare larm i de östra gränsregionerna i Lettland och Estland. NATO-stridsflygplan svarade; ursprunget är obekräftat.",
     "summary": [
       "Under natten den 3 juni 2026 utlöste misstänkt drönaraktivitet (UAV) larm i de östra gränsregionerna i både Lettland och Estland. Civila varningar utfärdades och NATO-stridsflygplan svarade. Exakta flygvägar offentliggjordes inte.",
-      "Antalet föremål och deras identitet är fortfarande olösta. Ett utländskt ursprung misstänktes men har inte fastställts för varje föremål, och inga vrakdelar och ingen slutgiltig tillskrivning har rapporterats.",
+      "Föremålens ursprung och antal är fortfarande oklara. De omedelbara kontrollerna fann inga vrakdelar. Estniska myndigheter bekräftade senare ett fynd av vrakdelar i Rõuge; ett samband med varningarna den 3 juni är inte bekräftat.",
       "Inget nedslag och inga offer bekräftades. Larmen i de två länderna behandlas som ett gränsöverskridande kluster, eftersom enskilda färdvägar inte kan räknas på ett tillförlitligt sätt."
     ],
-    "basis": "48bfd26095187524"
+    "basis": "013bbba5110a564b"
   },
   "E030": {
     "headline": "Havsdrönare når hamnen i Constanța i Rumänien och detonerar senare av sig själv",
@@ -2196,9 +2197,10 @@
       "Reuters rapporterade den 18 november att två icke namngivna källor inom sjösäkerhet tillskrev angreppet ett obemannat system. Byrån upprepade guvernörens redogörelse om fyra nedslag utan att fastställa drönartyp eller operatör. Reuters beskrev fartyget som sjunket men angav ingen nyare observationstid som kunde lösa de tidigare rapporterna om dess skick.",
       "Bulgariens NAVWARN 858/26 anger en senare observation klockan 13:30 UTC den 19 november: fartyget hade omkring 45 graders slagsida, bryggan var under vatten och det drev utan besättning eller styrning. Detta är inget fastställande av slutligt skick eller orsak.",
       "NAVWARN 865/26 rapporterar att GAS HUSKY klockan 12:38 UTC den 21 november fortfarande var obemannat och på drift, med kraftig slagsida och bryggan under vatten. Observationen fastställer inte någon sjunkning eller den ursprungliga mekanismen.",
-      "Filippinska myndigheter hade rapporterat att två skadade besättningsmedlemmar återhämtade sig efter behandling. The Manila Times rapporterade, med hänvisning till Filippinernas departement för migrantarbetare, om avskedet på flygplatsen i Varna för de 19 filippinska besättningsmedlemmarna den 25 november. Två grupper väntades nå Manila den 26 november, filippinsk tid; deras ankomst var inte oberoende bekräftad vid denna granskning. Detta fastställer inte fartygets slutliga skick eller den ursprungliga orsaken."
+      "Filippinska myndigheter hade rapporterat att två skadade besättningsmedlemmar återhämtade sig efter behandling. The Manila Times rapporterade, med hänvisning till Filippinernas departement för migrantarbetare, om avskedet på flygplatsen i Varna för de 19 filippinska besättningsmedlemmarna den 25 november. Två grupper väntades nå Manila den 26 november, filippinsk tid; deras ankomst var inte oberoende bekräftad vid denna granskning. Detta fastställer inte fartygets slutliga skick eller den ursprungliga orsaken.",
+      "I intervjuer som POLITICO publicerade den 2 december sade besättningsmedlemmar att de trodde att fyra sjödrönare träffade GAS HUSKY. Uppgifterna bekräftar inte orsaken och identifierar ingen operatör."
     ],
-    "basis": "2e8a41b9e0e20de5"
+    "basis": "08080195b957d3aa"
   },
   "N179": {
     "headline": "Egeiska havet · Sex UAV i grekiskt register för den 17 november",
@@ -2657,5 +2659,13 @@
       "Exakt plats, tid och antal drönare den dagen uppgavs inte. Ingen offentlig varning utfärdades."
     ],
     "basis": "a38eab6640ee7708"
+  },
+  "N231": {
+    "headline": "Egeiska havet: grekisk rapport listar tre UAV den 3 december",
+    "description": "En grekisk rapport anger 3 UAV som beskrivs som turkiska, 4 kränkningar av nationellt luftrum och 5 separata överträdelser i Atens FIR. Ingen stridskontakt rapporterades.",
+    "summary": [
+      "En grekisk rapport anger 3 UAV som beskrivs som turkiska, 4 kränkningar av nationellt luftrum och 5 separata överträdelser i Atens FIR. Ingen stridskontakt rapporterades."
+    ],
+    "basis": "8b606edaa03c24d8"
   }
 }
