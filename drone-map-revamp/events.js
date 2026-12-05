@@ -1023,6 +1023,48 @@ window.DRONE_DATA = {
       "page": "events/2026-04-16-smuggling-drone-kiemenai-lithuania/"
     },
     {
+      "id": "N234",
+      "title": "Katra · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-04-21",
+      "dateLabel": "2026-04-21",
+      "dateBasis": "Tuesday in the VSAT release of 22 April.",
+      "countries": "Lithuania",
+      "location": "Katra locality, Čepkeliai reserve, Varėna district.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Criminal cargo operation; drone and cargo recovery",
+      "category": "recovery",
+      "stages": [
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 54.02,
+          "lng": 24.5,
+          "precision": "region",
+          "label": "Katra locality, Čepkeliai reserve, Varėna district. — broad area"
+        }
+      ],
+      "positionNote": "Approximate regional reference, not the recovery coordinates, crossing point or a flight path.",
+      "vehicle": "One smuggling drone; model not reported.",
+      "attribution": "VSAT treats this as criminal smuggling. Operator and any state role are not established.",
+      "route": "VSAT describes the aircraft as arriving from Belarus; exact crossing and flight path not published.",
+      "circumstances": "Guards found one aircraft and three cargo parcels during a search. The entry time and whether the aircraft was intercepted in flight were not established.",
+      "payload": "600 Belarus-stamped cigarette packs.",
+      "impact": "One aircraft and cargo recovered; no injury or third-party damage reported.",
+      "response": "Lithuanian border guards recovered the aircraft and cargo.",
+      "uncertainty": "Exact launch point and timing not published. No kinetic shoot-down established.",
+      "deduplication": "Separate from Kiemėnai N204. The annual aircraft tally is non-additive.",
+      "provenance": "Original VSAT release read during the 5 December review.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U546][U546]",
+      "sources": [
+        "U546"
+      ],
+      "page": "events/2026-04-21-smuggling-drone-recovered-katra-cepkeliai-lithuania/"
+    },
+    {
       "id": "E011",
       "dateLabel": "2026-04-25",
       "dateBasis": "Crash and disposal 25 April; EEST",
@@ -1150,6 +1192,93 @@ window.DRONE_DATA = {
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-04-26-explosive-drone-debris-luncavita-vacareni-romania/"
+    },
+    {
+      "id": "N235",
+      "title": "Ūta · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-05-01",
+      "dateLabel": "2026-05-01",
+      "dateBasis": "First case, on Friday evening, in the VSAT release of Monday 4 May.",
+      "countries": "Lithuania",
+      "location": "Šalčininkai district: observed near Versekėlė, recovered near Ūta.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; criminal cargo operation; seizure",
+      "category": "flight",
+      "stages": [
+        "flight",
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 54.29,
+          "lng": 25.39,
+          "precision": "region",
+          "label": "Šalčininkai district — broad area"
+        }
+      ],
+      "positionNote": "Approximate regional reference, not the recovery coordinates, crossing point or a flight path.",
+      "vehicle": "One smuggling drone; model not reported.",
+      "attribution": "VSAT treats this as criminal smuggling. Operator and any state role are not established.",
+      "route": "VSAT reported seeing the aircraft moving from the border farther into Lithuania; exact track and launch site not reported.",
+      "circumstances": "Guards recovered one drone with an attached parcel. This was the first of two time-separated aircraft in the release.",
+      "payload": "200 Belarus-stamped cigarette packs.",
+      "impact": "One aircraft and cargo recovered; no injury or third-party damage reported.",
+      "response": "Lithuanian border guards recovered the aircraft and cargo.",
+      "uncertainty": "Exact launch point and timing not published. No kinetic shoot-down established.",
+      "deduplication": "Distinct from the second operation near Aklė and the September Ūta N049 case. The annual aircraft tally is non-additive.",
+      "provenance": "Original VSAT release read during the 5 December review.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U547][U547]",
+      "sources": [
+        "U547"
+      ],
+      "page": "events/2026-05-01-smuggling-drone-recovered-uta-versekele-lithuania/"
+    },
+    {
+      "id": "N236",
+      "title": "Aklė · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-05-01",
+      "dateLabel": "2026-05-01 to 2026-05-02",
+      "dateBasis": "The second aircraft appeared less than three hours after the first on Friday evening; midnight boundary unspecified.",
+      "countries": "Lithuania",
+      "location": "Šalčininkai district: observed near Prūdelis, recovered near Aklė.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; criminal cargo operation; seizure",
+      "category": "flight",
+      "stages": [
+        "flight",
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 54.29,
+          "lng": 25.39,
+          "precision": "region",
+          "label": "Šalčininkai district — broad area"
+        }
+      ],
+      "positionNote": "Approximate regional reference, not the recovery coordinates, crossing point or a flight path.",
+      "vehicle": "One smuggling drone; model not reported.",
+      "attribution": "VSAT treats this as criminal smuggling. Operator and any state role are not established.",
+      "route": "VSAT describes the load as coming from Belarus; exact crossing and flight path not published.",
+      "circumstances": "Guards recovered one aircraft in a field and one parcel beside it. VSAT opened separate proceedings for the two aircraft.",
+      "payload": "1,000 Belarus-stamped cigarette packs.",
+      "impact": "One aircraft and cargo recovered; no injury or third-party damage reported.",
+      "response": "Lithuanian border guards recovered the aircraft and cargo.",
+      "uncertainty": "Exact launch point and timing not published. No kinetic shoot-down established.",
+      "deduplication": "Distinct from the earlier Ūta recovery, the July Prūdelis N205 case, and the separate August Aklė report. The annual aircraft tally is non-additive.",
+      "provenance": "Original VSAT release read during the 5 December review.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U547][U547]",
+      "sources": [
+        "U547"
+      ],
+      "endDate": "2026-05-02",
+      "page": "events/2026-05-01-smuggling-drone-recovered-akle-prudelis-lithuania/"
     },
     {
       "id": "N164",
@@ -2023,8 +2152,8 @@ window.DRONE_DATA = {
       "vehicle": "Number and identity unresolved",
       "attribution": "Foreign origin suspected, not established for each object",
       "route": "Routes unspecified",
-      "circumstances": "Border-region alerts in both countries. Immediate Estonian checks found no wreckage. The Internal Security Service later confirmed that a resident found drone wreckage in Rõuge municipality.",
-      "payload": "Not reported",
+      "circumstances": "Border-region alerts in both countries. Immediate Estonian checks found no wreckage. The Internal Security Service later confirmed that a resident found drone wreckage in Rõuge municipality. The Estonian Internal Security Service told ERR that it received the report of the Rõuge find on the evening of 10 June. ERR published the account on 22 June. Neither date establishes when the object fell.",
+      "payload": "The Estonian Internal Security Service reported an explosive device on the subsequently recovered Rõuge object. This does not establish the payload of any object detected during the 3 June alerts.",
       "impact": "No confirmed impact or casualties in prior record",
       "response": "Warnings and NATO fighter response.",
       "uncertainty": "Origin and count unresolved. The Estonian defence minister’s 10 July reply says the wreckage could match the 3 June radar detection, pending investigation. The fall date and link are not established.",
@@ -3542,6 +3671,48 @@ window.DRONE_DATA = {
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-08-16-drone-shot-down-baleni-cudalbi-galati-romania/"
+    },
+    {
+      "id": "N237",
+      "title": "Vosiūnai · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-08-19",
+      "dateLabel": "2026-08-19",
+      "dateBasis": "Wednesday in the VSAT release of Saturday 22 August.",
+      "countries": "Lithuania",
+      "location": "Near Vosiūnai, Švenčionys district; Lithuanian border area.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Criminal cargo operation; drone and cargo recovery",
+      "category": "recovery",
+      "stages": [
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 55.15,
+          "lng": 26.18,
+          "precision": "region",
+          "label": "Near Vosiūnai, Švenčionys district; Lithuanian border area. — broad area"
+        }
+      ],
+      "positionNote": "Approximate regional reference, not the recovery coordinates, crossing point or a flight path.",
+      "vehicle": "One smuggling drone; model not reported.",
+      "attribution": "VSAT treats this as criminal smuggling. Operator and any state role are not established.",
+      "route": "VSAT reports a Belarus-border smuggling operation; precise crossing, track and launch point not established for this aircraft.",
+      "circumstances": "VSAT recovered one drone and attached cargo. Two people were detained and administrative proceedings opened.",
+      "payload": "500 Belarus-stamped cigarette packs.",
+      "impact": "One aircraft and cargo recovered; no injury or third-party damage reported.",
+      "response": "Lithuanian border guards recovered the aircraft and cargo.",
+      "uncertainty": "Exact launch point and timing not published. No kinetic shoot-down established.",
+      "deduplication": "Separate date and district from the Tuesday Aklė recovery described in the same release. The annual aircraft tally is non-additive.",
+      "provenance": "Original VSAT release read during the 5 December review.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U548][U548]",
+      "sources": [
+        "U548"
+      ],
+      "page": "events/2026-08-19-smuggling-drone-recovered-vosiunai-lithuania/"
     },
     {
       "id": "E046",
@@ -9095,12 +9266,12 @@ window.DRONE_DATA = {
       "circumstances": "The Bulgarian defence ministry says the Navy surveillance system and a French patrol aircraft observed the surface-drone attack at 12:00 local on 28 October and three hits were observed. Varna Radio NAVWARN 759/26 identifies CONTSHIP JET and reports a surface-drone hit at 10:00 UTC. Included under the register’s existing offshore merchant-shipping treatment, not as a confirmed Bulgarian territorial incursion.",
       "payload": "Unknown; no separately established explosion count.",
       "impact": "All 18 crew were rescued according to Bulgarian defence and transport authorities, corroborating the earlier manager account. Varna Radio NAVWARN 768/26 confirms CONTSHIP JET sank at 20:30 UTC on 28 October at 43°07.80′N, 028°45.36′E. More than 20 containers were adrift, with flammable gases and liquids and other dangerous goods among the lost cargo. This official warning supersedes the earlier explicitly unconfirmed sinking report. Liberia’s maritime authority reported that the crew were safe, with no injuries reported, in a bulletin describing an unnamed vessel whose date, flag, class and reported three hits match the named Bulgarian accounts.",
-      "response": "The transport ministry reports an alert at 12:01 local and abandonment at 12:13 on 28 October; at 12:53 eight crew were aboard a Navy cutter and ten in a lifeboat. The defence ministry says three naval ships deployed immediately and all 18 crew were rescued by 13:45 local. These official accounts supersede reliance on the manager-only safety statement. Eftimov told bTV that the Navy had warned ships in the area roughly half an hour before the attack. On 1 November NAVWARN779 reported four containers east of Burgas Bay at 08:55 UTC; NAVWARN780 reported a container at 12:20 UTC. BNR described the four as probably from CONTSHIP JET, but the notices themselves do not identify a vessel. On 2 November the Bulgarian transport ministry reported a container washed ashore near Tsarevo; border police secured the area and the military prosecutor was notified. At the time the cargo was identified only from the label. Origin and condition remained under investigation; the ministry initially announced planned environmental sampling. BNT later reported that water samples had been taken on 2 November, with results expected within five days; no pollution result was reported. On 3 November Burgas Regional Administration reported three objects under monitoring: the Oasis–Arapya container, a visibly empty tank at Kamennite Korabi near Sinemorets, and another container near Butamyata. It cited manifest information describing non-hazardous cargo and an empty tank, while the CONTSHIP JET association remained under investigation. Butamyata samples were taken for heavy-metal testing; no current leakage data was reported. Guarding continued while rough seas delayed removal. In bTV’s 4 November interview, the Burgas governor said weather and access continued to hamper retrieval. The third drifting container’s exact position was unknown; Turkish waters were only a probable location. In a Maritime.bg interview reproduced by Vesti on 7 November, the unnamed French Atlantique 2 commander said the vessel and Varna coordination center were warned about 40–60 minutes before the strike and advised the crew to prepare and leave the engine room. He described the aircraft as surveillance-only, unable to intercept. On 8 November BNT reported that environmental and basin authorities had sampled seawater and bag contents at Lipite Beach, with results expected the following week. Tsarevo municipality reported on 12 November that crews had cleared bags of red pepper from both Lipite beaches. The cargo’s association with CONTSHIP JET remained provisional, and the announcement did not provide laboratory results. On 24 November authorities opened the container that had washed ashore near Tsarevo on 2 November. The Burgas governor told BTA it held about 80 boxes of Christmas decorations matching the manifest. Contships Management told Reuters it could not confirm the container had been aboard CONTSHIP JET. The opening does not establish the source ship, other cargo or pollution results.",
+      "response": "The transport ministry reports an alert at 12:01 local and abandonment at 12:13 on 28 October; at 12:53 eight crew were aboard a Navy cutter and ten in a lifeboat. The defence ministry says three naval ships deployed immediately and all 18 crew were rescued by 13:45 local. These official accounts supersede reliance on the manager-only safety statement. Eftimov told bTV that the Navy had warned ships in the area roughly half an hour before the attack. On 1 November NAVWARN779 reported four containers east of Burgas Bay at 08:55 UTC; NAVWARN780 reported a container at 12:20 UTC. BNR described the four as probably from CONTSHIP JET, but the notices themselves do not identify a vessel. On 2 November the Bulgarian transport ministry reported a container washed ashore near Tsarevo; border police secured the area and the military prosecutor was notified. At the time the cargo was identified only from the label. Origin and condition remained under investigation; the ministry initially announced planned environmental sampling. BNT later reported that water samples had been taken on 2 November, with results expected within five days; no pollution result was reported. On 3 November Burgas Regional Administration reported three objects under monitoring: the Oasis–Arapya container, a visibly empty tank at Kamennite Korabi near Sinemorets, and another container near Butamyata. It cited manifest information describing non-hazardous cargo and an empty tank, while the CONTSHIP JET association remained under investigation. Butamyata samples were taken for heavy-metal testing; no current leakage data was reported. Guarding continued while rough seas delayed removal. In bTV’s 4 November interview, the Burgas governor said weather and access continued to hamper retrieval. The third drifting container’s exact position was unknown; Turkish waters were only a probable location. In a Maritime.bg interview reproduced by Vesti on 7 November, the unnamed French Atlantique 2 commander said the vessel and Varna coordination center were warned about 40–60 minutes before the strike and advised the crew to prepare and leave the engine room. He described the aircraft as surveillance-only, unable to intercept. On 8 November BNT reported that environmental and basin authorities had sampled seawater and bag contents at Lipite Beach, with results expected the following week. Tsarevo municipality reported on 12 November that crews had cleared bags of red pepper from both Lipite beaches. The cargo’s association with CONTSHIP JET remained provisional, and the announcement did not provide laboratory results. On 24 November authorities opened the container that had washed ashore near Tsarevo on 2 November. The Burgas governor told BTA it held about 80 boxes of Christmas decorations matching the manifest. Contships Management told Reuters it could not confirm the container had been aboard CONTSHIP JET. The opening does not establish the source ship, other cargo or pollution results. On 4 December, Burgas Governor Diko Dikov told NOVA that storm waves had moved the previously reported Korabite tank container to the shore at Sinemorets. He described it as empty; ownership could not be established and removal was planned. The association with CONTSHIP JET remains provisional.",
       "uncertainty": "The official observation account and navigation warning support the attack, location and rescue, not a technical model or operator identification. Ambrey’s video-based design assessment reported by Reuters remains provisional. The minister reported three maritime drones, while the defence ministry describes three observed hits; neither creates separate occurrences. Operator, launch point and motive remain unknown. The sinking is confirmed by NAVWARN 768/26, but its later position is not the strike location. Neither the wreck nor cargo drift establishes a new drone incursion. The Burgas sightings are not a unique additive container total; vessel association remains provisional and no new pollution finding is established. The Tsarevo container is a provisional cargo-hazard follow-up, not a confirmed CONTSHIP JET container, drone recovery or pollution finding. The 3 November manifest information and visual tank assessment are attributed official reports, not verified physical contents or laboratory clearance. The three objects under monitoring are a dated operational count, not a cumulative total of lost containers. The regional authority locates the tank at Kamennite Korabi near Sinemorets; earlier Silistar reporting is not treated as a separate object. The 4 November governor interview supplies no laboratory result or confirmed position for the drifting container. The French commander’s warning interval is an attributed interview account, not a reconciled operational timeline; he could not assess whether other assets had time to respond. The 8 November Lipite bags and damaged container remain only provisionally associated with this vessel; the governor said investigators must establish the connection. Sampling is not laboratory clearance, and the nearby aircraft discovery N145 is not evidence of a connection to this attack. The 24 November opening establishes only the contents of the Oasis–Arapya container, not its origin or environmental findings.",
       "deduplication": "One CONTSHIP JET occurrence, distinct from KHORYV, CHELSEA 3 and earlier ship attacks. Three reported drones, impacts and abandonment are not separate event records.",
       "provenance": "Added 28 October after direct BGNES and Sofia Globe browser reads and Chernomore body review. Original research snapshots unchanged. Reviewed 29 October against Bulgarian defence and transport ministries and Varna Radio navigation warnings; official rescue and reported strike position incorporated. Overnight sinking reporting retained as unconfirmed. Reviewed 30 October against Varna Radio NAVWARN 768/26: sinking confirmed for 28 October 20:30 UTC; original strike anchor and offshore classification retained. Reviewed 31 October against Reuters’ 29 October interview reporting via its StreetInsider syndication; provisional technical assessment added without changing operator certainty, occurrence date or geography. Reviewed 2 November against current Varna Radio NAVWARN779/780 and BNR’s provisional vessel association. Reviewed 3 November against the transport ministry’s 2 November Tsarevo notice; unconfirmed vessel association and labelled-versus-verified cargo distinction retained. Later BNT reporting confirms sampling took place on 2 November, with results pending. Reviewed 4 November against the 3 November Burgas Regional Administration statement; subsequent cargo-monitoring information added without changing the strike date, offshore anchor or unresolved vessel association. November 2 and November 3 sampling are distinct; no laboratory result is established. Reviewed 5 November against bTV’s 4 November governor interview; cargo follow-up remains provisional and non-additive. Vesti’s 7 November reproduction reviewed 8 November; original Maritime.bg interview unavailable. Lipite cargo follow-up directly reviewed 9 November against BNT. Reviewed the November 2 flag-state bulletin and November 12 municipal report on 22 November. The flag-state location description differs; the existing offshore anchor is unchanged.",
       "classificationNote": "Red Strike for reported damaging maritime-drone attack. Offshore context explicitly separated from confirmed territorial incursions.",
-      "sourceReferences": "[U180][U180]; [U181][U181]; [U182][U182]; [U185][U185]; [U186][U186]; [U187][U187]; [U188][U188]; [U189][U189]; [U190][U190]; [U203][U203]; [U206][U206]; [U212][U212]; [U214][U214]; [U219][U219]; [U222][U222]; [U225][U225]; [U250][U250]; [U260][U260]; [U426][U426]; [U427][U427]; [U466][U466]; [U467][U467]",
+      "sourceReferences": "[U180][U180]; [U181][U181]; [U182][U182]; [U185][U185]; [U186][U186]; [U187][U187]; [U188][U188]; [U189][U189]; [U190][U190]; [U203][U203]; [U206][U206]; [U212][U212]; [U214][U214]; [U219][U219]; [U222][U222]; [U225][U225]; [U250][U250]; [U260][U260]; [U426][U426]; [U427][U427]; [U466][U466]; [U467][U467]; [U549][U549]",
       "sources": [
         "U180",
         "U181",
@@ -9123,7 +9294,8 @@ window.DRONE_DATA = {
         "U426",
         "U427",
         "U466",
-        "U467"
+        "U467",
+        "U549"
       ],
       "page": "events/2026-10-28-contship-jet-maritime-drone-strike-kaliakra-bulgaria/"
     },
@@ -9248,15 +9420,16 @@ window.DRONE_DATA = {
       "circumstances": "MApN radar detected unauthorized entries that evening.",
       "payload": "Unknown.",
       "impact": "No aerial-vehicle crash reported at publication; final outcome unresolved. Iași airport director told AGERPRES that temporary county airspace closure diverted the Wizz Air Eindhoven flight, scheduled to arrive at 18:25 local, to Suceava.",
-      "response": "Four F-16s and an IAR-330 SOCAT launched. Six-county public warnings ended at 19:19 local.",
+      "response": "Four F-16s and an IAR-330 SOCAT launched. Six-county public warnings ended at 19:19 local. In a 4 December Radio România Iași interview, Col. Răzvan Marinescu said the four jets launched in two successive pairs. Romanian aircraft accompanied one drone until it exited without engaging it, citing civilian safety. Authorities searched for the second drone after losing radar contact; its final fate remains unconfirmed.",
       "uncertainty": "Official confirmation of entry, not of attribution, engagement or crash. End of warnings does not establish final drone fate.",
       "deduplication": "One evening occurrence with two reported UAVs. Individual drones, launches and alerts are not separate event rows without distinct-episode evidence. Separate from September 8 northeastern Romania record E056.",
       "provenance": "MApN release 352 of 31 October, reviewed 1 November during a partial EU27 check. Airport-disruption follow-up checked against AGERPRES on 2 November.",
       "classificationNote": "Flight only: launches do not establish weapons engagement, and last observation does not establish a crash.",
-      "sourceReferences": "[U207][U207]; [U211][U211]",
+      "sourceReferences": "[U207][U207]; [U211][U211]; [U551][U551]",
       "sources": [
         "U207",
-        "U211"
+        "U211",
+        "U551"
       ],
       "page": "events/2026-10-31-two-drone-entries-northeastern-romania/"
     },
@@ -11110,18 +11283,18 @@ window.DRONE_DATA = {
         }
       ],
       "positionNote": "Approximate map anchor converted from ARN176/2026 coordinates; marks the grounding, not the September attack or a reconstructed drift track.",
-      "vehicle": "MARIAM M, Tanzania-flagged cargo vessel, reported abandoned without crew or cargo aboard.",
+      "vehicle": "MARIAM M (IMO 9167667), Tanzania-flagged cargo vessel, reported abandoned without crew or cargo aboard.",
       "attribution": "Operator responsible for the earlier drone strike is unresolved in the reviewed sources. Romanian drift and grounding are not attributed to a new attack.",
       "route": "Ukrainian anchorage → Romanian waters → Vadu coast. Intermediate track not reconstructed.",
       "circumstances": "ANR says a September drone strike in Ukrainian territorial waters left the vessel anchored. Its anchor broke on 14 November. Currents carried it into Romanian waters, where MRCC monitored it. It grounded at Vadu on 16 November before towing could begin.",
       "payload": "No new drone or explosive payload reported in the Romanian grounding.",
       "impact": "Vessel grounded and became a navigation hazard. No new casualties reported in Romania; September attack casualties are not counted here.",
-      "response": "Navigation warning issued. SAR ARTEMIS found the ship already grounded on 16 November. The owner contracted COREMAR for refloating. On 19 November, ProTV observed the ship begin moving during the recovery operation; Replica Online subsequently reported that two tugs pulled it clear of the grounding area. Later on 19 November, ProTV reported that it moved about 100 metres before grounding again on another sandbar. The ship agent said the stern remained on sand. The vessel was anchored and salvage paused around nightfall. On 22 November, ProTV reported that three tugs turned the vessel toward open water, but it partially grounded again and work paused at nightfall.",
+      "response": "Navigation warning issued. SAR ARTEMIS found the ship already grounded on 16 November. The owner contracted COREMAR for refloating. On 19 November, ProTV observed the ship begin moving during the recovery operation; Replica Online subsequently reported that two tugs pulled it clear of the grounding area. Later on 19 November, ProTV reported that it moved about 100 metres before grounding again on another sandbar. The ship agent said the stern remained on sand. The vessel was anchored and salvage paused around nightfall. On 22 November, ProTV reported that three tugs turned the vessel toward open water, but it partially grounded again and work paused at nightfall. On 3 December, TVR reported that storms had pushed the still-grounded vessel closer to shore and that a further tow depended on weather. The reported distance was not a surveyed position.",
       "uncertainty": "Exact Romanian entry time and complete drift track unknown. The 19 and 22 November operations did not establish salvage completion. Final berth and environmental outcome remain unverified. Shoreline video shows aftermath, not a strike.",
       "deduplication": "One Romanian drift-and-grounding occurrence. The September Ukrainian attack is background, not an additional EU strike. Later salvage or condition reports update this record.",
       "provenance": "Added 18 November from ARN176, ANR/ARSVOM reporting and user-shared video. Promoted from watchlist after explicit inclusion of the vessel’s arrival in Romanian waters. Full ProTV and Replica Online recovery reports read 19 November; no separate authority or salvor completion statement located. Evening ProTV follow-up read 20 November; it supersedes any implication that the first pull completed salvage. Later 22 November response developments reviewed 23 November.",
       "classificationNote": "Alert / other (gray): drone-related maritime aftermath within Romania. Not classified as a strike, drone crash or fresh drone incursion.",
-      "sourceReferences": "[U379][U379]; [U380][U380]; [U381][U381]; [U382][U382]; [U390][U390]; [U391][U391]; [U396][U396]; [U433][U433]",
+      "sourceReferences": "[U379][U379]; [U380][U380]; [U381][U381]; [U382][U382]; [U390][U390]; [U391][U391]; [U396][U396]; [U433][U433]; [U550][U550]; [U553][U553]",
       "sources": [
         "U379",
         "U380",
@@ -11130,7 +11303,9 @@ window.DRONE_DATA = {
         "U390",
         "U391",
         "U396",
-        "U433"
+        "U433",
+        "U550",
+        "U553"
       ],
       "page": "events/2026-11-16-mariam-m-drifts-ashore-vadu-romania/"
     },
@@ -12411,6 +12586,94 @@ window.DRONE_DATA = {
         "U536"
       ],
       "page": "events/2026-12-03-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N233",
+      "title": "Zablatiškės · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-12-03",
+      "dateLabel": "2026-12-03",
+      "dateBasis": "Thursday in the 4 December release; exact time unavailable.",
+      "countries": "Lithuania",
+      "location": "Švenčionys district: response near Zablatiškės–Vidutinė; recovery between Zablatiškės and Petrošiškės.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; criminal cargo operation; seizure",
+      "category": "flight",
+      "stages": [
+        "flight",
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 55.15,
+          "lng": 26.18,
+          "precision": "region",
+          "label": "Švenčionys district — broad area"
+        }
+      ],
+      "positionNote": "Approximate regional reference, not the recovery coordinates, crossing point or a flight path.",
+      "vehicle": "One smuggling drone; model not reported.",
+      "attribution": "VSAT treats this as criminal smuggling. Operator and any state role are not established.",
+      "route": "VSAT reports entry into Lithuania near the Belarus border. Exact crossing point and launch location unknown.",
+      "circumstances": "VSAT reports one inbound aircraft brought down and recovered with its attached cargo. The other aircraft mentioned in the report was used by the guards for the search.",
+      "payload": "250 Belarus-stamped cigarette packs.",
+      "impact": "One aircraft and cargo recovered; no injury or third-party damage reported.",
+      "response": "Lithuanian border guards recovered the aircraft and cargo.",
+      "uncertainty": "Exact launch point and timing not published. No kinetic shoot-down established.",
+      "deduplication": "Distinct from N225 in the same district and from the September Tausiūnai recovery. The annual aircraft tally is non-additive.",
+      "provenance": "Original VSAT release read during the 5 December review.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U545][U545]",
+      "sources": [
+        "U545"
+      ],
+      "page": "events/2026-12-03-smuggling-drone-recovered-zablatiskes-lithuania/"
+    },
+    {
+      "id": "N232",
+      "title": "Aegean · 4 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-04",
+      "dateLabel": "4 December 2026",
+      "dateBasis": "Greek local date in the dated report.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean, per Veteranos.",
+      "status": "Dated Greek daily activity figures reproduced by Veteranos",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Six UAVs described as Turkish; models not reported. One crewed CN-235 was listed separately.",
+      "attribution": "The Greek report describes Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+      "route": "Not established.",
+      "circumstances": "The table attributes two Greek national-airspace violations and seven Athens FIR infringements to six UAVs. A crewed CN-235 accounted for one additional FIR infringement, not included in the UAV subtotal.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "The report describes routine identification and interception and lists no engagements.",
+      "uncertainty": "One dated press table; the original military publication, individual tracks, locations and timings were not independently verified.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Veteranos daily table read 5 December; not independent tracking.",
+      "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+      "reported_UAVs": 6,
+      "reported_airspace_violations": 2,
+      "reported_FIR_infractions": 7,
+      "sourceReferences": "[U544][U544]",
+      "sources": [
+        "U544"
+      ],
+      "page": "events/2026-12-04-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -12630,17 +12893,18 @@ window.DRONE_DATA = {
       "vehicle": "No aircraft or incident count.",
       "status": "Planned regional security response — NOT an incident",
       "attribution": "European Commission, deputy prime minister Marian Neacșu, Bulgarian Defence Ministry, Romanian President Nicușor Dan and Romanian Interior Ministry.",
-      "circumstances": "The Commission announced up to EUR 50 million for a Black Sea Maritime Security Hub, with a joint working group to develop its concept and work plan. Romania and Bulgaria are intended co-hosts, across Constanța and Varna facilities. In his 17 November interview, Neacșu said a building had been identified and projected partial operation around summer 2027 and full operation in early 2028. On 20 November Bulgaria’s Defence Ministry said a bilateral memorandum was still due to be signed; no signing date or operational launch was reported. On 2 December, President Nicușor Dan said Romania and Bulgaria were drafting a memorandum to divide responsibilities and aimed to sign it toward year-end. He projected activity from a provisional Romanian facility in spring 2027 and committed to a permanent Constanța site in autumn 2028. Romania’s Interior Ministry separately said the presidents visited the existing Coast Guard SCOMAR centre and watched a maritime exercise, not an opening of the planned hub.",
+      "circumstances": "The Commission announced up to EUR 50 million for a Black Sea Maritime Security Hub, with a joint working group to develop its concept and work plan. Romania and Bulgaria are intended co-hosts, across Constanța and Varna facilities. In his 17 November interview, Neacșu said a building had been identified and projected partial operation around summer 2027 and full operation in early 2028. On 20 November Bulgaria’s Defence Ministry said a bilateral memorandum was still due to be signed; no signing date or operational launch was reported. On 2 December, President Nicușor Dan said Romania and Bulgaria were drafting a memorandum to divide responsibilities and aimed to sign it toward year-end. He projected activity from a provisional Romanian facility in spring 2027 and committed to a permanent Constanța site in autumn 2028. Romania’s Interior Ministry separately said the presidents visited the existing Coast Guard SCOMAR centre and watched a maritime exercise, not an opening of the planned hub. On 4 December Romania and Norway discussed whether EEA and Norway Grants could support the joint hub. No award or timetable change was announced.",
       "uncertainty": "Dan’s provisional and permanent facility milestones are distinct from Neacșu’s November estimates for partial and full operation and from the Commission’s 2027 objective. The announcements establish neither a completed bilateral signature, an operational launch nor a confirmed delay.",
       "deduplication": "Non-additive policy context. Predates 14–15 November Sulina vessel reports; no causal link to those later occurrences or common attacker inferred.",
-      "sourceReferences": "[U323][U323]; [U324][U324]; [U383][U383]; [U410][U410]; [U533][U533]; [U534][U534]",
+      "sourceReferences": "[U323][U323]; [U324][U324]; [U383][U383]; [U410][U410]; [U533][U533]; [U534][U534]; [U552][U552]",
       "sources": [
         "U323",
         "U324",
         "U383",
         "U410",
         "U533",
-        "U534"
+        "U534",
+        "U552"
       ]
     },
     {
@@ -12696,11 +12960,12 @@ window.DRONE_DATA = {
       "status": "Non-additive VSAT aggregate",
       "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
       "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
-      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks.",
+      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. The body of VSAT’s 4 December release reports 76 interceptions in just over eleven months, although that release’s headline uses 75th. The earlier 75-through-November snapshot is retained; neither figure counts unique operations or attacks.",
       "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
-      "sourceReferences": "[U524][U524]",
+      "sourceReferences": "[U524][U524]; [U545][U545]",
       "sources": [
-        "U524"
+        "U524",
+        "U545"
       ]
     },
     {
@@ -17916,9 +18181,89 @@ window.DRONE_DATA = {
       "url": "https://digitallibrary.un.org/record/4132352/files/A_81_472--S_2026_882-EN.pdf#page=2",
       "dateLabel": "2026-11-02",
       "audit": "Identifies Royad Mammadov as IMO 9356969, also reported by Lloyd’s List. Ukraine describes the underlying operational reports as subject to verification; not a reconciliation of conflicting casualty reports."
+    },
+    "U544": {
+      "id": "U544",
+      "publisher": "Veteranos",
+      "title": "4 December Aegean daily UAV and crewed-aircraft activity",
+      "url": "https://veteranos.gr/aigaio-epta-tourkika-aeroskafi-sto-fir-athinon-paravaseis-apo-uav-cn-235/",
+      "dateLabel": "2026-12-04",
+      "audit": "Dated table: six UAVs, two national-airspace violations, seven UAV FIR infringements. One CN-235 accounts for the eighth FIR infringement. No armed aircraft or engagements listed. Original military table and tracks were not independently available."
+    },
+    "U545": {
+      "id": "U545",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "Smuggling aircraft and cargo recovered in Švenčionys district",
+      "url": "https://vsat.lrv.lt/lt/naujienos/vsat-pareigunai-nutupde-75-aja-siemet-kontrabandininku-skraidykle-su-baltarusiskomis-cigaretemis-foto-h2M/",
+      "dateLabel": "2026-12-04",
+      "audit": "Thursday 3 December operation. The headline says 75th, but the body twice gives 76 intercepted aircraft cumulatively in just over eleven months. Only one smuggling aircraft is described in this operation."
+    },
+    "U546": {
+      "id": "U546",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "Smuggling aircraft found in the Čepkeliai reserve near Katra",
+      "url": "https://vsat.lrv.lt/lt/naujienos/13-oji-siemet-kontrabandininku-skraidykle-pasienieciai-aptiko-cepkeliu-rezervate-foto/",
+      "dateLabel": "2026-04-22",
+      "audit": "Agency describes one inbound aircraft recovered during Tuesday searches, with three parcels containing 600 packs."
+    },
+    "U547": {
+      "id": "U547",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "Two aircraft carrying smuggled cigarettes intercepted hours apart in Šalčininkai district",
+      "url": "https://vsat.lrv.lt/lt/naujienos/taiklus-pasienieciu-suviai-salcininku-rajone-nutupdytos-dar-dvi-skraidykles-su-kroviniais-is-baltarusijos-foto-yvE/",
+      "dateLabel": "2026-05-04",
+      "audit": "Two distinct recoveries: 200 packs near Ūta and 1,000 near Aklė; two proceedings. Second aircraft reported less than three hours after Friday-evening first contact, with no precise midnight boundary."
+    },
+    "U548": {
+      "id": "U548",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "Border guards report two smuggling aircraft in separate districts",
+      "url": "https://vsat.lrv.lt/lt/naujienos/svencioniu-ir-salcininku-rajonuose-kontrabandininkai-neteko-dvieju-dronu-foto-waB/",
+      "dateLabel": "2026-08-22",
+      "audit": "Wednesday Vosiūnai recovery with attached cargo of 500 packs; Tuesday Aklė recovery distinct, with no case-specific cargo or cross-border track established."
+    },
+    "U549": {
+      "id": "U549",
+      "publisher": "NOVA, quoting Burgas Governor Diko Dikov",
+      "title": "Storm moved previously reported tank container to the shore at Sinemorets",
+      "url": "https://nova.bg/news/view/2026/12/04/561727/",
+      "dateLabel": "2026-12-04",
+      "audit": "Governor identifies the earlier Korabite tank and describes it as empty. Vessel association remains unverified. Removal was planned, not reported complete."
+    },
+    "U550": {
+      "id": "U550",
+      "publisher": "TVR Info",
+      "title": "Storm moves grounded MARIAM M nearer Vadu; further tow weather-dependent",
+      "url": "https://tvrinfo.ro/costuri-uriase-pentru-recuperarea-navei-mariam-m-care-a-fost-lovita-de-o-drona-si-a-esuat-apoi-in-dreptul-plajei-vadu/",
+      "dateLabel": "2026-12-03",
+      "audit": "On-scene reporting describes post-storm movement and a possible later tow. Distance estimates are not charted coordinates. No confirmed refloat or environmental result."
+    },
+    "U551": {
+      "id": "U551",
+      "publisher": "Radio România Iași",
+      "title": "Colonel Răzvan Marinescu on Romania’s response to the 31 October drone entries",
+      "url": "https://www.radioiasi.ro/emisiuni/interviu-cum-apara-romania-spatiul-aerian-in-fata-dronelor-colonelul-razvan-marinescu-explica-rolul-radarelor-si-al-avioanelor-f-16/",
+      "dateLabel": "2026-12-04",
+      "audit": "Direct interview: four jets launched in two successive pairs; one drone was accompanied until exit without engagement, the other searched for after radar contact was lost."
+    },
+    "U552": {
+      "id": "U552",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Romanian defence minister meets Norwegian ambassador",
+      "url": "https://english.mapn.ro/cpresa/6921_Meeting-between-Minister-of-National-Defence-and-the-Ambassador-of-the-Kingdom-of-Norway-to-Romania",
+      "dateLabel": "2026-12-04",
+      "audit": "Discussion of possible EEA and Norway Grants support for the joint hub; no award or timetable change announced."
+    },
+    "U553": {
+      "id": "U553",
+      "publisher": "Radio România Constanța",
+      "title": "MARIAM M grounding and vessel identity",
+      "url": "https://www.radioconstanta.ro/2026/11/17/nava-mariam-m-avariata-intr-un-atac-cu-drona-a-esuat-pe-plaja-dintre-capul-midia-si-vadu/",
+      "dateLabel": "2026-11-17",
+      "audit": "Identifies the Tanzania-flagged ship as IMO 9167667."
     }
   },
-  "cutoff": "2026-12-03",
+  "cutoff": "2026-12-04",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

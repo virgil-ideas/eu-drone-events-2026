@@ -313,7 +313,7 @@
       "The origin and number of objects remain unresolved. Immediate checks found no wreckage. Estonian authorities later confirmed a wreckage find in Rõuge; a link to the 3 June alerts remains unconfirmed.",
       "No impact or casualties were confirmed. The alerts in the two countries are treated as one cross-border cluster, because individual tracks cannot be counted reliably."
     ],
-    "basis": "2eae898b701e8028"
+    "basis": "e62b50610a787942"
   },
   "E030": {
     "slug": "2026-06-05-naval-drone-constanta-port-romania",
@@ -1871,7 +1871,7 @@
       "Liberia’s maritime authority reported that the crew were safe, with no injuries reported, in a bulletin describing an unnamed vessel whose date, flag, class and reported three hits match the named Bulgarian accounts. Tsarevo municipality reported on 12 November that crews had cleared bags of red pepper from both Lipite beaches. The cargo’s association with CONTSHIP JET remained provisional, and the announcement did not provide laboratory results.",
       "On 24 November authorities opened the container that had washed ashore near Tsarevo on 2 November. The Burgas governor told BTA it held about 80 boxes of Christmas decorations matching the manifest. Contships Management told Reuters it could not confirm the container had been aboard CONTSHIP JET. The opening does not establish the source ship, other cargo or pollution results."
     ],
-    "basis": "d8f221373a198fa1"
+    "basis": "e850634e86184cfb"
   },
   "N125": {
     "slug": "2026-05-08-osieka-reconnaissance-uav-recovery-poland",
@@ -1922,7 +1922,7 @@
       "Four F-16s and an IAR-330 SOCAT launched, and public warnings ended at 19:19 local. This is one occurrence involving two drones, not two verified attacks. Operator, model, intent and targets remain unknown; the map anchor is approximate.",
       "According to Iași airport’s director, a Wizz Air arrival from Eindhoven was rerouted to Suceava during the temporary airspace closure. This disruption belongs to the same episode, not another incursion."
     ],
-    "basis": "d8da73ec0ddb7596"
+    "basis": "f9b0ef7683eba57e"
   },
   "N130": {
     "slug": "2026-11-01-drone-crosses-kraslava-ludza-latvia",
@@ -2371,7 +2371,7 @@
       "On 19 November tugs freed the vessel from its original sandbank. ProTV later reported that it moved about 100 metres before grounding on another sandbar, after which the crew anchored it and paused salvage around nightfall. The page includes earlier ARSVOM response footage and a shoreline video link.",
       "In a separate attempt on 22 November, Știrile ProTV reported that three tugs turned MARIAM M toward open water but it partially grounded again and work paused at nightfall. Final berth and environmental outcome remain unverified."
     ],
-    "basis": "26d8354c51f7595e"
+    "basis": "0da88599317a7ae4"
   },
   "N182": {
     "slug": "2026-11-18-aegean-reported-turkish-uav-activity-greece",
@@ -2921,5 +2921,59 @@
       "A Greek report lists 3 UAVs described as Turkish, 4 national-airspace violations and 5 separate Athens FIR infringements. No engagement was reported."
     ],
     "basis": "a1939d9a7e91f437"
+  },
+  "N232": {
+    "slug": "2026-12-04-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: Greek report lists six UAVs on 4 December",
+    "description": "Veteranos reports six UAVs described as Turkish, two Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported.",
+    "summary": [
+      "Veteranos reports six UAVs described as Turkish, two Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported."
+    ],
+    "basis": "1cc43349e9e1a5ac"
+  },
+  "N233": {
+    "slug": "2026-12-03-smuggling-drone-recovered-zablatiskes-lithuania",
+    "headline": "Zablatiškės: smuggling drone recovered",
+    "description": "Lithuanian border guards reported recovering a smuggling drone and 250 Belarus-stamped cigarette packs near Zablatiškės.",
+    "summary": [
+      "Lithuanian border guards reported recovering a smuggling drone and 250 Belarus-stamped cigarette packs near Zablatiškės."
+    ],
+    "basis": "f29f70405c777390"
+  },
+  "N234": {
+    "slug": "2026-04-21-smuggling-drone-recovered-katra-cepkeliai-lithuania",
+    "headline": "Katra: smuggling drone recovered",
+    "description": "Lithuanian border guards reported recovering a smuggling drone and 600 Belarus-stamped cigarette packs near Katra.",
+    "summary": [
+      "Lithuanian border guards reported recovering a smuggling drone and 600 Belarus-stamped cigarette packs near Katra."
+    ],
+    "basis": "cd94d251eb9d2ab8"
+  },
+  "N235": {
+    "slug": "2026-05-01-smuggling-drone-recovered-uta-versekele-lithuania",
+    "headline": "Ūta: smuggling drone recovered",
+    "description": "Lithuanian border guards reported recovering a smuggling drone and 200 Belarus-stamped cigarette packs near Ūta.",
+    "summary": [
+      "Lithuanian border guards reported recovering a smuggling drone and 200 Belarus-stamped cigarette packs near Ūta."
+    ],
+    "basis": "f4ad2cef8fb6b99a"
+  },
+  "N236": {
+    "slug": "2026-05-01-smuggling-drone-recovered-akle-prudelis-lithuania",
+    "headline": "Aklė: smuggling drone recovered",
+    "description": "Lithuanian border guards reported recovering a smuggling drone and 1000 Belarus-stamped cigarette packs near Aklė.",
+    "summary": [
+      "Lithuanian border guards reported recovering a smuggling drone and 1000 Belarus-stamped cigarette packs near Aklė."
+    ],
+    "basis": "95dc8baaffbebb8e"
+  },
+  "N237": {
+    "slug": "2026-08-19-smuggling-drone-recovered-vosiunai-lithuania",
+    "headline": "Vosiūnai: smuggling drone recovered",
+    "description": "Lithuanian border guards reported recovering a smuggling drone and 500 Belarus-stamped cigarette packs near Vosiūnai.",
+    "summary": [
+      "Lithuanian border guards reported recovering a smuggling drone and 500 Belarus-stamped cigarette packs near Vosiūnai."
+    ],
+    "basis": "9af5cac1d4a897b8"
   }
 }

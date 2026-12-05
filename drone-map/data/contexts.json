@@ -209,7 +209,7 @@
     "vehicle": "No aircraft or incident count.",
     "status": "Planned regional security response — NOT an incident",
     "attribution": "European Commission, deputy prime minister Marian Neacșu, Bulgarian Defence Ministry, Romanian President Nicușor Dan and Romanian Interior Ministry.",
-    "circumstances": "The Commission announced up to EUR 50 million for a Black Sea Maritime Security Hub, with a joint working group to develop its concept and work plan. Romania and Bulgaria are intended co-hosts, across Constanța and Varna facilities. In his 17 November interview, Neacșu said a building had been identified and projected partial operation around summer 2027 and full operation in early 2028. On 20 November Bulgaria’s Defence Ministry said a bilateral memorandum was still due to be signed; no signing date or operational launch was reported. On 2 December, President Nicușor Dan said Romania and Bulgaria were drafting a memorandum to divide responsibilities and aimed to sign it toward year-end. He projected activity from a provisional Romanian facility in spring 2027 and committed to a permanent Constanța site in autumn 2028. Romania’s Interior Ministry separately said the presidents visited the existing Coast Guard SCOMAR centre and watched a maritime exercise, not an opening of the planned hub.",
+    "circumstances": "The Commission announced up to EUR 50 million for a Black Sea Maritime Security Hub, with a joint working group to develop its concept and work plan. Romania and Bulgaria are intended co-hosts, across Constanța and Varna facilities. In his 17 November interview, Neacșu said a building had been identified and projected partial operation around summer 2027 and full operation in early 2028. On 20 November Bulgaria’s Defence Ministry said a bilateral memorandum was still due to be signed; no signing date or operational launch was reported. On 2 December, President Nicușor Dan said Romania and Bulgaria were drafting a memorandum to divide responsibilities and aimed to sign it toward year-end. He projected activity from a provisional Romanian facility in spring 2027 and committed to a permanent Constanța site in autumn 2028. Romania’s Interior Ministry separately said the presidents visited the existing Coast Guard SCOMAR centre and watched a maritime exercise, not an opening of the planned hub. On 4 December Romania and Norway discussed whether EEA and Norway Grants could support the joint hub. No award or timetable change was announced.",
     "uncertainty": "Dan’s provisional and permanent facility milestones are distinct from Neacșu’s November estimates for partial and full operation and from the Commission’s 2027 objective. The announcements establish neither a completed bilateral signature, an operational launch nor a confirmed delay.",
     "deduplication": "Non-additive policy context. Predates 14–15 November Sulina vessel reports; no causal link to those later occurrences or common attacker inferred.",
     "sources": [
@@ -218,9 +218,10 @@
       "U383",
       "U410",
       "U533",
-      "U534"
+      "U534",
+      "U552"
     ],
-    "reviewedOn": "2026-12-03"
+    "reviewedOn": "2026-12-05"
   },
   {
     "id": "NA008",
@@ -275,12 +276,13 @@
     "status": "Non-additive VSAT aggregate",
     "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
     "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
-    "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks.",
+    "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. The body of VSAT’s 4 December release reports 76 interceptions in just over eleven months, although that release’s headline uses 75th. The earlier 75-through-November snapshot is retained; neither figure counts unique operations or attacks.",
     "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
     "sources": [
-      "U524"
+      "U524",
+      "U545"
     ],
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-05"
   },
   {
     "id": "NA012",

@@ -2667,5 +2667,53 @@
       "Kreeka teates on 3 Türgi droonina kirjeldatud UAV-d, 4 riigi õhuruumi rikkumist ja 5 eraldi Ateena FIR-i rikkumist. Kokkupõrkest ei teatatud."
     ],
     "basis": "8b606edaa03c24d8"
+  },
+  "N232": {
+    "headline": "Egeuse meri: Kreeka aruanne loetleb 4. detsembril kuus drooni",
+    "description": "Veteranos teatas kuuest Türgi omaks nimetatud droonist, kahest Kreeka riikliku õhuruumi rikkumisest ja seitsmest eraldi droonidega seotud Ateena FIR-i reeglite rikkumisest. Relvastatud kokkupõrgetest ei teatatud.",
+    "summary": [
+      "Veteranos teatas kuuest Türgi omaks nimetatud droonist, kahest Kreeka riikliku õhuruumi rikkumisest ja seitsmest eraldi droonidega seotud Ateena FIR-i reeglite rikkumisest. Relvastatud kokkupõrgetest ei teatatud."
+    ],
+    "basis": "df14bdbf574a680b"
+  },
+  "N233": {
+    "headline": "Zablatiškės: leiti salakaubaveodroon",
+    "description": "Leedu piirivalve teatas, et leidis Zablatiškės lähedalt salakaubaveodrooni ja 250 Valgevene maksumärkidega sigaretipakki.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis Zablatiškės lähedalt salakaubaveodrooni ja 250 Valgevene maksumärkidega sigaretipakki."
+    ],
+    "basis": "1b08ebe06e5194f1"
+  },
+  "N234": {
+    "headline": "Katra: leiti salakaubaveodroon",
+    "description": "Leedu piirivalve teatas, et leidis Katra lähedalt salakaubaveodrooni ja 600 Valgevene maksumärkidega sigaretipakki.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis Katra lähedalt salakaubaveodrooni ja 600 Valgevene maksumärkidega sigaretipakki."
+    ],
+    "basis": "6dca8c95a5c3bdda"
+  },
+  "N235": {
+    "headline": "Ūta: leiti salakaubaveodroon",
+    "description": "Leedu piirivalve teatas, et leidis Ūta lähedalt salakaubaveodrooni ja 200 Valgevene maksumärkidega sigaretipakki.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis Ūta lähedalt salakaubaveodrooni ja 200 Valgevene maksumärkidega sigaretipakki."
+    ],
+    "basis": "852719138383bd2f"
+  },
+  "N236": {
+    "headline": "Aklė: leiti salakaubaveodroon",
+    "description": "Leedu piirivalve teatas, et leidis Aklė lähedalt salakaubaveodrooni ja 1000 Valgevene maksumärkidega sigaretipakki.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis Aklė lähedalt salakaubaveodrooni ja 1000 Valgevene maksumärkidega sigaretipakki."
+    ],
+    "basis": "10f5de57c4a86e61"
+  },
+  "N237": {
+    "headline": "Vosiūnai: leiti salakaubaveodroon",
+    "description": "Leedu piirivalve teatas, et leidis Vosiūnai lähedalt salakaubaveodrooni ja 500 Valgevene maksumärkidega sigaretipakki.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis Vosiūnai lähedalt salakaubaveodrooni ja 500 Valgevene maksumärkidega sigaretipakki."
+    ],
+    "basis": "370ca5c63de9502e"
   }
 }

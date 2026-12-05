@@ -5195,5 +5195,85 @@
     "url": "https://digitallibrary.un.org/record/4132352/files/A_81_472--S_2026_882-EN.pdf#page=2",
     "dateLabel": "2026-11-02",
     "audit": "Identifies Royad Mammadov as IMO 9356969, also reported by Lloyd’s List. Ukraine describes the underlying operational reports as subject to verification; not a reconciliation of conflicting casualty reports."
+  },
+  "U544": {
+    "id": "U544",
+    "publisher": "Veteranos",
+    "title": "4 December Aegean daily UAV and crewed-aircraft activity",
+    "url": "https://veteranos.gr/aigaio-epta-tourkika-aeroskafi-sto-fir-athinon-paravaseis-apo-uav-cn-235/",
+    "dateLabel": "2026-12-04",
+    "audit": "Dated table: six UAVs, two national-airspace violations, seven UAV FIR infringements. One CN-235 accounts for the eighth FIR infringement. No armed aircraft or engagements listed. Original military table and tracks were not independently available."
+  },
+  "U545": {
+    "id": "U545",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "Smuggling aircraft and cargo recovered in Švenčionys district",
+    "url": "https://vsat.lrv.lt/lt/naujienos/vsat-pareigunai-nutupde-75-aja-siemet-kontrabandininku-skraidykle-su-baltarusiskomis-cigaretemis-foto-h2M/",
+    "dateLabel": "2026-12-04",
+    "audit": "Thursday 3 December operation. The headline says 75th, but the body twice gives 76 intercepted aircraft cumulatively in just over eleven months. Only one smuggling aircraft is described in this operation."
+  },
+  "U546": {
+    "id": "U546",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "Smuggling aircraft found in the Čepkeliai reserve near Katra",
+    "url": "https://vsat.lrv.lt/lt/naujienos/13-oji-siemet-kontrabandininku-skraidykle-pasienieciai-aptiko-cepkeliu-rezervate-foto/",
+    "dateLabel": "2026-04-22",
+    "audit": "Agency describes one inbound aircraft recovered during Tuesday searches, with three parcels containing 600 packs."
+  },
+  "U547": {
+    "id": "U547",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "Two aircraft carrying smuggled cigarettes intercepted hours apart in Šalčininkai district",
+    "url": "https://vsat.lrv.lt/lt/naujienos/taiklus-pasienieciu-suviai-salcininku-rajone-nutupdytos-dar-dvi-skraidykles-su-kroviniais-is-baltarusijos-foto-yvE/",
+    "dateLabel": "2026-05-04",
+    "audit": "Two distinct recoveries: 200 packs near Ūta and 1,000 near Aklė; two proceedings. Second aircraft reported less than three hours after Friday-evening first contact, with no precise midnight boundary."
+  },
+  "U548": {
+    "id": "U548",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "Border guards report two smuggling aircraft in separate districts",
+    "url": "https://vsat.lrv.lt/lt/naujienos/svencioniu-ir-salcininku-rajonuose-kontrabandininkai-neteko-dvieju-dronu-foto-waB/",
+    "dateLabel": "2026-08-22",
+    "audit": "Wednesday Vosiūnai recovery with attached cargo of 500 packs; Tuesday Aklė recovery distinct, with no case-specific cargo or cross-border track established."
+  },
+  "U549": {
+    "id": "U549",
+    "publisher": "NOVA, quoting Burgas Governor Diko Dikov",
+    "title": "Storm moved previously reported tank container to the shore at Sinemorets",
+    "url": "https://nova.bg/news/view/2026/12/04/561727/",
+    "dateLabel": "2026-12-04",
+    "audit": "Governor identifies the earlier Korabite tank and describes it as empty. Vessel association remains unverified. Removal was planned, not reported complete."
+  },
+  "U550": {
+    "id": "U550",
+    "publisher": "TVR Info",
+    "title": "Storm moves grounded MARIAM M nearer Vadu; further tow weather-dependent",
+    "url": "https://tvrinfo.ro/costuri-uriase-pentru-recuperarea-navei-mariam-m-care-a-fost-lovita-de-o-drona-si-a-esuat-apoi-in-dreptul-plajei-vadu/",
+    "dateLabel": "2026-12-03",
+    "audit": "On-scene reporting describes post-storm movement and a possible later tow. Distance estimates are not charted coordinates. No confirmed refloat or environmental result."
+  },
+  "U551": {
+    "id": "U551",
+    "publisher": "Radio România Iași",
+    "title": "Colonel Răzvan Marinescu on Romania’s response to the 31 October drone entries",
+    "url": "https://www.radioiasi.ro/emisiuni/interviu-cum-apara-romania-spatiul-aerian-in-fata-dronelor-colonelul-razvan-marinescu-explica-rolul-radarelor-si-al-avioanelor-f-16/",
+    "dateLabel": "2026-12-04",
+    "audit": "Direct interview: four jets launched in two successive pairs; one drone was accompanied until exit without engagement, the other searched for after radar contact was lost."
+  },
+  "U552": {
+    "id": "U552",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Romanian defence minister meets Norwegian ambassador",
+    "url": "https://english.mapn.ro/cpresa/6921_Meeting-between-Minister-of-National-Defence-and-the-Ambassador-of-the-Kingdom-of-Norway-to-Romania",
+    "dateLabel": "2026-12-04",
+    "audit": "Discussion of possible EEA and Norway Grants support for the joint hub; no award or timetable change announced."
+  },
+  "U553": {
+    "id": "U553",
+    "publisher": "Radio România Constanța",
+    "title": "MARIAM M grounding and vessel identity",
+    "url": "https://www.radioconstanta.ro/2026/11/17/nava-mariam-m-avariata-intr-un-atac-cu-drona-a-esuat-pe-plaja-dintre-capul-midia-si-vadu/",
+    "dateLabel": "2026-11-17",
+    "audit": "Identifies the Tanzania-flagged ship as IMO 9167667."
   }
 }

@@ -1513,3 +1513,54 @@ that date. No additional occurrence is inferred from source follow-ups.
   N225 and N226. Malta A2442/26 described a scheduled UAV operation, not
   a reported incursion. The Paris and Sigonella leads did not produce
   verified cross-border attribution in the reviewed reporting.
+
+## Coverage — 5 December 2026 daily check and Saturday retrospective
+
+- Bounded public-source screen across all EU27 states for aerial, surface and
+  undersea leads, with daily overlap from 1 December 06:08 UTC to 5 December
+  06:07 UTC and a rolling 30-day screen back to 5 November 06:07 UTC. National
+  archive and local-reporting access varied; this is not exhaustive. Additional
+  older official Lithuanian releases and earlier open records were rechecked
+  separately. The inclusive record cutoff is 4 December, not a coverage claim.
+- Greece: N232 is an attributed 4 December daily table (six UAVs, two national
+  airspace violations and seven Athens FIR infringements attributed to the UAVs).
+  A crewed CN-235 accounts for the extra FIR infringement in the all-aircraft
+  total. No engagement reported; primary table and individual tracks unavailable.
+  No usable dated tables found for 23–24 November. Nearby indexed stories referred
+  to 22 or 25 November, not the missing dates.
+- Cyprus: the two reproduced annexes reconcile to 626 airborne allegations, of
+  which 203 are UAV-related (100 and 103 by annex). The originals are still
+  unavailable and the conflicting month headings remain unresolved; no new rows.
+  Resolution of the 21 October watchlist lead: the 19 August Nicosia FIR encounter
+  involved [a crewed A400M and a TUI 737-800](https://en.politis.com.cy/news/cy-news/1029005/air-traffic-controllers-call-for-action-after-near-miss-over-cyprus).
+  The [civil aviation notice](https://www.gov.cy/metafores-epikoinonies-erga/apantisi-tou-tmimatos-politikis-aeroporias-schetika-me-dimosievmata-ston-imerisio-typo/)
+  says controllers intervened after identifying potentially converging tracks.
+  No drone case; broader UAV claims remain under NA003.
+- Lithuania: N233 dates the Zablatiškės–Petrošiškės recovery to 3 December,
+  not the 4 December release. Four earlier cases are cross-border or border
+  smuggling records, not attacks. [18 August Aklė](https://vsat.lrv.lt/lt/naujienos/svencioniu-ir-salcininku-rajonuose-kontrabandininkai-neteko-dvieju-dronu-foto-waB/)
+  and [June Dieveniškės](https://vsat.lrv.lt/lt/naujienos/dieveniskiu-kilpoje-pasienieciai-nutupde-kontrabandininku-lektuveli-foto-7hc/)
+  are recoveries without sufficiently established incident-specific foreign
+  crossing or recovered cargo. The October Dailidžiai report already maps to N091.
+- Poland: the restored [30 November RCB archive](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-3011)
+  supplies texts and counties but labels two different updates 05:13 CET.
+  RCB's [contemporaneous public all-clear](https://x.com/RCB_RP/status/2127259132163989714)
+  was posted at about 05:31 CET; individual SMS receipt times are not established.
+  On 4 December a separate [Lubelskie warning](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0412)
+  ended at 21:30 CET. [Operational Command reported no Polish breach](https://wiadomosci.gazeta.pl/polska/7,198073,33165753,rosyjski-dron-uderzyl-siedem-kilometrow-od-granicy-polski.html).
+  Neither cycle represents a confirmed crossing. The Braniewo and Liszki siren
+  notices on 4 December were drills. Missile-debris corrections N185/N187
+  remain outside mapped drone totals.
+- Denmark: the [30 November public air-raid alarm rollout](https://www.brs.dk/da/nyheder/2026/luftalarm)
+  is preparedness, not an activation. Police logged a separate [Roskilde-area
+  restricted-zone report](https://politi.dk/midt-og-vestsjaellands-politi/doegnrapporter/midt-og-vestsjaellands-politi-uddrag-af-doegnrapporten-den-1-december-2026/2026/12/01),
+  finding two people with a drone; circumstances and operator were still under
+  investigation, with no foreign entry established.
+- KAIROS: the [transport ministry confirms the 3 December evacuation](https://www.mtc.government.bg/bg/category/1/uspeshno-sa-evakuirani-dvamata-moryaci-ot-ekipazha-na-tankera-kayros).
+  On 4 December Maritime Administration began the [seabed and depth survey](https://bntnews.bg/news/zapochna-prouchvane-na-morskoto-dano-za-izteglyaneto-na-tankera-kairos-1425755news.html).
+  The underwater drone inspection was still weather-dependent and no tow or
+  refloating was reported. This is salvage preparation, not a new drone case.
+- Updated N124, N181, N129 and E029 in place for later source details, without
+  adding occurrences or conflating separate dates. For GAS HUSKY the 27 November
+  warning remains the latest named hull observation reviewed; the original
+  cause, tank provenance and eventual hull condition remain unconfirmed.
