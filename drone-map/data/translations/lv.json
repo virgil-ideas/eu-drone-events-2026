@@ -390,10 +390,10 @@
     "headline": "Drona lidojums: Leipcigas/Halles lidosta, Vācija",
     "description": "2026. gada 4. augusts, Leipcigas/Halles lidosta, Vācija. Sprāgstvielu dronu uzbrukumu kopa; oficiāla valsts attiecināšana. Sprāgstvielu drons sasniedza lidostu, taču lādiņš nenostrādāja.…",
     "summary": [
-      "Sprāgstvielu drons sasniedza lidostu, taču lādiņš nenostrādāja. Kravas lidmašīna atsevišķi ziņoja par sastapšanos ar objektu un novirzījās. Pie Kabelsketal tika atgūts vēl viens iespējams uzbrukuma drons.",
+      "Sprāgstvielu drons sasniedza lidostu, taču lādiņš nenostrādāja. Kravas lidmašīna atsevišķi ziņoja par sastapšanos ar objektu un novirzījās. Pie Kabelsketal tika atgūts vēl viens iespējams uzbrukuma drons. Vācija EDSO paziņoja, ka lidostas novērošanas kameru ierakstā redzams, kā ar sprāgstvielām aprīkotais drons ietriecās stāvošā Ukrainas kravas lidmašīnā, nesprāgstot.",
       "Sprāgstvielu dronu uzbrukumu kopa; oficiāla valsts attiecināšana. 1. septembrī Vācija operāciju attiecināja uz personām, kas darbojās Krievijas valsts dienestu uzdevumā; Krievija noliedza atbildību. Oficiālā Vācijas attiecināšana tiek reģistrēta kā attiecināšana, nevis kā visu pamatā esošo kriminālistikas/izlūkdatu pierādījumu publiska atklāšana. Krievijas noliegums ir saglabāts. Novembra secinājumi par palaišanas vietu un aprīkojumu joprojām ir izmeklēšanas novērtējumi, nevis pierādījums kādas personas vainai."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Divi droni pamanīti virs militārās iekārtas Vācijas rietumos",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Lietuva–Latvija · drona ielidojums un nesekmīga pārtveršana",
-    "description": "Oficiāli apstiprināts drona ielidojums; nesekmīga pārtveršana. No Lietuvas dienvidiem uz ziemeļiem; ziņota izlidošana uz Latviju pie Pasvalys rajona.",
+    "headline": "Lietuva–Latvija–Igaunija · drona ielidojums un nesekmīga pārtveršana",
+    "description": "Igaunijas aizsardzības ministrs 11. novembra ielidošanu pie Krabi saistīja ar dronu, kas šķērsoja Lietuvu un Latviju. Tā operators un novirzīšanās iemesls joprojām nav zināmi.",
     "summary": [
       "Lietuvas aizsardzības štāba priekšnieks teica, ka iznīcinātāji identificēja dronu pie Kauņas, taču tur pretdarbību neveica civiliedzīvotāju apdraudējuma dēļ. Divi vēlāki iznīcināšanas mēģinājumi bija nesekmīgi. Latvija neatkarīgi apstiprināja dronu, kas ielidoja no Lietuvas un šķērsoja tās teritoriju no dienvidiem uz ziemeļiem.",
       "NATO iznīcinātāji tika aktivizēti Lietuvā un turpināja reaģēšanu virs Latvijas; Latvijā nebija piemērotu drošu operatīvo apstākļu iznīcināšanai. Pie Biržai tika atgūtas pārtvērējraķetes atlūzas, nevis drona vraks.",
-      "Modelis, krava, operators, paredzētais mērķis un cēlonis joprojām nav zināmi. Elektroniskās karadarbības izraisīta novirzīšana ir novērtējums, nevis konstatēts fakts. Igaunijas iestādes atsevišķi apstiprināja īslaicīgus ielidojumus tajā naktī; precīza pārklāšanās ar šo trasi un citiem droniem joprojām tiek salāgota. Nav apstiprināta uzbrukuma, drona avārijas, atgūšanas vai notriekšanas."
+      "Igaunijas aizsardzības ministrs 11. novembra ielidošanu pie Krabi saistīja ar dronu, kas šķērsoja Lietuvu un Latviju. Tā operators un novirzīšanās iemesls joprojām nav zināmi."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Latvija · divi īslaicīgi dronu ielidojumi pāri austrumu robežai",
@@ -2715,5 +2715,21 @@
       "Lietuvas robežsargi ziņoja, ka netālu no vietas Vosiūnai atrasts kontrabandas drons un 500 cigarešu paciņas ar Baltkrievijas akcīzes markām."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egejas jūra: Grieķijas ziņojumā minēti seši droni 5. decembrī",
+    "description": "Cretalive ziņo par sešiem droniem, kas raksturoti kā Turcijas droni, trim Grieķijas nacionālās gaisa telpas pārkāpumiem un septiņiem atsevišķiem Atēnu FIR noteikumu pārkāpumiem, kuros iesaistīti droni. Par kaujas sadursmēm netika ziņots.",
+    "summary": [
+      "Cretalive ziņo par sešiem droniem, kas raksturoti kā Turcijas droni, trim Grieķijas nacionālās gaisa telpas pārkāpumiem un septiņiem atsevišķiem Atēnu FIR noteikumu pārkāpumiem, kuros iesaistīti droni. Par kaujas sadursmēm netika ziņots."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: atrasts kontrabandas drons",
+    "description": "Lietuvas robežsargi ziņoja, ka netālu no vietas Tausiūnai atrasts kontrabandas drons un 200 cigarešu paciņas ar Baltkrievijas akcīzes markām.",
+    "summary": [
+      "Lietuvas robežsargi ziņoja, ka netālu no vietas Tausiūnai atrasts kontrabandas drons un 200 cigarešu paciņas ar Baltkrievijas akcīzes markām."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

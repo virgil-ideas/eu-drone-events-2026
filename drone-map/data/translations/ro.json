@@ -390,10 +390,10 @@
     "headline": "Zbor de dronă: aeroportul Leipzig/Halle, Germania",
     "description": "4 august 2026, aeroportul Leipzig/Halle, Germania. Serie de atacuri cu drone explozive; atribuire oficială de stat. O dronă explozivă a ajuns la aeroport, dar încărcătura nu a funcționat.…",
     "summary": [
-      "O dronă explozivă a ajuns la aeroport, dar încărcătura nu a funcționat. Separat, un avion cargo a raportat o întâlnire cu un obiect și a fost redirecționat. O altă dronă de atac suspectată a fost recuperată lângă Kabelsketal.",
+      "O dronă explozivă a ajuns la aeroport, dar încărcătura nu a funcționat. Separat, un avion cargo a raportat o întâlnire cu un obiect și a fost redirecționat. O altă dronă de atac suspectată a fost recuperată lângă Kabelsketal. Germania a comunicat OSCE că înregistrările camerelor de supraveghere ale aeroportului arătau cum drona cu explozibili a lovit un avion cargo ucrainean parcat, fără să explodeze.",
       "Serie de atacuri cu drone explozive; atribuire oficială de stat. La 1 septembrie, Germania a atribuit operațiunea unor persoane care acționau pentru agenții de stat rusești; Rusia a negat responsabilitatea. Atribuirea oficială germană este consemnată ca atribuire, nu ca publicare a tuturor probelor criminalistice sau de informații pe care se bazează. Negarea de către Rusia este păstrată în evidență. Constatările din noiembrie privind locul lansării și echipamentul rămân evaluări ale anchetei, nu dovezi ale vinovăției vreunei persoane."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Două drone, observate deasupra unei instalații militare din vestul Germaniei",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Lituania–Letonia · Incursiune a unei drone și interceptare nereușită",
-    "description": "Incursiune a unei drone confirmată oficial; interceptare nereușită. Din sudul spre nordul Lituaniei; ieșire raportată în Letonia, lângă districtul Pasvalys.",
+    "headline": "Lituania–Letonia–Estonia · Incursiune a unei drone și interceptare nereușită",
+    "description": "Ministrul estonian al apărării a asociat intrarea din 11 noiembrie, lângă Krabi, cu drona care a traversat Lituania și Letonia. Operatorul ei și motivul devierii rămân necunoscute.",
     "summary": [
       "Șeful Statului Major al Apărării din Lituania a spus că avioanele de vânătoare au identificat drona lângă Kaunas, dar nu au angajat-o acolo din cauza riscului pentru civili. Două încercări ulterioare de distrugere au eșuat. Letonia a confirmat independent o dronă care a intrat dinspre Lituania și i-a traversat teritoriul de la sud la nord.",
       "Avioane de vânătoare NATO au fost activate în Lituania și au continuat intervenția deasupra Letoniei; în Letonia nu au existat condiții operaționale sigure și adecvate pentru distrugere. Resturile unei rachete de interceptare au fost recuperate lângă Biržai; nu este vorba de resturi ale dronei.",
-      "Modelul, încărcătura, operatorul, ținta vizată și cauza rămân necunoscute. Devierea prin război electronic este o evaluare, nu un fapt stabilit. Autoritățile estone au confirmat separat pătrunderi scurte în acea noapte; suprapunerea exactă cu acest traseu și cu alte drone este încă în curs de corelare. Nu există un atac, o prăbușire a dronei, o recuperare sau o doborâre confirmate."
+      "Ministrul estonian al apărării a asociat intrarea din 11 noiembrie, lângă Krabi, cu drona care a traversat Lituania și Letonia. Operatorul ei și motivul devierii rămân necunoscute."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Letonia · Două pătrunderi scurte ale unor drone la granița de est",
@@ -2715,5 +2715,21 @@
       "Polițiștii de frontieră lituanieni au anunțat că au recuperat, în apropiere de Vosiūnai, o dronă de contrabandă și 500 de pachete de țigări cu timbre fiscale belaruse."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Marea Egee: un raport grec menționează șase drone pe 5 decembrie",
+    "description": "Cretalive raportează șase drone descrise ca fiind turcești, trei încălcări ale spațiului aerian național al Greciei și șapte încălcări distincte ale regulilor din FIR Atena, atribuite dronelor. Nu au fost raportate confruntări.",
+    "summary": [
+      "Cretalive raportează șase drone descrise ca fiind turcești, trei încălcări ale spațiului aerian național al Greciei și șapte încălcări distincte ale regulilor din FIR Atena, atribuite dronelor. Nu au fost raportate confruntări."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: dronă de contrabandă recuperată",
+    "description": "Polițiștii de frontieră lituanieni au anunțat că au recuperat, în apropiere de Tausiūnai, o dronă de contrabandă și 200 de pachete de țigări cu timbre fiscale belaruse.",
+    "summary": [
+      "Polițiștii de frontieră lituanieni au anunțat că au recuperat, în apropiere de Tausiūnai, o dronă de contrabandă și 200 de pachete de țigări cu timbre fiscale belaruse."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

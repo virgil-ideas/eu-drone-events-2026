@@ -390,10 +390,10 @@
     "headline": "Przelot drona: lotnisko Lipsk/Halle, Niemcy",
     "description": "4 sierpnia 2026 r., lotnisko Lipsk/Halle, Niemcy. Seria ataków dronami z ładunkami wybuchowymi; oficjalne przypisanie państwu. Dron z ładunkiem wybuchowym dotarł na lotnisko, ale ładunek zawiódł.…",
     "summary": [
-      "Dron z ładunkiem wybuchowym dotarł na lotnisko, ale ładunek zawiódł. Samolot towarowy osobno zgłosił napotkanie obiektu i zmienił kurs. Koło Kabelsketal odzyskano kolejnego podejrzewanego drona uderzeniowego.",
+      "Dron z ładunkiem wybuchowym dotarł na lotnisko, ale ładunek zawiódł. Samolot towarowy osobno zgłosił napotkanie obiektu i zmienił kurs. Koło Kabelsketal odzyskano kolejnego podejrzewanego drona uderzeniowego. Niemcy poinformowały OBWE, że nagrania z monitoringu lotniska pokazały, jak dron z materiałami wybuchowymi uderzył w zaparkowany ukraiński samolot transportowy, nie eksplodując.",
       "Seria ataków dronami z ładunkami wybuchowymi; oficjalne przypisanie państwu. 1 września Niemcy przypisały operację osobom działającym na rzecz rosyjskich służb państwowych; Rosja zaprzeczyła odpowiedzialności. Oficjalne przypisanie przez Niemcy odnotowano jako przypisanie, a nie publiczne ujawnienie wszystkich leżących u jego podstaw dowodów kryminalistycznych i wywiadowczych. Rosyjskie zaprzeczenie zostaje odnotowane. Listopadowe ustalenia dotyczące miejsca startu i sprzętu pozostają ocenami śledczych, a nie dowodem winy jakiejkolwiek osoby."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Dwa drony zaobserwowane nad obiektem wojskowym w zachodnich Niemczech",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litwa–Łotwa · wtargnięcie drona i nieudane przechwycenie",
-    "description": "Oficjalnie potwierdzone wtargnięcie drona; nieudane przechwycenie. Z południowej na północną Litwę; zgłoszony wylot na Łotwę w pobliżu rejonu Pasvalys.",
+    "headline": "Litwa–Łotwa–Estonia · wtargnięcie drona i nieudane przechwycenie",
+    "description": "Estoński minister obrony powiązał wtargnięcie w pobliżu Krabi 11 listopada z dronem, który przeleciał nad Litwą i Łotwą. Jego operator i przyczyna zmiany kursu pozostają nieustalone.",
     "summary": [
       "Szef litewskiego sztabu obrony powiedział, że myśliwce zidentyfikowały drona w pobliżu Kowna, ale nie zaatakowały go tam ze względu na ryzyko dla cywilów. Dwie późniejsze próby zniszczenia nie powiodły się. Łotwa niezależnie potwierdziła, że dron wleciał z Litwy i przeleciał nad jej terytorium z południa na północ.",
       "Myśliwce NATO poderwano na Litwie i kontynuowały reakcję nad Łotwą; na Łotwie nie było odpowiednich, bezpiecznych warunków operacyjnych do zniszczenia drona. Koło Biržai odzyskano szczątki pocisku przechwytującego, a nie wrak drona.",
-      "Model, ładunek, operator, zamierzony cel i przyczyna pozostają nieznane. Odchylenie od kursu wskutek walki elektronicznej jest oceną, a nie ustalonym faktem. Estońskie władze osobno potwierdziły krótkie wloty tej nocy; dokładne pokrywanie się z tą trasą i innymi dronami jest nadal wyjaśniane. Brak potwierdzonego ataku, upadku drona, zabezpieczenia czy zestrzelenia."
+      "Estoński minister obrony powiązał wtargnięcie w pobliżu Krabi 11 listopada z dronem, który przeleciał nad Litwą i Łotwą. Jego operator i przyczyna zmiany kursu pozostają nieustalone."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Łotwa · dwa krótkie wloty dronów przez wschodnią granicę",
@@ -2715,5 +2715,21 @@
       "Litewska straż graniczna poinformowała o odzyskaniu w pobliżu miejscowości Vosiūnai drona przemytniczego i 500 paczek papierosów z białoruskimi banderolami."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Morze Egejskie: grecki raport wymienia sześć dronów 5 grudnia",
+    "description": "Cretalive podaje, że sześć dronów określonych jako tureckie dopuściło się trzech naruszeń greckiej krajowej przestrzeni powietrznej oraz siedmiu odrębnych naruszeń przepisów w FIR Ateny. Nie odnotowano starć.",
+    "summary": [
+      "Cretalive podaje, że sześć dronów określonych jako tureckie dopuściło się trzech naruszeń greckiej krajowej przestrzeni powietrznej oraz siedmiu odrębnych naruszeń przepisów w FIR Ateny. Nie odnotowano starć."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: odzyskano drona przemytniczego",
+    "description": "Litewska straż graniczna poinformowała o odzyskaniu w pobliżu miejscowości Tausiūnai drona przemytniczego i 200 paczek papierosów z białoruskimi banderolami.",
+    "summary": [
+      "Litewska straż graniczna poinformowała o odzyskaniu w pobliżu miejscowości Tausiūnai drona przemytniczego i 200 paczek papierosów z białoruskimi banderolami."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

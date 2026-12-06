@@ -390,10 +390,10 @@
     "headline": "Vol de drone : aéroport de Leipzig/Halle, Allemagne",
     "description": "4 août 2026, aéroport de Leipzig/Halle, Allemagne. Série d’attaques par drones explosifs ; attribution étatique officielle. Drone explosif parvenu à l’aéroport, mais charge défaillante.…",
     "summary": [
-      "Un drone explosif a atteint l’aéroport, mais la charge a échoué. Par ailleurs, un avion cargo a signalé la rencontre d’un objet et s’est dérouté. Un autre drone d’attaque présumé a été récupéré près de Kabelsketal.",
+      "Un drone explosif a atteint l’aéroport, mais la charge a échoué. Par ailleurs, un avion cargo a signalé la rencontre d’un objet et s’est dérouté. Un autre drone d’attaque présumé a été récupéré près de Kabelsketal. L’Allemagne a déclaré à l’OSCE que les images de surveillance de l’aéroport montraient le drone chargé d’explosifs percuter un avion-cargo ukrainien stationné sans exploser.",
       "Série d’attaques par drones explosifs ; attribution étatique officielle. Le 1er septembre, l’Allemagne a attribué l’opération à des personnes agissant pour des services de l’État russe ; la Russie a nié toute responsabilité. L’attribution officielle allemande est consignée en tant qu’attribution, et non comme la publication de l’ensemble des éléments criminalistiques et de renseignement sous-jacents. Le démenti russe est conservé. Les conclusions de novembre concernant le site de lancement et le matériel restent des évaluations d’enquête, et non une preuve de la culpabilité d’un individu."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Deux drones repérés au-dessus d’une installation militaire dans l’ouest de l’Allemagne",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Lituanie–Lettonie · Incursion d’un drone et interception infructueuse",
-    "description": "Incursion de drone officiellement confirmée ; interception infructueuse. Du sud au nord de la Lituanie ; sortie signalée vers la Lettonie près du district de Pasvalys.",
+    "headline": "Lituanie–Lettonie–Estonie · Incursion d’un drone et interception infructueuse",
+    "description": "Le ministre estonien de la Défense a lié l’entrée près de Krabi le 11 novembre au drone qui a traversé la Lituanie et la Lettonie. Son opérateur et la raison de sa déviation restent inconnus.",
     "summary": [
       "Le chef d’état-major de la défense lituanienne a déclaré que des chasseurs avaient identifié le drone près de Kaunas mais ne l’avaient pas engagé à cet endroit en raison du risque pour les civils. Deux tentatives de destruction ultérieures ont échoué. La Lettonie a confirmé de manière indépendante qu’un drone était entré depuis la Lituanie et avait traversé son territoire du sud au nord.",
       "Des chasseurs de l’OTAN ont été activés en Lituanie et ont poursuivi leur intervention au-dessus de la Lettonie ; pas de conditions opérationnelles sûres et adaptées pour une destruction en Lettonie. Des débris d’un missile intercepteur ont été récupérés près de Biržai ; il ne s’agit pas d’une épave de drone.",
-      "Le modèle, la charge, l’opérateur, la cible visée et la cause restent inconnus. Un détournement par la guerre électronique est une évaluation, et non un fait établi. Les autorités estoniennes ont confirmé séparément de brèves entrées cette nuit-là ; le recoupement exact avec cette trajectoire et d’autres drones reste en cours de rapprochement. Aucune attaque, aucun écrasement de drone, aucune récupération ni aucun abattage confirmés."
+      "Le ministre estonien de la Défense a lié l’entrée près de Krabi le 11 novembre au drone qui a traversé la Lituanie et la Lettonie. Son opérateur et la raison de sa déviation restent inconnus."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Lettonie · Deux brèves entrées de drones à la frontière orientale",
@@ -2715,5 +2715,21 @@
       "Les gardes-frontières lituaniens ont annoncé avoir récupéré près de Vosiūnai un drone de contrebande et 500 paquets de cigarettes portant des timbres fiscaux biélorusses."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Égée : un rapport grec fait état de six drones le 5 décembre",
+    "description": "Cretalive signale six drones décrits comme turcs, trois violations de l’espace aérien national grec et sept infractions distinctes aux règles de la FIR d’Athènes attribuées à des drones. Aucun engagement n’a été signalé.",
+    "summary": [
+      "Cretalive signale six drones décrits comme turcs, trois violations de l’espace aérien national grec et sept infractions distinctes aux règles de la FIR d’Athènes attribuées à des drones. Aucun engagement n’a été signalé."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai : un drone de contrebande récupéré",
+    "description": "Les gardes-frontières lituaniens ont annoncé avoir récupéré près de Tausiūnai un drone de contrebande et 200 paquets de cigarettes portant des timbres fiscaux biélorusses.",
+    "summary": [
+      "Les gardes-frontières lituaniens ont annoncé avoir récupéré près de Tausiūnai un drone de contrebande et 200 paquets de cigarettes portant des timbres fiscaux biélorusses."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

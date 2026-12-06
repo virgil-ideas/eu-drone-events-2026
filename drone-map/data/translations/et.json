@@ -390,10 +390,10 @@
     "headline": "Droonilend: Leipzig/Halle lennujaam, Saksamaa",
     "description": "4. august 2026, Leipzig/Halle lennujaam, Saksamaa. Lõhkedroonirünnakute klaster; ametlik riiklik omistamine. Lõhkedroon jõudis lennujaama, kuid laeng ei rakendunud.…",
     "summary": [
-      "Lõhkedroon jõudis lennujaama, kuid laeng ei rakendunud. Kaubalennuk teatas eraldi kohtumisest objektiga ja suunati ümber. Kabelsketali lähedalt toodi ära täiendav kahtlustatav ründedroon.",
+      "Lõhkedroon jõudis lennujaama, kuid laeng ei rakendunud. Kaubalennuk teatas eraldi kohtumisest objektiga ja suunati ümber. Kabelsketali lähedalt toodi ära täiendav kahtlustatav ründedroon. Saksamaa teatas OSCE-le, et lennujaama valvekaamera salvestisel oli näha lõhkeainet kandva drooni kokkupõrge seisva Ukraina kaubalennukiga, ilma et toimunuks plahvatust.",
       "Lõhkedroonirünnakute klaster; ametlik riiklik omistamine. Saksamaa omistas 1. septembril operatsiooni Venemaa riigiasutuste nimel tegutsevatele isikutele; Venemaa eitas vastutust. Saksamaa ametlik omistamine on kirjas omistamisena, mitte kogu aluseks oleva kohtuekspertiisi- ja luureandmestiku avalikustamisena. Venemaa eitus on säilitatud. Novembri järeldused stardikoha ja varustuse kohta jäävad uurimishinnanguteks, mitte tõendiks ühegi isiku süü kohta."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Kaks drooni nähti Lääne-Saksamaal sõjaväeobjekti kohal",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Leedu–Läti · Droonisissetung ja ebaõnnestunud peatamine",
-    "description": "Ametlikult kinnitatud droonisissetung; ebaõnnestunud peatamine. Leedu lõunaosast põhjaosani; teatatud lahkumine Lätti Pasvalyse rajooni lähedal.",
+    "headline": "Leedu–Läti–Eesti · Droonisissetung ja ebaõnnestunud peatamine",
+    "description": "Eesti kaitseminister seostas 11. novembril Krabi lähedal Eesti õhuruumi sisenemise Leedu ja Läti kohal lennanud drooniga. Selle käitaja ja kursilt kõrvalekaldumise põhjus on endiselt teadmata.",
     "summary": [
       "Leedu kaitsestaabi ülem ütles, et hävitajad tuvastasid drooni Kaunase lähedal, kuid ei sekkunud seal tsiviilisikuid ähvardava ohu tõttu. Kaks hilisemat hävitamiskatset ebaõnnestusid. Läti kinnitas sõltumatult, et droon sisenes Leedust ja läbis tema territooriumi lõunast põhja.",
       "NATO hävitajad aktiveeriti Leedus ja jätkasid reageerimist Läti kohal; Lätis ei olnud hävitamiseks sobivaid ohutuid operatiivtingimusi. Biržai lähedalt leiti tõrjeraketi rusud, mitte drooni vrakk.",
-      "Mudel, last, käitaja, kavandatud sihtmärk ja põhjus jäävad teadmata. Elektroonilise sõjapidamisega kõrvalejuhtimine on hinnang, mitte kindlakstehtud fakt. Eesti ametiasutused kinnitasid eraldi lühiajalisi sisenemisi samal ööl; täpne kattuvus selle trajektoori ja teiste droonidega on veel selgitamisel. Kinnitatud rünnakut, drooni allakukkumist, äratoomist ega allatulistamist ei ole."
+      "Eesti kaitseminister seostas 11. novembril Krabi lähedal Eesti õhuruumi sisenemise Leedu ja Läti kohal lennanud drooniga. Selle käitaja ja kursilt kõrvalekaldumise põhjus on endiselt teadmata."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Läti · Kaks lühiajalist droonisisenemist idapiiril",
@@ -2715,5 +2715,21 @@
       "Leedu piirivalve teatas, et leidis Vosiūnai lähedalt salakaubaveodrooni ja 500 Valgevene maksumärkidega sigaretipakki."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egeuse meri: Kreeka aruanne loetleb 5. detsembril kuus drooni",
+    "description": "Cretalive teatas kuuest Türgi omaks nimetatud droonist, kolmest Kreeka riikliku õhuruumi rikkumisest ja seitsmest eraldi droonidega seotud Ateena FIR-i reeglite rikkumisest. Relvastatud kokkupõrgetest ei teatatud.",
+    "summary": [
+      "Cretalive teatas kuuest Türgi omaks nimetatud droonist, kolmest Kreeka riikliku õhuruumi rikkumisest ja seitsmest eraldi droonidega seotud Ateena FIR-i reeglite rikkumisest. Relvastatud kokkupõrgetest ei teatatud."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: leiti salakaubaveodroon",
+    "description": "Leedu piirivalve teatas, et leidis Tausiūnai lähedalt salakaubaveodrooni ja 200 Valgevene maksumärkidega sigaretipakki.",
+    "summary": [
+      "Leedu piirivalve teatas, et leidis Tausiūnai lähedalt salakaubaveodrooni ja 200 Valgevene maksumärkidega sigaretipakki."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

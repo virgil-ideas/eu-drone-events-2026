@@ -390,10 +390,10 @@
     "headline": "Drónrepülés: Lipcse/Halle repülőtér, Németország",
     "description": "2026. augusztus 4., Lipcse/Halle repülőtér, Németország. Robbanóanyagos drónos támadássorozat; hivatalos állami tulajdonítás. Robbanóanyagos drón érte el a repülőteret, de a töltet nem működött.…",
     "summary": [
-      "Robbanóanyagos drón érte el a repülőteret, de a töltet nem működött. Egy teherszállító repülőgép ettől függetlenül egy tárggyal való találkozásról számolt be, és másik repülőtérre tért ki. Kabelsketal közelében egy további feltételezett támadó drón került elő.",
+      "Robbanóanyagos drón érte el a repülőteret, de a töltet nem működött. Egy teherszállító repülőgép ettől függetlenül egy tárggyal való találkozásról számolt be, és másik repülőtérre tért ki. Kabelsketal közelében egy további feltételezett támadó drón került elő. Németország közölte az EBESZ-szel, hogy a repülőtér kamerafelvételein a robbanóanyaggal felszerelt drón egy parkoló ukrán teherszállító repülőgépnek ütközött, de nem robbant fel.",
       "Robbanóanyagos drónos támadássorozat; hivatalos állami tulajdonítás. Szeptember 1-jén Németország a műveletet orosz állami szervek megbízásából eljáró személyeknek tulajdonította; Oroszország tagadta a felelősséget. A hivatalos német tulajdonítás tulajdonításként szerepel, nem az összes mögöttes törvényszéki/hírszerzési bizonyíték nyilvánosságra hozataláként. Az orosz tagadás rögzítve marad. Az indítási helyre és az eszközökre vonatkozó novemberi megállapítások nyomozati értékelések maradnak, nem bizonyítják egyetlen személy bűnösségét sem."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Két drónt láttak egy nyugat-németországi katonai létesítmény felett",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litvánia–Lettország · Drónberepülés és sikertelen elfogás",
-    "description": "Hivatalosan megerősített drónberepülés; sikertelen elfogás. Litvánia déli részétől az északi részéig; a jelentések szerint a Pasvalys járás közelében távozott Lettországba.",
+    "headline": "Litvánia–Lettország–Észtország · Drónberepülés és sikertelen elfogás",
+    "description": "Az észt védelmi miniszter a november 11-i, Krabi melletti berepülést a Litvánián és Lettországon átrepülő drónhoz kötötte. A drón üzemeltetője és a letérés oka továbbra sem ismert.",
     "summary": [
       "A litván védelmi vezérkar főnöke szerint a vadászgépek Kaunas közelében azonosították a drónt, de a polgári lakosságot fenyegető kockázat miatt ott nem avatkoztak be. Két későbbi megsemmisítési kísérlet kudarcot vallott. Lettország függetlenül megerősítette, hogy egy drón Litvánia felől lépett be, és délről északra áthaladt a területén.",
       "Litvániában NATO-vadászgépeket riasztottak, és Lettország felett is folytatták a reagálást; Lettországban nem voltak meg a megsemmisítéshez szükséges biztonságos műveleti feltételek. Biržai közelében egy elfogórakéta maradványait találták meg, nem drónroncsot.",
-      "A típus, a hasznos teher, az üzemeltető, a szándékolt célpont és az ok ismeretlen. Az elektronikus hadviselés okozta eltérülés értékelés, nem megállapított tény. Az észt hatóságok külön megerősítettek aznap éjjel rövid belépéseket; hogy ezek pontosan mennyiben fedik ezt az útvonalat és más drónokat, még egyeztetés alatt áll. Nincs megerősített támadás, drónlezuhanás, begyűjtés vagy lelövés."
+      "Az észt védelmi miniszter a november 11-i, Krabi melletti berepülést a Litvánián és Lettországon átrepülő drónhoz kötötte. A drón üzemeltetője és a letérés oka továbbra sem ismert."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Lettország · Két rövid drónbelépés a keleti határon",
@@ -2715,5 +2715,21 @@
       "A litván határőrség közlése szerint Vosiūnai közelében egy csempészdrónt és 500 csomag belarusz zárjeggyel ellátott cigarettát találtak."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Égei-tenger: egy görög jelentés hat drónt említ december 5-én",
+    "description": "A Cretalive hat, törökként leírt drónról, a görög nemzeti légtér három megsértéséről és az athéni FIR szabályainak hét külön, drónoknak tulajdonított megsértéséről számolt be. Harci összecsapásról nem érkezett jelentés.",
+    "summary": [
+      "A Cretalive hat, törökként leírt drónról, a görög nemzeti légtér három megsértéséről és az athéni FIR szabályainak hét külön, drónoknak tulajdonított megsértéséről számolt be. Harci összecsapásról nem érkezett jelentés."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: csempészdrónt találtak",
+    "description": "A litván határőrség közlése szerint Tausiūnai közelében egy csempészdrónt és 200 csomag belarusz zárjeggyel ellátott cigarettát találtak.",
+    "summary": [
+      "A litván határőrség közlése szerint Tausiūnai közelében egy csempészdrónt és 200 csomag belarusz zárjeggyel ellátott cigarettát találtak."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

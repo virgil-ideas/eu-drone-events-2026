@@ -5130,7 +5130,7 @@
     "title": "Estonian defence minister reports 39 Ukrainian drone entries on 12 days",
     "url": "https://www.err.ee/1610212717/ukraina-droone-on-eesti-ohuruumi-sisenenud-39",
     "dateLabel": "2026-12-02",
-    "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation."
+    "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation. The minister also links the 11 November entry near Krabi to an aircraft previously over Lithuania and Latvia, without establishing the reason for deviation."
   },
   "U536": {
     "id": "U536",
@@ -5275,5 +5275,37 @@
     "url": "https://www.radioconstanta.ro/2026/11/17/nava-mariam-m-avariata-intr-un-atac-cu-drona-a-esuat-pe-plaja-dintre-capul-midia-si-vadu/",
     "dateLabel": "2026-11-17",
     "audit": "Identifies the Tanzania-flagged ship as IMO 9167667."
+  },
+  "U554": {
+    "id": "U554",
+    "publisher": "Cretalive",
+    "title": "Three Greek national-airspace violations reported by six Turkish UAVs",
+    "url": "https://www.cretalive.gr/ellada/treis-parabiaseis-toy-ethnikoy-enaerioy-horoy-apo-exi-toyrkika-uav",
+    "dateLabel": "2026-12-05",
+    "audit": "Attributes the six UAVs, three national-airspace violations and seven Athens FIR infringements to HNDGS; no reported engagements or armed UAVs."
+  },
+  "U555": {
+    "id": "U555",
+    "publisher": "ERT News",
+    "title": "Three national-airspace violations reported by six Turkish UAVs",
+    "url": "https://www.ertnews.gr/eidiseis/ellada/treis-paraviaseis-tou-ethnikou-enaeriou-xorou-apo-eksi-tourkika-uav/",
+    "dateLabel": "2026-12-05",
+    "audit": "Reproduces the same HNDGS figures for 5 December; not independent tracking."
+  },
+  "U556": {
+    "id": "U556",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "Border guards recover a smuggling drone and cargo in Šalčininkai district",
+    "url": "https://vsat.lrv.lt/lt/naujienos/baltarusijos-pasienyje-vsat-pareigunai-pereme-kontrabandininku-bepiloti-orlaivi-su-kroviniu-video-foto-PTn/",
+    "dateLabel": "2026-07-27",
+    "audit": "Primary statement describes one aircraft and 200 packs on Saturday night; 35 is the cumulative aircraft tally, not new occurrences."
+  },
+  "U557": {
+    "id": "U557",
+    "publisher": "German delegation to the OSCE Permanent Council",
+    "title": "Germany’s statement on the Leipzig airport incident, PC.JOUR/1577 Annex 3",
+    "url": "https://www.osce.org/sites/default/files/documents/official_documents/2026/09/PCOEJ1577%20en.pdf#page=8",
+    "dateLabel": "2026-09-17",
+    "audit": "Germany describes surveillance footage showing the drone hit the wing of a parked Ukrainian freighter without an explosion; publication by the OSCE is not independent corroboration."
   }
 }

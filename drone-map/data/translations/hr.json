@@ -390,10 +390,10 @@
     "headline": "Let drona: zračna luka Leipzig/Halle, Njemačka",
     "description": "4. kolovoza 2026., zračna luka Leipzig/Halle, Njemačka. Skup napada eksplozivnim dronovima; službeno državno pripisivanje. Eksplozivni dron stigao je do zračne luke, ali naboj je zakazao.…",
     "summary": [
-      "Eksplozivni dron stigao je do zračne luke, ali naboj je zakazao. Teretni zrakoplov zasebno je prijavio susret s objektom i preusmjerio se. Kod Kabelsketala prikupljen je dodatni sumnjivi napadni dron.",
+      "Eksplozivni dron stigao je do zračne luke, ali naboj je zakazao. Teretni zrakoplov zasebno je prijavio susret s objektom i preusmjerio se. Kod Kabelsketala prikupljen je dodatni sumnjivi napadni dron. Njemačka je OESS-u priopćila da snimka nadzornih kamera zračne luke prikazuje kako dron s eksplozivom udara u parkirani ukrajinski teretni zrakoplov bez eksplozije.",
       "Skup napada eksplozivnim dronovima; službeno državno pripisivanje. Njemačka je 1. rujna operaciju pripisala osobama koje djeluju za ruske državne agencije; Rusija je negirala odgovornost. Službeno njemačko pripisivanje bilježi se kao pripisivanje, a ne kao javno objavljivanje svih temeljnih forenzičkih/obavještajnih dokaza. Rusko negiranje je zadržano. Nalazi iz studenoga o mjestu lansiranja i opremi ostaju istražne procjene, a ne dokaz krivnje bilo koje osobe."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Dva drona uočena iznad vojnog objekta u zapadnoj Njemačkoj",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litva–Latvija · Upad drona i neuspješno presretanje",
-    "description": "Službeno potvrđen upad drona; neuspješno presretanje. Od južne do sjeverne Litve; prijavljen izlazak u Latviju blizu okruga Pasvalys.",
+    "headline": "Litva–Latvija–Estonija · Upad drona i neuspješno presretanje",
+    "description": "Estonski ministar obrane povezao je ulazak kod Krabija 11. studenoga s dronom koji je preletio Litvu i Latviju. Njegov operater i razlog odstupanja od kursa i dalje su nepoznati.",
     "summary": [
       "Načelnik litavskog stožera obrane rekao je da su borbeni zrakoplovi identificirali dron blizu Kaunasa, ali ondje nisu djelovali zbog opasnosti za civile. Dva kasnija pokušaja uništenja nisu uspjela. Latvija je neovisno potvrdila da je dron ušao iz Litve i preletio njezin teritorij od juga prema sjeveru.",
       "Borbeni zrakoplovi NATO-a aktivirani su u Litvi i nastavili su reagirati iznad Latvije; u Latviji nije bilo prikladnih sigurnih operativnih uvjeta za uništenje. Kod Biržaija prikupljene su krhotine presretačke rakete, a ne olupina drona.",
-      "Model, teret, operater, namijenjena meta i uzrok ostaju nepoznati. Skretanje zbog elektroničkog ratovanja procjena je, a ne utvrđena činjenica. Estonske vlasti zasebno su potvrdile kratke ulaske te noći; točno preklapanje s ovom putanjom i drugim dronovima još se usklađuje. Nema potvrđenog napada, pada drona, prikupljanja ni obaranja."
+      "Estonski ministar obrane povezao je ulazak kod Krabija 11. studenoga s dronom koji je preletio Litvu i Latviju. Njegov operater i razlog odstupanja od kursa i dalje su nepoznati."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Latvija · Dva kratka ulaska dronova preko istočne granice",
@@ -2715,5 +2715,21 @@
       "Litavski graničari izvijestili su da su u blizini mjesta Vosiūnai pronašli krijumčarski dron i 500 kutija cigareta s bjeloruskim trošarinskim markicama."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egejsko more: grčko izvješće navodi šest dronova 5. prosinca",
+    "description": "Cretalive navodi šest dronova opisanih kao turski, tri povrede grčkog nacionalnog zračnog prostora i sedam zasebnih kršenja pravila u atenskom FIR-u pripisanih dronovima. Nisu prijavljeni borbeni sukobi.",
+    "summary": [
+      "Cretalive navodi šest dronova opisanih kao turski, tri povrede grčkog nacionalnog zračnog prostora i sedam zasebnih kršenja pravila u atenskom FIR-u pripisanih dronovima. Nisu prijavljeni borbeni sukobi."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: pronađen krijumčarski dron",
+    "description": "Litavski graničari izvijestili su da su u blizini mjesta Tausiūnai pronašli krijumčarski dron i 200 kutija cigareta s bjeloruskim trošarinskim markicama.",
+    "summary": [
+      "Litavski graničari izvijestili su da su u blizini mjesta Tausiūnai pronašli krijumčarski dron i 200 kutija cigareta s bjeloruskim trošarinskim markicama."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

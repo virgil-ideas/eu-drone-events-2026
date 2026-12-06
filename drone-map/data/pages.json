@@ -105,7 +105,7 @@
       "The Finnish recovery is distinct from the two 29 March crashes and the later Iitti find. Its entry time remains unknown. The Estonian component remains an unresolved cluster; its sightings and objects are not converted into additional records.",
       "Estonian authorities reported debris at Hammaste, Kastre municipality, on 31 March. The Estonian defence minister later referred to a fall at Lake Peipus that day; no link between the accounts or to Finland is established."
     ],
-    "basis": "fa89362007c0a782"
+    "basis": "62b36f7fa6158d2f"
   },
   "E011": {
     "slug": "2026-04-25-drone-crash-bariera-traian-galati-romania",
@@ -427,15 +427,13 @@
   },
   "E040": {
     "slug": "2026-08-04-explosive-drone-leipzig-halle-airport-germany",
-    "headline": "Germany links Leipzig airport drone to people acting for Russian agencies",
-    "description": "On 4–5 August 2026 an explosive drone's charge failed at Leipzig/Halle Airport, Germany. Germany blamed people acting for Russian agencies; Russia denied it.",
+    "headline": "Drone flight: Leipzig/Halle Airport, Germany",
+    "description": "4 August 2026, Leipzig/Halle Airport, Germany. Explosive-drone attack cluster; official state attribution. Explosive drone reached airport but charge failed.…",
     "summary": [
-      "Overnight on 4–5 August 2026 a drone carrying professional explosives and a detonator reached Leipzig/Halle Airport at Schkeuditz, Germany, but the charge failed. The airport was disrupted. Separately, a cargo aircraft reported encountering an object in a suspected collision and diverted to Hanover; minor aircraft damage was reported, but the object was not conclusively identified as a drone. On 14 August a further suspected attack drone was found near Kabelsketal; the find was reported on 25 August, and the object was reportedly associated with about 50 g of suspected RDX.",
-      "On 1 September Germany attributed the operation to persons acting for Russian state agencies. Russia denied responsibility. The attribution has not been accompanied by public release of all the underlying forensic and intelligence evidence. A 6 November report describes a BKA-suspected launch site near Rabutz and Beuditz; full movements remain unestablished.",
-      "No casualties were reported. Police, bomb-disposal teams with a robot and federal prosecutors investigated, the additional device was seized, and diplomatic measures followed later.",
-      "The November investigation appeal concerns two identified suspects and another unknown person, with suspected equipment found near Radefeld and Lützschena. These remain investigative assessments, not findings of individual guilt or a new attack."
+      "Explosive drone reached airport but charge failed. Cargo aircraft separately reported object encounter and diverted. Additional suspected attack drone recovered near Kabelsketal. Germany told the OSCE that airport surveillance footage showed the explosive drone hitting a parked Ukrainian cargo plane without detonating.",
+      "Explosive-drone attack cluster; official state attribution. Germany attributed operation to persons acting for Russian state agencies on 1 September; Russia denied responsibility. Official German attribution is recorded as an attribution, not public release of all underlying forensic/intelligence evidence. Russian denial retained. The November launch-site and equipment findings remain investigative assessments, not proof of any individual’s guilt."
     ],
-    "basis": "3990c1339f91684b"
+    "basis": "f889cd0ffdced220"
   },
   "E041": {
     "slug": "2026-08-07-drones-sighted-military-base-western-germany",
@@ -2030,14 +2028,14 @@
   },
   "N150": {
     "slug": "2026-11-11-lithuanialatvia-suspected-drone-cross-border-flight-lithuania",
-    "headline": "Lithuania–Latvia · Drone incursion and unsuccessful interception",
-    "description": "Officially confirmed drone incursion; unsuccessful interception. Southern to northern Lithuania; reported exit into Latvia near Pasvalys district.",
+    "headline": "Lithuania–Latvia–Estonia · Drone incursion and unsuccessful interception",
+    "description": "Estonia’s defence minister linked the 11 November entry near Krabi to the drone that crossed Lithuania and Latvia. Its operator and reason for deviation remain unknown.",
     "summary": [
       "Lithuanian defence staff chief said fighters identified the drone near Kaunas but did not engage there because of civilian risk. Two later destruction attempts failed. Latvia independently confirmed a drone entering from Lithuania and crossing its territory south to north.",
       "NATO fighters activated in Lithuania and continued responding over Latvia; no suitable safe operational conditions for destruction in Latvia. Debris of an interceptor missile was recovered near Biržai, not drone wreckage.",
-      "Model, payload, operator, intended target and cause remain unknown. Electronic-warfare diversion is an assessment, not established fact. Estonian authorities separately confirmed brief entries that night; exact overlap with this track and other drones remains under reconciliation. No confirmed attack, drone crash, recovery or shoot-down."
+      "Estonia’s defence minister linked the 11 November entry near Krabi to the drone that crossed Lithuania and Latvia. Its operator and reason for deviation remain unknown."
     ],
-    "basis": "9c3697879225464b"
+    "basis": "548c9bfd40099b96"
   },
   "N151": {
     "slug": "2026-11-10-latvia-two-brief-eastern-border-drone-entries-latvia",
@@ -2902,7 +2900,7 @@
     "summary": [
       "The precise location, time and number of drones for this date were not reported. No public warning was issued."
     ],
-    "basis": "ca9d2b33fcae14f0"
+    "basis": "570d71e706744a57"
   },
   "N230": {
     "slug": "2026-07-18-reported-brief-drone-incursion-estonia",
@@ -2911,7 +2909,7 @@
     "summary": [
       "The precise location, time and number of drones for this date were not reported. No public warning was issued."
     ],
-    "basis": "884f6c6d22a444a9"
+    "basis": "2a04754e6a1f28ac"
   },
   "N231": {
     "slug": "2026-12-03-reported-aegean-uav-activity-greece",
@@ -2975,5 +2973,23 @@
       "Lithuanian border guards reported recovering a smuggling drone and 500 Belarus-stamped cigarette packs near Vosiūnai."
     ],
     "basis": "9af5cac1d4a897b8"
+  },
+  "N238": {
+    "slug": "2026-12-05-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: Greek report lists six UAVs on 5 December",
+    "description": "Cretalive reports six UAVs described as Turkish, three Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported.",
+    "summary": [
+      "Cretalive reports six UAVs described as Turkish, three Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported."
+    ],
+    "basis": "ebb24963450f749b"
+  },
+  "N239": {
+    "slug": "2026-07-25-smuggling-drone-recovered-tausiunai-lithuania",
+    "headline": "Tausiūnai: smuggling drone recovered",
+    "description": "Lithuanian border guards reported recovering a smuggling drone and 200 Belarus-stamped cigarette packs near Tausiūnai.",
+    "summary": [
+      "Lithuanian border guards reported recovering a smuggling drone and 200 Belarus-stamped cigarette packs near Tausiūnai."
+    ],
+    "basis": "7d2ed6dcae992435"
   }
 }

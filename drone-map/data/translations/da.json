@@ -390,10 +390,10 @@
     "headline": "Droneflyvning: Leipzig/Halle Lufthavn, Tyskland",
     "description": "4. august 2026, Leipzig/Halle Lufthavn, Tyskland. Klynge af angreb med eksplosive droner; officiel statslig tilskrivning. Eksplosiv drone nåede lufthavnen, men ladningen svigtede.…",
     "summary": [
-      "Eksplosiv drone nåede lufthavnen, men ladningen svigtede. Et fragtfly rapporterede særskilt et møde med et objekt og blev omdirigeret. Endnu en formodet angrebsdrone bjærget nær Kabelsketal.",
+      "Eksplosiv drone nåede lufthavnen, men ladningen svigtede. Et fragtfly rapporterede særskilt et møde med et objekt og blev omdirigeret. Endnu en formodet angrebsdrone bjærget nær Kabelsketal. Tyskland oplyste til OSCE, at lufthavnens overvågningsoptagelser viste den sprængstofladede drone ramme et parkeret ukrainsk fragtfly uden at eksplodere.",
       "Klynge af angreb med eksplosive droner; officiel statslig tilskrivning. Tyskland tilskrev den 1. september operationen personer, der handlede for russiske statslige organer; Rusland afviste ansvaret. Den officielle tyske tilskrivning registreres som en tilskrivning, ikke som en offentliggørelse af alle de underliggende kriminaltekniske beviser og efterretningsbeviser. Ruslands afvisning bevares. Fundene fra november om opsendelsessted og udstyr er fortsat efterforskningsmæssige vurderinger, ikke bevis for nogen enkeltpersons skyld."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "To droner observeret over militæranlæg i det vestlige Tyskland",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litauen–Letland · Droneindtrængning og mislykket opfangning",
-    "description": "Officielt bekræftet droneindtrængning; mislykket opfangning. Fra det sydlige til det nordlige Litauen; rapporteret udflyvning til Letland nær Pasvalys-distriktet.",
+    "headline": "Litauen–Letland–Estland · Droneindtrængning og mislykket opfangning",
+    "description": "Estlands forsvarsminister kædede indflyvningen nær Krabi den 11. november sammen med den drone, der krydsede Litauen og Letland. Operatøren og årsagen til kursafvigelsen er fortsat ukendte.",
     "summary": [
       "Chefen for Litauens forsvarsstab sagde, at jagerfly identificerede dronen nær Kaunas, men ikke bekæmpede den der på grund af risikoen for civile. To senere forsøg på at ødelægge den mislykkedes. Letland bekræftede uafhængigt, at en drone kom ind fra Litauen og krydsede landets territorium fra syd mod nord.",
       "NATO-jagerfly blev aktiveret i Litauen og fortsatte indsatsen over Letland; der var ingen egnede, sikre operationelle betingelser for at ødelægge den i Letland. Vragdele af et interceptormissil blev bjærget nær Biržai, ikke dronevragdele.",
-      "Model, nyttelast, operatør, tilsigtet mål og årsag er fortsat ukendte. Afledning ved elektronisk krigsførelse er en vurdering, ikke et fastslået faktum. Estiske myndigheder bekræftede særskilt kortvarige indtrængninger den nat; det nøjagtige overlap med dette spor og andre droner er stadig ved at blive afstemt. Intet bekræftet angreb, ingen bekræftet dronenedstyrtning, bjærgning eller nedskydning."
+      "Estlands forsvarsminister kædede indflyvningen nær Krabi den 11. november sammen med den drone, der krydsede Litauen og Letland. Operatøren og årsagen til kursafvigelsen er fortsat ukendte."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Letland · To kortvarige droneindtrængninger ved den østlige grænse",
@@ -2715,5 +2715,21 @@
       "Litauiske grænsevagter oplyste, at de fandt en smuglerdrone og 500 pakker cigaretter med belarusiske afgiftsmærker nær Vosiūnai."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Det Ægæiske Hav: græsk rapport omtaler seks droner den 5. december",
+    "description": "Cretalive rapporterer om seks droner beskrevet som tyrkiske, tre krænkelser af græsk nationalt luftrum og syv særskilte droneovertrædelser af reglerne i Athens FIR. Ingen kamphandlinger blev rapporteret.",
+    "summary": [
+      "Cretalive rapporterer om seks droner beskrevet som tyrkiske, tre krænkelser af græsk nationalt luftrum og syv særskilte droneovertrædelser af reglerne i Athens FIR. Ingen kamphandlinger blev rapporteret."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: smuglerdrone fundet",
+    "description": "Litauiske grænsevagter oplyste, at de fandt en smuglerdrone og 200 pakker cigaretter med belarusiske afgiftsmærker nær Tausiūnai.",
+    "summary": [
+      "Litauiske grænsevagter oplyste, at de fandt en smuglerdrone og 200 pakker cigaretter med belarusiske afgiftsmærker nær Tausiūnai."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

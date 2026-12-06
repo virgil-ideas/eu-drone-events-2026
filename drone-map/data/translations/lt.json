@@ -387,11 +387,11 @@
     "basis": "ea7f019b9a1f4ed6"
   },
   "E040": {
-    "basis": "cc6d63474657af35",
+    "basis": "58d0051352366238",
     "headline": "Drono skrydis: Leipcigo/Halės oro uostas, Vokietija",
     "description": "2026 m. rugpjūčio 4 d., Leipcigo/Halės oro uostas, Vokietija. Sprogstamųjų dronų atakų grupė; oficialus valstybės priskyrimas. Sprogstamasis dronas pasiekė oro uostą, bet užtaisas nesuveikė.…",
     "summary": [
-      "Sprogstamasis dronas pasiekė oro uostą, bet užtaisas nesuveikė. Krovininis orlaivis atskirai pranešė apie incidentą su objektu ir pakeitė maršrutą. Netoli Kabelsketal paimtas dar vienas įtariamas atakos dronas.",
+      "Sprogstamasis dronas pasiekė oro uostą, bet užtaisas nesuveikė. Krovininis orlaivis atskirai pranešė apie incidentą su objektu ir pakeitė maršrutą. Netoli Kabelsketal paimtas dar vienas įtariamas atakos dronas. Vokietija ESBO pranešė, kad oro uosto vaizdo stebėjimo įraše matyti, kaip sprogmenų prikrautas dronas atsitrenkė į stovintį Ukrainos krovininį lėktuvą, bet nesprogo.",
       "Sprogstamųjų dronų atakų grupė; oficialus valstybės priskyrimas. Rugsėjo 1 d. Vokietija operaciją priskyrė asmenims, veikusiems Rusijos valstybės agentūrų vardu; Rusija atsakomybę neigė. Oficialus Vokietijos priskyrimas įrašytas kaip priskyrimas, o ne kaip visų jį pagrindžiančių kriminalistinių ir žvalgybos įrodymų paviešinimas. Rusijos neigimas išlaikomas. Lapkričio mėn. išvados dėl paleidimo vietos ir įrangos lieka tyrimo vertinimais, o ne kurio nors asmens kaltės įrodymu."
     ]
   },
@@ -1919,13 +1919,13 @@
     ]
   },
   "N150": {
-    "basis": "b3d7c837ed9779e1",
-    "headline": "Lietuva–Latvija · drono įsiveržimas ir nesėkmingas perėmimas",
-    "description": "Oficialiai patvirtintas drono įsiveržimas; nesėkmingas perėmimas. Nuo pietų iki šiaurės Lietuvos; pranešta, kad išskrido į Latviją netoli Pasvalio rajono.",
+    "basis": "61ad831ab756042b",
+    "headline": "Lietuva–Latvija–Estija · drono įsiveržimas ir nesėkmingas perėmimas",
+    "description": "Estijos gynybos ministras lapkričio 11 d. įskridimą netoli Krabi susiejo su bepiločiu orlaiviu, skridusiu per Lietuvą ir Latviją. Jo operatorius nežinomas; nukrypimo nuo kurso priežastis taip pat nenustatyta.",
     "summary": [
       "Lietuvos kariuomenės štabo viršininkas sakė, kad naikintuvai droną atpažino netoli Kauno, tačiau ten jo nepuolė dėl pavojaus civiliams. Du vėlesni bandymai jį sunaikinti buvo nesėkmingi. Latvija nepriklausomai patvirtino, kad dronas įskrido iš Lietuvos ir kirto jos teritoriją iš pietų į šiaurę.",
       "Lietuvoje buvo aktyvuoti NATO naikintuvai, kurie toliau reagavo virš Latvijos; Latvijoje nebuvo tinkamų saugių operacinių sąlygų droną sunaikinti. Netoli Biržų rastos perėmimo raketos, o ne drono nuolaužos.",
-      "Modelis, krovinys, operatorius, numatytas taikinys ir priežastis lieka nežinomi. Nukreipimas elektroninio karo priemonėmis yra vertinimas, o ne nustatytas faktas. Estijos institucijos atskirai patvirtino trumpus įskridimus tą naktį; tikslus jų sutapimas su šiuo taku ir kitais dronais dar derinamas. Nėra patvirtintos atakos, drono sudužimo, paėmimo ar numušimo."
+      "Estijos gynybos ministras lapkričio 11 d. įskridimą netoli Krabi susiejo su bepiločiu orlaiviu, skridusiu per Lietuvą ir Latviją. Jo operatorius nežinomas; nukrypimo nuo kurso priežastis taip pat nenustatyta."
     ]
   },
   "N151": {
@@ -2715,5 +2715,21 @@
       "Lietuvos pasieniečiai pranešė, kad netoli vietovės „Vosiūnai“ rado kontrabandininkų droną ir 500 pakelių cigarečių su baltarusiškomis banderolėmis."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egėjo jūra: Graikijos pranešime gruodžio 5 d. nurodyti šeši bepiločiai",
+    "description": "„Cretalive“ praneša apie šešis Turkijos bepiločiais įvardytus orlaivius, tris Graikijos nacionalinės oro erdvės pažeidimus ir septynis atskirus bepiločių padarytus Atėnų FIR taisyklių pažeidimus. Apie kovinius susidūrimus nepranešta.",
+    "summary": [
+      "„Cretalive“ praneša apie šešis Turkijos bepiločiais įvardytus orlaivius, tris Graikijos nacionalinės oro erdvės pažeidimus ir septynis atskirus bepiločių padarytus Atėnų FIR taisyklių pažeidimus. Apie kovinius susidūrimus nepranešta."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: rastas kontrabandininkų dronas",
+    "description": "Lietuvos pasieniečiai pranešė, kad netoli vietovės „Tausiūnai“ rado kontrabandininkų droną ir 200 pakelių cigarečių su baltarusiškomis banderolėmis.",
+    "summary": [
+      "Lietuvos pasieniečiai pranešė, kad netoli vietovės „Tausiūnai“ rado kontrabandininkų droną ir 200 pakelių cigarečių su baltarusiškomis banderolėmis."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

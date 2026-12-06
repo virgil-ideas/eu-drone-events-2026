@@ -390,10 +390,10 @@
     "headline": "Droonin lento: Leipzig/Hallen lentoasema, Saksa",
     "description": "4. elokuuta 2026, Leipzig/Hallen lentoasema, Saksa. Räjähdedroonihyökkäysten ryhmä; virallinen valtiollinen vastuun osoittaminen. Räjähdedrooni saavutti lentoaseman, mutta lataus ei toiminut.…",
     "summary": [
-      "Räjähdedrooni saavutti lentoaseman, mutta lataus ei toiminut. Rahtikone ilmoitti erikseen kohdanneensa esineen ja kääntyi toiselle kentälle. Lisäksi Kabelsketalin läheltä otettiin talteen toinen epäilty hyökkäysdrooni.",
+      "Räjähdedrooni saavutti lentoaseman, mutta lataus ei toiminut. Rahtikone ilmoitti erikseen kohdanneensa esineen ja kääntyi toiselle kentälle. Lisäksi Kabelsketalin läheltä otettiin talteen toinen epäilty hyökkäysdrooni. Saksa kertoi Etyjille, että lentoaseman valvontatallenteessa räjähteitä kuljettanut drooni osui pysäköityyn ukrainalaiseen rahtikoneeseen räjähtämättä.",
       "Räjähdedroonihyökkäysten ryhmä; virallinen valtiollinen vastuun osoittaminen. Saksa katsoi 1. syyskuuta operaation Venäjän valtion virastojen lukuun toimineiden henkilöiden tekemäksi; Venäjä kiisti vastuun. Saksan virallinen vastuun osoittaminen kirjataan vastuun osoittamisena, ei kaiken taustalla olevan rikosteknisen ja tiedusteluaineiston julkistamisena. Venäjän kiistäminen säilytetään merkinnässä. Marraskuun havainnot laukaisupaikasta ja välineistä ovat edelleen tutkinnallisia arvioita, eivät todiste kenenkään yksittäisen henkilön syyllisyydestä."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Kaksi droonia havaitaan sotilaslaitoksen yllä Saksan länsiosassa",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Liettua–Latvia · droonin ilmatilaloukkaus ja epäonnistunut sieppaus",
-    "description": "Virallisesti vahvistettu droonin ilmatilaloukkaus; epäonnistunut sieppaus. Etelä-Liettuasta Pohjois-Liettuaan; ilmoitettu poistuminen Latviaan Pasvalysin piirikunnan lähellä.",
+    "headline": "Liettua–Latvia–Viro · droonin ilmatilaloukkaus ja epäonnistunut sieppaus",
+    "description": "Viron puolustusministeri yhdisti 11. marraskuuta Krabin lähellä tapahtuneen ilmatilaan tulon Liettuan ja Latvian yli lentäneeseen drooniin. Sen käyttäjä ja syy reitiltä poikkeamiseen ovat yhä tuntemattomia.",
     "summary": [
       "Liettuan puolustusesikunnan päällikkö sanoi hävittäjien tunnistaneen droonin Kaunasin lähellä, mutta ne eivät torjuneet sitä siellä siviileille aiheutuvan vaaran vuoksi. Kaksi myöhempää tuhoamisyritystä epäonnistui. Latvia vahvisti itsenäisesti, että drooni tuli Liettuasta ja ylitti sen alueen etelästä pohjoiseen.",
       "Naton hävittäjät aktivoitiin Liettuassa, ja ne jatkoivat toimintaa Latvian yllä; Latviassa ei ollut sopivia turvallisia toimintaolosuhteita tuhoamiselle. Biržain läheltä löydettiin torjuntaohjuksen jäänteitä, ei droonin hylkyä.",
-      "Malli, hyötykuorma, operaattori, aiottu kohde ja syy ovat edelleen tuntemattomia. Elektronisen sodankäynnin aiheuttama harhautuminen on arvio, ei todettu tosiasia. Viron viranomaiset vahvistivat erikseen lyhyitä sisääntuloja samana yönä; tarkka päällekkäisyys tämän lentoradan ja muiden droonien kanssa on vielä täsmäytettävänä. Ei vahvistettua hyökkäystä, droonin putoamista, talteenottoa tai alasampumista."
+      "Viron puolustusministeri yhdisti 11. marraskuuta Krabin lähellä tapahtuneen ilmatilaan tulon Liettuan ja Latvian yli lentäneeseen drooniin. Sen käyttäjä ja syy reitiltä poikkeamiseen ovat yhä tuntemattomia."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Latvia · kaksi lyhyttä droonin sisääntuloa itärajalla",
@@ -2715,5 +2715,21 @@
       "Liettuan rajavartiosto ilmoitti löytäneensä paikan Vosiūnai läheltä salakuljetusdroonin ja 500 tupakka-askia, joissa oli Valko-Venäjän veromerkinnät."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egeanmeri: kreikkalaisen raportin mukaan kuusi droonia 5. joulukuuta",
+    "description": "Cretalive kertoo kuudesta turkkilaisiksi kuvatusta droonista, kolmesta Kreikan kansallisen ilmatilan loukkauksesta ja seitsemästä erillisestä droonien tekemästä Ateenan FIR-alueen sääntörikkomuksesta. Taistelukosketuksia ei ilmoitettu.",
+    "summary": [
+      "Cretalive kertoo kuudesta turkkilaisiksi kuvatusta droonista, kolmesta Kreikan kansallisen ilmatilan loukkauksesta ja seitsemästä erillisestä droonien tekemästä Ateenan FIR-alueen sääntörikkomuksesta. Taistelukosketuksia ei ilmoitettu."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: salakuljetusdrooni saatiin talteen",
+    "description": "Liettuan rajavartiosto ilmoitti löytäneensä paikan Tausiūnai läheltä salakuljetusdroonin ja 200 tupakka-askia, joissa oli Valko-Venäjän veromerkinnät.",
+    "summary": [
+      "Liettuan rajavartiosto ilmoitti löytäneensä paikan Tausiūnai läheltä salakuljetusdroonin ja 200 tupakka-askia, joissa oli Valko-Venäjän veromerkinnät."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

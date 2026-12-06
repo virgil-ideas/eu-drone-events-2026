@@ -390,10 +390,10 @@
     "headline": "Drönarflygning: Leipzig/Halle flygplats, Tyskland",
     "description": "4 augusti 2026, Leipzig/Halle flygplats, Tyskland. Kluster av angrepp med sprängladdade drönare; officiell statlig tillskrivning. Sprängladdad drönare nådde flygplatsen men laddningen fungerade inte.…",
     "summary": [
-      "Sprängladdad drönare nådde flygplatsen men laddningen fungerade inte. Ett fraktflygplan rapporterade separat ett möte med ett föremål och omdirigerades. Ytterligare en misstänkt attackdrönare bärgad nära Kabelsketal.",
+      "Sprängladdad drönare nådde flygplatsen men laddningen fungerade inte. Ett fraktflygplan rapporterade separat ett möte med ett föremål och omdirigerades. Ytterligare en misstänkt attackdrönare bärgad nära Kabelsketal. Tyskland uppgav för OSSE att flygplatsens övervakningsbilder visade hur drönaren med sprängämnen träffade ett parkerat ukrainskt fraktflygplan utan att explodera.",
       "Kluster av angrepp med sprängladdade drönare; officiell statlig tillskrivning. Tyskland tillskrev den 1 september operationen personer som agerade för ryska statliga organ; Ryssland förnekade ansvar. Den officiella tyska tillskrivningen registreras som en tillskrivning, inte som ett offentliggörande av all underliggande kriminalteknisk bevisning och underrättelsebevisning. Det ryska förnekandet behålls. Novemberfynden om startplats och utrustning är fortfarande utredningsmässiga bedömningar, inte bevis för någon enskild persons skuld."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Två drönare observerade över militäranläggning i västra Tyskland",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litauen–Lettland · Drönarintrång och misslyckad avfångning",
-    "description": "Officiellt bekräftat drönarintrång; misslyckad avfångning. Från södra till norra Litauen; rapporterad utflygning till Lettland nära distriktet Pasvalys.",
+    "headline": "Litauen–Lettland–Estland · Drönarintrång och misslyckad avfångning",
+    "description": "Estlands försvarsminister kopplade inflygningen nära Krabi den 11 november till drönaren som flög över Litauen och Lettland. Dess operatör och orsaken till kursavvikelsen är fortfarande okända.",
     "summary": [
       "Chefen för Litauens försvarsstab sade att stridsflygplan identifierade drönaren nära Kaunas men inte ingrep där på grund av risken för civila. Två senare försök att förstöra den misslyckades. Lettland bekräftade oberoende att en drönare kom in från Litauen och korsade landets territorium från söder till norr.",
       "NATO-stridsflygplan aktiverades i Litauen och fortsatte insatsen över Lettland; inga lämpliga säkra operativa förhållanden för att förstöra den i Lettland. Spillror av en avfångningsrobot bärgades nära Biržai, inte vrakdelar från drönaren.",
-      "Modell, nyttolast, operatör, avsett mål och orsak är fortfarande okända. Avledning genom elektronisk krigföring är en bedömning, inte ett fastställt faktum. Estniska myndigheter bekräftade separat korta inflygningar samma natt; den exakta överlappningen med denna färdväg och med andra drönare håller fortfarande på att stämmas av. Inget bekräftat angrepp, ingen bekräftad drönarnedstörtning, bärgning eller nedskjutning."
+      "Estlands försvarsminister kopplade inflygningen nära Krabi den 11 november till drönaren som flög över Litauen och Lettland. Dess operatör och orsaken till kursavvikelsen är fortfarande okända."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Lettland · Två korta drönarinflygningar över den östra gränsen",
@@ -2715,5 +2715,21 @@
       "Litauiska gränsvakter rapporterade att de hittade en smugglardrönare och 500 paket cigaretter med belarusiska skattemärken nära Vosiūnai."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egeiska havet: grekisk rapport uppger sex drönare den 5 december",
+    "description": "Cretalive rapporterar om sex drönare som beskrivs som turkiska, tre kränkningar av grekiskt nationellt luftrum och sju separata regelöverträdelser i Atens FIR som tillskrevs drönare. Inga strider rapporterades.",
+    "summary": [
+      "Cretalive rapporterar om sex drönare som beskrivs som turkiska, tre kränkningar av grekiskt nationellt luftrum och sju separata regelöverträdelser i Atens FIR som tillskrevs drönare. Inga strider rapporterades."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: smugglardrönare hittades",
+    "description": "Litauiska gränsvakter rapporterade att de hittade en smugglardrönare och 200 paket cigaretter med belarusiska skattemärken nära Tausiūnai.",
+    "summary": [
+      "Litauiska gränsvakter rapporterade att de hittade en smugglardrönare och 200 paket cigaretter med belarusiska skattemärken nära Tausiūnai."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

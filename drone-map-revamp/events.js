@@ -2813,6 +2813,50 @@ window.DRONE_DATA = {
       "page": "events/2026-07-25-drone-shot-down-tulcea-coast-romania/"
     },
     {
+      "id": "N239",
+      "title": "Tausiūnai · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-07-25",
+      "dateLabel": "25–26 July 2026 (night)",
+      "dateBasis": "The 27 July VSAT release says Saturday night; exact side of midnight unspecified.",
+      "countries": "Lithuania",
+      "location": "Near Tausiūnai, Šalčininkai district, Lithuania.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; criminal cargo operation; seizure",
+      "category": "flight",
+      "stages": [
+        "flight",
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 54.17,
+          "lng": 25.08,
+          "precision": "region",
+          "label": "Tausiūnai area — broad reference"
+        }
+      ],
+      "positionNote": "Approximate regional reference, not the recovery coordinates, crossing point or a flight path.",
+      "vehicle": "One fixed-wing cargo drone; model not reported.",
+      "attribution": "VSAT treats this as criminal smuggling. Operator and any state role are not established.",
+      "route": "VSAT reported an incoming smuggling drone from the Belarus border; the exact track and launch site were not established.",
+      "circumstances": "Near Tausiūnai, guards used counter-drone equipment and recovered a fixed-wing drone carrying an attached parcel with 200 Belarus-stamped cigarette packs.",
+      "payload": "200 Belarus-stamped cigarette packs.",
+      "impact": "One aircraft and cargo recovered; no injury or third-party damage reported.",
+      "response": "Border guards recovered the drone and cargo and opened administrative proceedings.",
+      "uncertainty": "Exact launch point and timing not published. No kinetic shoot-down established.",
+      "deduplication": "Separate from the 27 September Tausiūnai–Aukštalaukis case (N195) with 250 packs. The reported total of 35 was a cumulative aircraft tally, not an incident count.",
+      "provenance": "VSAT statement published 27 July and read for the 6 December review.",
+      "classificationNote": "Criminal cross-border smuggling, not a confirmed attack.",
+      "sourceReferences": "[U556][U556]",
+      "sources": [
+        "U556"
+      ],
+      "endDate": "2026-07-26",
+      "page": "events/2026-07-25-smuggling-drone-recovered-tausiunai-lithuania/"
+    },
+    {
       "id": "E037",
       "dateLabel": "2026-07-26",
       "dateBasis": "26 July; EEST",
@@ -3079,14 +3123,14 @@ window.DRONE_DATA = {
       "vehicle": "Main explosive drone; possible second collision object; further drone found 14 August",
       "attribution": "Germany attributed operation to persons acting for Russian state agencies on 1 September; Russia denied responsibility",
       "route": "BKA identifies a suspected launch site on the Rabutz–Beuditz connecting road; full device movements remain unestablished.",
-      "circumstances": "Explosive drone reached airport but charge failed. Cargo aircraft separately reported object encounter and diverted. Additional suspected attack drone recovered near Kabelsketal.",
+      "circumstances": "The main explosive drone reached the airport but did not detonate. Germany told the OSCE that airport surveillance footage showed the explosive drone hitting a parked Ukrainian cargo plane without detonating. A different cargo aircraft, in flight, separately reported an encounter with an unidentified object and diverted. A further suspected attack drone was later recovered near Kabelsketal.",
       "payload": "Main drone carried professional explosives and detonator; later recovered object reportedly associated with about 50 g suspected RDX",
       "impact": "No casualties; airport disruption; minor aircraft damage reported, but second object not conclusively a drone in initial account",
       "response": "Police, bomb-disposal robot/teams and federal prosecutors investigated; additional device seized; later diplomatic measures. The BKA public appeal, reported on 6 November and directly reviewed on 8 November, describes two identified suspects and a further unknown person sought, plus suspected equipment near Radefeld–Lützschena.",
       "uncertainty": "Official German attribution is recorded as an attribution, not public release of all underlying forensic/intelligence evidence. Russian denial retained. The November launch-site and equipment findings remain investigative assessments, not proof of any individual’s guilt.",
       "deduplication": "The prior report’s separate 14 August Kabelsketal recovery is retained inside this linked cluster. Distinct physical objects are not erased, but follow-up publication/attribution is not another attack.",
       "provenance": "Prior research consolidated; September attribution and denial sources rechecked, not every underlying technical claim; 6 November dpa/BKA investigation follow-up reviewed 7 November. Primary BKA appeal directly reviewed 8 November.",
-      "sourceReferences": "[S34][S34]; [S35][S35]; [S36][S36]; [S37][S37]; [S66][S66]; [S67][S67]; [U241][U241]; [U249][U249]",
+      "sourceReferences": "[S34][S34]; [S35][S35]; [S36][S36]; [S37][S37]; [S66][S66]; [S67][S67]; [U241][U241]; [U249][U249]; [U557][U557]",
       "sources": [
         "S34",
         "S35",
@@ -3095,7 +3139,8 @@ window.DRONE_DATA = {
         "S66",
         "S67",
         "U241",
-        "U249"
+        "U249",
+        "U557"
       ],
       "startDate": "2026-08-04",
       "title": "Leipzig/Halle Airport",
@@ -3112,7 +3157,7 @@ window.DRONE_DATA = {
         "flight",
         "recovery"
       ],
-      "classificationNote": "Attempted explosive attack: the main charge failed. The separate aircraft collision was suspected.",
+      "classificationNote": "The main drone struck a parked aircraft according to Germany’s OSCE statement. The reported airborne collision object remains unidentified.",
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-08-04-explosive-drone-leipzig-halle-airport-germany/"
@@ -10370,14 +10415,14 @@ window.DRONE_DATA = {
     },
     {
       "id": "N150",
-      "title": "Lithuania–Latvia · Drone incursion and unsuccessful interception",
+      "title": "Lithuania–Latvia–Estonia · Drone incursion and unsuccessful interception",
       "recordClass": "event",
       "recordType": "confirmed_drone_incursion",
       "startDate": "2026-11-11",
       "dateLabel": "11 November 2026; overnight",
       "dateBasis": "Southern track described by NKVC after midnight on 11 November; earlier 10 November northeastern warning concerned a different object.",
-      "countries": "Lithuania; Latvia",
-      "location": "Southern to northern Lithuania; reported exit into Latvia near Pasvalys district.",
+      "countries": "Lithuania; Latvia; Estonia",
+      "location": "Lithuania and Latvia; brief Estonian entry near Krabi attributed by Estonia’s defence minister.",
       "status": "Officially confirmed drone incursion; unsuccessful interception",
       "categories": "Cross-border entry; NATO interception attempts; civil-protection warning",
       "category": "engaged",
@@ -10397,16 +10442,16 @@ window.DRONE_DATA = {
       "positionNote": "Regional anchor only; not a reconstructed route or exact crossing point.",
       "vehicle": "One drone identified by NATO fighters; model unknown.",
       "attribution": "Operator, origin, target and intent unknown.",
-      "route": "Lithuanian authorities reported entry from Belarus and traversal into Latvia, corroborated by Latvia. Latvia reported exit toward Estonia and subsequent loss of sensor contact. The reported brief Polish crossing is not independently corroborated in this review.",
+      "route": "Lithuanian authorities reported entry from Belarus and traversal into Latvia, corroborated by Latvia. Latvia reported exit toward Estonia before sensor contact was lost. On 2 December Estonian Defence Minister Martin Herem said the drone that entered Estonia near Krabi on 11 November had previously flown over Lithuania and Latvia. A reported brief Polish crossing remains independently uncorroborated.",
       "circumstances": "Lithuanian defence staff chief said fighters identified the drone near Kaunas but did not engage there because of civilian risk. Two later destruction attempts failed. Latvia independently confirmed a drone entering from Lithuania and crossing its territory south to north.",
       "payload": "Unknown.",
       "impact": "No injury reported in the reviewed Reuters account.",
       "response": "NATO fighters activated in Lithuania and continued responding over Latvia; no suitable safe operational conditions for destruction in Latvia. Debris of an interceptor missile was recovered near Biržai, not drone wreckage.",
-      "uncertainty": "Model, payload, operator, intended target and cause remain unknown. Electronic-warfare diversion is an assessment, not established fact. Estonian authorities separately confirmed brief entries that night; exact overlap with this track and other drones remains under reconciliation. No confirmed attack, drone crash, recovery or shoot-down.",
-      "deduplication": "Retain this single Lithuania–Latvia track and its stable ID. Separate from the two brief eastern Latvian entries before midnight and the non-entry warnings; do not add aggregate Baltic counts.",
-      "provenance": "LRT full briefing article and Latvian NBS primary statement directly reviewed on 12 November.",
+      "uncertainty": "Model, payload, operator, intended target and reason for deviation remain unknown. Electronic-warfare diversion is an assessment, not established fact. No independently reconstructed continuous track, confirmed attack, drone crash, recovery or shoot-down.",
+      "deduplication": "One reported track, with the Krabi entry attributed to the same drone by Estonia’s defence minister, not an additional record. Separate from the two brief eastern Latvian entries, non-entry warnings and the Gulf of Finland episode (N153). Do not add aggregate Baltic counts.",
+      "provenance": "Lithuanian briefing and Latvian NBS report previously reviewed. ERR on 2 December quotes Estonia’s defence minister linking the Krabi entry to the Lithuania–Latvia traversal.",
       "classificationNote": "Confirmed incursion does not establish hostile intent or a deliberate attack. Interceptor-missile debris is a response stage, not a second drone occurrence.",
-      "sourceReferences": "[U273][U273]; [U274][U274]; [U275][U275]; [U281][U281]; [U282][U282]; [U286][U286]; [U287][U287]",
+      "sourceReferences": "[U273][U273]; [U274][U274]; [U275][U275]; [U281][U281]; [U282][U282]; [U286][U286]; [U287][U287]; [U535][U535]",
       "sources": [
         "U273",
         "U274",
@@ -10414,7 +10459,8 @@ window.DRONE_DATA = {
         "U281",
         "U282",
         "U286",
-        "U287"
+        "U287",
+        "U535"
       ],
       "page": "events/2026-11-11-lithuanialatvia-suspected-drone-cross-border-flight-lithuania/"
     },
@@ -12674,6 +12720,52 @@ window.DRONE_DATA = {
         "U544"
       ],
       "page": "events/2026-12-04-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N238",
+      "title": "Aegean · 5 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-05",
+      "dateLabel": "5 December 2026",
+      "dateBasis": "Greek local date in the dated report.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean, per the daily reports.",
+      "status": "Greek daily activity figures attributed to HNDGS",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Six UAVs described as Turkish; models not reported.",
+      "attribution": "The Greek report describes Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+      "route": "Not established.",
+      "circumstances": "The reports attribute three Greek national-airspace violations and seven Athens FIR infringements to six UAVs. These are separate figures and must not be added together.",
+      "payload": "None reported armed; actual payloads not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS reportedly described routine identification and interception, with no engagements.",
+      "uncertainty": "Press reports cite the same military figures. The original military table, exact locations and timings, and individual tracks were not independently verified.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Cretalive and ERT News daily reports directly reviewed; both cite HNDGS.",
+      "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+      "reported_UAVs": 6,
+      "reported_airspace_violations": 3,
+      "reported_FIR_infractions": 7,
+      "sourceReferences": "[U554][U554]; [U555][U555]",
+      "sources": [
+        "U554",
+        "U555"
+      ],
+      "page": "events/2026-12-05-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -18116,7 +18208,7 @@ window.DRONE_DATA = {
       "title": "Estonian defence minister reports 39 Ukrainian drone entries on 12 days",
       "url": "https://www.err.ee/1610212717/ukraina-droone-on-eesti-ohuruumi-sisenenud-39",
       "dateLabel": "2026-12-02",
-      "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation."
+      "audit": "Direct minister quotations; reports brief violations on 27 March and 18 July without assigning locations or counts to each date. The Aakre reference does not give a year and a known 2025 case requires reconciliation. The minister also links the 11 November entry near Krabi to an aircraft previously over Lithuania and Latvia, without establishing the reason for deviation."
     },
     "U536": {
       "id": "U536",
@@ -18261,9 +18353,41 @@ window.DRONE_DATA = {
       "url": "https://www.radioconstanta.ro/2026/11/17/nava-mariam-m-avariata-intr-un-atac-cu-drona-a-esuat-pe-plaja-dintre-capul-midia-si-vadu/",
       "dateLabel": "2026-11-17",
       "audit": "Identifies the Tanzania-flagged ship as IMO 9167667."
+    },
+    "U554": {
+      "id": "U554",
+      "publisher": "Cretalive",
+      "title": "Three Greek national-airspace violations reported by six Turkish UAVs",
+      "url": "https://www.cretalive.gr/ellada/treis-parabiaseis-toy-ethnikoy-enaerioy-horoy-apo-exi-toyrkika-uav",
+      "dateLabel": "2026-12-05",
+      "audit": "Attributes the six UAVs, three national-airspace violations and seven Athens FIR infringements to HNDGS; no reported engagements or armed UAVs."
+    },
+    "U555": {
+      "id": "U555",
+      "publisher": "ERT News",
+      "title": "Three national-airspace violations reported by six Turkish UAVs",
+      "url": "https://www.ertnews.gr/eidiseis/ellada/treis-paraviaseis-tou-ethnikou-enaeriou-xorou-apo-eksi-tourkika-uav/",
+      "dateLabel": "2026-12-05",
+      "audit": "Reproduces the same HNDGS figures for 5 December; not independent tracking."
+    },
+    "U556": {
+      "id": "U556",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "Border guards recover a smuggling drone and cargo in Šalčininkai district",
+      "url": "https://vsat.lrv.lt/lt/naujienos/baltarusijos-pasienyje-vsat-pareigunai-pereme-kontrabandininku-bepiloti-orlaivi-su-kroviniu-video-foto-PTn/",
+      "dateLabel": "2026-07-27",
+      "audit": "Primary statement describes one aircraft and 200 packs on Saturday night; 35 is the cumulative aircraft tally, not new occurrences."
+    },
+    "U557": {
+      "id": "U557",
+      "publisher": "German delegation to the OSCE Permanent Council",
+      "title": "Germany’s statement on the Leipzig airport incident, PC.JOUR/1577 Annex 3",
+      "url": "https://www.osce.org/sites/default/files/documents/official_documents/2026/09/PCOEJ1577%20en.pdf#page=8",
+      "dateLabel": "2026-09-17",
+      "audit": "Germany describes surveillance footage showing the drone hit the wing of a parked Ukrainian freighter without an explosion; publication by the OSCE is not independent corroboration."
     }
   },
-  "cutoff": "2026-12-04",
+  "cutoff": "2026-12-05",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

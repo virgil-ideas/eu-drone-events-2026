@@ -390,10 +390,10 @@
     "headline": "Dronevlucht: Leipzig/Halle Airport, Duitsland",
     "description": "4 augustus 2026, Leipzig/Halle Airport, Duitsland. Cluster van aanvallen met explosieve drones; officiële toeschrijving aan een staat. Explosieve drone bereikte luchthaven, maar lading ging niet af.…",
     "summary": [
-      "Explosieve drone bereikte de luchthaven, maar de lading ging niet af. Een vrachtvliegtuig meldde los daarvan een ontmoeting met een voorwerp en week uit. Een extra vermoede aanvalsdrone werd geborgen bij Kabelsketal.",
+      "Explosieve drone bereikte de luchthaven, maar de lading ging niet af. Een vrachtvliegtuig meldde los daarvan een ontmoeting met een voorwerp en week uit. Een extra vermoede aanvalsdrone werd geborgen bij Kabelsketal. Duitsland meldde de OVSE dat op camerabeelden van de luchthaven te zien was hoe de drone met explosieven een geparkeerd Oekraïens vrachtvliegtuig raakte zonder te ontploffen.",
       "Cluster van aanvallen met explosieve drones; officiële toeschrijving aan een staat. Op 1 september schreef Duitsland de operatie toe aan personen die namens Russische staatsdiensten handelden; Rusland ontkende verantwoordelijkheid. De officiële Duitse toeschrijving wordt geregistreerd als toeschrijving, niet als openbaarmaking van al het onderliggende forensische en inlichtingenbewijs. De Russische ontkenning blijft vermeld. De bevindingen van november over de lanceerplaats en de uitrusting blijven onderzoeksmatige inschattingen en zijn geen bewijs van de schuld van enig individu."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Twee drones waargenomen boven militaire installatie in West-Duitsland",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litouwen–Letland · binnendringing van drone en mislukte onderschepping",
-    "description": "Officieel bevestigde binnendringing van een drone; mislukte onderschepping. Van zuidelijk naar noordelijk Litouwen; gemeld vertrek naar Letland bij het district Pasvalys.",
+    "headline": "Litouwen–Letland–Estland · binnendringing van drone en mislukte onderschepping",
+    "description": "De Estse minister van Defensie legde een verband tussen de binnenkomst nabij Krabi op 11 november en de drone die Litouwen en Letland doorkruiste. De operator en de reden voor de koersafwijking blijven onbekend.",
     "summary": [
       "De Litouwse chef defensiestaf zei dat gevechtsvliegtuigen de drone bij Kaunas identificeerden, maar daar niet ingrepen vanwege het risico voor burgers. Twee latere pogingen om hem te vernietigen mislukten. Letland bevestigde onafhankelijk een drone die vanuit Litouwen binnenkwam en het grondgebied van zuid naar noord doorkruiste.",
       "NATO-gevechtsvliegtuigen werden in Litouwen ingezet en bleven boven Letland reageren; in Letland waren er geen geschikte veilige operationele omstandigheden voor vernietiging. Bij Biržai werden brokstukken van een onderscheppingsraket geborgen, geen wrakstukken van de drone.",
-      "Model, lading, operator, beoogd doelwit en oorzaak blijven onbekend. Koersafwijking door elektronische oorlogsvoering is een inschatting, geen vastgesteld feit. De Estse autoriteiten bevestigden los daarvan korte binnenkomsten die nacht; de exacte overlap met deze route en met andere drones wordt nog uitgezocht. Geen bevestigde aanval, neerstorting van een drone, berging of neerschieten."
+      "De Estse minister van Defensie legde een verband tussen de binnenkomst nabij Krabi op 11 november en de drone die Litouwen en Letland doorkruiste. De operator en de reden voor de koersafwijking blijven onbekend."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Letland · twee korte binnenkomsten van drones aan de oostgrens",
@@ -2715,5 +2715,21 @@
       "De Litouwse grenswacht meldde dat nabij Vosiūnai een smokkeldrone en 500 pakjes sigaretten met Belarussische accijnszegels zijn geborgen."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egeïsche Zee: Grieks bericht noemt zes drones op 5 december",
+    "description": "Cretalive meldt zes als Turks omschreven drones, drie schendingen van het Griekse nationale luchtruim en zeven afzonderlijke overtredingen van de regels in het FIR Athene door drones. Er werden geen gevechten gemeld.",
+    "summary": [
+      "Cretalive meldt zes als Turks omschreven drones, drie schendingen van het Griekse nationale luchtruim en zeven afzonderlijke overtredingen van de regels in het FIR Athene door drones. Er werden geen gevechten gemeld."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: smokkeldrone geborgen",
+    "description": "De Litouwse grenswacht meldde dat nabij Tausiūnai een smokkeldrone en 200 pakjes sigaretten met Belarussische accijnszegels zijn geborgen.",
+    "summary": [
+      "De Litouwse grenswacht meldde dat nabij Tausiūnai een smokkeldrone en 200 pakjes sigaretten met Belarussische accijnszegels zijn geborgen."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

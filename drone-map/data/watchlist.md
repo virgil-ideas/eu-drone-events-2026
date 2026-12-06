@@ -1564,3 +1564,33 @@ that date. No additional occurrence is inferred from source follow-ups.
   adding occurrences or conflating separate dates. For GAS HUSKY the 27 November
   warning remains the latest named hull observation reviewed; the original
   cause, tank provenance and eventual hull condition remain unconfirmed.
+
+## Poland — three closed warning cycles on 5 December; no reported Polish entry
+
+In the morning a readiness notice covered ten county-level areas in
+Podkarpackie. The [RCB archive](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0512)
+records the all-clear at 07:33 UTC; the public post followed at 07:35 UTC.
+Polish Operational Command reported no observed violation of Polish airspace.
+Separately, Lublin and Rzeszów temporarily suspended civilian flight operations
+for military activity. [Radio Lublin reproduces PANSA’s announcement](https://radio.lublin.pl/2026/12/lotniska-w-lublinie-i-rzeszowie-wstrzymaly-operacje/)
+that operations had resumed, posted at 08:30 UTC.
+
+In the evening the [RCB archive](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0513)
+records separate shelter-warning windows of 20:12–20:41 UTC and 22:08–22:23 UTC
+across the same eleven county-level areas in Lubelskie, with readiness updated
+at 22:04 UTC for the second cycle. Polish Operational Command reported no observed
+Polish airspace violation in either closeout. It placed the nearest reported drone
+impacts inside Ukraine near the latitude of Dorohusk, approximately
+[6 km](https://polskieradio24.pl/polska/rosja-atakuje-ukraine-pilny-alert-rcb-podniesiono-gotowosc)
+and [2 km](https://wiadomosci.radiozet.pl/polska/rosyjski-dron-uderzyl-dwa-kilometry-od-granicy-polski-wojsko-wydalo-komunikat)
+from the border, respectively. Archive labels and public announcement times are
+not SMS receipt times. No mapped Polish occurrence or count is inferred.
+
+## Coverage — 6 December daily review
+
+The bounded public-source screen addressed each EU member state, with overlap from
+2 December 06:07 UTC. The inclusive cutoff moves to 5 December for the attributed
+Aegean daily report N238. Historical additions and corrections do not extend
+that cutoff. Greek primary daily tables (including 23–24 November) and the
+original Cyprus UN annexes A/80/772 and A/81/406–S/2026/772 remain unverified.
+Those gaps are not zero-incident findings.

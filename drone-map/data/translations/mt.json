@@ -390,10 +390,10 @@
     "headline": "Titjira ta’ drone: Ajruport ta’ Leipzig/Halle, il-Ġermanja",
     "description": "4 ta’ Awwissu 2026, Ajruport ta’ Leipzig/Halle, il-Ġermanja. Grupp ta’ attakki b’drones splussivi; attribuzzjoni uffiċjali tal-istat. Drone splussiv wasal fl-ajruport iżda t-tagħbija falliet.…",
     "summary": [
-      "Drone splussiv wasal fl-ajruport iżda t-tagħbija falliet. Separatament, ajruplan tal-merkanzija rrappurta inkontru ma’ oġġett u ddevja. Ġie rkuprat drone ieħor suspettat tal-attakk ħdejn Kabelsketal.",
+      "Drone splussiv wasal fl-ajruport iżda t-tagħbija falliet. Separatament, ajruplan tal-merkanzija rrappurta inkontru ma’ oġġett u ddevja. Ġie rkuprat drone ieħor suspettat tal-attakk ħdejn Kabelsketal. Il-Ġermanja qalet lill-OSKE li l-filmati tal-kameras tas-sorveljanza tal-ajruport urew lid-dron bl-isplussivi jolqot ajruplan tal-merkanzija Ukren ipparkjat mingħajr ma jisplodi.",
       "Grupp ta’ attakki b’drones splussivi; attribuzzjoni uffiċjali tal-istat. Fl-1 ta’ Settembru l-Ġermanja attribwiet l-operazzjoni lil persuni li jaġixxu għal aġenziji tal-istat Russu; ir-Russja ċaħdet ir-responsabbiltà. L-attribuzzjoni uffiċjali Ġermaniża hija rreġistrata bħala attribuzzjoni, mhux bħala pubblikazzjoni tal-evidenza forensika/tal-intelligence sottostanti kollha. Iċ-ċaħda Russa tinżamm. Is-sejbiet ta’ Novembru dwar is-sit tat-tnedija u t-tagħmir jibqgħu valutazzjonijiet investigattivi, mhux prova tal-ħtija ta’ xi individwu."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Żewġ drones jidhru fuq installazzjoni militari fil-Ġermanja tal-punent",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Il-Litwanja–il-Latvja · Inkursjoni ta’ drone u interċettazzjoni bla suċċess",
-    "description": "Inkursjoni ta’ drone kkonfermata uffiċjalment; interċettazzjoni bla suċċess. Min-nofsinhar għat-tramuntana tal-Litwanja; ħruġ irrappurtat lejn il-Latvja ħdejn id-distrett ta’ Pasvalys.",
+    "headline": "Il-Litwanja–il-Latvja–l-Estonja · Inkursjoni ta’ drone u interċettazzjoni bla suċċess",
+    "description": "Il-ministru tad-Difiża tal-Estonja rabat id-dħul qrib Krabi fil-11 ta’ Novembru mad-dron li qasam il-Litwanja u l-Latvja. Min kien qed iħaddmu u għaliex biddel ir-rotta għadhom mhux magħrufa.",
     "summary": [
       "Il-Kap tal-Persunal tad-Difiża Litwan qal li l-ajruplani tal-ġlied identifikaw id-drone ħdejn Kaunas iżda ma ngaġġawhx hemm minħabba r-riskju għaċ-ċivili. Żewġ tentattivi aktar tard biex jinqered fallew. Il-Latvja b’mod indipendenti kkonfermat drone li daħal mil-Litwanja u qasam it-territorju tagħha min-nofsinhar għat-tramuntana.",
       "Ajruplani tal-ġlied tan-NATO ġew attivati fil-Litwanja u komplew jirrispondu fuq il-Latvja; ma kienx hemm kundizzjonijiet operazzjonali sikuri u adattati għall-qerda fil-Latvja. Fdalijiet ta’ missila interċettatriċi ġew irkuprati ħdejn Biržai, mhux fdalijiet tad-drone.",
-      "Il-mudell, it-tagħbija, l-operatur, il-mira maħsuba u l-kawża jibqgħu mhux magħrufin. Devjazzjoni minn gwerra elettronika hija valutazzjoni, mhux fatt stabbilit. L-awtoritajiet Estonjani separatament ikkonfermaw dħul qasir dak il-lejl; is-sovrappożizzjoni eżatta ma’ din ir-rotta u ma’ drones oħra għadha qed tiġi rikonċiljata. L-ebda attakk, waqgħa ta’ drone, irkupru jew twaqqigħ ikkonfermat."
+      "Il-ministru tad-Difiża tal-Estonja rabat id-dħul qrib Krabi fil-11 ta’ Novembru mad-dron li qasam il-Litwanja u l-Latvja. Min kien qed iħaddmu u għaliex biddel ir-rotta għadhom mhux magħrufa."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Il-Latvja · Żewġ drones jidħlu għal ftit mill-fruntiera tal-lvant",
@@ -2715,5 +2715,21 @@
       "Il-gwardji tal-fruntiera Litwani rrappurtaw li sabu dron tal-kuntrabandu u 500 pakkett tas-sigaretti b’timbri tas-sisa tal-Belarussja qrib Vosiūnai."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Il-Baħar Eġew: rapport Grieg isemmi sitt droni fl-5 ta’ Diċembru",
+    "description": "Cretalive irrapporta sitt droni deskritti bħala Torok, tliet ksur tal-ispazju tal-ajru nazzjonali Grieg u seba’ ksur separati tar-regoli tal-FIR ta’ Ateni attribwiti lid-droni. Ma ġie rrappurtat ebda konfront armat.",
+    "summary": [
+      "Cretalive irrapporta sitt droni deskritti bħala Torok, tliet ksur tal-ispazju tal-ajru nazzjonali Grieg u seba’ ksur separati tar-regoli tal-FIR ta’ Ateni attribwiti lid-droni. Ma ġie rrappurtat ebda konfront armat."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: instab dron tal-kuntrabandu",
+    "description": "Il-gwardji tal-fruntiera Litwani rrappurtaw li sabu dron tal-kuntrabandu u 200 pakkett tas-sigaretti b’timbri tas-sisa tal-Belarussja qrib Tausiūnai.",
+    "summary": [
+      "Il-gwardji tal-fruntiera Litwani rrappurtaw li sabu dron tal-kuntrabandu u 200 pakkett tas-sigaretti b’timbri tas-sisa tal-Belarussja qrib Tausiūnai."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

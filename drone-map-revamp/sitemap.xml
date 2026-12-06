@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://droneincidents.eu/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://droneincidents.eu/events/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://droneincidents.eu/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-01-18-possible-aerial-fragments-tanasoaia-romania/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-01-24-purvenai-geismantai-smuggling-drone-lithuania/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-01-27-smuggling-drone-purvenai-salcininkai-lithuania/</loc></url>
@@ -66,13 +66,14 @@
   <url><loc>https://droneincidents.eu/events/2026-07-24-christina-b-mine-or-naval-drone-romania/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-24-drone-shot-down-padina-pogoanele-romania/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-25-drone-shot-down-tulcea-coast-romania/</loc></url>
+  <url><loc>https://droneincidents.eu/events/2026-07-25-smuggling-drone-recovered-tausiunai-lithuania/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-07-26-drone-shot-down-sulina-romania/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-27-drone-incursion-southeastern-romania/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-29-smuggling-drone-norviliskes-daulenai-lithuania/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-07-30-farmakonisi-reported-turkish-uav-overflight-greece/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-07-30-smuggling-drones-kuodziai-lithuania/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-08-02-drone-debris-periprava-romania/</loc></url>
-  <url><loc>https://droneincidents.eu/events/2026-08-04-explosive-drone-leipzig-halle-airport-germany/</loc><lastmod>2026-11-08</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-08-04-explosive-drone-leipzig-halle-airport-germany/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-08-07-drones-sighted-military-base-western-germany/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-08-08-drone-crash-explosion-kardam-bulgaria/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-08-11-drone-wreckage-neptun-deep-romania-eez/</loc></url>
@@ -234,7 +235,7 @@
   <url><loc>https://droneincidents.eu/events/2026-11-09-sulina-reported-drone-airspace-entry-romania/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-11-10-eastern-tulcea-10-november-sulina-target-warning-romania/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-11-10-latvia-two-brief-eastern-border-drone-entries-latvia/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://droneincidents.eu/events/2026-11-11-lithuanialatvia-suspected-drone-cross-border-flight-lithuania/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-11-11-lithuanialatvia-suspected-drone-cross-border-flight-lithuania/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-11-11-finland-suspected-uav-entry-over-eastern-gulf-finland/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-11-11-estonia-brief-drone-incursions-over-the-gulf-of/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-11-12-sulina-target-warning-romania/</loc><lastmod>2026-11-13</lastmod></url>
@@ -287,4 +288,5 @@
   <url><loc>https://droneincidents.eu/events/2026-12-03-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-03-smuggling-drone-recovered-zablatiskes-lithuania/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-04-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-12-05-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>

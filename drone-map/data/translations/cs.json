@@ -390,10 +390,10 @@
     "headline": "Přelet dronu: letiště Lipsko/Halle, Německo",
     "description": "4. srpna 2026, letiště Lipsko/Halle, Německo. Série útoků výbušnými drony; oficiální státní přisouzení. Výbušný dron dorazil na letiště, ale nálož selhala.…",
     "summary": [
-      "Výbušný dron dorazil na letiště, ale nálož selhala. Nákladní letadlo samostatně ohlásilo setkání s objektem a odklonilo se. U Kabelsketalu byl nalezen další podezřelý útočný dron.",
+      "Výbušný dron dorazil na letiště, ale nálož selhala. Nákladní letadlo samostatně ohlásilo setkání s objektem a odklonilo se. U Kabelsketalu byl nalezen další podezřelý útočný dron. Německo sdělilo OBSE, že záznam z letištních kamer ukázal, jak dron s výbušninou narazil do zaparkovaného ukrajinského nákladního letadla, aniž explodoval.",
       "Série útoků výbušnými drony; oficiální státní přisouzení. Německo 1. září přisoudilo operaci osobám jednajícím pro ruské státní agentury; Rusko odpovědnost popřelo. Oficiální německé přisouzení je zaznamenáno jako přisouzení, nikoli jako zveřejnění všech podkladových forenzních a zpravodajských důkazů. Ruské popření zůstává zaznamenáno. Listopadová zjištění o místě vypuštění a vybavení zůstávají vyšetřovacími hodnoceními, nikoli důkazem viny kteréhokoli jednotlivce."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Nad vojenským zařízením v západním Německu spatřeny dva drony",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "Litva–Lotyšsko · vniknutí dronu a neúspěšný pokus o zachycení",
-    "description": "Oficiálně potvrzené vniknutí dronu; neúspěšný pokus o zachycení. Z jižní do severní Litvy; hlášený odlet do Lotyšska poblíž okresu Pasvalys.",
+    "headline": "Litva–Lotyšsko–Estonsko · vniknutí dronu a neúspěšný pokus o zachycení",
+    "description": "Estonský ministr obrany spojil průnik u Krabi z 11. listopadu s dronem, který přeletěl Litvu a Lotyšsko. Jeho provozovatel a důvod odchýlení zůstávají neznámé.",
     "summary": [
       "Náčelník litevského štábu obrany uvedl, že stíhačky dron identifikovaly u Kaunasu, kvůli riziku pro civilisty však na něj tam nezaútočily. Dva pozdější pokusy o zničení selhaly. Lotyšsko nezávisle potvrdilo dron, který vstoupil z Litvy a přeletěl jeho území od jihu k severu.",
       "Stíhačky NATO byly aktivovány v Litvě a pokračovaly v reakci nad Lotyšskem; v Lotyšsku nebyly vhodné bezpečné operační podmínky pro zničení. U Biržai byly nalezeny trosky záchytné střely, nikoli trosky dronu.",
-      "Model, náklad, provozovatel, zamýšlený cíl a příčina zůstávají neznámé. Odklonění elektronickým bojem je hodnocením, nikoli zjištěnou skutečností. Estonské úřady samostatně potvrdily krátké vstupy téže noci; přesný překryv s touto trasou a dalšími drony se stále ověřuje. Žádný potvrzený útok, pád dronu, zajištění ani sestřelení."
+      "Estonský ministr obrany spojil průnik u Krabi z 11. listopadu s dronem, který přeletěl Litvu a Lotyšsko. Jeho provozovatel a důvod odchýlení zůstávají neznámé."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "Lotyšsko · dva krátké vstupy dronů u východní hranice",
@@ -2715,5 +2715,21 @@
       "Litevská pohraniční stráž oznámila, že u lokality Vosiūnai nalezla pašerácký dron a 500 krabiček cigaret s běloruskými kolky."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "Egejské moře: řecká zpráva uvádí šest UAV dne 5. prosince",
+    "description": "Cretalive uvádí šest UAV označených za turecké, tři narušení řeckého národního vzdušného prostoru a sedm samostatných porušení pravidel v athénské FIR připsaných UAV. Žádné střety nebyly hlášeny.",
+    "summary": [
+      "Cretalive uvádí šest UAV označených za turecké, tři narušení řeckého národního vzdušného prostoru a sedm samostatných porušení pravidel v athénské FIR připsaných UAV. Žádné střety nebyly hlášeny."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: nalezen pašerácký dron",
+    "description": "Litevská pohraniční stráž oznámila, že u lokality Tausiūnai nalezla pašerácký dron a 200 krabiček cigaret s běloruskými kolky.",
+    "summary": [
+      "Litevská pohraniční stráž oznámila, že u lokality Tausiūnai nalezla pašerácký dron a 200 krabiček cigaret s běloruskými kolky."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }

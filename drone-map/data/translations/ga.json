@@ -390,10 +390,10 @@
     "headline": "Eitilt dróin: Aerfort Leipzig/Halle, an Ghearmáin",
     "description": "4 Lúnasa 2026, Aerfort Leipzig/Halle, an Ghearmáin. Braisle ionsaithe le dróin phléascacha; cur i leith oifigiúil stáit. Shroich drón pléascach an t-aerfort ach theip ar an muirear.…",
     "summary": [
-      "Shroich drón pléascach an t-aerfort ach theip ar an muirear. Ar leithligh, thuairiscigh aerárthach lasta teagmháil le réad agus d’athraigh sé cúrsa. Aisghabhadh drón ionsaithe amhrasta breise in aice le Kabelsketal.",
+      "Shroich drón pléascach an t-aerfort ach theip ar an muirear. Ar leithligh, thuairiscigh aerárthach lasta teagmháil le réad agus d’athraigh sé cúrsa. Aisghabhadh drón ionsaithe amhrasta breise in aice le Kabelsketal. Dúirt an Ghearmáin leis an ESCE gur léirigh fístaifead faireachais an aerfoirt an drón a bhí luchtaithe le pléascáin ag bualadh eitleán lastais Úcránach a bhí páirceáilte, gan phléascadh.",
       "Braisle ionsaithe le dróin phléascacha; cur i leith oifigiúil stáit. An 1 Meán Fómhair chuir an Ghearmáin an oibríocht i leith daoine a bhí ag gníomhú ar son gníomhaireachtaí stáit Rúiseacha; shéan an Rúis freagracht. Taifeadtar cur i leith oifigiúil na Gearmáine mar chur i leith, ní mar fhoilsiú poiblí ar an bhfianaise fhóiréinseach/faisnéise uile atá taobh thiar de. Coinnítear séanadh na Rúise. Fanann fionnachtana mhí na Samhna maidir leis an láthair seolta agus leis an trealamh ina measúnuithe imscrúdaithe, ní ina gcruthúnas ar chiontacht aon duine aonair."
     ],
-    "basis": "cc6d63474657af35"
+    "basis": "58d0051352366238"
   },
   "E041": {
     "headline": "Radharc ar dhá dhrón os cionn suiteála míleata in iarthar na Gearmáine",
@@ -1919,14 +1919,14 @@
     "basis": "1ae15c2e27e8853c"
   },
   "N150": {
-    "headline": "An Liotuáin–an Laitvia · Ionradh dróin agus idircheapadh nár éirigh leis",
-    "description": "Ionradh dróin deimhnithe go hoifigiúil; idircheapadh nár éirigh leis. Ó dheisceart go tuaisceart na Liotuáine; imeacht tuairiscithe isteach sa Laitvia in aice le ceantar Pasvalys.",
+    "headline": "An Liotuáin–an Laitvia–an Eastóin · Ionradh dróin agus idircheapadh nár éirigh leis",
+    "description": "Cheangail aire cosanta na hEastóine an iontráil gar do Krabi an 11 Samhain leis an drón a thrasnaigh an Liotuáin agus an Laitvia. Ní fios fós cé a d'oibrigh é ná cén fáth ar imigh sé dá chúrsa.",
     "summary": [
       "Dúirt ceann foirne cosanta na Liotuáine gur shainaithin scairdeitleáin chomhraic an drón in aice le Kaunas ach nach ndeachaigh siad i ngleic leis ansin mar gheall ar an mbaol do shibhialtaigh. Theip ar dhá iarracht níos déanaí é a scriosadh. Dheimhnigh an Laitvia go neamhspleách gur tháinig drón isteach ón Liotuáin agus gur thrasnaigh sé a críoch ón deisceart go dtí an tuaisceart.",
       "Gníomhachtaíodh scairdeitleáin chomhraic NATO sa Liotuáin agus lean siad ag freagairt os cionn na Laitvia; ní raibh coinníollacha oibríochtúla oiriúnacha sábháilte ann chun é a scriosadh sa Laitvia. Aisghabhadh smionagar diúracáin idircheaptha in aice le Biržai, ní raic dróin.",
-      "Ní eol fós an tsamhail, an lasta, an t-oibreoir, an sprioc bheartaithe ná an chúis. Is measúnú é claonadh ag cogaíocht leictreonach, ní fíric bhunaithe. Dheimhnigh údaráis na hEastóine ar leithligh iontrálacha gearra an oíche sin; tá an forluí beacht leis an rian seo agus le dróin eile fós á réiteach. Gan ionsaí, tuairteáil dróin, aisghabháil ná scaoileadh anuas deimhnithe."
+      "Cheangail aire cosanta na hEastóine an iontráil gar do Krabi an 11 Samhain leis an drón a thrasnaigh an Liotuáin agus an Laitvia. Ní fios fós cé a d'oibrigh é ná cén fáth ar imigh sé dá chúrsa."
     ],
-    "basis": "b3d7c837ed9779e1"
+    "basis": "61ad831ab756042b"
   },
   "N151": {
     "headline": "An Laitvia · Dhá iontráil ghearra dróin ag an teorainn thoir",
@@ -2715,5 +2715,21 @@
       "Thuairiscigh gardaí teorann na Liotuáine gur aimsigh siad drón smuigleála agus 500 paicéad toitíní le stampaí cánach Bealarúiseacha gar do Vosiūnai."
     ],
     "basis": "370ca5c63de9502e"
+  },
+  "N238": {
+    "headline": "An Mhuir Aeigéach: luaitear sé dhrón i dtuairisc Ghréagach an 5 Nollaig",
+    "description": "Thuairiscigh Cretalive sé dhrón ar cuireadh síos orthu mar dhroin Thuirceacha, trí shárú ar aerspás náisiúnta na Gréige agus seacht sárú ar leith ar rialacha FIR na hAithne a cuireadh i leith drón. Níor tuairiscíodh aon chomhrac.",
+    "summary": [
+      "Thuairiscigh Cretalive sé dhrón ar cuireadh síos orthu mar dhroin Thuirceacha, trí shárú ar aerspás náisiúnta na Gréige agus seacht sárú ar leith ar rialacha FIR na hAithne a cuireadh i leith drón. Níor tuairiscíodh aon chomhrac."
+    ],
+    "basis": "1c4f607faa9ddb48"
+  },
+  "N239": {
+    "headline": "Tausiūnai: drón smuigleála aimsithe",
+    "description": "Thuairiscigh gardaí teorann na Liotuáine gur aimsigh siad drón smuigleála agus 200 paicéad toitíní le stampaí cánach Bealarúiseacha gar do Tausiūnai.",
+    "summary": [
+      "Thuairiscigh gardaí teorann na Liotuáine gur aimsigh siad drón smuigleála agus 200 paicéad toitíní le stampaí cánach Bealarúiseacha gar do Tausiūnai."
+    ],
+    "basis": "92b451cb94a6b38d"
   }
 }
