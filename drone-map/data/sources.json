@@ -5307,5 +5307,21 @@
     "url": "https://www.osce.org/sites/default/files/documents/official_documents/2026/09/PCOEJ1577%20en.pdf#page=8",
     "dateLabel": "2026-09-17",
     "audit": "Germany describes surveillance footage showing the drone hit the wing of a parked Ukrainian freighter without an explosion; publication by the OSCE is not independent corroboration."
+  },
+  "U558": {
+    "id": "U558",
+    "publisher": "Romanian Ministry of National Defence (MApN)",
+    "title": "Communiqué 403: possible radar contact near Sulina and eastern Tulcea RO-Alert",
+    "url": "https://www.mapn.ro/cpresa/19512_Informa%C8%9Bie-de-pres%C4%83",
+    "dateLabel": "2026-12-06",
+    "audit": "Primary statement confirms a warning and possible radar target; gives no identity, crossing or recovery."
+  },
+  "U559": {
+    "id": "U559",
+    "publisher": "AGERPRES",
+    "title": "MApN communiqué on the morning Sulina radar contact",
+    "url": "https://agerpres.ro/comunicate/2026/12/06/comunicat-de-presa---mapn--1619610",
+    "dateLabel": "2026-12-06",
+    "audit": "Reproduces communiqué 403 and its warning closeout; not independent tracking or identification."
   }
 }

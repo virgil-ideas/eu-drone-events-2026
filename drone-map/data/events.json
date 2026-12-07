@@ -12544,5 +12544,47 @@
     ],
     "reviewedOn": "2026-12-06",
     "endDate": "2026-07-26"
+  },
+  {
+    "id": "N240",
+    "title": "Eastern Tulcea · RO-Alert after possible radar contact near Sulina",
+    "recordClass": "event",
+    "recordType": "civil_protection_air_alert",
+    "startDate": "2026-12-06",
+    "dateLabel": "6 December 2026",
+    "dateBasis": "Romanian local date in the MApN statement; RO-Alert 06:59 to 07:54 EET.",
+    "countries": "Romania",
+    "location": "Eastern Tulcea County warning area. Possible target reported about 30 km from Sulina; bearing and jurisdiction not given.",
+    "status": "Official civil-protection alert; no confirmed drone or Romanian airspace entry",
+    "categories": "Civil-protection alert; possible radar contact; no reported airspace entry",
+    "category": "alert",
+    "stages": [
+      "alert"
+    ],
+    "positions": [
+      {
+        "lat": 45.16,
+        "lng": 29.65,
+        "precision": "region",
+        "label": "Eastern Tulcea warning area — broad reference"
+      }
+    ],
+    "positionNote": "Regional warning-area reference, not a radar target position, crossing or flight path.",
+    "vehicle": "Possible aerial target; not identified as a drone in the reviewed report.",
+    "attribution": "Unknown.",
+    "route": "No bearing, route or airspace entry reported.",
+    "circumstances": "MApN reported a possible aerial target on radar about 30 km from Sulina. Radar contact subsequently disappeared.",
+    "payload": "Unknown.",
+    "impact": "A civil-protection warning was issued. No damage, injury or debris was reported in the statement.",
+    "response": "Romanian aircraft took off. RO-Alert at 06:59 EET (04:59 UTC); alert measures ended at 07:54 EET (05:54 UTC).",
+    "uncertainty": "A disappearing radar signal does not establish the identity or fate of a target, a crossing, crash or shoot-down.",
+    "deduplication": "One selected civil-protection alert; not a confirmed drone, national-airspace entry or attack. Separate from previous Tulcea alerts.",
+    "provenance": "MApN communiqué 403 directly reviewed; AGERPRES republishes it, not an independent identification.",
+    "classificationNote": "Alert only. No confirmed drone, airspace incursion or shoot-down.",
+    "sources": [
+      "U558",
+      "U559"
+    ],
+    "reviewedOn": "2026-12-07"
   }
 ]

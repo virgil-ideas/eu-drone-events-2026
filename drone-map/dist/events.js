@@ -12766,6 +12766,49 @@ window.DRONE_DATA = {
         "U555"
       ],
       "page": "events/2026-12-05-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N240",
+      "title": "Eastern Tulcea · RO-Alert after possible radar contact near Sulina",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-06",
+      "dateLabel": "6 December 2026",
+      "dateBasis": "Romanian local date in the MApN statement; RO-Alert 06:59 to 07:54 EET.",
+      "countries": "Romania",
+      "location": "Eastern Tulcea County warning area. Possible target reported about 30 km from Sulina; bearing and jurisdiction not given.",
+      "status": "Official civil-protection alert; no confirmed drone or Romanian airspace entry",
+      "categories": "Civil-protection alert; possible radar contact; no reported airspace entry",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.16,
+          "lng": 29.65,
+          "precision": "region",
+          "label": "Eastern Tulcea warning area — broad reference"
+        }
+      ],
+      "positionNote": "Regional warning-area reference, not a radar target position, crossing or flight path.",
+      "vehicle": "Possible aerial target; not identified as a drone in the reviewed report.",
+      "attribution": "Unknown.",
+      "route": "No bearing, route or airspace entry reported.",
+      "circumstances": "MApN reported a possible aerial target on radar about 30 km from Sulina. Radar contact subsequently disappeared.",
+      "payload": "Unknown.",
+      "impact": "A civil-protection warning was issued. No damage, injury or debris was reported in the statement.",
+      "response": "Romanian aircraft took off. RO-Alert at 06:59 EET (04:59 UTC); alert measures ended at 07:54 EET (05:54 UTC).",
+      "uncertainty": "A disappearing radar signal does not establish the identity or fate of a target, a crossing, crash or shoot-down.",
+      "deduplication": "One selected civil-protection alert; not a confirmed drone, national-airspace entry or attack. Separate from previous Tulcea alerts.",
+      "provenance": "MApN communiqué 403 directly reviewed; AGERPRES republishes it, not an independent identification.",
+      "classificationNote": "Alert only. No confirmed drone, airspace incursion or shoot-down.",
+      "sourceReferences": "[U558][U558]; [U559][U559]",
+      "sources": [
+        "U558",
+        "U559"
+      ],
+      "page": "events/2026-12-06-eastern-tulcea-ro-alert-near-sulina/"
     }
   ],
   "contexts": [
@@ -18385,9 +18428,25 @@ window.DRONE_DATA = {
       "url": "https://www.osce.org/sites/default/files/documents/official_documents/2026/09/PCOEJ1577%20en.pdf#page=8",
       "dateLabel": "2026-09-17",
       "audit": "Germany describes surveillance footage showing the drone hit the wing of a parked Ukrainian freighter without an explosion; publication by the OSCE is not independent corroboration."
+    },
+    "U558": {
+      "id": "U558",
+      "publisher": "Romanian Ministry of National Defence (MApN)",
+      "title": "Communiqué 403: possible radar contact near Sulina and eastern Tulcea RO-Alert",
+      "url": "https://www.mapn.ro/cpresa/19512_Informa%C8%9Bie-de-pres%C4%83",
+      "dateLabel": "2026-12-06",
+      "audit": "Primary statement confirms a warning and possible radar target; gives no identity, crossing or recovery."
+    },
+    "U559": {
+      "id": "U559",
+      "publisher": "AGERPRES",
+      "title": "MApN communiqué on the morning Sulina radar contact",
+      "url": "https://agerpres.ro/comunicate/2026/12/06/comunicat-de-presa---mapn--1619610",
+      "dateLabel": "2026-12-06",
+      "audit": "Reproduces communiqué 403 and its warning closeout; not independent tracking or identification."
     }
   },
-  "cutoff": "2026-12-05",
+  "cutoff": "2026-12-06",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

@@ -910,7 +910,7 @@ Western/southern retrospective checks distinguish authorized activity: Belgian D
 
 Czech/Hungarian/Croatian searches yielded legislation, capability and routine operations rather than qualifying new incidents. Cyprus scheduled training and electricity inspections are authorized activity; primary training page access failed. Bohunice remains an October 22 unknown-operator overflight, and Slovenian intrusive-filming allegations do not establish foreign crossings. No additional qualifying surface/underwater occurrence was verified; this is not proof of absence. Existing IDs, published URLs and archived research hashes remain unchanged. Total 204 active records (190 event-class and fourteen candidates), not confirmed attacks or unique drones.
 
-Northern follow-ups: Warsaw Chopin's 13 November go-around after a drone sighting is confirmed by the airport spokesperson in WP, with safe subsequent landing and continued normal operations; foreign route/operator are not established, so retain as watchlist only: https://wiadomosci.wp.pl/przerwali-ladowanie-z-powodu-drona-incydent-na-warszawskim-okeciu-7350570596517888a . VSAT's November 12 court release concerns October 27, 2024 smuggling, not a new 2026 occurrence: https://vsat.lrv.lt/lt/naujienos/pasienieciu-sulaikyti-6-asmenys-pripazinti-kaltais-del-dronais-i-lietuva-skraidintos-kontrabandos-foto-mqB/ . Ustka's November 1 recovery remains an identified domestic exercise target. N116/N120/N132 identification/recovery and N152 suspected Finnish entry remain unresolved. Danish Copenhagen restrictions and Swedish Landskrona police surveillance are precautionary/authorized operations, not incursions.
+Northern follow-ups: Warsaw Chopin Airport confirmed the 13 November go-around, safe subsequent landing and continued normal operations. A passenger account attributed a possible drone mention to the captain; LOT separately said the crew did not receive landing clearance. Neither official response confirmed drone presence, cause or foreign origin. Watchlist only: https://wiadomosci.wp.pl/przerwali-ladowanie-z-powodu-drona-incydent-na-warszawskim-okeciu-7350570596517888a . VSAT's November 12 court release concerns October 27, 2024 smuggling, not a new 2026 occurrence: https://vsat.lrv.lt/lt/naujienos/pasienieciu-sulaikyti-6-asmenys-pripazinti-kaltais-del-dronais-i-lietuva-skraidintos-kontrabandos-foto-mqB/ . Ustka's November 1 recovery remains an identified domestic exercise target. N116/N120/N132 identification/recovery and N152 suspected Finnish entry remain unresolved. Danish Copenhagen restrictions and Swedish Landskrona police surveillance are precautionary/authorized operations, not incursions.
 
 Nonadditive Baltic context: Yle and Janes report Finland observing a November 11 warship strike, with precise location/time withheld, while the SBU claimed the attack and vessel identity. ERR's November 13 Kalmus briefing adds an attributed assessment of multiple hits, casualties and loss of independent mobility; these effects are not moved into EU-incursion records. No proof links the ship-hit aircraft individually to N150/N152/N153. The Estonian foreign minister's account of an approach from Russian territory is not a denial of all separately reported brief Estonian crossings. Sources: https://yle.fi/a/74-20256552 ; https://www.janes.com/defence-intelligence-insights/defence-news/sea/finland-detects-strike-on-russian-warship-ukraine-claims-attack ; https://news.err.ee/1610195272/officer-russian-warship-hit-multiple-times-in-baltic-with-casualties ; https://www.tv3.ee/tv3telekanal/tv3-uudised/eesti-ust-luga-runnakus-kasutatud-droonid-tulid-venemaa-territooriumilt/ . These are source claims/context, not a further mapped EU occurrence.
 
@@ -1594,3 +1594,25 @@ Aegean daily report N238. Historical additions and corrections do not extend
 that cutoff. Greek primary daily tables (including 23–24 November) and the
 original Cyprus UN annexes A/80/772 and A/81/406–S/2026/772 remain unverified.
 Those gaps are not zero-incident findings.
+
+## Coverage — 7 December daily review
+
+Public-source searches screened each EU member state with overlap from
+3 December 06:05 UTC. N240 is one selected 6 December civil-protection warning
+in eastern Tulcea. The confirmed warning does not establish a drone or a
+national-airspace entry. No additional qualifying incident was verified.
+Reports posted on 6 December about the previous day's Aegean activity and
+Lubelskie warnings do not supply new dated occurrences. The Greek 23–24 November
+daily tables and original Cyprus UN annexes remain unverified. The cutoff
+does not establish full coverage.
+
+## Bulgaria — water-sampling follow-up, not a new ship incident
+
+On 4 December the [environment ministry](https://www.moew.government.bg/bg/vzeti-sa-probi-ot-morskite-vodi-vuv-vruzka-sus-zasednaliya-kraj-sozopol-korab-kajros/)
+said inspectors found the previously reported tank at Sinemorets empty and
+ordered nearby seawater sampling. The bulletin does not independently establish
+the tank's provenance or removal. The ministry listed the 16 and 19 November
+Navy samples from the BETUL 8 and GAS HUSKY incident areas as pending in that
+release, without pairing each date with a vessel. Separate shoreline sampling
+does not establish pollution attributable to either vessel. No new strike,
+sinking or salvage outcome is inferred.
