@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drone in Pellinki gevonden op 1 september; waarschijnlijk Russische herkomst ingeschat",
-    "description": "Een op 1 september in Pellinki gevonden drone werd ingeschat als waarschijnlijk van Russische herkomst. Volgens onderzoekers viel hij buiten Finland in zee; het onderzoek ging door.",
+    "headline": "Drone bij Pellinki spoelde aan; Finland sluit inbreuk op luchtruim uit",
+    "description": "De Finse grenswacht zegt dat de drone die op 1 september bij Pellinki werd gevonden in internationale wateren viel en aanspoelde. Het toestel vloog niet het Finse luchtruim binnen.",
     "summary": [
-      "Een burger vond op 1 september 2026 een UAV tussen de oeverrotsen van Pellinki; een patrouille van de grenswacht bevestigde de vondst. De eerdere datum in het register, 2 september, was de datum van de eerste bekendmaking. Het gepubliceerde paginaadres blijft behouden.",
-      "Op 10 september zei de grenswacht dat gegevens uit het toestel wezen op een waarschijnlijk uit Rusland afkomstig toestel dat de controle verloor en zonder brandstof kwam te zitten voordat het buiten Finland in zee viel. De bevinding was voorlopig en het onderzoek ging door.",
-      "Dit blijft één berging, geen vastgestelde binnendringing door de lucht of neerstorting in Finland. De operator en het oorspronkelijke doel blijven onopgehelderd. Het kaartpunt is een ankerpunt bij benadering in de archipel."
+      "De Finse grenswacht zegt dat de drone die op 1 september bij Pellinki werd gevonden in internationale wateren viel en aanspoelde. Het toestel vloog niet het Finse luchtruim binnen."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Als Russisch gemelde straaldrone steekt vanuit Moldavië over naar noordoost-Roemenië",
@@ -2739,5 +2737,21 @@
       "Roemenië gaf een RO-Alert uit voor het oosten van Tulcea na mogelijk radarcontact bij Sulina. Er werd geen drone of binnendringen van het luchtruim bevestigd."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egeïsche Zee: Grieks rapport vermeldt drie drones op 7 december",
+    "description": "Het Griekse dagrapport vermeldt drie als Turks omschreven drones, twee schendingen van het nationale luchtruim en drie afzonderlijke overtredingen in de FIR van Athene.",
+    "summary": [
+      "Het Griekse dagrapport vermeldt drie als Turks omschreven drones, twee schendingen van het nationale luchtruim en drie afzonderlijke overtredingen in de FIR van Athene."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litouwen meldt vondst van smokkeldrone bij Daugidonys",
+    "description": "De Litouwse grenswacht zegt op 5 december bij Daugidonys een drone uit Belarus met 100 pakjes sigaretten te hebben geborgen.",
+    "summary": [
+      "De Litouwse grenswacht zegt op 5 december bij Daugidonys een drone uit Belarus met 100 pakjes sigaretten te hebben geborgen."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

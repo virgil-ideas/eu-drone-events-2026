@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "In Pellinki am 1. September gefundene Drohne nach Einschätzung wahrscheinlich russischer Herkunft",
-    "description": "Eine am 1. September in Pellinki gefundene Drohne wurde als wahrscheinlich russischer Herkunft eingeschätzt. Laut den Ermittlern fiel sie außerhalb Finnlands ins Meer; die Ermittlungen dauerten an.",
+    "headline": "Drohne bei Pellinki an Land getrieben; Finnland schließt Einflug aus",
+    "description": "Finnlands Grenzschutz zufolge stürzte die am 1. September bei Pellinki gefundene Drohne in internationale Gewässer und trieb an Land. Sie flog nicht in den finnischen Luftraum ein.",
     "summary": [
-      "Eine Zivilperson fand am 1. September 2026 zwischen den Uferfelsen von Pellinki ein UAV; eine Streife des Grenzschutzes bestätigte den Fund. Das frühere Registerdatum, der 2. September, war das Datum der ersten Veröffentlichung. Die veröffentlichte Seitenadresse bleibt erhalten.",
-      "Am 10. September sagte der Grenzschutz, Gerätedaten deuteten auf ein wahrscheinlich aus Russland stammendes Fluggerät hin, das die Kontrolle verloren habe und dem der Treibstoff ausgegangen sei, bevor es außerhalb Finnlands ins Meer fiel. Der Befund war vorläufig, und die Ermittlungen dauerten an.",
-      "Dies bleibt eine einzelne Bergung, kein festgestellter Einflug oder Absturz in Finnland. Betreiber und ursprünglicher Zweck bleiben ungeklärt. Der Kartenpunkt ist ein ungefährer Anker im Schärengebiet."
+      "Finnlands Grenzschutz zufolge stürzte die am 1. September bei Pellinki gefundene Drohne in internationale Gewässer und trieb an Land. Sie flog nicht in den finnischen Luftraum ein."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Als russisch gemeldete Strahldrohne fliegt aus Moldau in den Nordosten Rumäniens",
@@ -2739,5 +2737,21 @@
       "Rumänien gab nach einem möglichen Radarkontakt bei Sulina einen RO-Alert für den Osten des Kreises Tulcea aus. Weder eine Drohne noch ein Einflug in den Luftraum wurde bestätigt."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Ägäis: Griechischer Bericht nennt drei Drohnen am 7. Dezember",
+    "description": "Der griechische Tagesbericht nennt drei als türkisch bezeichnete Drohnen, zwei Verletzungen des nationalen Luftraums und drei gesonderte Verstöße im Athener FIR.",
+    "summary": [
+      "Der griechische Tagesbericht nennt drei als türkisch bezeichnete Drohnen, zwei Verletzungen des nationalen Luftraums und drei gesonderte Verstöße im Athener FIR."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litauen meldet Fund einer Schmuggeldrohne bei Daugidonys",
+    "description": "Litauens Grenzschutz meldet, dass er am 5. Dezember bei Daugidonys eine Drohne aus Belarus mit 100 Zigarettenpackungen sichergestellt hat.",
+    "summary": [
+      "Litauens Grenzschutz meldet, dass er am 5. Dezember bei Daugidonys eine Drohne aus Belarus mit 100 Zigarettenpackungen sichergestellt hat."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Pellinkiben szeptember 1-jén drónt találtak; az értékelés szerint valószínűleg orosz eredetű",
-    "description": "A Pellinkiben szeptember 1-jén talált drónt valószínűleg orosz eredetűnek értékelték. A nyomozók szerint Finnországon kívül esett a tengerbe; a vizsgálat folytatódott.",
+    "headline": "A pellinki drón partra sodródott; Finnország kizárja a légterébe való belépést",
+    "description": "A finn határőrség szerint a szeptember 1-jén Pellinki közelében megtalált drón nemzetközi vizekbe zuhant, majd partra sodródott. Nem lépett be Finnország légterébe.",
     "summary": [
-      "2026. szeptember 1-jén egy civil UAV-t talált Pellinki parti sziklái között; a Határőrség egyik járőre megerősítette a leletet. A nyilvántartás korábbi dátuma, szeptember 2., az első közlés dátuma volt. A közzétett oldal címe változatlan marad.",
-      "Szeptember 10-én a Határőrség közölte, hogy az eszköz adatai valószínűleg orosz eredetű légi járműre utalnak, amely irányíthatatlanná vált és kifogyott az üzemanyagból, mielőtt Finnországon kívül a tengerbe esett. A megállapítás előzetes volt, a vizsgálat folytatódott.",
-      "Ez továbbra is egyetlen begyűjtés, nem megállapított légi behatolás vagy lezuhanás Finnországban. Az üzemeltető és az eredeti cél tisztázatlan marad. A térképi pont a szigetvilágon belüli hozzávetőleges horgony."
+      "A finn határőrség szerint a szeptember 1-jén Pellinki közelében megtalált drón nemzetközi vizekbe zuhant, majd partra sodródott. Nem lépett be Finnország légterébe."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Orosznak jelentett sugárhajtású drón lép be Moldova felől Északkelet-Romániába",
@@ -2739,5 +2737,21 @@
       "Románia RO-Alert figyelmeztetést adott ki Tulcea megye keleti részére egy lehetséges radarkontaktus után Sulina közelében. Sem drónt, sem légtérbe lépést nem erősítettek meg."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Égei-tenger: A görög jelentés három drónt említ december 7-én",
+    "description": "A görög napi jelentés három törökként leírt drónt, a nemzeti légtér két megsértését és három külön szabálysértést sorol fel az athéni FIR-ben.",
+    "summary": [
+      "A görög napi jelentés három törökként leírt drónt, a nemzeti légtér két megsértését és három külön szabálysértést sorol fel az athéni FIR-ben."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litvánia egy csempészdrón megtalálásáról számolt be Daugidonys közelében",
+    "description": "A litván határőrség szerint december 5-én Daugidonys közelében egy Belaruszból érkezett drónt találtak 100 csomag cigarettával.",
+    "summary": [
+      "A litván határőrség szerint december 5-én Daugidonys közelében egy Belaruszból érkezett drónt találtak 100 csomag cigarettával."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

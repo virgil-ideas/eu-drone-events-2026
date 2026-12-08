@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Pellingistä löytyi drooni 1. syyskuuta; arvioitu todennäköisesti venäläisperäiseksi",
-    "description": "Pellingistä 1. syyskuuta löytynyt drooni arvioitiin todennäköisesti Venäjältä peräisin olevaksi. Tutkijoiden mukaan se putosi mereen Suomen ulkopuolella; selvitykset jatkuivat.",
+    "headline": "Pellingin drooni ajautui rantaan – Suomi sulkee pois ilmatilaan tulon",
+    "description": "Rajavartiolaitoksen mukaan Pellingin edustalta 1. syyskuuta löydetty drooni putosi kansainvälisille vesille ja ajautui rantaan. Se ei käynyt Suomen ilmatilassa.",
     "summary": [
-      "Siviilihenkilö löysi UAV:n Pellingin rantakivikosta 1. syyskuuta 2026; Rajavartiolaitoksen partio vahvisti löydön. Rekisterin aiempi päivämäärä, 2. syyskuuta, oli ensimmäisen tiedotteen julkaisupäivä. Julkaistun sivun osoite on säilytetty.",
-      "Rajavartiolaitos kertoi 10. syyskuuta, että laitteen tiedot viittasivat todennäköisesti Venäjältä peräisin olevaan ilma-alukseen, joka menetti hallinnan ja jonka polttoaine loppui ennen kuin se putosi mereen Suomen ulkopuolella. Havainto oli alustava, ja tutkinta jatkui.",
-      "Kyseessä on edelleen yksi talteenotto, ei todettu ilmatilaloukkaus tai putoaminen Suomessa. Operaattori ja alkuperäinen käyttötarkoitus ovat yhä selvittämättä. Karttapiste on likimääräinen saaristoon sijoitettu ankkuripiste."
+      "Rajavartiolaitoksen mukaan Pellingin edustalta 1. syyskuuta löydetty drooni putosi kansainvälisille vesille ja ajautui rantaan. Se ei käynyt Suomen ilmatilassa."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Venäläiseksi ilmoitettu suihkudrooni ylittää rajan Moldovasta Koillis-Romaniaan",
@@ -2739,5 +2737,21 @@
       "Romania antoi RO-Alert-varoituksen Tulcean itäosaan mahdollisen tutkahavainnon jälkeen Sulinan lähellä. Droonia tai ilmatilaan tuloa ei vahvistettu."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egeanmeri: Kreikan raportissa kolme droonia 7. joulukuuta",
+    "description": "Kreikan päivittäisraportissa mainitaan kolme turkkilaisiksi kuvattua droonia, kaksi kansallisen ilmatilan loukkausta ja kolme erillistä rikkomusta Ateenan FIR-alueella.",
+    "summary": [
+      "Kreikan päivittäisraportissa mainitaan kolme turkkilaisiksi kuvattua droonia, kaksi kansallisen ilmatilan loukkausta ja kolme erillistä rikkomusta Ateenan FIR-alueella."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Liettua kertoo löytäneensä salakuljetusdroonin Daugidonysin läheltä",
+    "description": "Liettuan rajavartioston mukaan se löysi 5. joulukuuta Daugidonysin läheltä Valko-Venäjältä tulleen droonin, joka kuljetti 100 savukeaskia.",
+    "summary": [
+      "Liettuan rajavartioston mukaan se löysi 5. joulukuuta Daugidonysin läheltä Valko-Venäjältä tulleen droonin, joka kuljetti 100 savukeaskia."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

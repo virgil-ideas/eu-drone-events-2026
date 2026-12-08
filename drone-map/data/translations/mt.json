@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drone misjub f’Pellinki fl-1 ta’ Settembru; ivvalutat bħala probabbilment ta’ oriġini Russa",
-    "description": "Drone misjub f’Pellinki fl-1 ta’ Settembru ġie vvalutat bħala probabbilment ta’ oriġini Russa. L-investigaturi qalu li waqa’ fil-baħar barra l-Finlandja; l-inkjesti komplew.",
+    "headline": "Id-dron ta’ Pellinki nġarr sal-kosta; il-Finlandja teskludi dħul fl-ispazju tal-ajru tagħha",
+    "description": "Il-gwardja tal-fruntiera Finlandiża tgħid li d-dron misjub ’il barra minn Pellinki fl-1 ta’ Settembru waqa’ f’ilmijiet internazzjonali u nġarr sal-kosta. Ma daħalx fl-ispazju tal-ajru Finlandiż.",
     "summary": [
-      "Persuna ċivili sabet UAV fost il-blat tal-kosta ta’ Pellinki fl-1 ta’ Settembru 2026; ronda tal-Gwardja tal-Fruntiera kkonfermatu. Id-data preċedenti tar-reġistru, it-2 ta’ Settembru, kienet id-data tal-ewwel stqarrija. L-indirizz tal-paġna ppubblikata jinżamm.",
-      "Fl-10 ta’ Settembru l-Gwardja tal-Fruntiera qalet li d-data tal-apparat tissuġġerixxi inġenju probabbilment ta’ oriġini Russa li tilef il-kontroll u spiċċalu l-fjuwil qabel ma waqa’ fil-baħar barra l-Finlandja. Is-sejba kienet preliminari u l-investigazzjoni kompliet.",
-      "Dan jibqa’ rkupru wieħed, mhux inkursjoni mill-ajru jew waqgħa stabbilita fil-Finlandja. L-operatur u l-iskop oriġinali jibqgħu mhux riżolti. Il-punt fuq il-mappa huwa punt ta’ referenza approssimattiv fl-arċipelagu."
+      "Il-gwardja tal-fruntiera Finlandiża tgħid li d-dron misjub ’il barra minn Pellinki fl-1 ta’ Settembru waqa’ f’ilmijiet internazzjonali u nġarr sal-kosta. Ma daħalx fl-ispazju tal-ajru Finlandiż."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Drone bil-ġett irrappurtat bħala Russu jaqsam fil-grigal tar-Rumanija mill-Moldova",
@@ -2739,5 +2737,21 @@
       "Ir-Rumanija ħarġet RO-Alert għal-Lvant ta’ Tulcea wara kuntatt possibbli bir-radar qrib Sulina. La dron u lanqas dħul fl-ispazju tal-ajru ma ġew ikkonfermati."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Il-Baħar Eġew: Ir-rapport Grieg jelenka tliet droni fis-7 ta’ Diċembru",
+    "description": "Ir-rapport Grieg ta’ kuljum jelenka tliet droni deskritti bħala Torok, żewġ ksur tal-ispazju tal-ajru nazzjonali u tliet ksur separati fil-FIR ta’ Ateni.",
+    "summary": [
+      "Ir-rapport Grieg ta’ kuljum jelenka tliet droni deskritti bħala Torok, żewġ ksur tal-ispazju tal-ajru nazzjonali u tliet ksur separati fil-FIR ta’ Ateni."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Il-Litwanja tirrapporta li sabet dron tal-kuntrabandu qrib Daugidonys",
+    "description": "Il-gwardja tal-fruntiera Litwana tgħid li fil-5 ta’ Diċembru sabet dron mill-Belarussja qrib Daugidonys b’100 pakkett sigaretti.",
+    "summary": [
+      "Il-gwardja tal-fruntiera Litwana tgħid li fil-5 ta’ Diċembru sabet dron mill-Belarussja qrib Daugidonys b’100 pakkett sigaretti."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drone de Pellinki encontrado em 1 de setembro; avaliada provável origem russa",
-    "description": "Um drone encontrado em Pellinki em 1 de setembro foi avaliado como provavelmente de origem russa. Os investigadores disseram que caiu no mar fora da Finlândia; as averiguações continuaram.",
+    "headline": "Drone de Pellinki chegou à costa à deriva; Finlândia exclui entrada no espaço aéreo",
+    "description": "A guarda fronteiriça finlandesa afirma que o drone encontrado ao largo de Pellinki em 1 de setembro caiu em águas internacionais e chegou à costa à deriva. Não entrou no espaço aéreo finlandês.",
     "summary": [
-      "Um civil encontrou um UAV entre as rochas da costa de Pellinki em 1 de setembro de 2026; uma patrulha da Guarda de Fronteiras confirmou o achado. A data anterior no registo, 2 de setembro, era a data da divulgação inicial. O endereço da página publicada é mantido.",
-      "Em 10 de setembro, a Guarda de Fronteiras disse que os dados do aparelho sugeriam uma aeronave provavelmente de origem russa que perdeu o controlo e ficou sem combustível antes de cair no mar fora da Finlândia. A conclusão era preliminar e a investigação continuou.",
-      "Este continua a ser um único caso de recuperação, e não uma incursão aérea ou uma queda estabelecida na Finlândia. O operador e a finalidade original continuam por esclarecer. O ponto no mapa é uma localização aproximada no arquipélago."
+      "A guarda fronteiriça finlandesa afirma que o drone encontrado ao largo de Pellinki em 1 de setembro caiu em águas internacionais e chegou à costa à deriva. Não entrou no espaço aéreo finlandês."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Drone a jato indicado como russo entra no nordeste da Roménia vindo da Moldávia",
@@ -2739,5 +2737,21 @@
       "A Roménia emitiu um RO-Alert para o leste de Tulcea após um possível contacto de radar perto de Sulina. Não foi confirmado nenhum drone nem entrada no espaço aéreo."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egeu: Relatório grego indica três drones em 7 de dezembro",
+    "description": "O relatório diário grego indica três drones descritos como turcos, duas violações do espaço aéreo nacional e três infrações distintas na FIR de Atenas.",
+    "summary": [
+      "O relatório diário grego indica três drones descritos como turcos, duas violações do espaço aéreo nacional e três infrações distintas na FIR de Atenas."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Lituânia relata recuperação de drone de contrabando perto de Daugidonys",
+    "description": "A guarda fronteiriça da Lituânia afirma ter recuperado em 5 de dezembro, perto de Daugidonys, um drone vindo da Bielorrússia com 100 maços de cigarros.",
+    "summary": [
+      "A guarda fronteiriça da Lituânia afirma ter recuperado em 5 de dezembro, perto de Daugidonys, um drone vindo da Bielorrússia com 100 maços de cigarros."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

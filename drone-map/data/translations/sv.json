@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drönare hittad i Pellinki den 1 september bedöms sannolikt vara av ryskt ursprung",
-    "description": "En drönare som hittades i Pellinki den 1 september bedömdes sannolikt vara av ryskt ursprung. Utredarna sade att den föll i havet utanför Finland; undersökningarna fortsatte.",
+    "headline": "Drönaren vid Pellinki drev i land; Finland utesluter intrång i sitt luftrum",
+    "description": "Finlands gränsbevakning säger att drönaren som hittades vid Pellinki den 1 september föll i internationellt vatten och drev i land. Den flög inte in i finskt luftrum.",
     "summary": [
-      "En privatperson hittade en UAV bland strandklipporna i Pellinki den 1 september 2026; en patrull från gränsbevakningen bekräftade fyndet. Registrets tidigare datum, den 2 september, var datumet för det första offentliggörandet. Den publicerade sidadressen behålls.",
-      "Den 10 september sade gränsbevakningen att data från anordningen tydde på ett luftfartyg av sannolikt ryskt ursprung som förlorade kontrollen och fick slut på bränsle innan det föll i havet utanför Finland. Slutsatsen var preliminär och utredningen fortsatte.",
-      "Detta är fortsatt en enda bärgning, inte ett fastställt luftintrång eller en fastställd nedstörtning i Finland. Operatören och det ursprungliga syftet är fortfarande olösta. Kartpunkten är en ungefärlig förankringspunkt i skärgården."
+      "Finlands gränsbevakning säger att drönaren som hittades vid Pellinki den 1 september föll i internationellt vatten och drev i land. Den flög inte in i finskt luftrum."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Jetdrönare som uppges vara rysk flyger in i nordöstra Rumänien från Moldavien",
@@ -2739,5 +2737,21 @@
       "Rumänien utfärdade ett RO-Alert för östra Tulcea efter en möjlig radarkontakt nära Sulina. Ingen drönare eller passage in i luftrummet bekräftades."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egeiska havet: Grekisk rapport anger tre drönare den 7 december",
+    "description": "Den grekiska dagsrapporten anger tre drönare som beskrivs som turkiska, två kränkningar av det nationella luftrummet och tre separata överträdelser i Atens FIR.",
+    "summary": [
+      "Den grekiska dagsrapporten anger tre drönare som beskrivs som turkiska, två kränkningar av det nationella luftrummet och tre separata överträdelser i Atens FIR."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litauen rapporterar fynd av smugglingsdrönare nära Daugidonys",
+    "description": "Litauens gränsbevakning uppger att den den 5 december hittade en drönare från Belarus med 100 cigarettpaket nära Daugidonys.",
+    "summary": [
+      "Litauens gränsbevakning uppger att den den 5 december hittade en drönare från Belarus med 100 cigarettpaket nära Daugidonys."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

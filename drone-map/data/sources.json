@@ -5208,9 +5208,9 @@
     "id": "U545",
     "publisher": "Lithuanian State Border Guard Service (VSAT)",
     "title": "Smuggling aircraft and cargo recovered in Švenčionys district",
-    "url": "https://vsat.lrv.lt/lt/naujienos/vsat-pareigunai-nutupde-75-aja-siemet-kontrabandininku-skraidykle-su-baltarusiskomis-cigaretemis-foto-h2M/",
+    "url": "https://vsat.lrv.lt/lt/naujienos/vsat-pareigunai-nutupde-76-aja-siemet-kontrabandininku-skraidykle-su-baltarusiskomis-cigaretemis-foto-h2M/",
     "dateLabel": "2026-12-04",
-    "audit": "Thursday 3 December operation. The headline says 75th, but the body twice gives 76 intercepted aircraft cumulatively in just over eleven months. Only one smuggling aircraft is described in this operation."
+    "audit": "Thursday 3 December operation, published 4 December. The original headline said 75th; the page updated on 7 December now says 76th, consistent with the body’s cumulative total. It describes one smuggling drone."
   },
   "U546": {
     "id": "U546",
@@ -5323,5 +5323,53 @@
     "url": "https://agerpres.ro/comunicate/2026/12/06/comunicat-de-presa---mapn--1619610",
     "dateLabel": "2026-12-06",
     "audit": "Reproduces communiqué 403 and its warning closeout; not independent tracking or identification."
+  },
+  "U560": {
+    "id": "U560",
+    "publisher": "Romanian Ministry of National Defence (MApN)",
+    "title": "Press release 242: possible radar target near Sulina and eastern Tulcea warning",
+    "url": "https://english.mapn.ro/cpresa/6922_press-release",
+    "dateLabel": "2026-12-07",
+    "audit": "Official English account of the 6 December warning; same authority, not independent evidence of a drone or crossing."
+  },
+  "U561": {
+    "id": "U561",
+    "publisher": "German Federal Government",
+    "title": "Federal government account of the Leipzig/Halle attribution",
+    "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/reaktion-angriff-leipzig-2451522",
+    "dateLabel": "2026-09-04",
+    "audit": "First-party account of the German political attribution announced on 1 September. It explicitly distinguishes that attribution from ongoing criminal proceedings."
+  },
+  "U562": {
+    "id": "U562",
+    "publisher": "OnAlert",
+    "title": "Greek daily Aegean UAV table for 7 December",
+    "url": "https://www.onalert.gr/ellinotourkika/tria-tourkika-drones-paraviasan-ton-ethniko-enaerio-xoro-se-voreioanatoliko-kai-kentriko-aigaio/838558/",
+    "dateLabel": "2026-12-07",
+    "audit": "Reproduces the HNDGS table: three UAVs, two national-airspace violations and three Athens FIR infringements. The headline does not establish a crossing by each aircraft."
+  },
+  "U563": {
+    "id": "U563",
+    "publisher": "NewsIT",
+    "title": "Greek daily Aegean UAV figures for 7 December",
+    "url": "https://www.newsit.gr/ellada/aigaio-tria-tourkika-drones-paraviasan-ton-ethniko-enaerio-xoro-kai-ekanan-paravaseis-sto-fir-athinon/4841433/",
+    "dateLabel": "2026-12-07",
+    "audit": "Reproduces the same HNDGS daily figures as OnAlert; not independent corroboration of aircraft or tracks."
+  },
+  "U564": {
+    "id": "U564",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "Border guards recover a cigarette-smuggling drone near Daugidonys",
+    "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciu-perimta-skraidykle-su-baltarusisku-kroviniu-naudoti-nebetinkama-foto-YSw/",
+    "dateLabel": "2026-12-07",
+    "audit": "Primary account dates the operation to Saturday, 5 December, and records one incoming drone, 100 Belarus-stamped packs and 77 cumulative intercepted aircraft in 2026 at publication."
+  },
+  "U565": {
+    "id": "U565",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "Finnish Border Guard rules out airspace entry in the Pellinki recovery case",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-ei-epaile-enaa-rikosta-pellingista-syyskuussa-loytynytta-miehittamatonta-ilma-alusta-koskien.html",
+    "dateLabel": "2026-12-07",
+    "audit": "The authority’s release rules out aerial entry; it concludes the aircraft fell in international waters before drifting ashore in Finland. No operator identified."
   }
 }

@@ -3130,7 +3130,7 @@ window.DRONE_DATA = {
       "uncertainty": "Official German attribution is recorded as an attribution, not public release of all underlying forensic/intelligence evidence. Russian denial retained. The November launch-site and equipment findings remain investigative assessments, not proof of any individual’s guilt.",
       "deduplication": "The prior report’s separate 14 August Kabelsketal recovery is retained inside this linked cluster. Distinct physical objects are not erased, but follow-up publication/attribution is not another attack.",
       "provenance": "Prior research consolidated; September attribution and denial sources rechecked, not every underlying technical claim; 6 November dpa/BKA investigation follow-up reviewed 7 November. Primary BKA appeal directly reviewed 8 November.",
-      "sourceReferences": "[S34][S34]; [S35][S35]; [S36][S36]; [S37][S37]; [S66][S66]; [S67][S67]; [U241][U241]; [U249][U249]; [U557][U557]",
+      "sourceReferences": "[S34][S34]; [S35][S35]; [S36][S36]; [S37][S37]; [S66][S66]; [S67][S67]; [U241][U241]; [U249][U249]; [U557][U557]; [U561][U561]",
       "sources": [
         "S34",
         "S35",
@@ -3140,7 +3140,8 @@ window.DRONE_DATA = {
         "S67",
         "U241",
         "U249",
-        "U557"
+        "U557",
+        "U561"
       ],
       "startDate": "2026-08-04",
       "title": "Leipzig/Halle Airport",
@@ -5043,32 +5044,33 @@ window.DRONE_DATA = {
     },
     {
       "id": "E055",
-      "dateLabel": "1 September 2026 discovery; findings published 2 and 10 September",
-      "dateBasis": "The Border Guard explicitly dates discovery to 1 September. The previous 2 September date was publication, not discovery. Flight and sea-fall dates remain unknown.",
+      "dateLabel": "1 September 2026 discovery",
+      "dateBasis": "The Border Guard dates the discovery to 1 September; 2 September was the first release. Flight and sea-fall dates remain unknown.",
       "countries": "Finland",
       "location": "Pellinki archipelago, Porvoo, southern Finland; UAV found among shore rocks.",
-      "status": "Recovered UAV; likely Russia-origin assessment, investigation ongoing",
-      "categories": "Coastal recovery; possible territorial violation investigation",
-      "vehicle": "Recovered UAV; described as a survey/mapping drone in earlier reporting.",
-      "attribution": "The Border Guard’s 10 September preliminary assessment, based on device data, indicates likely origin from Russia. Operator and original purpose remain unconfirmed.",
-      "route": "Investigators assess loss of control, fuel exhaustion and a sea fall outside Finnish borders. No Finnish aerial entry established.",
+      "status": "Recovered UAV; Finnish Border Guard rules out Finnish airspace entry",
+      "categories": "Coastal recovery after drifting; no Finnish airspace entry",
+      "vehicle": "Recovered survey and mapping UAV.",
+      "attribution": "The Border Guard says the drone lost control while on the Russian side. Operator and purpose remain unknown.",
+      "route": "The Border Guard concluded that it fell in international waters and drifted to Finland. It did not enter Finnish airspace in flight.",
       "circumstances": "A civilian reported the UAV on 1 September; a Border Guard patrol confirmed the discovery.",
       "payload": "Border Guard said the device posed no danger to bystanders.",
       "impact": "No damage or casualties reported in the reviewed releases.",
-      "response": "Border Guard investigated with police and Defence Forces; detailed device-data analysis continued.",
-      "uncertainty": "The 10 September findings are preliminary, not a final investigation outcome. Russian origin does not establish a military operator, intent or Finnish airspace crossing. Yle reports no evidence of filming in Finland and unresolved original purpose.",
+      "response": "After examining the aircraft, the Border Guard said on 7 December that it no longer suspected a territorial-violation offence.",
+      "uncertainty": "Operator, intent and exact date of flight and sea fall remain unknown. Aircraft type does not establish a military operator.",
       "deduplication": "One discovery/recovery; sea fall outside Finland is background, not a separate mapped crash or incursion.",
-      "provenance": "Prior research corrected on 5 November 2026 using official Border Guard releases of 2 and 10 September and Yle reporting. Discovery date and Pellinki locality replace the earlier publication-date/coastal description.",
-      "sourceReferences": "[S12][S12]; [S63][S63]; [U226][U226]; [U227][U227]; [U228][U228]",
+      "provenance": "The 7 December Finnish Border Guard release supersedes the preliminary September assessment of a possible breach; earlier reports are kept as history.",
+      "sourceReferences": "[S12][S12]; [S63][S63]; [U226][U226]; [U227][U227]; [U228][U228]; [U565][U565]",
       "sources": [
         "S12",
         "S63",
         "U226",
         "U227",
-        "U228"
+        "U228",
+        "U565"
       ],
       "startDate": "2026-09-01",
-      "title": "Pellinki · Drone discovery and preliminary Russian-origin assessment",
+      "title": "Pellinki · Shore recovery; Finland rules out airspace entry",
       "category": "recovery",
       "positions": [
         {
@@ -5081,7 +5083,7 @@ window.DRONE_DATA = {
       "stages": [
         "recovery"
       ],
-      "classificationNote": "Recovery only. No Finnish-airspace flight or crash stage inferred from the preliminary offshore-fall assessment.",
+      "classificationNote": "Recovery on the Finnish coast, not a flight into Finland or a crash in Finnish waters.",
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "positionNote": "Approximate archipelago anchor, not the exact shore find or sea-fall location.",
@@ -12768,6 +12770,50 @@ window.DRONE_DATA = {
       "page": "events/2026-12-05-reported-aegean-uav-activity-greece/"
     },
     {
+      "id": "N242",
+      "title": "Daugidonys · smuggling drone recovered",
+      "recordClass": "event",
+      "recordType": "cross_border_seizure",
+      "startDate": "2026-12-05",
+      "dateLabel": "5 December 2026",
+      "dateBasis": "VSAT’s 7 December release says Saturday, 5 December local time.",
+      "countries": "Lithuania",
+      "location": "Daugidonys area, Šalčininkai district, Lithuania.",
+      "status": "Officially reported cross-border smuggling-drone operation",
+      "categories": "Cross-border entry; forced descent; criminal cargo seizure",
+      "category": "crash",
+      "stages": [
+        "crash",
+        "recovery",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 54.29,
+          "lng": 25.39,
+          "precision": "region",
+          "label": "Šalčininkai district — broad reference"
+        }
+      ],
+      "positionNote": "District anchor, not the crossing or recovery coordinates.",
+      "vehicle": "One cargo drone; model unreported.",
+      "attribution": "VSAT describes a criminal smuggling operation. Operator and any state role are unknown.",
+      "route": "VSAT reports entry from the Belarus border; exact track and launch site are unknown.",
+      "circumstances": "Lithuanian border guards report that an incoming drone crashed near Daugidonys after intervention and was recovered with a parcel of cigarettes.",
+      "payload": "100 cigarette packs with Belarusian tax stamps.",
+      "impact": "One damaged drone and its cargo recovered; no injury or third-party damage reported.",
+      "response": "Border guards recovered the device and cargo and opened administrative proceedings.",
+      "uncertainty": "Exact crossing point and time not published. No kinetic shoot-down established.",
+      "deduplication": "One occurrence; separate from the 3 December Švenčionys recovery (N233). The running VSAT aircraft total is not a count of operations.",
+      "provenance": "Direct VSAT release dated 7 December.",
+      "classificationNote": "Criminal cross-border smuggling and recovery, not a hostile attack.",
+      "sourceReferences": "[U564][U564]",
+      "sources": [
+        "U564"
+      ],
+      "page": "events/2026-12-05-smuggling-drone-daugidonys-lithuania/"
+    },
+    {
       "id": "N240",
       "title": "Eastern Tulcea · RO-Alert after possible radar contact near Sulina",
       "recordClass": "event",
@@ -12801,14 +12847,61 @@ window.DRONE_DATA = {
       "response": "Romanian aircraft took off. RO-Alert at 06:59 EET (04:59 UTC); alert measures ended at 07:54 EET (05:54 UTC).",
       "uncertainty": "A disappearing radar signal does not establish the identity or fate of a target, a crossing, crash or shoot-down.",
       "deduplication": "One selected civil-protection alert; not a confirmed drone, national-airspace entry or attack. Separate from previous Tulcea alerts.",
-      "provenance": "MApN communiqué 403 directly reviewed; AGERPRES republishes it, not an independent identification.",
+      "provenance": "MApN’s Romanian communiqué and English release 242 describe the same warning; AGERPRES republishes the Romanian communiqué.",
       "classificationNote": "Alert only. No confirmed drone, airspace incursion or shoot-down.",
-      "sourceReferences": "[U558][U558]; [U559][U559]",
+      "sourceReferences": "[U558][U558]; [U559][U559]; [U560][U560]",
       "sources": [
         "U558",
-        "U559"
+        "U559",
+        "U560"
       ],
       "page": "events/2026-12-06-eastern-tulcea-ro-alert-near-sulina/"
+    },
+    {
+      "id": "N241",
+      "title": "Aegean · 7 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-07",
+      "dateLabel": "7 December 2026",
+      "dateBasis": "Greek local date in the dated report.",
+      "countries": "Greece",
+      "location": "Northeastern and central Aegean, per the reported daily table.",
+      "status": "Greek daily activity figures attributed to HNDGS",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Three UAVs described as Turkish; models not reported.",
+      "attribution": "The Greek report describes Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+      "route": "Not established.",
+      "circumstances": "The daily table lists two reported Greek national-airspace violations and three separate Athens FIR infringements, with three UAVs listed. These counts are not additive.",
+      "payload": "None reported armed; actual payloads not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS reportedly described routine identification and interception, with no engagements.",
+      "uncertainty": "Both outlets reproduce the same HNDGS figures. The original table, exact locations, times and individual tracks were not independently verified.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "OnAlert and NewsIT reproduced the HNDGS daily table; the table is used for counts rather than the headlines.",
+      "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+      "reported_UAVs": 3,
+      "reported_airspace_violations": 2,
+      "reported_FIR_infractions": 3,
+      "sourceReferences": "[U562][U562]; [U563][U563]",
+      "sources": [
+        "U562",
+        "U563"
+      ],
+      "page": "events/2026-12-07-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -13095,12 +13188,13 @@ window.DRONE_DATA = {
       "status": "Non-additive VSAT aggregate",
       "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
       "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
-      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. The body of VSAT’s 4 December release reports 76 interceptions in just over eleven months, although that release’s headline uses 75th. The earlier 75-through-November snapshot is retained; neither figure counts unique operations or attacks.",
+      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. VSAT reported 76 on 4 December; its headline, initially 75th, was corrected. On 7 December VSAT reported 77. Both later snapshots are separate from the 75-through-November total.",
       "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
-      "sourceReferences": "[U524][U524]; [U545][U545]",
+      "sourceReferences": "[U524][U524]; [U545][U545]; [U564][U564]",
       "sources": [
         "U524",
-        "U545"
+        "U545",
+        "U564"
       ]
     },
     {
@@ -18329,9 +18423,9 @@ window.DRONE_DATA = {
       "id": "U545",
       "publisher": "Lithuanian State Border Guard Service (VSAT)",
       "title": "Smuggling aircraft and cargo recovered in Švenčionys district",
-      "url": "https://vsat.lrv.lt/lt/naujienos/vsat-pareigunai-nutupde-75-aja-siemet-kontrabandininku-skraidykle-su-baltarusiskomis-cigaretemis-foto-h2M/",
+      "url": "https://vsat.lrv.lt/lt/naujienos/vsat-pareigunai-nutupde-76-aja-siemet-kontrabandininku-skraidykle-su-baltarusiskomis-cigaretemis-foto-h2M/",
       "dateLabel": "2026-12-04",
-      "audit": "Thursday 3 December operation. The headline says 75th, but the body twice gives 76 intercepted aircraft cumulatively in just over eleven months. Only one smuggling aircraft is described in this operation."
+      "audit": "Thursday 3 December operation, published 4 December. The original headline said 75th; the page updated on 7 December now says 76th, consistent with the body’s cumulative total. It describes one smuggling drone."
     },
     "U546": {
       "id": "U546",
@@ -18444,9 +18538,57 @@ window.DRONE_DATA = {
       "url": "https://agerpres.ro/comunicate/2026/12/06/comunicat-de-presa---mapn--1619610",
       "dateLabel": "2026-12-06",
       "audit": "Reproduces communiqué 403 and its warning closeout; not independent tracking or identification."
+    },
+    "U560": {
+      "id": "U560",
+      "publisher": "Romanian Ministry of National Defence (MApN)",
+      "title": "Press release 242: possible radar target near Sulina and eastern Tulcea warning",
+      "url": "https://english.mapn.ro/cpresa/6922_press-release",
+      "dateLabel": "2026-12-07",
+      "audit": "Official English account of the 6 December warning; same authority, not independent evidence of a drone or crossing."
+    },
+    "U561": {
+      "id": "U561",
+      "publisher": "German Federal Government",
+      "title": "Federal government account of the Leipzig/Halle attribution",
+      "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/reaktion-angriff-leipzig-2451522",
+      "dateLabel": "2026-09-04",
+      "audit": "First-party account of the German political attribution announced on 1 September. It explicitly distinguishes that attribution from ongoing criminal proceedings."
+    },
+    "U562": {
+      "id": "U562",
+      "publisher": "OnAlert",
+      "title": "Greek daily Aegean UAV table for 7 December",
+      "url": "https://www.onalert.gr/ellinotourkika/tria-tourkika-drones-paraviasan-ton-ethniko-enaerio-xoro-se-voreioanatoliko-kai-kentriko-aigaio/838558/",
+      "dateLabel": "2026-12-07",
+      "audit": "Reproduces the HNDGS table: three UAVs, two national-airspace violations and three Athens FIR infringements. The headline does not establish a crossing by each aircraft."
+    },
+    "U563": {
+      "id": "U563",
+      "publisher": "NewsIT",
+      "title": "Greek daily Aegean UAV figures for 7 December",
+      "url": "https://www.newsit.gr/ellada/aigaio-tria-tourkika-drones-paraviasan-ton-ethniko-enaerio-xoro-kai-ekanan-paravaseis-sto-fir-athinon/4841433/",
+      "dateLabel": "2026-12-07",
+      "audit": "Reproduces the same HNDGS daily figures as OnAlert; not independent corroboration of aircraft or tracks."
+    },
+    "U564": {
+      "id": "U564",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "Border guards recover a cigarette-smuggling drone near Daugidonys",
+      "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciu-perimta-skraidykle-su-baltarusisku-kroviniu-naudoti-nebetinkama-foto-YSw/",
+      "dateLabel": "2026-12-07",
+      "audit": "Primary account dates the operation to Saturday, 5 December, and records one incoming drone, 100 Belarus-stamped packs and 77 cumulative intercepted aircraft in 2026 at publication."
+    },
+    "U565": {
+      "id": "U565",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "Finnish Border Guard rules out airspace entry in the Pellinki recovery case",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-ei-epaile-enaa-rikosta-pellingista-syyskuussa-loytynytta-miehittamatonta-ilma-alusta-koskien.html",
+      "dateLabel": "2026-12-07",
+      "audit": "The authority’s release rules out aerial entry; it concludes the aircraft fell in international waters before drifting ashore in Finland. No operator identified."
     }
   },
-  "cutoff": "2026-12-06",
+  "cutoff": "2026-12-07",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

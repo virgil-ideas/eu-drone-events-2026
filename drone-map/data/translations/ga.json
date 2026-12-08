@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drón Pellinki aimsithe an 1 Meán Fómhair; measadh gur dócha gur de bhunús Rúiseach é",
-    "description": "Measadh gur dócha gur de bhunús Rúiseach an drón a aimsíodh in Pellinki an 1 Meán Fómhair. Dúirt imscrúdaitheoirí gur thit sé san fharraige lasmuigh den Fhionlainn; lean na fiosrúcháin.",
+    "headline": "Shnámh drón Pellinki chun cladaigh; deir an Fhionlainn nár tháinig sé isteach ina haerspás",
+    "description": "Deir garda teorann na Fionlainne gur thit an drón a fuarthas amach ó Pellinki an 1 Meán Fómhair in uiscí idirnáisiúnta agus gur shnámh sé chun cladaigh. Níor tháinig sé isteach in aerspás na Fionlainne.",
     "summary": [
-      "D’aimsigh sibhialtach UAV i measc charraigeacha cladaigh Pellinki an 1 Meán Fómhair 2026; dheimhnigh patról de chuid an Gharda Teorann é. Ba é dáta níos luaithe an chláir, an 2 Meán Fómhair, dáta an chéad eisiúna. Coinnítear seoladh an leathanaigh fhoilsithe.",
-      "An 10 Meán Fómhair dúirt an Garda Teorann gur thug sonraí an ghléis le fios gur dócha gur aerárthach de bhunús Rúiseach a bhí ann a chaill smacht agus a rith as breosla sular thit sé san fharraige lasmuigh den Fhionlainn. Ba fhionnachtain thosaigh í agus lean an t-imscrúdú ar aghaidh.",
-      "Fanann sé seo ina aisghabháil amháin, ní ina ionradh aeir ná ina thuairteáil bhunaithe san Fhionlainn. Fanann an t-oibreoir agus an cuspóir bunaidh gan réiteach. Is ancaire neasach san oileánra é an pointe ar an léarscáil."
+      "Deir garda teorann na Fionlainne gur thit an drón a fuarthas amach ó Pellinki an 1 Meán Fómhair in uiscí idirnáisiúnta agus gur shnámh sé chun cladaigh. Níor tháinig sé isteach in aerspás na Fionlainne."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Trasnaíonn drón scairdghluaiste a tuairiscíodh a bheith Rúiseach isteach in oirthuaisceart na Rómáine ón Moldóiv",
@@ -2739,5 +2737,21 @@
       "D'eisigh an Rómáin RO-Alert d'oirthear Tulcea tar éis teagmháil fhéideartha radair gar do Sulina. Níor deimhníodh drón ná teacht isteach san aerspás."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "An Mhuir Aeigéach: Luaitear trí dhrón i dtuarascáil na Gréige an 7 Nollaig",
+    "description": "Liostaítear i dtuarascáil laethúil na Gréige trí dhrón ar cuireadh síos orthu mar dhróin Thurcacha, dhá shárú ar an aerspás náisiúnta agus trí shárú ar leith in FIR na hAithne.",
+    "summary": [
+      "Liostaítear i dtuarascáil laethúil na Gréige trí dhrón ar cuireadh síos orthu mar dhróin Thurcacha, dhá shárú ar an aerspás náisiúnta agus trí shárú ar leith in FIR na hAithne."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Tuairiscíonn an Liotuáin gur aimsíodh drón smuigleála gar do Daugidonys",
+    "description": "Deir garda teorann na Liotuáine gur aimsigh sé drón ón mBealarúis agus 100 paicéad toitíní air gar do Daugidonys an 5 Nollaig.",
+    "summary": [
+      "Deir garda teorann na Liotuáine gur aimsigh sé drón ón mBealarúis agus 100 paicéad toitíní air gar do Daugidonys an 5 Nollaig."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

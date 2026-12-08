@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drona de la Pellinki, găsită la 1 septembrie; evaluată ca fiind probabil de origine rusă",
-    "description": "O dronă găsită la Pellinki la 1 septembrie a fost evaluată ca fiind probabil de origine rusă. Anchetatorii au spus că a căzut în mare, în afara Finlandei; investigațiile au continuat.",
+    "headline": "Drona de lângă Pellinki a plutit până la țărm; Finlanda exclude intrarea în spațiul său aerian",
+    "description": "Paza de frontieră finlandeză spune că drona găsită lângă Pellinki pe 1 septembrie a căzut în ape internaționale și a plutit până la țărm. Nu a intrat în spațiul aerian finlandez.",
     "summary": [
-      "Un civil a găsit un UAV printre stâncile de pe țărmul de la Pellinki la 1 septembrie 2026; o patrulă a Pazei de Frontieră l-a confirmat. Data anterioară din registru, 2 septembrie, era data comunicării inițiale. Adresa paginii publicate este păstrată.",
-      "La 10 septembrie, Paza de Frontieră a spus că datele dispozitivului sugerau o aeronavă probabil de origine rusă, care a pierdut controlul și a rămas fără combustibil înainte de a cădea în mare, în afara Finlandei. Constatarea a fost preliminară, iar ancheta a continuat.",
-      "Aceasta rămâne o singură recuperare, nu o incursiune aeriană sau o prăbușire stabilită în Finlanda. Operatorul și scopul inițial rămân nelămurite. Punctul de pe hartă este un punct de ancorare aproximativ în arhipelag."
+      "Paza de frontieră finlandeză spune că drona găsită lângă Pellinki pe 1 septembrie a căzut în ape internaționale și a plutit până la țărm. Nu a intrat în spațiul aerian finlandez."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "O dronă cu reacție raportată ca rusă pătrunde în nord-estul României dinspre Moldova",
@@ -2739,5 +2737,21 @@
       "România a emis un RO-Alert pentru estul județului Tulcea după un posibil contact radar lângă Sulina. Nu s-a confirmat prezența unei drone sau pătrunderea în spațiul aerian."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Marea Egee: Raportul grec consemnează trei drone pe 7 decembrie",
+    "description": "Raportul zilnic grec consemnează trei drone descrise drept turcești, două încălcări ale spațiului aerian național și trei abateri distincte în FIR Atena.",
+    "summary": [
+      "Raportul zilnic grec consemnează trei drone descrise drept turcești, două încălcări ale spațiului aerian național și trei abateri distincte în FIR Atena."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Lituania raportează recuperarea unei drone de contrabandă lângă Daugidonys",
+    "description": "Poliția de frontieră lituaniană spune că pe 5 decembrie a recuperat lângă Daugidonys o dronă venită din Belarus, cu 100 de pachete de țigări.",
+    "summary": [
+      "Poliția de frontieră lituaniană spune că pe 5 decembrie a recuperat lângă Daugidonys o dronă venită din Belarus, cu 100 de pachete de țigări."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

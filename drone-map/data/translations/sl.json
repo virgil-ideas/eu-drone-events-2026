@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "V kraju Pellinki 1. septembra najden dron; ocena: verjetno ruskega izvora",
-    "description": "Dron, najden v kraju Pellinki 1. septembra, je bil ocenjen kot verjetno ruskega izvora. Preiskovalci so dejali, da je padel v morje zunaj Finske; poizvedbe so se nadaljevale.",
+    "headline": "Dron pri Pellinkiju je zaneslo na obalo; Finska izključuje vstop v svoj zračni prostor",
+    "description": "Finska mejna straža pravi, da je dron, najden 1. septembra pri Pellinkiju, padel v mednarodne vode in ga je zaneslo na obalo. Ni vstopil v finski zračni prostor.",
     "summary": [
-      "Civilist je 1. septembra 2026 med obalnimi skalami v kraju Pellinki našel UAV; patrulja obmejne straže je najdbo potrdila. Prejšnji datum v registru, 2. september, je bil datum prve objave. Naslov objavljene strani je ohranjen.",
-      "Obmejna straža je 10. septembra sporočila, da podatki naprave kažejo na zrakoplov verjetno ruskega izvora, ki je ušel izpod nadzora in mu je zmanjkalo goriva, preden je padel v morje zunaj Finske. Ugotovitev je bila predhodna, preiskava pa se je nadaljevala.",
-      "To ostaja en prevzem, ne ugotovljen zračni vdor ali strmoglavljenje na Finskem. Upravljavec in prvotni namen ostajata nerazrešena. Točka na zemljevidu je približna sidrna točka v otočju."
+      "Finska mejna straža pravi, da je dron, najden 1. septembra pri Pellinkiju, padel v mednarodne vode in ga je zaneslo na obalo. Ni vstopil v finski zračni prostor."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Reaktivni dron, ki naj bi bil ruski, prečkal mejo iz Moldavije v severovzhodno Romunijo",
@@ -2739,5 +2737,21 @@
       "Romunija je izdala RO-Alert za vzhodni del okrožja Tulcea po možnem radarskem stiku pri Sulini. Nista bila potrjena ne dron ne vstop v zračni prostor."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egejsko morje: Grško poročilo 7. decembra navaja tri drone",
+    "description": "Grško dnevno poročilo navaja tri drone, opisane kot turške, dve kršitvi nacionalnega zračnega prostora in tri ločene kršitve v atenskem FIR.",
+    "summary": [
+      "Grško dnevno poročilo navaja tri drone, opisane kot turške, dve kršitvi nacionalnega zračnega prostora in tri ločene kršitve v atenskem FIR."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litva poroča o najdbi tihotapskega drona pri Daugidonysu",
+    "description": "Litovska mejna straža pravi, da je 5. decembra pri Daugidonysu našla dron iz Belorusije s 100 zavojčki cigaret.",
+    "summary": [
+      "Litovska mejna straža pravi, da je 5. decembra pri Daugidonysu našla dron iz Belorusije s 100 zavojčki cigaret."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

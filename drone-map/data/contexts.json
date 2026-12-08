@@ -276,13 +276,14 @@
     "status": "Non-additive VSAT aggregate",
     "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
     "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
-    "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. The body of VSAT’s 4 December release reports 76 interceptions in just over eleven months, although that release’s headline uses 75th. The earlier 75-through-November snapshot is retained; neither figure counts unique operations or attacks.",
+    "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. VSAT reported 76 on 4 December; its headline, initially 75th, was corrected. On 7 December VSAT reported 77. Both later snapshots are separate from the 75-through-November total.",
     "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
     "sources": [
       "U524",
-      "U545"
+      "U545",
+      "U564"
     ],
-    "reviewedOn": "2026-12-05"
+    "reviewedOn": "2026-12-08"
   },
   {
     "id": "NA012",

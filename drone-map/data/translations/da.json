@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drone fundet i Pellinki den 1. september; vurderet som sandsynligvis russisk",
-    "description": "En drone fundet i Pellinki den 1. september blev vurderet som sandsynligvis af russisk oprindelse. Efterforskerne sagde, at den faldt i havet uden for Finland; undersøgelserne fortsatte.",
+    "headline": "Dronen ved Pellinki drev i land; Finland udelukker indflyvning i sit luftrum",
+    "description": "Finlands grænsevagt oplyser, at dronen fundet ved Pellinki den 1. september faldt i internationalt farvand og drev i land. Den fløj ikke ind i finsk luftrum.",
     "summary": [
-      "En civil person fandt en UAV mellem kystklipperne i Pellinki den 1. september 2026; en patrulje fra Grænsevagten bekræftede fundet. Den tidligere dato i registret, 2. september, var datoen for den første offentliggørelse. Den offentliggjorte sideadresse bevares.",
-      "Den 10. september sagde Grænsevagten, at data fra enheden tydede på et luftfartøj, sandsynligvis af russisk oprindelse, som mistede kontrollen og løb tør for brændstof, før det faldt i havet uden for Finland. Konklusionen var foreløbig, og efterforskningen fortsatte.",
-      "Dette er fortsat én bjærgning, ikke en fastslået indtrængen i luftrummet eller en nedstyrtning i Finland. Operatør og oprindeligt formål er fortsat uafklarede. Kortpunktet er et omtrentligt ankerpunkt i skærgården."
+      "Finlands grænsevagt oplyser, at dronen fundet ved Pellinki den 1. september faldt i internationalt farvand og drev i land. Den fløj ikke ind i finsk luftrum."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Jetdrone rapporteret som russisk krydser ind i det nordøstlige Rumænien fra Moldova",
@@ -2739,5 +2737,21 @@
       "Rumænien udsendte en RO-Alert for det østlige Tulcea efter en mulig radarkontakt nær Sulina. Ingen drone eller indtrængen i luftrummet blev bekræftet."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Det Ægæiske Hav: Græsk rapport angiver tre droner den 7. december",
+    "description": "Den græske dagsrapport angiver tre droner beskrevet som tyrkiske, to krænkelser af nationalt luftrum og tre særskilte overtrædelser i Athens FIR.",
+    "summary": [
+      "Den græske dagsrapport angiver tre droner beskrevet som tyrkiske, to krænkelser af nationalt luftrum og tre særskilte overtrædelser i Athens FIR."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litauen melder om fund af smuglerdrone nær Daugidonys",
+    "description": "Litauens grænsevagt oplyser, at den den 5. december nær Daugidonys fandt en drone fra Belarus med 100 pakker cigaretter.",
+    "summary": [
+      "Litauens grænsevagt oplyser, at den den 5. december nær Daugidonys fandt en drone fra Belarus med 100 pakker cigaretter."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Pellinkist leiti 1. septembril droon; hinnangu järgi tõenäoliselt Vene päritolu",
-    "description": "Pellinkist 1. septembril leitud droon hinnati tõenäoliselt Venemaalt pärit olevaks. Uurijate sõnul kukkus see merre väljaspool Soomet; uurimine jätkus.",
+    "headline": "Pellinki droon triivis kaldale; Soome välistab sisenemise oma õhuruumi",
+    "description": "Soome piirivalve teatel kukkus 1. septembril Pellinki lähistelt leitud droon rahvusvahelistesse vetesse ja triivis kaldale. See ei sisenenud Soome õhuruumi.",
     "summary": [
-      "Tsiviilisik leidis 1. septembril 2026 Pellinki rannakivide vahelt UAV; piirivalvepatrull kinnitas leiu. Registri varasem kuupäev, 2. september, oli esialgse teate avaldamise kuupäev. Avaldatud lehe aadress on säilitatud.",
-      "10. septembril ütles piirivalve, et seadme andmed viitasid tõenäoliselt Venemaalt pärit õhusõidukile, mis kaotas juhitavuse ja jäi kütusest tühjaks, enne kui kukkus merre väljaspool Soomet. Järeldus oli esialgne ja uurimine jätkus.",
-      "See jääb üheks äratoomiseks, mitte kindlakstehtud õhusissetungiks ega allakukkumiseks Soomes. Käitaja ja algne otstarve jäävad lahendamata. Kaardipunkt on ligikaudne saarestiku ankurpunkt."
+      "Soome piirivalve teatel kukkus 1. septembril Pellinki lähistelt leitud droon rahvusvahelistesse vetesse ja triivis kaldale. See ei sisenenud Soome õhuruumi."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Teadete kohaselt Vene reaktiivdroon ületab Moldovast piiri Kirde-Rumeenias",
@@ -2739,5 +2737,21 @@
       "Rumeenia andis Tulcea idaosas RO-Alerti hoiatuse pärast võimalikku radarikontakti Sulina lähedal. Drooni ega õhuruumi sisenemist ei kinnitatud."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egeuse meri: Kreeka teatel registreeriti 7. detsembril kolm drooni",
+    "description": "Kreeka päevaaruandes on kirjas kolm Türgi droonina kirjeldatud lennuvahendit, kaks riigi õhuruumi rikkumist ja kolm eraldi rikkumist Ateena FIR-is.",
+    "summary": [
+      "Kreeka päevaaruandes on kirjas kolm Türgi droonina kirjeldatud lennuvahendit, kaks riigi õhuruumi rikkumist ja kolm eraldi rikkumist Ateena FIR-is."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Leedu teatel leiti Daugidonyse lähedalt salakaubaveodroon",
+    "description": "Leedu piirivalve teatel leidis ta 5. detsembril Daugidonyse lähedalt Valgevenest tulnud drooni 100 sigaretipakiga.",
+    "summary": [
+      "Leedu piirivalve teatel leidis ta 5. detsembril Daugidonyse lähedalt Valgevenest tulnud drooni 100 sigaretipakiga."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

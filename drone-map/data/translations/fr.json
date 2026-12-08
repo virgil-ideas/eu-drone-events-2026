@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Drone trouvé à Pellinki le 1er septembre ; une origine russe jugée probable",
-    "description": "Un drone trouvé à Pellinki le 1er septembre a été évalué comme probablement d’origine russe. Selon les enquêteurs, il est tombé en mer hors de Finlande ; les investigations se sont poursuivies.",
+    "headline": "Le drone de Pellinki a dérivé jusqu’au rivage ; la Finlande écarte une incursion aérienne",
+    "description": "Les gardes-frontières finlandais indiquent que le drone retrouvé au large de Pellinki le 1er septembre est tombé dans les eaux internationales et a dérivé jusqu’au rivage. Il n’est pas entré dans l’espace aérien finlandais.",
     "summary": [
-      "Un civil a trouvé un UAV parmi les rochers du rivage de Pellinki le 1er septembre 2026 ; une patrouille des garde-frontières l’a confirmé. La date antérieure du registre, le 2 septembre, était la date de la première communication. L’adresse de la page publiée est conservée.",
-      "Le 10 septembre, les garde-frontières ont indiqué que les données de l’appareil suggéraient un aéronef probablement d’origine russe qui avait perdu le contrôle et manqué de carburant avant de tomber en mer en dehors de la Finlande. Cette conclusion était préliminaire et l’enquête s’est poursuivie.",
-      "Il s’agit toujours d’une seule récupération, et non d’une incursion aérienne ou d’un écrasement établi en Finlande. L’opérateur et la finalité initiale restent non résolus. Le point sur la carte est un ancrage approximatif dans l’archipel."
+      "Les gardes-frontières finlandais indiquent que le drone retrouvé au large de Pellinki le 1er septembre est tombé dans les eaux internationales et a dérivé jusqu’au rivage. Il n’est pas entré dans l’espace aérien finlandais."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Un drone à réaction signalé comme russe passe de la Moldavie au nord-est de la Roumanie",
@@ -2739,5 +2737,21 @@
       "La Roumanie a émis une alerte RO-Alert pour l’est de Tulcea après un possible contact radar près de Sulina. Aucun drone ni aucune entrée dans l’espace aérien n’ont été confirmés."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Égée : le rapport grec relève trois drones le 7 décembre",
+    "description": "Le rapport quotidien grec recense trois drones décrits comme turcs, deux violations de l’espace aérien national et trois infractions distinctes dans la FIR d’Athènes.",
+    "summary": [
+      "Le rapport quotidien grec recense trois drones décrits comme turcs, deux violations de l’espace aérien national et trois infractions distinctes dans la FIR d’Athènes."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "La Lituanie signale la récupération d’un drone de contrebande près de Daugidonys",
+    "description": "Les gardes-frontières lituaniens disent avoir récupéré le 5 décembre près de Daugidonys un drone venu de Biélorussie avec 100 paquets de cigarettes.",
+    "summary": [
+      "Les gardes-frontières lituaniens disent avoir récupéré le 5 décembre près de Daugidonys un drone venu de Biélorussie avec 100 paquets de cigarettes."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

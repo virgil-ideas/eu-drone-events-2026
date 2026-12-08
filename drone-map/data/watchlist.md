@@ -1616,3 +1616,32 @@ Navy samples from the BETUL 8 and GAS HUSKY incident areas as pending in that
 release, without pairing each date with a vessel. Separate shoreline sampling
 does not establish pollution attributable to either vessel. No new strike,
 sinking or salvage outcome is inferred.
+
+## Coverage — 8 December daily review
+
+Targeted public-source searches addressed all 27 EU states for aerial, surface
+and underwater leads, with overlap from 4 December 06:00 UTC into the 8 December
+morning check. This was not an exhaustive local archive review. The cutoff
+moves to 7 December for the Aegean daily report N241, held as one attributed
+daily record with separate UAV, national-airspace and FIR figures. N242 is the
+5 December Daugidonys criminal drone operation, reported by VSAT on 7 December.
+VSAT's 77 cumulative aircraft interceptions are tracked separately in NA011.
+Primary citations strengthen N240 and E040, not their attribution or event
+counts. Original Greek tables for 23–24 November and original Cyprus UN annexes
+A/80/772 and A/81/406–S/2026/772 remain unverified.
+
+Poland's [interior ministry](https://www.gov.pl/web/mswia/alerty-rcb-dostepne-w-aplikacji-mobywatel-nowe-narzedzie-wzmocni-system-ostrzegania-przed-zagrozeniami)
+announced that mObywatel would display RCB alerts from 8 December without
+sign-in. It supplements SMS and does not establish an airspace incursion.
+Reports dated 7 December about an impact on the Ukrainian side of the Polish
+border refer to the already logged 5 December warnings.
+
+Maritime reporting named LIDER ILYAS in a reported 6 December casualty off
+Tuapse, Russia. The available reports do not establish a drone mechanism or an
+EU territorial or offshore nexus. Do not infer sinking or transfer attribution
+from the reporting on other vessels.
+
+Finland's [7 December Border Guard release](https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-ei-epaile-enaa-rikosta-pellingista-syyskuussa-loytynytta-miehittamatonta-ilma-alusta-koskien.html)
+resolves the airspace question for E055. It says the drone fell in international
+waters and drifted ashore without entering Finnish airspace. The 1 September
+recovery remains one record; operator and purpose are still unknown.

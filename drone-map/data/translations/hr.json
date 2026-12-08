@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Dron iz Pellinkija pronađen 1. rujna; procijenjeno vjerojatno rusko podrijetlo",
-    "description": "Za dron pronađen u Pellinkiju 1. rujna procijenjeno je da je vjerojatno ruskog podrijetla. Istražitelji su rekli da je pao u more izvan Finske; istraga se nastavila.",
+    "headline": "Dron kod Pellinkija doplutao do obale; Finska isključuje ulazak u svoj zračni prostor",
+    "description": "Finska granična straža navodi da je dron pronađen kod Pellinkija 1. rujna pao u međunarodne vode i doplutao do obale. Nije ušao u finski zračni prostor.",
     "summary": [
-      "Jedan civil pronašao je 1. rujna 2026. UAV među obalnim stijenama Pellinkija; ophodnja Granične straže to je potvrdila. Raniji datum u registru, 2. rujna, bio je datum prvotne objave. Adresa objavljene stranice zadržana je.",
-      "Granična straža rekla je 10. rujna da podaci s uređaja upućuju na letjelicu vjerojatno ruskog podrijetla koja je izgubila kontrolu i ostala bez goriva prije pada u more izvan Finske. Nalaz je bio preliminaran, a istraga se nastavila.",
-      "Ovo ostaje jedno prikupljanje, a ne utvrđen zračni upad ili pad u Finskoj. Operater i izvorna namjena ostaju nerazjašnjeni. Točka na karti približna je oznaka u otočju."
+      "Finska granična straža navodi da je dron pronađen kod Pellinkija 1. rujna pao u međunarodne vode i doplutao do obale. Nije ušao u finski zračni prostor."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Mlazni dron za koji se navodi da je ruski prelazi iz Moldove u sjeveroistočnu Rumunjsku",
@@ -2739,5 +2737,21 @@
       "Rumunjska je izdala RO-Alert za istočni dio okruga Tulcea nakon mogućeg radarskog kontakta kod Suline. Nije potvrđen dron ni ulazak u zračni prostor."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egejsko more: Grčko izvješće navodi tri drona 7. prosinca",
+    "description": "U grčkom dnevnom izvješću navode se tri drona opisana kao turska, dva kršenja nacionalnog zračnog prostora i tri zasebna prekršaja u FIR-u Atene.",
+    "summary": [
+      "U grčkom dnevnom izvješću navode se tri drona opisana kao turska, dva kršenja nacionalnog zračnog prostora i tri zasebna prekršaja u FIR-u Atene."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litva javlja da je kod Daugidonysa pronađen krijumčarski dron",
+    "description": "Litvanska granična straža navodi da je 5. prosinca kod Daugidonysa pronašla dron iz Bjelorusije sa 100 pakiranja cigareta.",
+    "summary": [
+      "Litvanska granična straža navodi da je 5. prosinca kod Daugidonysa pronašla dron iz Bjelorusije sa 100 pakiranja cigareta."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

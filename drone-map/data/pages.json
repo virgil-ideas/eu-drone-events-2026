@@ -433,7 +433,7 @@
       "Explosive drone reached airport but charge failed. Cargo aircraft separately reported object encounter and diverted. Additional suspected attack drone recovered near Kabelsketal. Germany told the OSCE that airport surveillance footage showed the explosive drone hitting a parked Ukrainian cargo plane without detonating.",
       "Explosive-drone attack cluster; official state attribution. Germany attributed operation to persons acting for Russian state agencies on 1 September; Russia denied responsibility. Official German attribution is recorded as an attribution, not public release of all underlying forensic/intelligence evidence. Russian denial retained. The November launch-site and equipment findings remain investigative assessments, not proof of any individual’s guilt."
     ],
-    "basis": "f889cd0ffdced220"
+    "basis": "e7aa040929b416d6"
   },
   "E041": {
     "slug": "2026-08-07-drones-sighted-military-base-western-germany",
@@ -591,14 +591,12 @@
   },
   "E055": {
     "slug": "2026-09-02-mapping-drone-recovered-southern-coast-finland",
-    "headline": "Pellinki drone found on 1 September; likely Russian origin assessed",
-    "description": "A drone found in Pellinki on 1 September was assessed as likely Russia-origin. Investigators said it fell at sea outside Finland; inquiries continued.",
+    "headline": "Pellinki drone drifted ashore; Finland rules out airspace entry",
+    "description": "Finland’s Border Guard says the drone found off Pellinki on 1 September fell in international waters and drifted ashore. It did not enter Finnish airspace.",
     "summary": [
-      "A civilian found a UAV among Pellinki’s shore rocks on 1 September 2026; a Border Guard patrol confirmed it. The earlier register date, 2 September, was the initial release date. The published page address is preserved.",
-      "On 10 September the Border Guard said device data suggested a likely Russia-origin aircraft that lost control and ran out of fuel before falling into the sea outside Finland. The finding was preliminary and the investigation continued.",
-      "This remains one recovery, not an established aerial incursion or crash in Finland. Operator and original purpose remain unresolved. The map point is an approximate archipelago anchor."
+      "Finland’s Border Guard says the drone found off Pellinki on 1 September fell in international waters and drifted ashore. It did not enter Finnish airspace."
     ],
-    "basis": "778969b9bc78438d"
+    "basis": "09247c40b3e87e69"
   },
   "E056": {
     "slug": "2026-09-08-jet-drone-incursion-iasi-northeastern-romania",
@@ -2936,7 +2934,7 @@
     "summary": [
       "Lithuanian border guards reported recovering a smuggling drone and 250 Belarus-stamped cigarette packs near Zablatiškės."
     ],
-    "basis": "f29f70405c777390"
+    "basis": "08b5313850cbc636"
   },
   "N234": {
     "slug": "2026-04-21-smuggling-drone-recovered-katra-cepkeliai-lithuania",
@@ -2999,6 +2997,24 @@
     "summary": [
       "Romania issued a RO-Alert for eastern Tulcea after a possible radar contact near Sulina. No drone or airspace entry was confirmed."
     ],
-    "basis": "f886b9e1e6d7dfec"
+    "basis": "106d46b0e0327021"
+  },
+  "N241": {
+    "slug": "2026-12-07-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: Greek report lists three UAVs on 7 December",
+    "description": "The Greek daily report lists three UAVs described as Turkish, two national-airspace violations and three separate Athens FIR infringements.",
+    "summary": [
+      "The Greek daily report lists three UAVs described as Turkish, two national-airspace violations and three separate Athens FIR infringements."
+    ],
+    "basis": "bf7a0705187e75b7"
+  },
+  "N242": {
+    "slug": "2026-12-05-smuggling-drone-daugidonys-lithuania",
+    "headline": "Lithuania reports smuggling drone recovery near Daugidonys",
+    "description": "Lithuania’s border guard says it recovered a drone from Belarus with 100 cigarette packs near Daugidonys on 5 December.",
+    "summary": [
+      "Lithuania’s border guard says it recovered a drone from Belarus with 100 cigarette packs near Daugidonys on 5 December."
+    ],
+    "basis": "c059a4c4d5b2038c"
   }
 }

@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "basis": "de38e633c3a7e190",
-    "headline": "Pellinki vietovėje rugsėjo 1 d. rastas dronas; įvertinta tikėtina Rusijos kilmė",
-    "description": "Rugsėjo 1 d. Pellinki vietovėje rastas dronas įvertintas kaip tikėtinai Rusijos kilmės. Tyrėjai teigė, kad jis nukrito į jūrą už Suomijos ribų; tyrimas tęsėsi.",
+    "headline": "Pellinki dronas atplaukė į krantą; Suomija atmeta įskridimą į jos oro erdvę",
+    "description": "Suomijos pasieniečiai praneša, kad rugsėjo 1 d. prie Pellinki rastas dronas nukrito tarptautiniuose vandenyse ir buvo nuneštas į krantą. Jis neįskrido į Suomijos oro erdvę.",
     "summary": [
-      "2026 m. rugsėjo 1 d. civilis Pellinki pakrantės uolose rado bepilotį orlaivį; tai patvirtino Pasienio apsaugos patrulis. Ankstesnė registro data, rugsėjo 2 d., buvo pirminio pranešimo paskelbimo data. Paskelbto puslapio adresas išsaugotas.",
-      "Rugsėjo 10 d. Pasienio apsauga teigė, kad prietaiso duomenys leidžia manyti, jog tai tikėtinai Rusijos kilmės orlaivis, kuris prarado valdymą ir pritrūko degalų, prieš nukrisdamas į jūrą už Suomijos ribų. Išvada buvo preliminari, o tyrimas tęsėsi.",
-      "Tai lieka vienas paėmimo atvejis, o ne nustatytas įsiveržimas į oro erdvę ar sudužimas Suomijoje. Operatorius ir pirminė paskirtis lieka neišaiškinti. Žemėlapio taškas – apytikslis inkaras salyne."
-    ]
+      "Suomijos pasieniečiai praneša, kad rugsėjo 1 d. prie Pellinki rastas dronas nukrito tarptautiniuose vandenyse ir buvo nuneštas į krantą. Jis neįskrido į Suomijos oro erdvę."
+    ],
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Reaktyvinis dronas, apie kurį pranešta kaip apie rusišką, iš Moldovos įskrido į šiaurės rytų Rumuniją",
@@ -2739,5 +2737,21 @@
       "Rumunija paskelbė RO-Alert rytinėje Tulčos apskrities dalyje po galimo radaro kontakto prie Sulinos. Nei dronas, nei įskridimas į oro erdvę nepatvirtinti."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egėjo jūra: Graikijos ataskaitoje gruodžio 7 d. nurodyti trys dronai",
+    "description": "Graikijos dienos ataskaitoje nurodyti trys turkiškais įvardyti dronai, du nacionalinės oro erdvės pažeidimai ir trys atskiri Atėnų FIR pažeidimai.",
+    "summary": [
+      "Graikijos dienos ataskaitoje nurodyti trys turkiškais įvardyti dronai, du nacionalinės oro erdvės pažeidimai ir trys atskiri Atėnų FIR pažeidimai."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Lietuva praneša apie prie Daugidonių rastą kontrabandinį droną",
+    "description": "Lietuvos pasieniečiai praneša gruodžio 5 d. prie Daugidonių radę iš Baltarusijos atskridusį droną su 100 pakelių cigarečių.",
+    "summary": [
+      "Lietuvos pasieniečiai praneša gruodžio 5 d. prie Daugidonių radę iš Baltarusijos atskridusį droną su 100 pakelių cigarečių."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

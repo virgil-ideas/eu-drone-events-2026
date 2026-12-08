@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Dron z Pellinki znaleziony 1 września; oceniono prawdopodobne rosyjskie pochodzenie",
-    "description": "Dron znaleziony w Pellinki 1 września oceniono jako prawdopodobnie pochodzenia rosyjskiego. Według śledczych spadł do morza poza Finlandią; dochodzenie trwało dalej.",
+    "headline": "Dron spod Pellinki zdryfował do brzegu; Finlandia wyklucza wlot w jej przestrzeń powietrzną",
+    "description": "Fińska straż graniczna podaje, że dron znaleziony 1 września w pobliżu Pellinki spadł do wód międzynarodowych i zdryfował do brzegu. Nie wleciał w fińską przestrzeń powietrzną.",
     "summary": [
-      "Cywil znalazł BSP wśród przybrzeżnych skał Pellinki 1 września 2026 r.; patrol Straży Granicznej to potwierdził. Wcześniejsza data w rejestrze, 2 września, była datą pierwszego komunikatu. Opublikowany adres strony został zachowany.",
-      "10 września Straż Graniczna podała, że dane z urządzenia wskazują na statek powietrzny prawdopodobnie pochodzenia rosyjskiego, który stracił kontrolę i wyczerpał paliwo, zanim spadł do morza poza Finlandią. Ustalenie było wstępne, a dochodzenie trwało.",
-      "Pozostaje to jednym przypadkiem zabezpieczenia drona, a nie ustalonym wtargnięciem w przestrzeń powietrzną ani upadkiem w Finlandii. Operator i pierwotne przeznaczenie pozostają nierozstrzygnięte. Punkt na mapie jest przybliżonym punktem zakotwiczenia w archipelagu."
+      "Fińska straż graniczna podaje, że dron znaleziony 1 września w pobliżu Pellinki spadł do wód międzynarodowych i zdryfował do brzegu. Nie wleciał w fińską przestrzeń powietrzną."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Odrzutowy dron wskazywany jako rosyjski wlatuje do północno-wschodniej Rumunii z Mołdawii",
@@ -2739,5 +2737,21 @@
       "Rumunia wydała RO-Alert dla wschodniej części okręgu Tulcea po możliwym kontakcie radarowym koło Suliny. Nie potwierdzono drona ani wlotu w przestrzeń powietrzną."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Morze Egejskie: Grecki raport wymienia trzy drony 7 grudnia",
+    "description": "Grecki raport dzienny wymienia trzy drony określone jako tureckie, dwa naruszenia krajowej przestrzeni powietrznej i trzy odrębne naruszenia w FIR Ateny.",
+    "summary": [
+      "Grecki raport dzienny wymienia trzy drony określone jako tureckie, dwa naruszenia krajowej przestrzeni powietrznej i trzy odrębne naruszenia w FIR Ateny."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litwa informuje o odnalezieniu drona przemytniczego koło Daugidonys",
+    "description": "Litewska straż graniczna podaje, że 5 grudnia koło Daugidonys zabezpieczyła drona z Białorusi ze 100 paczkami papierosów.",
+    "summary": [
+      "Litewska straż graniczna podaje, że 5 grudnia koło Daugidonys zabezpieczyła drona z Białorusi ze 100 paczkami papierosów."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }

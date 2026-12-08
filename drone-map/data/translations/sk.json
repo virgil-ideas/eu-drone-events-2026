@@ -536,14 +536,12 @@
     "basis": "cfac143f34b000e0"
   },
   "E055": {
-    "headline": "Dron nájdený v Pellinki 1. septembra; vyhodnotený pravdepodobný ruský pôvod",
-    "description": "Dron nájdený v Pellinki 1. septembra bol vyhodnotený ako pravdepodobne ruského pôvodu. Podľa vyšetrovateľov spadol do mora mimo Fínska; vyšetrovanie pokračovalo.",
+    "headline": "Dron pri Pellinki priplával k brehu; Fínsko vylučuje vstup do svojho vzdušného priestoru",
+    "description": "Fínska pohraničná stráž uvádza, že dron nájdený 1. septembra pri Pellinki spadol do medzinárodných vôd a priplával k brehu. Nevstúpil do fínskeho vzdušného priestoru.",
     "summary": [
-      "Civilista našiel 1. septembra 2026 medzi pobrežnými skalami v Pellinki dron (UAV); hliadka pohraničnej stráže nález potvrdila. Skorší dátum v registri, 2. september, bol dátumom prvého zverejnenia. Adresa zverejnenej stránky je zachovaná.",
-      "Pohraničná stráž 10. septembra uviedla, že údaje zo zariadenia naznačujú pravdepodobne stroj ruského pôvodu, ktorý sa vymkol kontrole a minul palivo, než spadol do mora mimo Fínska. Zistenie bolo predbežné a vyšetrovanie pokračovalo.",
-      "Ide naďalej o jedno zaistenie, nie o preukázané vniknutie zo vzduchu ani pád vo Fínsku. Prevádzkovateľ a pôvodný účel zostávajú nevyriešené. Bod na mape je približné ukotvenie v súostroví."
+      "Fínska pohraničná stráž uvádza, že dron nájdený 1. septembra pri Pellinki spadol do medzinárodných vôd a priplával k brehu. Nevstúpil do fínskeho vzdušného priestoru."
     ],
-    "basis": "de38e633c3a7e190"
+    "basis": "5dc2abb7166b295a"
   },
   "E056": {
     "headline": "Dron s prúdovým pohonom hlásený ako ruský vletel z Moldavska do severovýchodného Rumunska",
@@ -2739,5 +2737,21 @@
       "Rumunsko vydalo RO-Alert pre východ župy Tulcea po možnom radarovom kontakte pri Suline. Dron ani vstup do vzdušného priestoru neboli potvrdené."
     ],
     "basis": "333e0a8e84cafcc6"
+  },
+  "N241": {
+    "headline": "Egejské more: Grécka správa uvádza tri drony 7. decembra",
+    "description": "Grécka denná správa uvádza tri drony označené za turecké, dve narušenia národného vzdušného priestoru a tri samostatné porušenia pravidiel v aténskom FIR.",
+    "summary": [
+      "Grécka denná správa uvádza tri drony označené za turecké, dve narušenia národného vzdušného priestoru a tri samostatné porušenia pravidiel v aténskom FIR."
+    ],
+    "basis": "bb8a66e9f4a2c08c"
+  },
+  "N242": {
+    "headline": "Litva hlási nález pašeráckeho dronu pri Daugidonys",
+    "description": "Litovská pohraničná stráž uvádza, že 5. decembra pri Daugidonys zaistila dron z Bieloruska so 100 škatuľkami cigariet.",
+    "summary": [
+      "Litovská pohraničná stráž uvádza, že 5. decembra pri Daugidonys zaistila dron z Bieloruska so 100 škatuľkami cigariet."
+    ],
+    "basis": "63f07216b713ca35"
   }
 }
