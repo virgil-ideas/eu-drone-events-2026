@@ -2487,7 +2487,7 @@
       "Finland’s National Enforcement Authority said it assessed the ship as belonging to an EU-sanctioned company and imposed an interim transfer restriction after it entered Finnish territorial waters on 21 November. The restriction had rescue, safety and environmental exceptions. Final legal disposition was not established.",
       "In a Bloomberg interview published on 24 November, President Volodymyr Zelenskyy acknowledged Ukraine carried out the strike and claimed it occurred in Russian territorial waters. ERR reported the hit in Estonia’s EEZ; an Estonian rescue official placed the ship in that EEZ when fire and explosion occurred. Finland’s military characterized the strike area as international waters. The exact strike location and Zelenskyy’s claim about weapons aboard have not been independently verified. Finland’s later rescue is a separate documented fact."
     ],
-    "basis": "0308dc05fe6c623a"
+    "basis": "b7940de59b02fe0f"
   },
   "N189": {
     "slug": "2026-11-21-northeastern-estonia-air-threat-warning",
@@ -3016,5 +3016,14 @@
       "Lithuania’s border guard says it recovered a drone from Belarus with 100 cigarette packs near Daugidonys on 5 December."
     ],
     "basis": "c059a4c4d5b2038c"
+  },
+  "N243": {
+    "slug": "2026-12-08-reported-aegean-uav-activity-greece",
+    "headline": "Aegean: Greek report lists four UAVs on 8 December",
+    "description": "The Greek daily report lists four UAVs described as Turkish, seven national-airspace violations and five separate Athens FIR infringements.",
+    "summary": [
+      "The Greek daily report lists four UAVs described as Turkish, seven national-airspace violations and five separate Athens FIR infringements."
+    ],
+    "basis": "44728c6d8ebb82cd"
   }
 }

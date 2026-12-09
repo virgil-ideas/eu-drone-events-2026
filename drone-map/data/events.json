@@ -10327,7 +10327,7 @@
     "impact": "The Finnish Border Guard confirmed the crew was evacuated. Maritime operations director Jukka-Pekka Lumilahti reported one injured crew member at the 22 November briefing, superseding the earlier no-injury account. On 23 November Leningrad regional governor Alexander Drozdenko said the crew went ashore in St Petersburg at 20:00 Moscow time and claimed no injuries. The accounts differ; injury severity was not given in the Finnish briefing coverage.",
     "casualties": true,
     "response": "Finland led the maritime rescue with Estonian assistance. The Gulf of Finland Coast Guard confirmed the crew evacuated to KAPITAN SAKHAROV. The Border Guard reported continued firefighting after suppression of visible flames and no oil observed as of its 22 November briefing. Helsinki ended precautionary oil-spill standby separately. By later on 22 November Finland confirmed the tow had left its EEZ and environmental-response area, ended its mission and lifted temporary restrictions. Svenska Yle reported that Russia assumed maritime rescue responsibility. On 23 November Drozdenko said SPARTA II reached St Petersburg afloat with its cargo, without giving the ship’s arrival time. Separately, Finland’s National Enforcement Authority said it assessed the ship as belonging to an EU-sanctioned company and imposed an interim transfer restriction after entry to Finnish territorial waters on 21 November, with rescue, safety and environmental exceptions. In a 28 November ERR interview, Estonian navy commander Ivo Värk said Helsinki’s maritime rescue coordination centre requested assistance from Estonia’s Kindral Kurvits. He cited saving lives and preventing pollution as reasons to respond.",
-    "uncertainty": "Zelenskyy claimed Russian territorial waters; ERR reported Estonia’s EEZ; Finland’s military described international waters and a Border Guard officer cited Russian territorial waters. Exact impact point, cargo and final legal disposition are unverified. No established link to separate alerts or the suspected manned helicopter episode. On 24 November a Finnish Border Guard officer told Svenska Yle that authorities found no physical evidence in the water around the ship, did not board it and did not interview the crew.",
+    "uncertainty": "Zelenskyy claimed Russian territorial waters; ERR reported Estonia’s EEZ; Finland’s military described international waters and a Border Guard officer cited Russian territorial waters. Exact impact point, cargo and final legal disposition are unverified. No established link to separate alerts or the suspected manned helicopter episode. On 24 November a Finnish Border Guard officer told Svenska Yle that authorities found no physical evidence in the water around the ship, did not board it and did not interview the crew. On 3 December Finland’s Border Guard announced completion of its separate preliminary inquiry into the suspected crewed-helicopter airspace violation. It asked the prosecutor to close that investigation because it could not identify the person responsible; no prosecutor decision was verified. This is not a finding of a drone crossing.",
     "deduplication": "One vessel strike and its subsequent rescue. Neither the ship’s drift nor the crew’s evacuation is a second strike or a drone incursion.",
     "provenance": "Reviewed against Finnish and Estonian official accounts and interviews and reporting by Reuters and Yle. Casualty and rescue account updated after the Finnish Border Guard’s 22 November briefing. Later 22 November response developments reviewed 23 November. Coast Guard week 47 bulletin and Finnish enforcement disclosure reviewed, alongside the regional governor’s arrival account as also reported by Reuters.",
     "classificationNote": "Offshore reported strike with subsequent Finnish maritime response, not a verified EU territorial drone incursion.",
@@ -10351,9 +10351,10 @@
       "U464",
       "U465",
       "U512",
-      "U519"
+      "U519",
+      "U568"
     ],
-    "reviewedOn": "2026-11-30"
+    "reviewedOn": "2026-12-09"
   },
   {
     "id": "N189",
@@ -12676,6 +12677,51 @@
     "classificationNote": "Criminal cross-border smuggling and recovery, not a hostile attack.",
     "sources": [
       "U564"
+    ]
+  },
+  {
+    "id": "N243",
+    "reviewedOn": "2026-12-09",
+    "title": "Aegean · 8 December reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-12-08",
+    "dateLabel": "8 December 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Northeastern and central Aegean, per the reported daily table.",
+    "status": "Greek daily activity figures attributed to HNDGS",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 38.15,
+        "lng": 25.55,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "Four UAVs described as Turkish; exact operators and models not publicly established.",
+    "attribution": "The Greek report describes Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+    "route": "Not established.",
+    "circumstances": "The daily table lists seven reported Greek national-airspace violations and five separate Athens FIR infringements, with four UAVs listed. These figures are not additive.",
+    "payload": "None reported armed; actual payloads not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "HNDGS reportedly described routine identification and interception, with no engagements.",
+    "uncertainty": "Both outlets report the same HNDGS figures. The original table, exact locations, times and individual tracks were not independently verified. Intent and intended targets were not reported.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "OnAlert reproduced the HNDGS daily table; Veteranos reported the same HNDGS figures.",
+    "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+    "reported_UAVs": 4,
+    "reported_airspace_violations": 7,
+    "reported_FIR_infractions": 5,
+    "sources": [
+      "U566",
+      "U567"
     ]
   }
 ]

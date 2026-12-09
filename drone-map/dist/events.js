@@ -11590,11 +11590,11 @@ window.DRONE_DATA = {
       "impact": "The Finnish Border Guard confirmed the crew was evacuated. Maritime operations director Jukka-Pekka Lumilahti reported one injured crew member at the 22 November briefing, superseding the earlier no-injury account. On 23 November Leningrad regional governor Alexander Drozdenko said the crew went ashore in St Petersburg at 20:00 Moscow time and claimed no injuries. The accounts differ; injury severity was not given in the Finnish briefing coverage.",
       "casualties": true,
       "response": "Finland led the maritime rescue with Estonian assistance. The Gulf of Finland Coast Guard confirmed the crew evacuated to KAPITAN SAKHAROV. The Border Guard reported continued firefighting after suppression of visible flames and no oil observed as of its 22 November briefing. Helsinki ended precautionary oil-spill standby separately. By later on 22 November Finland confirmed the tow had left its EEZ and environmental-response area, ended its mission and lifted temporary restrictions. Svenska Yle reported that Russia assumed maritime rescue responsibility. On 23 November Drozdenko said SPARTA II reached St Petersburg afloat with its cargo, without giving the ship’s arrival time. Separately, Finland’s National Enforcement Authority said it assessed the ship as belonging to an EU-sanctioned company and imposed an interim transfer restriction after entry to Finnish territorial waters on 21 November, with rescue, safety and environmental exceptions. In a 28 November ERR interview, Estonian navy commander Ivo Värk said Helsinki’s maritime rescue coordination centre requested assistance from Estonia’s Kindral Kurvits. He cited saving lives and preventing pollution as reasons to respond.",
-      "uncertainty": "Zelenskyy claimed Russian territorial waters; ERR reported Estonia’s EEZ; Finland’s military described international waters and a Border Guard officer cited Russian territorial waters. Exact impact point, cargo and final legal disposition are unverified. No established link to separate alerts or the suspected manned helicopter episode. On 24 November a Finnish Border Guard officer told Svenska Yle that authorities found no physical evidence in the water around the ship, did not board it and did not interview the crew.",
+      "uncertainty": "Zelenskyy claimed Russian territorial waters; ERR reported Estonia’s EEZ; Finland’s military described international waters and a Border Guard officer cited Russian territorial waters. Exact impact point, cargo and final legal disposition are unverified. No established link to separate alerts or the suspected manned helicopter episode. On 24 November a Finnish Border Guard officer told Svenska Yle that authorities found no physical evidence in the water around the ship, did not board it and did not interview the crew. On 3 December Finland’s Border Guard announced completion of its separate preliminary inquiry into the suspected crewed-helicopter airspace violation. It asked the prosecutor to close that investigation because it could not identify the person responsible; no prosecutor decision was verified. This is not a finding of a drone crossing.",
       "deduplication": "One vessel strike and its subsequent rescue. Neither the ship’s drift nor the crew’s evacuation is a second strike or a drone incursion.",
       "provenance": "Reviewed against Finnish and Estonian official accounts and interviews and reporting by Reuters and Yle. Casualty and rescue account updated after the Finnish Border Guard’s 22 November briefing. Later 22 November response developments reviewed 23 November. Coast Guard week 47 bulletin and Finnish enforcement disclosure reviewed, alongside the regional governor’s arrival account as also reported by Reuters.",
       "classificationNote": "Offshore reported strike with subsequent Finnish maritime response, not a verified EU territorial drone incursion.",
-      "sourceReferences": "[U413][U413]; [U414][U414]; [U415][U415]; [U416][U416]; [U417][U417]; [U422][U422]; [U428][U428]; [U430][U430]; [U431][U431]; [U432][U432]; [U442][U442]; [U443][U443]; [U444][U444]; [U445][U445]; [U446][U446]; [U463][U463]; [U464][U464]; [U465][U465]; [U512][U512]; [U519][U519]",
+      "sourceReferences": "[U413][U413]; [U414][U414]; [U415][U415]; [U416][U416]; [U417][U417]; [U422][U422]; [U428][U428]; [U430][U430]; [U431][U431]; [U432][U432]; [U442][U442]; [U443][U443]; [U444][U444]; [U445][U445]; [U446][U446]; [U463][U463]; [U464][U464]; [U465][U465]; [U512][U512]; [U519][U519]; [U568][U568]",
       "sources": [
         "U413",
         "U414",
@@ -11615,7 +11615,8 @@ window.DRONE_DATA = {
         "U464",
         "U465",
         "U512",
-        "U519"
+        "U519",
+        "U568"
       ],
       "page": "events/2026-11-21-sparta-ii-reported-drone-strike-gulf-of-finland/"
     },
@@ -12902,6 +12903,52 @@ window.DRONE_DATA = {
         "U563"
       ],
       "page": "events/2026-12-07-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N243",
+      "title": "Aegean · 8 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-08",
+      "dateLabel": "8 December 2026",
+      "dateBasis": "Greek local date in the dated report.",
+      "countries": "Greece",
+      "location": "Northeastern and central Aegean, per the reported daily table.",
+      "status": "Greek daily activity figures attributed to HNDGS",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Four UAVs described as Turkish; exact operators and models not publicly established.",
+      "attribution": "The Greek report describes Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+      "route": "Not established.",
+      "circumstances": "The daily table lists seven reported Greek national-airspace violations and five separate Athens FIR infringements, with four UAVs listed. These figures are not additive.",
+      "payload": "None reported armed; actual payloads not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS reportedly described routine identification and interception, with no engagements.",
+      "uncertainty": "Both outlets report the same HNDGS figures. The original table, exact locations, times and individual tracks were not independently verified. Intent and intended targets were not reported.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "OnAlert reproduced the HNDGS daily table; Veteranos reported the same HNDGS figures.",
+      "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+      "reported_UAVs": 4,
+      "reported_airspace_violations": 7,
+      "reported_FIR_infractions": 5,
+      "sourceReferences": "[U566][U566]; [U567][U567]",
+      "sources": [
+        "U566",
+        "U567"
+      ],
+      "page": "events/2026-12-08-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -18586,9 +18633,33 @@ window.DRONE_DATA = {
       "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-ei-epaile-enaa-rikosta-pellingista-syyskuussa-loytynytta-miehittamatonta-ilma-alusta-koskien.html",
       "dateLabel": "2026-12-07",
       "audit": "The authority’s release rules out aerial entry; it concludes the aircraft fell in international waters before drifting ashore in Finland. No operator identified."
+    },
+    "U566": {
+      "id": "U566",
+      "publisher": "OnAlert",
+      "title": "Greek daily Aegean UAV table for 8 December",
+      "url": "https://www.onalert.gr/ellinotourkika/nees-paraviaseis-tou-ethnikou-enaeriou-xorou-apo-tourkika-drones-sto-aigaio/838808/",
+      "dateLabel": "2026-12-08",
+      "audit": "Reproduces the HNDGS table: four UAVs described as Turkish, seven national-airspace violations, five Athens FIR infringements, none reported armed and no engagements. No individual times or tracks."
+    },
+    "U567": {
+      "id": "U567",
+      "publisher": "Veteranos",
+      "title": "Four UAVs in the Aegean: Greek military daily figures for 8 December",
+      "url": "https://veteranos.gr/tourkika-uav-sto-aigaio-epta-paraviaseis-tou-ethnikou-enaeriou-chorou-apo-tessera-mi-epandromena-aeroskafi/",
+      "dateLabel": "2026-12-08",
+      "audit": "Attributes the same figures to HNDGS and names the northeastern and central Aegean; not independent tracking or a second occurrence."
+    },
+    "U568": {
+      "id": "U568",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "Preliminary investigation of suspected airspace violation connected with SPARTA II completed",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/sparta-ii-alukseen-liittynyt-epailty-alueloukkaus-esitutkinta-paatetty.html",
+      "dateLabel": "2026-12-03",
+      "audit": "Border Guard release on the separate crewed helicopter case. Investigator proposed closing the investigation because the responsible individual could not be identified. Referral to the prosecutor is not a prosecutor decision or proof of a drone crossing."
     }
   },
-  "cutoff": "2026-12-07",
+  "cutoff": "2026-12-08",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

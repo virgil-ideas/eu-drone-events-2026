@@ -1645,3 +1645,35 @@ Finland's [7 December Border Guard release](https://www.epressi.com/tiedotteet/t
 resolves the airspace question for E055. It says the drone fell in international
 waters and drifted ashore without entering Finnish airspace. The 1 September
 recovery remains one record; operator and purpose are still unknown.
+
+## Coverage — 9 December daily review
+
+Targeted public-source searches addressed all 27 EU states for aerial,
+surface and underwater incidents, from 5 December 06:00 UTC through
+9 December 06:00 UTC. Not an exhaustive local archive review. The inclusive
+cutoff advances to 8 December for N243, one attributed Aegean daily report.
+The two outlets report the same HNDGS figures, not independent tracks.
+The 23–24 November Greek original tables and Cyprus UN annexes A/80/772
+and A/81/406–S/2026/772 remained unverified.
+
+Cyprus: [RIK](https://news.rik.cy/el/article/2026/12/8/prosorine-anastole-pteseon-sto-aerodromio-larnakas-logo-drone-polite/)
+and [Cyprus News Agency via Politis](https://www.politis.com.cy/politis-news/koinonia/1080942/larnaka-anastoli-ptiseon-ghia-peripoy-15-lepta-logho-pithanou-ntrooyn)
+report a precautionary pause at Larnaca airport on 8 December of about
+15 minutes, delaying six flights after possible detection of a private drone.
+The object, operator and foreign connection are not established. Do not infer
+a link to separately announced government traffic-survey flights or to March's
+Akrotiri events. Watchlist only.
+
+[Reuters](https://www.reuters.com/world/serbia-indicts-seven-smuggling-russian-explosives-drones-eu-2026-12-08/)
+and [RTS](https://rts.rs/lat/vesti/hronika/6101582/.html?print=true) report that
+Serbian prosecutors filed trafficking charges. The public statement as reported
+does not identify a specific EU drone flight, a destination country or a link to
+the Leipzig incident. This is an allegation in a criminal case, not a mapped
+incursion or an attribution update to E040.
+
+Finland: N188 now cites the Finnish Border Guard's 3 December closeout of a
+separate preliminary inquiry into a suspected crewed-helicopter airspace
+violation. Its request for closure is not a verified prosecutor decision or
+evidence of drone entry. Previously logged 5 December Polish alerts and
+confirmed impacts inside Ukraine were not counted again. No completed KAIROS
+underwater inspection or new verified GAS HUSKY hull disposition surfaced.

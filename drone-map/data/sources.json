@@ -5371,5 +5371,29 @@
     "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-ei-epaile-enaa-rikosta-pellingista-syyskuussa-loytynytta-miehittamatonta-ilma-alusta-koskien.html",
     "dateLabel": "2026-12-07",
     "audit": "The authority’s release rules out aerial entry; it concludes the aircraft fell in international waters before drifting ashore in Finland. No operator identified."
+  },
+  "U566": {
+    "id": "U566",
+    "publisher": "OnAlert",
+    "title": "Greek daily Aegean UAV table for 8 December",
+    "url": "https://www.onalert.gr/ellinotourkika/nees-paraviaseis-tou-ethnikou-enaeriou-xorou-apo-tourkika-drones-sto-aigaio/838808/",
+    "dateLabel": "2026-12-08",
+    "audit": "Reproduces the HNDGS table: four UAVs described as Turkish, seven national-airspace violations, five Athens FIR infringements, none reported armed and no engagements. No individual times or tracks."
+  },
+  "U567": {
+    "id": "U567",
+    "publisher": "Veteranos",
+    "title": "Four UAVs in the Aegean: Greek military daily figures for 8 December",
+    "url": "https://veteranos.gr/tourkika-uav-sto-aigaio-epta-paraviaseis-tou-ethnikou-enaeriou-chorou-apo-tessera-mi-epandromena-aeroskafi/",
+    "dateLabel": "2026-12-08",
+    "audit": "Attributes the same figures to HNDGS and names the northeastern and central Aegean; not independent tracking or a second occurrence."
+  },
+  "U568": {
+    "id": "U568",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "Preliminary investigation of suspected airspace violation connected with SPARTA II completed",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/sparta-ii-alukseen-liittynyt-epailty-alueloukkaus-esitutkinta-paatetty.html",
+    "dateLabel": "2026-12-03",
+    "audit": "Border Guard release on the separate crewed helicopter case. Investigator proposed closing the investigation because the responsible individual could not be identified. Referral to the prosecutor is not a prosecutor decision or proof of a drone crossing."
   }
 }
