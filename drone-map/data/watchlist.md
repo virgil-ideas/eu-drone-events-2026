@@ -1677,3 +1677,41 @@ violation. Its request for closure is not a verified prosecutor decision or
 evidence of drone entry. Previously logged 5 December Polish alerts and
 confirmed impacts inside Ukraine were not counted again. No completed KAIROS
 underwater inspection or new verified GAS HUSKY hull disposition surfaced.
+
+## Coverage — 10 December daily review
+
+Targeted public-source checks addressed all 27 EU states and aerial, surface
+and underwater leads from 6 December 06:00 UTC through 10 December 06:00 UTC.
+No new qualifying mapped records or changes to existing event records were
+verified. The inclusive reporting cutoff remains 8 December; the source screen
+is not evidence of exhaustive or zero activity. Greek stories published on
+9 December about the 8 December Aegean activity repeat N243. Reports dated
+23 November about seven UAVs refer to 22 November, not the following day.
+The original Greek 23–24 November daily tables and Cyprus UN annexes A/80/772
+and A/81/406–S/2026/772 were not verified.
+
+- **Przebrno, Poland, 9 December:** the [Gdańsk district prosecutor](https://www.gov.pl/web/po-gdansk/dzialania-prokuratury-w-zwiazku-z-ujawnieniem-szczatkow-niezidentyfikowanego-obiektu-w-miejscowosci-przebrno)
+  reported an unidentified fragment. Later, the [Military Gendarmerie spokesperson via RMF24/PAP](https://www.rmf24.pl/regiony/trojmiasto/news-w-krynicy-morskiej-znaleziono-szczatki-drona-nowe-informacje,nIdn,1029644)
+  identified part of a Polish training drone tested in September. The exact
+  circumstances of its loss were not established by that statement. This
+  domestic discovery is separate from the Karwia and Ustka cases and is not
+  counted as a foreign crossing.
+- **Lubelskie, Poland, 9 December:** [RCB's morning shelter warning](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912)
+  and all-clear were posted at 09:32 and 09:53 UTC for 11 county-level areas;
+  its [separate afternoon readiness notice](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-atakiem-z-powietrza-0912)
+  and all-clear were posted at 15:06 and 17:37 UTC for 18. These archive times
+  are not SMS receipt times. Polish Operational Command reported no observed
+  violation in the [morning closeout](https://reporter.krosno.pl/20261209294295/po-rosyjskich-atakach-na-ukraine-uruchomiono-polska-obrone-powietrzna-0912-10-43)
+  or [afternoon closeout via PAP](https://dlapilota.pl/wiadomosci/rcb-odwolano-alert-dla-czesci-woj-lubelskiego-brak-zagrozenia-na-terenie-polski).
+  The afternoon account locates the nearest reported impact inside Ukraine.
+  Neither warning is linked to the separate Przebrno find.
+- **Larnaca, Cyprus, 8 December follow-up:** [police spokesperson Vyronas Vyronos told INK](https://ink.com/en/articles/690963/unidentified-radar-blip-mobilised-authorities-larnaca-airport-nothing-suspicious-found-searches)
+  that searches found no object and police treated the radar return as a false
+  alarm; its origin remained unknown. This is the same precautionary airport
+  pause above, not another event or a confirmed drone or entry.
+- **KAIROS, Bulgaria:** on 9 December the [transport ministry](https://www.mtc.government.bg/bg/category/1/ministerstvoto-na-transporta-i-sobshcheniyata-podgotvya-operaciyata-po-snemane-i-izteglyane-na-tankera-kayros)
+  said the owner had missed the seven-day deadline to submit a detailed removal
+  plan. The state began preparing a possible tow and the navy secured boarding
+  access. Tank measurements were planned for 10 December and a diver inspection
+  remained weather-dependent. The separate [30 December removal deadline](https://www.mtc.government.bg/en/category/1/five-step-plan-outlined-safe-towing-tanker-kairos)
+  had not passed. No completed inspection, refloat, tow or new strike was verified.
