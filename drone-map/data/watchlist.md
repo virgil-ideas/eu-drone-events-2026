@@ -1705,6 +1705,10 @@ and A/81/406–S/2026/772 were not verified.
   or [afternoon closeout via PAP](https://dlapilota.pl/wiadomosci/rcb-odwolano-alert-dla-czesci-woj-lubelskiego-brak-zagrozenia-na-terenie-polski).
   The afternoon account locates the nearest reported impact inside Ukraine.
   Neither warning is linked to the separate Przebrno find.
+  Lublin Airport suspended and resumed civil operations in both periods,
+  according to PANSA announcements reported by [Lublin112 for the morning](https://www.lublin112.pl/zakonczono-dzialania-zwiazane-z-ochrona-polskiej-przestrzeni-powietrznej-lubelskie-lotnisko-wznowilo-operacje/)
+  and [Onet for the afternoon](https://www.onet.pl/informacje/onetwiadomosci/rosja-atakuje-w-ukrainie-rcb-rozeslalo-alerty/kfrnv4m,79cfc278).
+  Announcement and warning times do not give measured closure durations.
 - **Larnaca, Cyprus, 8 December follow-up:** [police spokesperson Vyronas Vyronos told INK](https://ink.com/en/articles/690963/unidentified-radar-blip-mobilised-authorities-larnaca-airport-nothing-suspicious-found-searches)
   that searches found no object and police treated the radar return as a false
   alarm; its origin remained unknown. This is the same precautionary airport
@@ -1715,3 +1719,42 @@ and A/81/406–S/2026/772 were not verified.
   access. Tank measurements were planned for 10 December and a diver inspection
   remained weather-dependent. The separate [30 December removal deadline](https://www.mtc.government.bg/en/category/1/five-step-plan-outlined-safe-towing-tanker-kairos)
   had not passed. No completed inspection, refloat, tow or new strike was verified.
+
+### 11 December 2026 source review
+
+No new qualifying mapped record was verified in a targeted public-source screen
+across all 27 EU states. Reporting cutoff stays 8 December. The primary Greek
+daily material for 23–24 November and the original Cyprus UN annex tables
+A/80/772 and A/81/406–S/2026/772 remain unverified. This screen does not establish
+exhaustive coverage or absence of activity.
+
+- **Leipzig/Halle, Germany, E040:** rechecked [Germany's OSCE statement, annex 3](https://www.osce.org/sites/default/files/documents/official_documents/2026/09/PCOEJ1577%20en.pdf#page=8).
+  Germany reported a collision with a parked cargo plane and subsequent crash,
+  without an explosion. The existing record now uses the crash outcome; its ID,
+  page and count are unchanged. A separate airborne object remains unidentified.
+  [Saxony Police's local total](https://www.polizei.sachsen.de/DE/leipzig-drohnen.html)
+  of 65 cases with suspected violations through 30 September includes E040;
+  ten occasions affected one or both runways. This tally is not an incursion
+  total or ten whole-airport closures. The two separately reported November
+  local operations are outside that window.
+- **KAIROS, Bulgaria, 10 December:** [BTA reports divers began the underwater
+  inspection](https://www.bta.bg/bg/news/bulgaria/regional-news/sozopol/1264701-vodolazi-zapochnaha-podvoden-ogled-na-tankera-kayros-kray-sozopol).
+  An underwater drone was mentioned as a possibility by the ministry on
+  4 December; its use, inspection findings, refloating and towing remain
+  unconfirmed. No new drone strike.
+- **Plzeň, Czechia:** [local reporting quoting police](https://www.regionplzen.cz/zpravodajstvi/dron-s-tajemnym-balickem-pristal-v-plzen-309998/)
+  published 8 December describes a drone and package recovered at a prison
+  on 4 December. Contents pending analysis and no evidence of a border crossing.
+- **Lisbon, Portugal:** [aviation reporting](https://aviacao.tv/psp-apreende-drone-de-homem-suspeito-de-realizar-voos-nao-autorizados-junto-ao-aeroporto-de-lisboa/)
+  published 7 December describes a 3 December police seizure tied to alleged
+  unauthorized flights near the airport. The search is not the date of any
+  specific flight, and no foreign origin or crossing was reported.
+- **Cyprus:** the [official highway survey notice](https://www.mcw.gov.cy/mtcw/pwd/pwd.nsf/All/D8F11DDD94C15CB2C2258EC600417C07?OpenDocument=)
+  schedules civilian drone flights on 8, 10 and 17 December. The notice does
+  not link the survey to the precautionary 8 December Larnaca airport pause.
+  The police account still establishes no object and no known origin for the return.
+- **Jurata–Hel, Poland, 10 December:** [Polish Radio quoting the Military
+  Gendarmerie](https://www.polskieradio.pl/395/7784/Artykul/3762502%2Cdrone-fragment-found-on%C2%A0polish-beach-on-thursday%C2%A0was-unarmed-military-police)
+  reports a separate beach discovery identified as a piece of a Polish training
+  drone. This is not the 9 December Przebrno find. Whether both pieces came
+  from the same aircraft was not established; neither establishes a foreign crossing.
