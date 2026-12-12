@@ -437,14 +437,14 @@
   },
   "E041": {
     "slug": "2026-08-07-drones-sighted-military-base-western-germany",
-    "headline": "Two drones sighted over military installation in western Germany",
-    "description": "On the night of 7–8 August 2026 two drones were sighted over a military installation in western Germany. No foreign or Russian link has been established.",
+    "headline": "Mechernich drone report likely involved passenger aircraft",
+    "description": "Cologne prosecutors said flight data pointed to ordinary passenger aircraft after the 6 August sighting. No drone flight was substantiated.",
     "summary": [
-      "On the night of 7–8 August 2026 two drones were seen above a military installation in western Germany. The precise site was not specified, and the sighting was reported on 8 August. The drones' launch points are unknown.",
-      "No foreign or Russian link has been established.",
-      "No damage or casualties were reported. Authorities investigated the overflight of the sensitive site."
+      "A sighting in Mechernich on the night of 6–7 August 2026 was initially reported as two possible drones. Reuters published its report on 8 August.",
+      "On 9 September, Radio Euskirchen reported that Cologne prosecutors said flight data pointed to ordinary passenger aircraft. They found no concrete basis to suspect drone flights, and no criminal investigation followed on the evidence then available.",
+      "The register retains this correction at the original address, but excludes the report from active drone counts. No foreign crossing or link to the Leipzig/Halle case was established."
     ],
-    "basis": "8dae0d1c04703d30"
+    "basis": "bb61ed25be136d92"
   },
   "E042": {
     "slug": "2026-08-08-drone-crash-explosion-kardam-bulgaria",

@@ -1758,3 +1758,43 @@ exhaustive coverage or absence of activity.
   reports a separate beach discovery identified as a piece of a Polish training
   drone. This is not the 9 December Przebrno find. Whether both pieces came
   from the same aircraft was not established; neither establishes a foreign crossing.
+
+### 12 December 2026 Saturday source review
+
+Country-specific public searches covered all 27 EU states and aerial, surface and
+underwater leads from 8 December 06:00 UTC through 12 December 06:03 UTC, with
+a 30-day lookback from 12 November. This was a bounded public-source screen;
+local indexing and access remain uneven. No new qualifying mapped record was
+verified; the occurrence cutoff stays 8 December. The original Greek 23–24
+November daily tables and original Cyprus annexes A/80/772 and A/81/406–S/2026/772
+remain unverified. The Greek 8 December reporting is already in N243 and the
+September item resurfaced with a December site header, not a December event.
+
+- **Mechernich, Germany (E041):** corrected the original sighting date to
+  6 August and retained the same correction page. [Cologne prosecutors via
+  Radio Euskirchen](https://www.radioeuskirchen.de/artikel/mechernich-keine-ermittlungen-nach-drohnen-alarm-2750454)
+  said flight data pointed to passenger aircraft. Their assessment did not
+  identify individual aircraft definitively. The report is excluded from
+  active drone totals and is not linked to E040.
+- **Eastern Gulf of Finland, 11 December:** [Yle reported temporary Finnish
+  air and sea restrictions](https://yle.fi/uutiset/lyhyesti/74-20261833),
+  lifted that morning. The precaution does not establish a drone crossing or
+  interception. Watchlist only; no link to the separate Pellinki recovery.
+- **Lędowo, Poland, 11 December:** [the Military Gendarmerie spokesperson
+  quoted by WP](https://wiadomosci.wp.pl/kolejny-fragment-drona-na-plazy-wojsko-wydalo-pilny-komunikat-7360564394313760a)
+  identified a civilian test-drone fragment. This is a separate find from
+  Przebrno and Jurata–Hel, not evidence of a foreign crossing or a confirmed
+  common aircraft.
+- **KAIROS, Bulgaria:** [BNR relays laboratory observations on 10 December](https://bnrnews.bg/burgas/post/570932/ne-sa-ustanoveni-sledi-ot-zamarsyavane-na-vodite-okolo-zasednaliya-korab-kayros):
+  no visible leak or elevated dissolved petroleum products at the time of local
+  checks. [Diving continued on 11 December](https://btvnovinite.bg/bulgaria/vodolazi-ot-voennomorskite-sili-prodalzhavat-obsledvaneto-na-zasednalija-kraj-sozopol-tanker-kajros.html).
+  [Air monitoring was commissioned separately](https://bntnews.bg/news/riosv-burgas-zapochna-obsledvane-na-kachestvoto-na-vazduha-v-raiona-na-zasednaliya-korab-kairos-krai-sozopol-1427019news.html);
+  that report gave no results. Hull findings, underwater drone use, tow and
+  refloat are not verified. No new strike.
+- **Paris CDG and Les Invalides, France:** the follow-up used by a secondary
+  index to mark the 19 November airport lead confirmed instead describes the
+  separate Les Invalides incident. It does not substantiate a drone at CDG
+  or an entry from abroad.
+- **Moldova, adjacent context only:** the [11 December defence summary](https://www.army.md/en/print/pdf/node/1083#page=1)
+  recaps two 9 December flights in Moldova. It does not establish a Romanian
+  crossing or supply a new occurrence date.

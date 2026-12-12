@@ -952,11 +952,6 @@ window.DRONE_MEDIA = {
       "image": "https://hotnews.ro/wp-content/uploads/2026/07/ID182027-INQUAM-PHOTOS-GEORGE-CALIN.jpg",
       "width": 3526
     },
-    "S36": {
-      "height": 630,
-      "image": "https://i.guim.co.uk/img/media/905e68e9072ad94a0fada6f94806012c003dc6fe/491_0_3411_2730/master/3411.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=02d376c652c47ba5c9f6afff633f8d85",
-      "width": 1200
-    },
     "S43": {
       "height": 675,
       "image": "https://www.antena3.ro/thumbs/amp/2026/08/16/o-drona-care-a-intrat-in-spatiul-aerian-al-romaniei-a-fost-doborata-de-un-avion-nato-in-apropiere-de-galati-1093651.webp",
@@ -1034,11 +1029,6 @@ window.DRONE_MEDIA = {
       "image": "https://www.radiocluj.ro/wp-content/uploads/2026/08/paza-de-coasta.jpg",
       "width": 1024
     },
-    "S63": {
-      "height": 801,
-      "image": "https://hermes.media.transform.aol.com/c6acafc957849dc7a762a334ca05d168c9f0719b/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/08/14/4d88fd9c-f598-3657-b157-4b2acfac785d/783c7f84-71f3-4048-a89b-c460e4534d72.jpg",
-      "width": 1200
-    },
     "S64": {
       "alt": "Sweden confirmed that on 25 February 2026 its armed forces detected and neutralised a drone launched near the French aircraft carrier Charles de Gaulle during its visit to Malmö. The unmanned aircraft had taken off from a Russian electronic intelligence vessel and attempted to approach the carrier by entering a restricted zone.",
       "height": 600,
@@ -1049,11 +1039,6 @@ window.DRONE_MEDIA = {
       "height": 410,
       "image": "https://newsukraine.rbc.ua/static/img/_/v/_vibuh_t_me_kyiv_n_c21b787dc12c61996e575745cadae940_1300x820_a1f65ae9996936243d3e12d6d802306a_650x410.jpg",
       "width": 650
-    },
-    "S67": {
-      "height": 800,
-      "image": "https://hermes.media.transform.aol.com/9a61f24ba06c8f33bf58e898cd8b8df1ed05d8a7/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/09/01/dc78bd2a-b53b-326f-b1b1-52402748bf69/ef993b0f-3b3a-4af9-8bed-aea9c92ae279.jpg",
-      "width": 1200
     },
     "S71": {
       "height": 440,

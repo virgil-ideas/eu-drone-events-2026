@@ -1677,42 +1677,46 @@
   },
   {
     "id": "E041",
-    "dateLabel": "2026-08-07 to 2026-08-08",
-    "dateBasis": "Night of 7–8 August; CEST; report 8 August",
+    "dateLabel": "6–7 August 2026 (overnight report)",
+    "dateBasis": "The reported sighting began on 6 August local time. Reuters published on 8 August; the prosecutor’s follow-up was published on 9 September.",
     "countries": "Germany",
-    "location": "Military installation in western Germany; precise site unspecified in prior register",
-    "status": "Unresolved foreign involvement",
-    "categories": "Sensitive-site overflight; surveillance investigation",
-    "vehicle": "2 drones sighted",
-    "attribution": "Foreign/Russian linkage not established",
-    "route": "Launch points unknown",
-    "circumstances": "Drones seen above military installation shortly after Leipzig event.",
-    "payload": "Not reported",
-    "impact": "No damage or casualties reported",
-    "response": "Authorities investigated.",
-    "uncertainty": "Not demonstrated to be part of the Leipzig operation.",
-    "deduplication": "Separate sighting cluster, not automatically merged into E040 or labeled Russian.",
-    "provenance": "Prior research; not independently rechecked in full for this export",
+    "location": "Mechernich, North Rhine-Westphalia; broad locality only.",
+    "status": "Excluded: prosecutors assessed the objects as likely passenger aircraft.",
+    "categories": "Reported sighting; later prosecutor assessment",
+    "vehicle": "Initially reported as two possible drones; flight data later pointed to passenger aircraft.",
+    "attribution": "No drone operator, foreign crossing or connection to Leipzig/Halle was established.",
+    "route": "No qualifying drone flight or route established.",
+    "circumstances": "A sighting near Mechernich on the night of 6–7 August was initially reported as suspected drones.",
+    "payload": "Not applicable; no drone confirmed.",
+    "impact": "No damage or casualties reported in the cited accounts.",
+    "response": "Cologne prosecutors said that flight-data review pointed to ordinary passenger aircraft and that no criminal investigation would follow on the evidence then available.",
+    "uncertainty": "The assessment is not a definitive identification of individual aircraft.",
+    "deduplication": "One historical report, retained as a correction. Not linked to E040 and excluded from active counts.",
+    "provenance": "Reuters’ original report and the Cologne prosecutor’s later assessment as reported on record by Radio Euskirchen were compared on 12 December 2026.",
     "sources": [
-      "S38"
+      "S38",
+      "U569",
+      "U570"
     ],
-    "startDate": "2026-08-07",
-    "title": "Western Germany · site unspecified",
+    "startDate": "2026-08-06",
+    "title": "Mechernich · reported drones likely passenger aircraft",
     "category": "flight",
     "positions": [
       {
-        "lat": 51.0,
-        "lng": 7.0,
-        "precision": "region",
-        "label": "Western Germany · site unspecified"
+        "lat": 50.59,
+        "lng": 6.65,
+        "precision": "locality",
+        "label": "Mechernich — approximate locality"
       }
     ],
     "stages": [
       "flight"
     ],
-    "classificationNote": "",
-    "recordClass": "event",
-    "sourceFile": "eu_foreign_drone_events_2026_consolidated.md"
+    "classificationNote": "Earlier possible drone sighting superseded by the prosecutor’s assessment.",
+    "recordClass": "excluded",
+    "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
+    "exclusionReason": "Cologne prosecutors said flight data pointed to ordinary passenger aircraft and found no concrete basis to suspect a drone flight.",
+    "reviewedOn": "2026-12-12"
   },
   {
     "id": "E042",

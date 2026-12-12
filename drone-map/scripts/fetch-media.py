@@ -828,7 +828,11 @@ def main():
         CACHE.write_text(json.dumps({'pages': pages, 'assets': assets}, ensure_ascii=False,
                                     indent=2, sort_keys=True) + '\n', encoding='utf-8')
 
-    media_sources = {sid: entry for url, entry in chosen.items() for sid in url_ids[url]}
+    # Keep these articles as text citations. Their lead images either depict
+    # a different stage or are not verified as showing the cited occurrence.
+    text_only = {'S36', 'S63', 'S67'}
+    media_sources = {sid: entry for url, entry in chosen.items()
+                     for sid in url_ids[url] if sid not in text_only}
     extra, notes = load_extra(event_ids)
     OUT.write_text('window.DRONE_MEDIA = ' + json.dumps(
         {'sources': media_sources, 'extra': extra}, ensure_ascii=False, indent=2, sort_keys=True) + ';\n',

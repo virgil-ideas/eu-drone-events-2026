@@ -3165,47 +3165,6 @@ window.DRONE_DATA = {
       "page": "events/2026-08-04-explosive-drone-leipzig-halle-airport-germany/"
     },
     {
-      "id": "E041",
-      "dateLabel": "2026-08-07 to 2026-08-08",
-      "dateBasis": "Night of 7–8 August; CEST; report 8 August",
-      "countries": "Germany",
-      "location": "Military installation in western Germany; precise site unspecified in prior register",
-      "status": "Unresolved foreign involvement",
-      "categories": "Sensitive-site overflight; surveillance investigation",
-      "vehicle": "2 drones sighted",
-      "attribution": "Foreign/Russian linkage not established",
-      "route": "Launch points unknown",
-      "circumstances": "Drones seen above military installation shortly after Leipzig event.",
-      "payload": "Not reported",
-      "impact": "No damage or casualties reported",
-      "response": "Authorities investigated.",
-      "uncertainty": "Not demonstrated to be part of the Leipzig operation.",
-      "deduplication": "Separate sighting cluster, not automatically merged into E040 or labeled Russian.",
-      "provenance": "Prior research; not independently rechecked in full for this export",
-      "sourceReferences": "[S38][S38]",
-      "sources": [
-        "S38"
-      ],
-      "startDate": "2026-08-07",
-      "title": "Western Germany · site unspecified",
-      "category": "flight",
-      "positions": [
-        {
-          "lat": 51.0,
-          "lng": 7.0,
-          "precision": "region",
-          "label": "Western Germany · site unspecified"
-        }
-      ],
-      "stages": [
-        "flight"
-      ],
-      "classificationNote": "",
-      "recordClass": "event",
-      "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
-      "page": "events/2026-08-07-drones-sighted-military-base-western-germany/"
-    },
-    {
       "id": "E042",
       "dateLabel": "2026-08-08",
       "dateBasis": "8 August; EEST; attribution-status follow-up 26 August",
@@ -18658,6 +18617,22 @@ window.DRONE_DATA = {
       "url": "https://www.epressi.com/tiedotteet/turvallisuus/sparta-ii-alukseen-liittynyt-epailty-alueloukkaus-esitutkinta-paatetty.html",
       "dateLabel": "2026-12-03",
       "audit": "Border Guard release on the separate crewed helicopter case. Investigator proposed closing the investigation because the responsible individual could not be identified. Referral to the prosecutor is not a prosecutor decision or proof of a drone crossing."
+    },
+    "U569": {
+      "id": "U569",
+      "publisher": "Reuters via MarketScreener",
+      "title": "Initial Mechernich sighting report, published 8 August",
+      "url": "https://www.marketscreener.com/news/drones-spotted-above-german-military-base-two-days-after-suspected-drone-attack-ce7f50d3da8df325",
+      "dateLabel": "2026-08-08",
+      "audit": "Syndication of S38, not independent corroboration. The military spokesperson places the sighting in Mechernich on Thursday 6 August, not on the publication date."
+    },
+    "U570": {
+      "id": "U570",
+      "publisher": "Radio Euskirchen",
+      "title": "Cologne prosecutors assess Mechernich objects as likely passenger aircraft",
+      "url": "https://www.radioeuskirchen.de/artikel/mechernich-keine-ermittlungen-nach-drohnen-alarm-2750454",
+      "dateLabel": "2026-09-09",
+      "audit": "Direct response from the Cologne prosecutor’s office: flight data favored ordinary passenger aircraft; no concrete suspicion of drone flights and no criminal investigation at that time."
     }
   },
   "cutoff": "2026-12-08",
