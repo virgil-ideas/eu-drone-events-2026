@@ -1798,3 +1798,43 @@ September item resurfaced with a December site header, not a December event.
 - **Moldova, adjacent context only:** the [11 December defence summary](https://www.army.md/en/print/pdf/node/1083#page=1)
   recaps two 9 December flights in Moldova. It does not establish a Romanian
   crossing or supply a new occurrence date.
+
+## 13 December 2026
+
+- **Lubelskie, Poland, 12 December:** the [Government Centre for Security
+  archive](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-1212)
+  records two precautionary readiness notices and all-clears in the same 13
+  county-level areas, at 17:22–19:26 and 21:03–21:21 CET. These are archive
+  times, not SMS receipt times. The later all-clear also noted that sirens
+  had sounded. [Operational Command, quoted by RMF24](https://www.rmf24.pl/regiony/lublin/news-alert-rcb-dla-czesci-lubelszczyzny-odwolany-nie-zaobserwowan,nIdn,1030067),
+  reported no observed Polish airspace breach during the later response.
+  No new Lublin airport closure was established; the 9 December pauses
+  are separate.
+- **Panormos, Mykonos, Greece, reported 11 December:** a resident reportedly
+  found an unidentified object on the beach. [MEGA TV on 12 December](https://www.megatv.com/2026/12/12/mykonos-ksevrastike-se-paralia-antikeimeno-pou-moiazei-me-tmima-polemikou-drone/)
+  reported military collection for examination. No official identification
+  or finding linking it to a drone, foreign origin or an incursion was
+  located. Watchlist only.
+- **Cologne/Bonn, Germany, 27–28 November:** [the airport told
+  aeroTELEGRAPH](https://www.aerotelegraph.com/sicherheit/flughafen-koelnbonn-musste-betrieb-wegen-drohne-einstellen-mehr-als-30-umleitungen/2lrcvec)
+  that air traffic control notified it of a suspected sighting. The outlet
+  counted 32 diverted arrivals in flight data, not an official diversion
+  count. No operator, foreign entry or link to other German cases has been
+  established.
+- **Jurata–Hel and Przebrno, Poland, 10 and 9 December:** [Interia's account
+  of the Military Gendarmerie spokesperson's comments](https://wydarzenia.interia.pl/pomorskie/news-nowy-obiekt-znaleziony-na-polskiej-plazy-nowe-informacje,nId,23586238)
+  says the 10 December piece did not come from the aircraft found at Przebrno.
+  Neither discovery establishes a foreign flight; the 11 December Lędowo
+  fragment remains separate.
+- **Cyprus UN source gap:** a [readable reproduction of the Cyprus News
+  Agency account](https://www.hellenicinstitute.ca/news/cyprus-protests-turkish-air-and-naval-violations-to-the-un)
+  reports 14, 35 and 54 UAV-related allegations for March, April and May,
+  respectively. These break down the 103 already reported and do not
+  establish unique aircraft or independently verified territorial entries.
+  The original annexes to A/80/772 and A/81/406–S/2026/772 were not verified.
+  [Türkiye's UN response](https://digitallibrary.un.org/record/4132580?v=pdf)
+  to the latter is not a replacement annex. The original Greek daily
+  tables for 23–24 November also remain unverified.
+
+These watchlist notes do not add mapped records or change the 8 December
+reporting cutoff.
