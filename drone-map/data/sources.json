@@ -5411,5 +5411,21 @@
     "url": "https://www.radioeuskirchen.de/artikel/mechernich-keine-ermittlungen-nach-drohnen-alarm-2750454",
     "dateLabel": "2026-09-09",
     "audit": "Direct response from the Cologne prosecutor’s office: flight data favored ordinary passenger aircraft; no concrete suspicion of drone flights and no criminal investigation at that time."
+  },
+  "U571": {
+    "id": "U571",
+    "publisher": "OnAlert",
+    "title": "Greek military daily figures for 13 December Aegean UAV activity",
+    "url": "https://www.onalert.gr/ellinotourkika/i-tourkia-prokalei-sto-aigaio-me-13-paraviaseis-kai-3-paravaseis-apo-mi-epandromena-aeroskafi/839858/",
+    "dateLabel": "2026-12-13",
+    "audit": "Attributes 3 UAVs, 13 national-airspace violations and 3 FIR infringements to HNDGS."
+  },
+  "U572": {
+    "id": "U572",
+    "publisher": "Veteranos",
+    "title": "Greek military daily figures for 13 December Aegean UAV activity",
+    "url": "https://veteranos.gr/apistefto-13-paraviaseis-apo-3-tourkika-mi-epandromena/",
+    "dateLabel": "2026-12-13",
+    "audit": "Reproduced table agrees with OnAlert; prose has conflicting FIR figures. Same reported military provenance, not separately verified tracks."
   }
 }

@@ -12909,6 +12909,52 @@ window.DRONE_DATA = {
         "U567"
       ],
       "page": "events/2026-12-08-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N244",
+      "title": "Aegean · 13 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-13",
+      "dateLabel": "13 December 2026",
+      "dateBasis": "Greek local date in the dated report.",
+      "countries": "Greece",
+      "location": "Northeastern and central Aegean, per the reported daily table.",
+      "status": "Greek daily activity figures attributed to HNDGS",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Three UAVs described as Turkish; exact operators and models not established.",
+      "attribution": "The Greek report describes Turkish UAVs; the Greek–Turkish airspace dispute remains relevant.",
+      "route": "Not established.",
+      "circumstances": "The published daily figures list three UAVs, 13 Greek national-airspace violations and three separate Athens FIR infringements. The measures are not additive.",
+      "payload": "None reported armed; actual payloads not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS reportedly described routine identification and interception, with no engagements.",
+      "uncertainty": "OnAlert and the table reproduced by Veteranos report the same HNDGS figures, not independent tracks. Veteranos prose conflicts with its table on the FIR count. The official table was not accessed directly. Exact movements, intended targets and intent are not established.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "OnAlert attributes the daily figures to HNDGS; the Veteranos reproduced table agrees.",
+      "classificationNote": "Regional daily flight report, not a confirmed attack or shoot-down.",
+      "reported_UAVs": 3,
+      "reported_airspace_violations": 13,
+      "reported_FIR_infractions": 3,
+      "sourceReferences": "[U571][U571]; [U572][U572]",
+      "sources": [
+        "U571",
+        "U572"
+      ],
+      "page": "events/2026-12-13-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -18633,9 +18679,25 @@ window.DRONE_DATA = {
       "url": "https://www.radioeuskirchen.de/artikel/mechernich-keine-ermittlungen-nach-drohnen-alarm-2750454",
       "dateLabel": "2026-09-09",
       "audit": "Direct response from the Cologne prosecutor’s office: flight data favored ordinary passenger aircraft; no concrete suspicion of drone flights and no criminal investigation at that time."
+    },
+    "U571": {
+      "id": "U571",
+      "publisher": "OnAlert",
+      "title": "Greek military daily figures for 13 December Aegean UAV activity",
+      "url": "https://www.onalert.gr/ellinotourkika/i-tourkia-prokalei-sto-aigaio-me-13-paraviaseis-kai-3-paravaseis-apo-mi-epandromena-aeroskafi/839858/",
+      "dateLabel": "2026-12-13",
+      "audit": "Attributes 3 UAVs, 13 national-airspace violations and 3 FIR infringements to HNDGS."
+    },
+    "U572": {
+      "id": "U572",
+      "publisher": "Veteranos",
+      "title": "Greek military daily figures for 13 December Aegean UAV activity",
+      "url": "https://veteranos.gr/apistefto-13-paraviaseis-apo-3-tourkika-mi-epandromena/",
+      "dateLabel": "2026-12-13",
+      "audit": "Reproduced table agrees with OnAlert; prose has conflicting FIR figures. Same reported military provenance, not separately verified tracks."
     }
   },
-  "cutoff": "2026-12-08",
+  "cutoff": "2026-12-13",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

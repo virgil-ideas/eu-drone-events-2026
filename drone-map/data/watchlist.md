@@ -1838,3 +1838,9 @@ September item resurfaced with a December site header, not a December event.
 
 These watchlist notes do not add mapped records or change the 8 December
 reporting cutoff.
+
+## 14 December follow-ups
+
+- **Greece, 13 December:** One attributed daily activity record now included; the published national-airspace and Athens FIR figures are separate and do not enumerate distinct attacks or mapped incidents. Reports for the 9th and 11th still need corroboration. Reports posted on the 9th that describe 8 December are not new occurrences. The original 23–24 November daily tables remain unverified.
+- **Mykonos, Panormos:** On 12 December the shipping minister discussed a fragment on an unnamed Aegean island in [Parliament](https://www.hellenicparliament.gr/Praktika/Synedriaseis-Olomeleias?sessionRecord=8694e741-5185-4d6e-80b8-b51f000e4bf4). He did not name Mykonos or provide an examination report. The reported Panormos object remains unidentified; its origin and any relationship to the earlier Ionian find are unestablished.
+- **Cyprus:** The original UN annexes remain unverified. The reporting cutoff is not a claim of exhaustive coverage.
