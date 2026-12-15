@@ -2829,5 +2829,13 @@
       "Görög napi adatok: UAV: 8; a nemzeti légtér megsértése: 16; külön szabálysértések az athéni FIR-ben: 14."
     ],
     "basis": "532596dacb3f86b7"
+  },
+  "N254": {
+    "headline": "Románia RO-Alert riasztásokat adott ki két azonosítatlan légi objektum miatt",
+    "description": "Románia RO-Alert riasztásokat adott ki, a védelmi minisztérium pedig megerősítette a légtérbe való belépést. A pilóták egy lehetséges meteorológiai ballonról számoltak be. Egyik objektumról sem erősítették meg, hogy drón volt.",
+    "summary": [
+      "Románia RO-Alert riasztásokat adott ki, a védelmi minisztérium pedig megerősítette a légtérbe való belépést. A pilóták egy lehetséges meteorológiai ballonról számoltak be. Egyik objektumról sem erősítették meg, hogy drón volt."
+    ],
+    "basis": "3a3e18e4e5ba5731"
   }
 }

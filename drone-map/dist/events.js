@@ -13366,6 +13366,50 @@ window.DRONE_DATA = {
         "U574"
       ],
       "page": "events/2026-12-14-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N254",
+      "title": "Romania · RO-Alerts after two unidentified aerial objects",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-15",
+      "dateLabel": "15 December 2026",
+      "dateBasis": "Romanian local date in the ministry statements quoted by media. The Suceava warning was issued at 22:09 EET (20:09 UTC); this is not the time of entry.",
+      "countries": "Romania",
+      "location": "Northern and other affected parts of Romania; Suceava County was warned after the second object was reported.",
+      "status": "Confirmed Romanian airspace incident and civil-protection alerts; neither object confirmed as a drone",
+      "categories": "Civil-protection alerts; airspace entry by unidentified objects; possible balloon",
+      "category": "alert",
+      "stages": [
+        "alert",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 47.65,
+          "lng": 26.25,
+          "precision": "region",
+          "label": "Suceava warning area — broad reference"
+        }
+      ],
+      "positionNote": "Broad reference to one warning area, not a detection site, entry point or flight path.",
+      "vehicle": "Two aerial objects reported. Romanian pilots described the first as a possible weather balloon; MApN described the second as similar. Neither is confirmed as a drone.",
+      "attribution": "Origin, operator, intended target and intent not established. Initial detection in Ukrainian airspace does not establish origin.",
+      "route": "No independently established flight path. MApN first reported the initial object in Ukrainian airspace and subsequently reported monitoring it over Romania. The ministry confirmed a second object entered Romanian airspace.",
+      "circumstances": "Authorities issued RO-Alerts in multiple counties. The Defence Ministry reported two unidentified aerial objects and said the second had entered national airspace.",
+      "payload": "Unknown.",
+      "impact": "Civil-protection alerts were issued. No crash, recovery, damage or injuries confirmed in the sources reviewed.",
+      "response": "Romanian fighter aircraft monitored the first object. RO-Alert for Suceava began at 22:09 EET. The ministry attributed the reported bangs in Ploiești to Romanian aircraft, not a confirmed impact.",
+      "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent, attribution or shoot-down. Reporting current as of review on 15 December.",
+      "deduplication": "One linked civil-protection alert sequence with two reported objects. Do not count as two mapped events or two drone incursions.",
+      "provenance": "Contemporaneous HotNews and AGERPRES reporting citing MApN; original communiqué not located in the public press archive at review.",
+      "classificationNote": "Confirmed airspace and civil-protection incident, mapped under Alert / other. Not a confirmed drone incursion or attack.",
+      "sourceReferences": "[U578][U578]; [U579][U579]",
+      "sources": [
+        "U578",
+        "U579"
+      ],
+      "page": "events/2026-12-15-ro-alert-unidentified-aerial-objects-romania/"
     }
   ],
   "contexts": [
@@ -19138,9 +19182,25 @@ window.DRONE_DATA = {
       "url": "https://www.mapn.ro/cpresa/19420_update-informatie-de-presa",
       "dateLabel": "2026-09-29",
       "audit": "Follow-up confirms drone impact and explosion, limited farmland fire damage, and fragments collected for further analysis. It does not identify the operator, origin or flight path."
+    },
+    "U578": {
+      "id": "U578",
+      "publisher": "HotNews",
+      "title": "Mesaje RO-Alert trimise în trei județe din nordul țării. A fost detectată o „țintă aeriană”",
+      "url": "https://hotnews.ro/mesaje-ro-alert-trimise-in-trei-judete-din-nordul-tarii-a-fost-detectata-o-tinta-aeriana-ce-au-raportat-pilotii-de-pe-f-16-2433293",
+      "dateLabel": "2026-12-15",
+      "audit": "Rolling report, updated 22:40 local in the version reviewed. Quotes MApN’s initial possible weather-balloon assessment, the subsequent monitoring over Romania and the statement that a second similar object entered national airspace. Suceava RO-Alert at 22:09 local. The original ministry notice was not located in the ministry’s public press archive at review."
+    },
+    "U579": {
+      "id": "U579",
+      "publisher": "AGERPRES",
+      "title": "MApN: RO-ALERT transmis în județele Maramureș, Cluj și Bistrița-Năsăud privind o țintă aeriană la nord de granița româno-ucraineană",
+      "url": "https://agerpres.ro/social/2026/12/15/mapn-ro-alert-transmis-in-judetele-maramures-cluj-si-bistrita-nasaud-privind-o-tinta-aeriana-la-nord--1622764",
+      "dateLabel": "2026-12-15",
+      "audit": "Quotes the ministry’s initial radar detection in Ukrainian airspace and pilots’ provisional possible weather-balloon assessment. Same underlying ministry statement as the initial HotNews report; not independent object identification."
     }
   },
-  "cutoff": "2026-12-14",
+  "cutoff": "2026-12-15",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

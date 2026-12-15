@@ -2829,5 +2829,13 @@
       "Grški dnevni podatki: UAV: 8; kršitve nacionalnega zračnega prostora: 16; ločene kršitve pravil v območju FIR Atene: 14."
     ],
     "basis": "532596dacb3f86b7"
+  },
+  "N254": {
+    "headline": "Romunija je po zaznavi dveh neznanih zračnih objektov izdala opozorila RO-Alert",
+    "description": "Romunija je izdala opozorila RO-Alert, njeno obrambno ministrstvo pa je potrdilo vstop v zračni prostor. Piloti so poročali o možnem vremenskem balonu. Za nobenega od objektov ni potrjeno, da je bil dron.",
+    "summary": [
+      "Romunija je izdala opozorila RO-Alert, njeno obrambno ministrstvo pa je potrdilo vstop v zračni prostor. Piloti so poročali o možnem vremenskem balonu. Za nobenega od objektov ni potrjeno, da je bil dron."
+    ],
+    "basis": "3a3e18e4e5ba5731"
   }
 }

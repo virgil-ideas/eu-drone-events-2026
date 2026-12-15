@@ -2829,5 +2829,13 @@
       "Kreeka päevaandmed: UAV: 8; riigi õhuruumi rikkumist: 16; eraldi rikkumist Ateena FIR-is: 14."
     ],
     "basis": "532596dacb3f86b7"
+  },
+  "N254": {
+    "headline": "Rumeenia andis kahe tuvastamata õhuobjekti tõttu RO-Alerti hoiatused",
+    "description": "Rumeenia andis RO-Alerti hoiatused ning kaitseministeerium kinnitas sisenemist õhuruumi. Piloodid teatasid võimalikust ilmapallist. Kummagi objekti puhul ei kinnitatud, et tegemist oli drooniga.",
+    "summary": [
+      "Rumeenia andis RO-Alerti hoiatused ning kaitseministeerium kinnitas sisenemist õhuruumi. Piloodid teatasid võimalikust ilmapallist. Kummagi objekti puhul ei kinnitatud, et tegemist oli drooniga."
+    ],
+    "basis": "3a3e18e4e5ba5731"
   }
 }

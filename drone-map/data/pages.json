@@ -3113,5 +3113,14 @@
     "summary": [
       "Greek daily figures: 8 UAVs; 16 national-airspace violations; 14 separate Athens FIR infringements."
     ]
+  },
+  "N254": {
+    "slug": "2026-12-15-ro-alert-unidentified-aerial-objects-romania",
+    "headline": "Romania issues RO-Alerts after two unidentified aerial objects",
+    "description": "Romania issued RO-Alerts and its defence ministry confirmed airspace entry. Pilots reported a possible weather balloon. Neither object was confirmed as a drone.",
+    "summary": [
+      "Romania issued RO-Alerts and its defence ministry confirmed airspace entry. Pilots reported a possible weather balloon. Neither object was confirmed as a drone."
+    ],
+    "basis": "94cea86abbff1746"
   }
 }

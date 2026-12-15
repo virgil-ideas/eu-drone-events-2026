@@ -5459,5 +5459,21 @@
     "url": "https://www.mapn.ro/cpresa/19420_update-informatie-de-presa",
     "dateLabel": "2026-09-29",
     "audit": "Follow-up confirms drone impact and explosion, limited farmland fire damage, and fragments collected for further analysis. It does not identify the operator, origin or flight path."
+  },
+  "U578": {
+    "id": "U578",
+    "publisher": "HotNews",
+    "title": "Mesaje RO-Alert trimise în trei județe din nordul țării. A fost detectată o „țintă aeriană”",
+    "url": "https://hotnews.ro/mesaje-ro-alert-trimise-in-trei-judete-din-nordul-tarii-a-fost-detectata-o-tinta-aeriana-ce-au-raportat-pilotii-de-pe-f-16-2433293",
+    "dateLabel": "2026-12-15",
+    "audit": "Rolling report, updated 22:40 local in the version reviewed. Quotes MApN’s initial possible weather-balloon assessment, the subsequent monitoring over Romania and the statement that a second similar object entered national airspace. Suceava RO-Alert at 22:09 local. The original ministry notice was not located in the ministry’s public press archive at review."
+  },
+  "U579": {
+    "id": "U579",
+    "publisher": "AGERPRES",
+    "title": "MApN: RO-ALERT transmis în județele Maramureș, Cluj și Bistrița-Năsăud privind o țintă aeriană la nord de granița româno-ucraineană",
+    "url": "https://agerpres.ro/social/2026/12/15/mapn-ro-alert-transmis-in-judetele-maramures-cluj-si-bistrita-nasaud-privind-o-tinta-aeriana-la-nord--1622764",
+    "dateLabel": "2026-12-15",
+    "audit": "Quotes the ministry’s initial radar detection in Ukrainian airspace and pilots’ provisional possible weather-balloon assessment. Same underlying ministry statement as the initial HotNews report; not independent object identification."
   }
 }

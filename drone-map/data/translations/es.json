@@ -2829,5 +2829,13 @@
       "Datos diarios griegos: UAV: 8; violaciones del espacio aéreo nacional: 16; infracciones separadas en la FIR de Atenas: 14."
     ],
     "basis": "532596dacb3f86b7"
+  },
+  "N254": {
+    "headline": "Rumanía emitió alertas RO-Alert tras detectar dos objetos aéreos no identificados",
+    "description": "Rumanía emitió alertas RO-Alert y su Ministerio de Defensa confirmó la entrada en el espacio aéreo. Los pilotos informaron de un posible globo meteorológico. No se confirmó que ninguno de los objetos fuera un dron.",
+    "summary": [
+      "Rumanía emitió alertas RO-Alert y su Ministerio de Defensa confirmó la entrada en el espacio aéreo. Los pilotos informaron de un posible globo meteorológico. No se confirmó que ninguno de los objetos fuera un dron."
+    ],
+    "basis": "3a3e18e4e5ba5731"
   }
 }
