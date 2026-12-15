@@ -5427,5 +5427,37 @@
     "url": "https://veteranos.gr/apistefto-13-paraviaseis-apo-3-tourkika-mi-epandromena/",
     "dateLabel": "2026-12-13",
     "audit": "Reproduced table agrees with OnAlert; prose has conflicting FIR figures. Same reported military provenance, not separately verified tracks."
+  },
+  "U573": {
+    "id": "U573",
+    "publisher": "Hellenic National Defence General Staff",
+    "title": "December 2026 Greek daily airspace table",
+    "url": "https://geetha.mil.gr/dekemvrios-2026-stoicheia-ana-imera-paraviaseon-eech-kai-paravaseon-kek-icao/",
+    "dateLabel": "2026-12-02",
+    "audit": "Greek edition, directly read on 15 December. The browser view had rows through 13 December. Uses separate columns for total aircraft, UAVs, FIR rule infringements and national-airspace violations; mixed-aircraft totals are not broken down by platform."
+  },
+  "U574": {
+    "id": "U574",
+    "publisher": "OnAlert",
+    "title": "Greek military daily figures for 14 December Aegean UAV activity",
+    "url": "https://www.onalert.gr/ellinotourkika/pente-tourkika-drones-paraviasan-ton-ethniko-enaerio-xoro-kai-to-fir-athinon/840074/",
+    "dateLabel": "2026-12-14",
+    "audit": "Dated reproduction of HNDGS figures: five UAVs, five Athens FIR infringements and two national-airspace violations; separate metrics, not independent tracks."
+  },
+  "U575": {
+    "id": "U575",
+    "publisher": "Hellenic National Defence General Staff",
+    "title": "August 2026 Greek daily airspace table",
+    "url": "https://geetha.mil.gr/aygoystos-2026-stoicheia-ana-imera-paraviaseon-eech-kai-paravaseon-kek-icao/",
+    "dateLabel": "2026-08-03",
+    "audit": "Original Greek daily table; 3, 9, 21 and 24 August are UAV-only rows with national violations and separate air-traffic-rule infringements."
+  },
+  "U577": {
+    "id": "U577",
+    "publisher": "Romanian Ministry of National Defence (MApN)",
+    "title": "Gropeni investigation update, No. 311",
+    "url": "https://www.mapn.ro/cpresa/19420_update-informatie-de-presa",
+    "dateLabel": "2026-09-29",
+    "audit": "Follow-up confirms drone impact and explosion, limited farmland fire damage, and fragments collected for further analysis. It does not identify the operator, origin or flight path."
   }
 }

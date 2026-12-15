@@ -1131,14 +1131,12 @@
     "basis": "33f7a45933687371"
   },
   "N067": {
-    "headline": "Možné úlomky dronu nájdené na Insula Mare a Brăilei v Rumunsku",
-    "description": "Dňa 29. septembra 2026 boli na Insula Mare a Brăilei v Rumunsku po hlásenom páde a požiari nájdené fragmenty možného dronu. Zahraničný pôvod nie je potvrdený.",
+    "headline": "Pri Gropeni sa zrútil a vybuchol dron",
+    "description": "Pri Gropeni sa zrútil a vybuchol dron. Rumunské ministerstvo obrany potvrdilo udalosť a poškodenie malej plochy poľnohospodárskej pôdy. Pôvod dronu ani prípadné prekročenie hranice nie sú potvrdené.",
     "summary": [
-      "V noci na 28.–29. septembra 2026 obyvateľ zavolal na 112 a ohlásil padajúci predmet a požiar na ornej pôde na Insula Mare a Brăilei, oproti Gropeni v župe Brăila v Rumunsku. Orgány našli fragmenty a objav bol ohlásený ráno 29. septembra; požiar už vyhasol. Presný čas pádu je neznámy.",
-      "Rumunské ministerstvo obrany opísalo fragmenty ako fragmenty možného dronu; identifikácia a model čakali na preskúmanie. Zahraničný pôvod, prevádzkovateľ a štátna príslušnosť sú nevyriešené a ministerstvo v predchádzajúcu noc nehlásilo žiadny radarom zistený neoprávnený vstup do rumunského vzdušného priestoru. Hlásený pád a požiar nepreukazujú potvrdený pád dronu ani výbuch.",
-      "Neboli hlásené žiadne obete ani materiálne škody. Tímy ministerstva vnútra a Rumunskej spravodajskej služby zabezpečili obvod a ministerstvo obrany uviedlo, že oblasť preskúma špecializovaný tím; dokončené preskúmanie alebo zaistenie hlásené nebolo."
+      "Pri Gropeni sa zrútil a vybuchol dron. Rumunské ministerstvo obrany potvrdilo udalosť a poškodenie malej plochy poľnohospodárskej pôdy. Pôvod dronu ani prípadné prekročenie hranice nie sú potvrdené."
     ],
-    "basis": "d9c12131de5256f3"
+    "basis": "1fc5193bd8c96749"
   },
   "N068": {
     "headline": "Grécko hlási dve porušenia vzdušného priestoru tureckým UAV v Egejskom mori",
@@ -2617,12 +2615,12 @@
     "basis": "4e7b6cc123ccfda4"
   },
   "N227": {
-    "headline": "Egejské more: Grécko hlási dva drony 2. decembra",
-    "description": "Údaje gréckej armády zverejnené v tlači uvádzajú dva turecké drony v Egejskom mori.",
+    "headline": "Egejské more · UAV · 2026-12-02",
+    "description": "Grécke denné údaje: UAV: 4/5; súčty za všetky lietadlá: narušenia národného vzdušného priestoru: 5; samostatné porušenia pravidiel v oblasti FIR Atény: 5.",
     "summary": [
-      "Správa pripisuje dronom dve narušenia národného vzdušného priestoru a dve samostatné porušenia pravidiel v aténskej FIR. Jeden vrtuľník je započítaný osobitne."
+      "Grécke denné údaje: UAV: 4/5; súčty za všetky lietadlá: narušenia národného vzdušného priestoru: 5; samostatné porušenia pravidiel v oblasti FIR Atény: 5."
     ],
-    "basis": "a6d305000965de6d"
+    "basis": "d4e4ba39a9f9a579"
   },
   "N228": {
     "headline": "Hlásené trosky dronu na pobreží medzi Šablou a Ezerecom",
@@ -2649,20 +2647,20 @@
     "basis": "a38eab6640ee7708"
   },
   "N231": {
-    "headline": "Egejské more: grécka správa uvádza tri UAV 3. decembra",
-    "description": "Grécka správa uvádza 3 UAV označené za turecké, 4 narušenia národného vzdušného priestoru a 5 samostatných porušení pravidiel v aténskej FIR. Stret nebol hlásený.",
+    "headline": "Egejské more · UAV · 2026-12-03",
+    "description": "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 11; samostatné porušenia pravidiel v oblasti FIR Atény: 8.",
     "summary": [
-      "Grécka správa uvádza 3 UAV označené za turecké, 4 narušenia národného vzdušného priestoru a 5 samostatných porušení pravidiel v aténskej FIR. Stret nebol hlásený."
+      "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 11; samostatné porušenia pravidiel v oblasti FIR Atény: 8."
     ],
-    "basis": "8b606edaa03c24d8"
+    "basis": "4afa7c7ee805eebd"
   },
   "N232": {
-    "headline": "Egejské more: grécka správa uvádza šesť dronov 4. decembra",
-    "description": "Veteranos uvádza šesť dronov označených za turecké, dve narušenia gréckeho národného vzdušného priestoru a sedem samostatných porušení pravidiel v aténskej FIR pripísaných dronom. Neboli hlásené žiadne bojové strety.",
+    "headline": "Egejské more · UAV · 2026-12-04",
+    "description": "Grécke denné údaje: UAV: 7/8; súčty za všetky lietadlá: narušenia národného vzdušného priestoru: 4; samostatné porušenia pravidiel v oblasti FIR Atény: 9.",
     "summary": [
-      "Veteranos uvádza šesť dronov označených za turecké, dve narušenia gréckeho národného vzdušného priestoru a sedem samostatných porušení pravidiel v aténskej FIR pripísaných dronom. Neboli hlásené žiadne bojové strety."
+      "Grécke denné údaje: UAV: 7/8; súčty za všetky lietadlá: narušenia národného vzdušného priestoru: 4; samostatné porušenia pravidiel v oblasti FIR Atény: 9."
     ],
-    "basis": "df14bdbf574a680b"
+    "basis": "45452d87a330520f"
   },
   "N233": {
     "headline": "Zablatiškės: našiel sa pašerácky dron",
@@ -2705,12 +2703,12 @@
     "basis": "370ca5c63de9502e"
   },
   "N238": {
-    "headline": "Egejské more: grécka správa uvádza šesť dronov 5. decembra",
-    "description": "Cretalive uvádza šesť dronov označených za turecké, tri narušenia gréckeho národného vzdušného priestoru a sedem samostatných porušení pravidiel v aténskej FIR pripísaných dronom. Neboli hlásené žiadne bojové strety.",
+    "headline": "Egejské more · UAV · 2026-12-05",
+    "description": "Grécke denné údaje: UAV: 7; narušenia národného vzdušného priestoru: 4; samostatné porušenia pravidiel v oblasti FIR Atény: 10.",
     "summary": [
-      "Cretalive uvádza šesť dronov označených za turecké, tri narušenia gréckeho národného vzdušného priestoru a sedem samostatných porušení pravidiel v aténskej FIR pripísaných dronom. Neboli hlásené žiadne bojové strety."
+      "Grécke denné údaje: UAV: 7; narušenia národného vzdušného priestoru: 4; samostatné porušenia pravidiel v oblasti FIR Atény: 10."
     ],
-    "basis": "1c4f607faa9ddb48"
+    "basis": "0618ad09a9b54d2e"
   },
   "N239": {
     "headline": "Tausiūnai: našiel sa pašerácky dron",
@@ -2729,12 +2727,12 @@
     "basis": "333e0a8e84cafcc6"
   },
   "N241": {
-    "headline": "Egejské more: Grécka správa uvádza tri drony 7. decembra",
-    "description": "Grécka denná správa uvádza tri drony označené za turecké, dve narušenia národného vzdušného priestoru a tri samostatné porušenia pravidiel v aténskom FIR.",
+    "headline": "Egejské more · UAV · 2026-12-07",
+    "description": "Grécke denné údaje: UAV: 4; narušenia národného vzdušného priestoru: 9; samostatné porušenia pravidiel v oblasti FIR Atény: 5.",
     "summary": [
-      "Grécka denná správa uvádza tri drony označené za turecké, dve narušenia národného vzdušného priestoru a tri samostatné porušenia pravidiel v aténskom FIR."
+      "Grécke denné údaje: UAV: 4; narušenia národného vzdušného priestoru: 9; samostatné porušenia pravidiel v oblasti FIR Atény: 5."
     ],
-    "basis": "bb8a66e9f4a2c08c"
+    "basis": "d77aab06e534da79"
   },
   "N242": {
     "headline": "Litva hlási nález pašeráckeho dronu pri Daugidonys",
@@ -2745,19 +2743,91 @@
     "basis": "63f07216b713ca35"
   },
   "N243": {
-    "headline": "Egejské more: grécka správa uvádza štyri drony 8. decembra",
-    "description": "Grécka denná správa uvádza štyri drony označené za turecké, sedem narušení národného vzdušného priestoru a päť samostatných porušení pravidiel v oblasti FIR Atény.",
+    "headline": "Egejské more · UAV · 2026-12-08",
+    "description": "Grécke denné údaje: UAV: 8; narušenia národného vzdušného priestoru: 8; samostatné porušenia pravidiel v oblasti FIR Atény: 9.",
     "summary": [
-      "Grécka denná správa uvádza štyri drony označené za turecké, sedem narušení národného vzdušného priestoru a päť samostatných porušení pravidiel v oblasti FIR Atény."
+      "Grécke denné údaje: UAV: 8; narušenia národného vzdušného priestoru: 8; samostatné porušenia pravidiel v oblasti FIR Atény: 9."
     ],
-    "basis": "bd3c3de1b2b5dac9"
+    "basis": "ff4cdc6483daa790"
   },
   "N244": {
-    "headline": "Egejské more: grécka správa uvádza 3 drony 13. decembra",
-    "description": "Grécka denná správa uvádza 3 drony označené za turecké, 13 narušení národného vzdušného priestoru a 3 samostatných porušení pravidiel v oblasti FIR Atény.",
+    "headline": "Egejské more · UAV · 2026-12-13",
+    "description": "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 16; samostatné porušenia pravidiel v oblasti FIR Atény: 8.",
     "summary": [
-      "Grécka denná správa uvádza 3 drony označené za turecké, 13 narušení národného vzdušného priestoru a 3 samostatných porušení pravidiel v oblasti FIR Atény."
+      "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 16; samostatné porušenia pravidiel v oblasti FIR Atény: 8."
     ],
-    "basis": "f0126a43dadc5d95"
+    "basis": "63197dcbb10d5690"
+  },
+  "N245": {
+    "headline": "Egejské more · UAV · 2026-12-14",
+    "description": "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 2; samostatné porušenia pravidiel v oblasti FIR Atény: 5.",
+    "summary": [
+      "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 2; samostatné porušenia pravidiel v oblasti FIR Atény: 5."
+    ],
+    "basis": "5a5f483acae090a9"
+  },
+  "N246": {
+    "headline": "Egejské more · UAV · 2026-12-06",
+    "description": "Grécke denné údaje: UAV: 1; narušenia národného vzdušného priestoru: 2; samostatné porušenia pravidiel v oblasti FIR Atény: 1.",
+    "summary": [
+      "Grécke denné údaje: UAV: 1; narušenia národného vzdušného priestoru: 2; samostatné porušenia pravidiel v oblasti FIR Atény: 1."
+    ],
+    "basis": "99e6c7a0c45802fc"
+  },
+  "N247": {
+    "headline": "Egejské more · UAV · 2026-12-09",
+    "description": "Grécke denné údaje: UAV: 7; narušenia národného vzdušného priestoru: 3; samostatné porušenia pravidiel v oblasti FIR Atény: 10.",
+    "summary": [
+      "Grécke denné údaje: UAV: 7; narušenia národného vzdušného priestoru: 3; samostatné porušenia pravidiel v oblasti FIR Atény: 10."
+    ],
+    "basis": "a8f1f22eaa1591e2"
+  },
+  "N248": {
+    "headline": "Egejské more · UAV · 2026-12-11",
+    "description": "Grécke denné údaje: UAV: 2; narušenia národného vzdušného priestoru: 3; samostatné porušenia pravidiel v oblasti FIR Atény: 3.",
+    "summary": [
+      "Grécke denné údaje: UAV: 2; narušenia národného vzdušného priestoru: 3; samostatné porušenia pravidiel v oblasti FIR Atény: 3."
+    ],
+    "basis": "866eea734574235e"
+  },
+  "N249": {
+    "headline": "Egejské more · UAV · 2026-11-23",
+    "description": "Grécke denné údaje: UAV: 1; narušenia národného vzdušného priestoru: 2; samostatné porušenia pravidiel v oblasti FIR Atény: 2.",
+    "summary": [
+      "Grécke denné údaje: UAV: 1; narušenia národného vzdušného priestoru: 2; samostatné porušenia pravidiel v oblasti FIR Atény: 2."
+    ],
+    "basis": "c1812058ada85b70"
+  },
+  "N250": {
+    "headline": "Egejské more · UAV · 2026-08-03",
+    "description": "Grécke denné údaje: UAV: 4; narušenia národného vzdušného priestoru: 18; samostatné porušenia pravidiel v oblasti FIR Atény: 6.",
+    "summary": [
+      "Grécke denné údaje: UAV: 4; narušenia národného vzdušného priestoru: 18; samostatné porušenia pravidiel v oblasti FIR Atény: 6."
+    ],
+    "basis": "d6ef17f9ba9eb975"
+  },
+  "N251": {
+    "headline": "Egejské more · UAV · 2026-08-09",
+    "description": "Grécke denné údaje: UAV: 2; narušenia národného vzdušného priestoru: 11; samostatné porušenia pravidiel v oblasti FIR Atény: 3.",
+    "summary": [
+      "Grécke denné údaje: UAV: 2; narušenia národného vzdušného priestoru: 11; samostatné porušenia pravidiel v oblasti FIR Atény: 3."
+    ],
+    "basis": "27b954a4a4e2faa4"
+  },
+  "N252": {
+    "headline": "Egejské more · UAV · 2026-08-21",
+    "description": "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 17; samostatné porušenia pravidiel v oblasti FIR Atény: 11.",
+    "summary": [
+      "Grécke denné údaje: UAV: 5; narušenia národného vzdušného priestoru: 17; samostatné porušenia pravidiel v oblasti FIR Atény: 11."
+    ],
+    "basis": "6f35d7c633b0886b"
+  },
+  "N253": {
+    "headline": "Egejské more · UAV · 2026-08-24",
+    "description": "Grécke denné údaje: UAV: 8; narušenia národného vzdušného priestoru: 16; samostatné porušenia pravidiel v oblasti FIR Atény: 14.",
+    "summary": [
+      "Grécke denné údaje: UAV: 8; narušenia národného vzdušného priestoru: 16; samostatné porušenia pravidiel v oblasti FIR Atény: 14."
+    ],
+    "basis": "532596dacb3f86b7"
   }
 }

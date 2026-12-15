@@ -1257,14 +1257,12 @@
   },
   "N067": {
     "slug": "2026-09-29-possible-drone-debris-insula-mare-brailei-romania",
-    "headline": "Possible drone debris found on Insula Mare a Brăilei, Romania",
-    "description": "On 29 September 2026 fragments of a possible drone were found on Insula Mare a Brăilei, Romania, after a reported fall and fire. Foreign origin is unconfirmed.",
+    "headline": "Gropeni: Romania confirms drone crash and explosion",
+    "description": "Romania’s defence ministry confirmed that a drone crashed and exploded near Gropeni, damaging a small area of farmland. Its origin and any border crossing remain unconfirmed.",
     "summary": [
-      "Overnight on 28–29 September 2026 a resident called 112 to report a falling object and a fire on arable land on Insula Mare a Brăilei, opposite Gropeni in Brăila County, Romania. Authorities found fragments, and the discovery was reported on the morning of 29 September; the fire had gone out. The exact time of the fall is unknown.",
-      "Romania’s defence ministry described the fragments as those of a possible drone; identification and model were pending examination. Foreign origin, operator and nationality are unresolved, and the ministry reported no radar-detected unauthorised entry into Romanian airspace during the preceding night. The reported fall and fire do not establish a confirmed drone crash or explosion.",
-      "No casualties or material damage were reported. Interior Ministry and Romanian Intelligence Service teams secured the perimeter, and the defence ministry said a specialist team would examine the area; a completed examination or retrieval had not been reported."
+      "Romania’s defence ministry confirmed that a drone crashed and exploded near Gropeni, damaging a small area of farmland. Its origin and any border crossing remain unconfirmed."
     ],
-    "basis": "ad7a9a7e9c35364c"
+    "basis": "542ee59fe36949f0"
   },
   "N068": {
     "slug": "2026-10-01-uav-airspace-violations-southeastern-aegean-greece",
@@ -2874,13 +2872,13 @@
     ]
   },
   "N227": {
+    "basis": "5d3fd0d22c16778b",
     "slug": "2026-12-02-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greece reports two UAVs on 2 December",
-    "description": "Greek military figures reproduced in the press list two Turkish UAVs in the Aegean.",
+    "headline": "Aegean UAV activity · 2 December 2026",
+    "description": "Greek daily figures: 4 UAVs among 5 aircraft; 5 national-airspace violations and 5 Athens FIR infringements across all aircraft, not UAV-only counts.",
     "summary": [
-      "The report attributes two national-airspace violations and two separate Athens FIR infringements to the UAVs. A helicopter is counted separately."
-    ],
-    "basis": "e2b99e521916021f"
+      "Greek daily figures: 4 UAVs among 5 aircraft; 5 national-airspace violations and 5 Athens FIR infringements across all aircraft, not UAV-only counts."
+    ]
   },
   "N228": {
     "slug": "2026-10-09-drone-debris-shabla-ezerets-bulgaria",
@@ -2910,22 +2908,22 @@
     "basis": "2a04754e6a1f28ac"
   },
   "N231": {
+    "basis": "3aff27b55fcff137",
     "slug": "2026-12-03-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greek report lists three UAVs on 3 December",
-    "description": "A Greek report lists 3 UAVs described as Turkish, 4 national-airspace violations and 5 separate Athens FIR infringements. No engagement was reported.",
+    "headline": "Aegean UAV activity · 3 December 2026",
+    "description": "Greek daily figures: 5 UAVs; 11 national-airspace violations; 8 separate Athens FIR infringements.",
     "summary": [
-      "A Greek report lists 3 UAVs described as Turkish, 4 national-airspace violations and 5 separate Athens FIR infringements. No engagement was reported."
-    ],
-    "basis": "a1939d9a7e91f437"
+      "Greek daily figures: 5 UAVs; 11 national-airspace violations; 8 separate Athens FIR infringements."
+    ]
   },
   "N232": {
+    "basis": "59666c63ed6aca33",
     "slug": "2026-12-04-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greek report lists six UAVs on 4 December",
-    "description": "Veteranos reports six UAVs described as Turkish, two Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported.",
+    "headline": "Aegean UAV activity · 4 December 2026",
+    "description": "Greek daily figures: 7 UAVs among 8 aircraft; 4 national-airspace violations and 9 Athens FIR infringements across all aircraft, not UAV-only counts.",
     "summary": [
-      "Veteranos reports six UAVs described as Turkish, two Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported."
-    ],
-    "basis": "1cc43349e9e1a5ac"
+      "Greek daily figures: 7 UAVs among 8 aircraft; 4 national-airspace violations and 9 Athens FIR infringements across all aircraft, not UAV-only counts."
+    ]
   },
   "N233": {
     "slug": "2026-12-03-smuggling-drone-recovered-zablatiskes-lithuania",
@@ -2973,13 +2971,13 @@
     "basis": "9af5cac1d4a897b8"
   },
   "N238": {
+    "basis": "6bedf5ac6b631b5b",
     "slug": "2026-12-05-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greek report lists six UAVs on 5 December",
-    "description": "Cretalive reports six UAVs described as Turkish, three Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported.",
+    "headline": "Aegean UAV activity · 5 December 2026",
+    "description": "Greek daily figures: 7 UAVs; 4 national-airspace violations; 10 separate Athens FIR infringements.",
     "summary": [
-      "Cretalive reports six UAVs described as Turkish, three Greek national-airspace violations and seven separate Athens FIR infringements by UAVs. No engagements were reported."
-    ],
-    "basis": "ebb24963450f749b"
+      "Greek daily figures: 7 UAVs; 4 national-airspace violations; 10 separate Athens FIR infringements."
+    ]
   },
   "N239": {
     "slug": "2026-07-25-smuggling-drone-recovered-tausiunai-lithuania",
@@ -3000,13 +2998,13 @@
     "basis": "106d46b0e0327021"
   },
   "N241": {
+    "basis": "b1ff659a996c25dc",
     "slug": "2026-12-07-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greek report lists three UAVs on 7 December",
-    "description": "The Greek daily report lists three UAVs described as Turkish, two national-airspace violations and three separate Athens FIR infringements.",
+    "headline": "Aegean UAV activity · 7 December 2026",
+    "description": "Greek daily figures: 4 UAVs; 9 national-airspace violations; 5 separate Athens FIR infringements.",
     "summary": [
-      "The Greek daily report lists three UAVs described as Turkish, two national-airspace violations and three separate Athens FIR infringements."
-    ],
-    "basis": "bf7a0705187e75b7"
+      "Greek daily figures: 4 UAVs; 9 national-airspace violations; 5 separate Athens FIR infringements."
+    ]
   },
   "N242": {
     "slug": "2026-12-05-smuggling-drone-daugidonys-lithuania",
@@ -3018,21 +3016,102 @@
     "basis": "c059a4c4d5b2038c"
   },
   "N243": {
+    "basis": "6236ebaebf4c6a54",
     "slug": "2026-12-08-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greek report lists four UAVs on 8 December",
-    "description": "The Greek daily report lists four UAVs described as Turkish, seven national-airspace violations and five separate Athens FIR infringements.",
+    "headline": "Aegean UAV activity · 8 December 2026",
+    "description": "Greek daily figures: 8 UAVs; 8 national-airspace violations; 9 separate Athens FIR infringements.",
     "summary": [
-      "The Greek daily report lists four UAVs described as Turkish, seven national-airspace violations and five separate Athens FIR infringements."
-    ],
-    "basis": "44728c6d8ebb82cd"
+      "Greek daily figures: 8 UAVs; 8 national-airspace violations; 9 separate Athens FIR infringements."
+    ]
   },
   "N244": {
-    "basis": "465205070f9a7aed",
+    "basis": "40894ec3bf0c03e7",
     "slug": "2026-12-13-reported-aegean-uav-activity-greece",
-    "headline": "Aegean: Greek report lists 3 UAVs on 13 December",
-    "description": "The Greek daily report lists 3 UAVs described as Turkish, 13 national-airspace violations and 3 separate Athens FIR infringements.",
+    "headline": "Aegean UAV activity · 13 December 2026",
+    "description": "Greek daily figures: 5 UAVs; 16 national-airspace violations; 8 separate Athens FIR infringements.",
     "summary": [
-      "The Greek daily report lists 3 UAVs described as Turkish, 13 national-airspace violations and 3 separate Athens FIR infringements."
+      "Greek daily figures: 5 UAVs; 16 national-airspace violations; 8 separate Athens FIR infringements."
+    ]
+  },
+  "N245": {
+    "basis": "9e367a007386912d",
+    "slug": "2026-12-14-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 14 December 2026",
+    "description": "Greek daily figures: 5 UAVs; 2 national-airspace violations; 5 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 5 UAVs; 2 national-airspace violations; 5 separate Athens FIR infringements."
+    ]
+  },
+  "N246": {
+    "basis": "060bfde429cc400e",
+    "slug": "2026-12-06-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 6 December 2026",
+    "description": "Greek daily figures: 1 UAVs; 2 national-airspace violations; 1 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 1 UAVs; 2 national-airspace violations; 1 separate Athens FIR infringements."
+    ]
+  },
+  "N247": {
+    "basis": "8363d771059f4eef",
+    "slug": "2026-12-09-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 9 December 2026",
+    "description": "Greek daily figures: 7 UAVs; 3 national-airspace violations; 10 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 7 UAVs; 3 national-airspace violations; 10 separate Athens FIR infringements."
+    ]
+  },
+  "N248": {
+    "basis": "4b85f50143a0ad85",
+    "slug": "2026-12-11-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 11 December 2026",
+    "description": "Greek daily figures: 2 UAVs; 3 national-airspace violations; 3 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 2 UAVs; 3 national-airspace violations; 3 separate Athens FIR infringements."
+    ]
+  },
+  "N249": {
+    "basis": "8290888f3e82558c",
+    "slug": "2026-11-23-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 23 November 2026",
+    "description": "Greek daily figures: 1 UAVs; 2 national-airspace violations; 2 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 1 UAVs; 2 national-airspace violations; 2 separate Athens FIR infringements."
+    ]
+  },
+  "N250": {
+    "basis": "e61f48964448c89b",
+    "slug": "2026-08-03-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 3 August 2026",
+    "description": "Greek daily figures: 4 UAVs; 18 national-airspace violations; 6 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 4 UAVs; 18 national-airspace violations; 6 separate Athens FIR infringements."
+    ]
+  },
+  "N251": {
+    "basis": "23df63d1db8f5b75",
+    "slug": "2026-08-09-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 9 August 2026",
+    "description": "Greek daily figures: 2 UAVs; 11 national-airspace violations; 3 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 2 UAVs; 11 national-airspace violations; 3 separate Athens FIR infringements."
+    ]
+  },
+  "N252": {
+    "basis": "44380e34320e6532",
+    "slug": "2026-08-21-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 21 August 2026",
+    "description": "Greek daily figures: 5 UAVs; 17 national-airspace violations; 11 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 5 UAVs; 17 national-airspace violations; 11 separate Athens FIR infringements."
+    ]
+  },
+  "N253": {
+    "basis": "d8d3e57e51e9934c",
+    "slug": "2026-08-24-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 24 August 2026",
+    "description": "Greek daily figures: 8 UAVs; 16 national-airspace violations; 14 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures: 8 UAVs; 16 national-airspace violations; 14 separate Athens FIR infringements."
     ]
   }
 }

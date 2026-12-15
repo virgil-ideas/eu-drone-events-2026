@@ -1131,14 +1131,12 @@
     "basis": "33f7a45933687371"
   },
   "N067": {
-    "headline": "Smionagar dróin a d’fhéadfadh a bheith ann aimsithe ar Insula Mare a Brăilei, sa Rómáin",
-    "description": "Ar an 29 Meán Fómhair 2026 fuarthas blúirí dróin a d’fhéadfadh a bheith ann ar Insula Mare a Brăilei, sa Rómáin, tar éis titim agus tine a tuairiscíodh. Níor deimhníodh bunús coigríche.",
+    "headline": "Thit agus phléasc drón gar do Gropeni",
+    "description": "Thit agus phléasc drón gar do Gropeni. Dheimhnigh aireacht cosanta na Rómáine an eachtra agus damáiste do limistéar beag talún feirme. Níor deimhníodh bunús an dróin ná aon trasnú teorann.",
     "summary": [
-      "Thar oíche an 28–29 Meán Fómhair 2026 ghlaoigh cónaitheoir ar 112 chun réad ag titim agus tine a thuairisciú ar thalamh arúil ar Insula Mare a Brăilei, os comhair Gropeni i gContae Brăila, sa Rómáin. D’aimsigh na húdaráis blúirí, agus tuairiscíodh an fhionnachtain ar maidin an 29 Meán Fómhair; bhí an tine múchta. Ní eol am beacht na titime.",
-      "Chuir aireacht chosanta na Rómáine síos ar na blúirí mar bhlúirí de dhrón a d’fhéadfadh a bheith ann; bhí an tsainaithint agus an tsamhail ag fanacht le scrúdú. Fanann bunús coigríche, oibreoir agus náisiúntacht gan réiteach, agus níor thaifead an aireacht aon iontráil gan údarás i spás aeir na Rómáine ar radar i rith na hoíche roimhe sin. Ní bhunaíonn an titim agus an tine a tuairiscíodh tuairteáil nó pléasc dróin dheimhnithe.",
-      "Níor tuairiscíodh aon taismigh ná damáiste ábhartha. Chuir foirne ón Aireacht Gnóthaí Intíre agus ó Sheirbhís Faisnéise na Rómáine an imlíne slán, agus dúirt an aireacht chosanta go ndéanfadh foireann speisialtóra scrúdú ar an gceantar; níor tuairiscíodh scrúdú críochnaithe ná aisghabháil."
+      "Thit agus phléasc drón gar do Gropeni. Dheimhnigh aireacht cosanta na Rómáine an eachtra agus damáiste do limistéar beag talún feirme. Níor deimhníodh bunús an dróin ná aon trasnú teorann."
     ],
-    "basis": "d9c12131de5256f3"
+    "basis": "1fc5193bd8c96749"
   },
   "N068": {
     "headline": "Tuairiscíonn an Ghréig dhá shárú spás aeir ag UAV Tuircíoch sa Mhuir Éigéach",
@@ -2617,12 +2615,12 @@
     "basis": "4e7b6cc123ccfda4"
   },
   "N227": {
-    "headline": "An Mhuir Aeigéach: tuairiscíonn an Ghréig dhá dhrón an 2 Nollaig",
-    "description": "Luaitear dhá dhrón Turcacha sa Mhuir Aeigéach i bhfigiúirí míleata na Gréige a foilsíodh sna meáin.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-02",
+    "description": "Figiúirí laethúla na Gréige: UAV: 4/5; iomláin do gach aerárthach: sárú ar an aerspás náisiúnta: 5; sárú ar leith in FIR na hAithne: 5.",
     "summary": [
-      "Cuireann an tuairisc dhá shárú ar aerspás náisiúnta agus dhá shárú ar leith i FIR na hAithne i leith na ndrón. Áirítear héileacaptar amháin ar leithligh."
+      "Figiúirí laethúla na Gréige: UAV: 4/5; iomláin do gach aerárthach: sárú ar an aerspás náisiúnta: 5; sárú ar leith in FIR na hAithne: 5."
     ],
-    "basis": "a6d305000965de6d"
+    "basis": "d4e4ba39a9f9a579"
   },
   "N228": {
     "headline": "Tuairiscíodh smionagar dróin ar chósta Shabla–Ezerets",
@@ -2649,20 +2647,20 @@
     "basis": "a38eab6640ee7708"
   },
   "N231": {
-    "headline": "An Mhuir Aeigéach: trí UAV i dtuairisc Ghréagach an 3 Nollaig",
-    "description": "Luaitear i dtuairisc Ghréagach 3 UAV ar cuireadh síos orthu mar aerárthaí Turcacha, 4 shárú ar an aerspás náisiúnta agus 5 shárú ar leith i FIR na hAithne. Níor tuairiscíodh aon chomhrac.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-03",
+    "description": "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 11; sárú ar leith in FIR na hAithne: 8.",
     "summary": [
-      "Luaitear i dtuairisc Ghréagach 3 UAV ar cuireadh síos orthu mar aerárthaí Turcacha, 4 shárú ar an aerspás náisiúnta agus 5 shárú ar leith i FIR na hAithne. Níor tuairiscíodh aon chomhrac."
+      "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 11; sárú ar leith in FIR na hAithne: 8."
     ],
-    "basis": "8b606edaa03c24d8"
+    "basis": "4afa7c7ee805eebd"
   },
   "N232": {
-    "headline": "An Mhuir Aeigéach: luaitear sé dhrón i dtuairisc Ghréagach an 4 Nollaig",
-    "description": "Thuairiscigh Veteranos sé dhrón ar cuireadh síos orthu mar dhroin Thuirceacha, dhá shárú ar aerspás náisiúnta na Gréige agus seacht sárú ar leith ar rialacha FIR na hAithne a cuireadh i leith drón. Níor tuairiscíodh aon chomhrac.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-04",
+    "description": "Figiúirí laethúla na Gréige: UAV: 7/8; iomláin do gach aerárthach: sárú ar an aerspás náisiúnta: 4; sárú ar leith in FIR na hAithne: 9.",
     "summary": [
-      "Thuairiscigh Veteranos sé dhrón ar cuireadh síos orthu mar dhroin Thuirceacha, dhá shárú ar aerspás náisiúnta na Gréige agus seacht sárú ar leith ar rialacha FIR na hAithne a cuireadh i leith drón. Níor tuairiscíodh aon chomhrac."
+      "Figiúirí laethúla na Gréige: UAV: 7/8; iomláin do gach aerárthach: sárú ar an aerspás náisiúnta: 4; sárú ar leith in FIR na hAithne: 9."
     ],
-    "basis": "df14bdbf574a680b"
+    "basis": "45452d87a330520f"
   },
   "N233": {
     "headline": "Zablatiškės: drón smuigleála aimsithe",
@@ -2705,12 +2703,12 @@
     "basis": "370ca5c63de9502e"
   },
   "N238": {
-    "headline": "An Mhuir Aeigéach: luaitear sé dhrón i dtuairisc Ghréagach an 5 Nollaig",
-    "description": "Thuairiscigh Cretalive sé dhrón ar cuireadh síos orthu mar dhroin Thuirceacha, trí shárú ar aerspás náisiúnta na Gréige agus seacht sárú ar leith ar rialacha FIR na hAithne a cuireadh i leith drón. Níor tuairiscíodh aon chomhrac.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-05",
+    "description": "Figiúirí laethúla na Gréige: UAV: 7; sárú ar an aerspás náisiúnta: 4; sárú ar leith in FIR na hAithne: 10.",
     "summary": [
-      "Thuairiscigh Cretalive sé dhrón ar cuireadh síos orthu mar dhroin Thuirceacha, trí shárú ar aerspás náisiúnta na Gréige agus seacht sárú ar leith ar rialacha FIR na hAithne a cuireadh i leith drón. Níor tuairiscíodh aon chomhrac."
+      "Figiúirí laethúla na Gréige: UAV: 7; sárú ar an aerspás náisiúnta: 4; sárú ar leith in FIR na hAithne: 10."
     ],
-    "basis": "1c4f607faa9ddb48"
+    "basis": "0618ad09a9b54d2e"
   },
   "N239": {
     "headline": "Tausiūnai: drón smuigleála aimsithe",
@@ -2729,12 +2727,12 @@
     "basis": "333e0a8e84cafcc6"
   },
   "N241": {
-    "headline": "An Mhuir Aeigéach: Luaitear trí dhrón i dtuarascáil na Gréige an 7 Nollaig",
-    "description": "Liostaítear i dtuarascáil laethúil na Gréige trí dhrón ar cuireadh síos orthu mar dhróin Thurcacha, dhá shárú ar an aerspás náisiúnta agus trí shárú ar leith in FIR na hAithne.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-07",
+    "description": "Figiúirí laethúla na Gréige: UAV: 4; sárú ar an aerspás náisiúnta: 9; sárú ar leith in FIR na hAithne: 5.",
     "summary": [
-      "Liostaítear i dtuarascáil laethúil na Gréige trí dhrón ar cuireadh síos orthu mar dhróin Thurcacha, dhá shárú ar an aerspás náisiúnta agus trí shárú ar leith in FIR na hAithne."
+      "Figiúirí laethúla na Gréige: UAV: 4; sárú ar an aerspás náisiúnta: 9; sárú ar leith in FIR na hAithne: 5."
     ],
-    "basis": "bb8a66e9f4a2c08c"
+    "basis": "d77aab06e534da79"
   },
   "N242": {
     "headline": "Tuairiscíonn an Liotuáin gur aimsíodh drón smuigleála gar do Daugidonys",
@@ -2745,19 +2743,91 @@
     "basis": "63f07216b713ca35"
   },
   "N243": {
-    "headline": "An Mhuir Aeigéach: liostaítear ceithre dhrón i dtuarascáil na Gréige don 8 Nollaig",
-    "description": "Liostaítear i dtuarascáil laethúil na Gréige ceithre dhrón a thuairiscítear mar dhróin Thurcacha, seacht sárú ar an aerspás náisiúnta agus cúig shárú ar leith in FIR na hAithne.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-08",
+    "description": "Figiúirí laethúla na Gréige: UAV: 8; sárú ar an aerspás náisiúnta: 8; sárú ar leith in FIR na hAithne: 9.",
     "summary": [
-      "Liostaítear i dtuarascáil laethúil na Gréige ceithre dhrón a thuairiscítear mar dhróin Thurcacha, seacht sárú ar an aerspás náisiúnta agus cúig shárú ar leith in FIR na hAithne."
+      "Figiúirí laethúla na Gréige: UAV: 8; sárú ar an aerspás náisiúnta: 8; sárú ar leith in FIR na hAithne: 9."
     ],
-    "basis": "bd3c3de1b2b5dac9"
+    "basis": "ff4cdc6483daa790"
   },
   "N244": {
-    "headline": "An Mhuir Aeigéach: liostaítear 3 dhrón i dtuarascáil na Gréige don 13 Nollaig",
-    "description": "Liostaítear i dtuarascáil laethúil na Gréige 3 dhrón a thuairiscítear mar dhróin Thurcacha, 13 sárú ar an aerspás náisiúnta agus 3 shárú ar leith in FIR na hAithne.",
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-13",
+    "description": "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 16; sárú ar leith in FIR na hAithne: 8.",
     "summary": [
-      "Liostaítear i dtuarascáil laethúil na Gréige 3 dhrón a thuairiscítear mar dhróin Thurcacha, 13 sárú ar an aerspás náisiúnta agus 3 shárú ar leith in FIR na hAithne."
+      "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 16; sárú ar leith in FIR na hAithne: 8."
     ],
-    "basis": "f0126a43dadc5d95"
+    "basis": "63197dcbb10d5690"
+  },
+  "N245": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-14",
+    "description": "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 2; sárú ar leith in FIR na hAithne: 5.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 2; sárú ar leith in FIR na hAithne: 5."
+    ],
+    "basis": "5a5f483acae090a9"
+  },
+  "N246": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-06",
+    "description": "Figiúirí laethúla na Gréige: UAV: 1; sárú ar an aerspás náisiúnta: 2; sárú ar leith in FIR na hAithne: 1.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 1; sárú ar an aerspás náisiúnta: 2; sárú ar leith in FIR na hAithne: 1."
+    ],
+    "basis": "99e6c7a0c45802fc"
+  },
+  "N247": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-09",
+    "description": "Figiúirí laethúla na Gréige: UAV: 7; sárú ar an aerspás náisiúnta: 3; sárú ar leith in FIR na hAithne: 10.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 7; sárú ar an aerspás náisiúnta: 3; sárú ar leith in FIR na hAithne: 10."
+    ],
+    "basis": "a8f1f22eaa1591e2"
+  },
+  "N248": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-12-11",
+    "description": "Figiúirí laethúla na Gréige: UAV: 2; sárú ar an aerspás náisiúnta: 3; sárú ar leith in FIR na hAithne: 3.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 2; sárú ar an aerspás náisiúnta: 3; sárú ar leith in FIR na hAithne: 3."
+    ],
+    "basis": "866eea734574235e"
+  },
+  "N249": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-11-23",
+    "description": "Figiúirí laethúla na Gréige: UAV: 1; sárú ar an aerspás náisiúnta: 2; sárú ar leith in FIR na hAithne: 2.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 1; sárú ar an aerspás náisiúnta: 2; sárú ar leith in FIR na hAithne: 2."
+    ],
+    "basis": "c1812058ada85b70"
+  },
+  "N250": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-08-03",
+    "description": "Figiúirí laethúla na Gréige: UAV: 4; sárú ar an aerspás náisiúnta: 18; sárú ar leith in FIR na hAithne: 6.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 4; sárú ar an aerspás náisiúnta: 18; sárú ar leith in FIR na hAithne: 6."
+    ],
+    "basis": "d6ef17f9ba9eb975"
+  },
+  "N251": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-08-09",
+    "description": "Figiúirí laethúla na Gréige: UAV: 2; sárú ar an aerspás náisiúnta: 11; sárú ar leith in FIR na hAithne: 3.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 2; sárú ar an aerspás náisiúnta: 11; sárú ar leith in FIR na hAithne: 3."
+    ],
+    "basis": "27b954a4a4e2faa4"
+  },
+  "N252": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-08-21",
+    "description": "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 17; sárú ar leith in FIR na hAithne: 11.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 5; sárú ar an aerspás náisiúnta: 17; sárú ar leith in FIR na hAithne: 11."
+    ],
+    "basis": "6f35d7c633b0886b"
+  },
+  "N253": {
+    "headline": "An Mhuir Aeigéach · UAV · 2026-08-24",
+    "description": "Figiúirí laethúla na Gréige: UAV: 8; sárú ar an aerspás náisiúnta: 16; sárú ar leith in FIR na hAithne: 14.",
+    "summary": [
+      "Figiúirí laethúla na Gréige: UAV: 8; sárú ar an aerspás náisiúnta: 16; sárú ar leith in FIR na hAithne: 14."
+    ],
+    "basis": "532596dacb3f86b7"
   }
 }
