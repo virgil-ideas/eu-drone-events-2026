@@ -13830,23 +13830,24 @@ window.DRONE_DATA = {
       "dateLabel": "15 December 2026",
       "dateBasis": "The episode began on 15 December in Romanian local time and continued after midnight. The 22:09 EET Suceava warning is not the time of airspace entry.",
       "countries": "Romania",
-      "location": "Northern and other affected parts of Romania; Suceava County was warned after the second object was reported.",
+      "location": "Cujmir area, Mehedinți County, for the confirmed shoot-down; authorities issued warnings in several counties.",
       "status": "Confirmed Romanian airspace incident and civil-protection alerts; neither object confirmed as a drone",
       "categories": "Civil-protection alerts; airspace entry by two objects; one balloon-like object shot down",
-      "category": "alert",
+      "category": "shotdown",
       "stages": [
-        "alert",
-        "flight"
+        "shotdown",
+        "flight",
+        "alert"
       ],
       "positions": [
         {
-          "lat": 47.65,
-          "lng": 26.25,
+          "lat": 44.21,
+          "lng": 22.93,
           "precision": "region",
-          "label": "Suceava warning area — broad reference"
+          "label": "Cujmir area — approximate shoot-down reference"
         }
       ],
-      "positionNote": "Broad reference to one warning area, not a detection site, entry point or flight path.",
+      "positionNote": "Approximate locality reference near the reported shoot-down; not a precise interception point, debris location or flight path.",
       "vehicle": "Pilots identified the first object as a high-altitude balloon-like device. The ministry described the second object as similar. Neither was confirmed as a drone and their purpose was not established.",
       "attribution": "Origin, operator, intended target and intent not established. Initial detection in Ukrainian airspace does not establish origin.",
       "route": "No independently established flight path. MApN first reported the initial object in Ukrainian airspace and subsequently reported monitoring it over Romania. The ministry confirmed a second object entered Romanian airspace.",
@@ -13857,7 +13858,7 @@ window.DRONE_DATA = {
       "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent or attribution. The first object’s shoot-down was confirmed by the ministry, but no debris had been reported at publication. The second object’s fate remains unknown.",
       "deduplication": "One linked civil-protection alert sequence with two reported objects. Do not count as two mapped events or two drone incursions.",
       "provenance": "Romanian defence ministry after-action release No. 413, published 16 December, supersedes earlier reporting on the first object’s outcome. Regional all-clear reported by AGERPRES citing ISU Brașov.",
-      "classificationNote": "Confirmed airspace and civil-protection incident, mapped under Alert / other. Not a confirmed drone incursion or attack.",
+      "classificationNote": "Purple marks the confirmed shoot-down of one balloon-like object. The RO-Alerts and both objects remain one linked airspace episode. This is not a confirmed drone incursion, drone shoot-down or attack.",
       "sourceReferences": "[U587][U587]; [U588][U588]; [U578][U578]; [U579][U579]; [U582][U582]; [U583][U583]",
       "sources": [
         "U587",

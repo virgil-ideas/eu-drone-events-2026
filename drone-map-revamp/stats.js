@@ -163,7 +163,9 @@
       previousSameDays,
       monthChange: previousSameDays ? (current - previousSameDays) / previousSameDays : null,
       busiest,
-      shotdown: events.filter(event => (event.stages || [event.category]).some(stage => stage === 'shotdown' || stage === 'engaged')).length,
+      // This copyable figure describes drone engagements, not all purple outcomes.
+      shotdown: events.filter(event => event.recordType !== 'civil_protection_air_alert' &&
+        (event.stages || [event.category]).some(stage => stage === 'shotdown' || stage === 'engaged')).length,
       impact: events.filter(event => outcomeOf(event) === 'impact').length,
       casualties: events.filter(event => event.casualties === true).length,
       countries: byCountry(events, months).map(row => row.country),

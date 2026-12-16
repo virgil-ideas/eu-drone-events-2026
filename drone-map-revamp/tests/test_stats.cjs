@@ -50,6 +50,16 @@ test('stages count records that include them, so a record can count in several',
   for (const row of stats.stages(events)) assert.ok(row.count <= events.length);
 });
 
+test('a confirmed shoot-down in a civil alert has a purple outcome without inflating the drone headline count', () => {
+  const civil = record('civil', '2026-01-02', {recordType: 'civil_protection_air_alert',
+    category: 'shotdown', stages: ['shotdown', 'flight', 'alert']});
+  const drone = record('drone', '2026-01-03', {category: 'shotdown', stages: ['shotdown']});
+  const sample = [civil, drone];
+  assert.equal(stats.outcomeOf(civil), 'impact');
+  assert.equal(stats.stages(sample).find(stage => stage.key === 'shotdown').count, 2);
+  assert.equal(stats.keyFigures(sample, '2026-01-03').shotdown, 1);
+});
+
 test('the calendar has every day to the cutoff and every record on its first date', () => {
   const days = stats.daily(events, cutoff);
   const start = Date.parse(`${months[0].slice(0, 4)}-01-01T00:00:00Z`);
