@@ -5531,5 +5531,21 @@
     "url": "https://www.mtc.government.bg/en/category/1/technical-information-vessels-affected-and-those-provided-assistance-maritime-areas-republic-bulgaria-over-past-24-hours",
     "dateLabel": "2026-10-13",
     "audit": "Separate accounts of CHELSEA 3 and HS Dignity; both ships were in ballast. Distance references should not be merged with the differently described strike and sinking positions in other accounts."
+  },
+  "U587": {
+    "id": "U587",
+    "publisher": "Romanian Ministry of National Defence (MApN)",
+    "title": "After-action account of the two aerial objects, release No. 413",
+    "url": "https://www.mapn.ro/cpresa/19522_Informa%C8%9Bie-de-pres%C4%83",
+    "dateLabel": "2026-12-16",
+    "audit": "Primary Romanian release: one high-altitude balloon-like object was shot down near Cujmir. The second similar object disappeared from radar east of Caracal. No fallen objects had been reported at publication; reconnaissance was ordered."
+  },
+  "U588": {
+    "id": "U588",
+    "publisher": "AGERPRES",
+    "title": "Brașov emergency inspectorate reports regional all-clear",
+    "url": "https://agerpres.ro/social/2026/12/16/update-mesaj-ro-alert-pentru-populatia-din-brasov-ca-urmare-a-observarii-unei-tinte-aeriene--1622821",
+    "dateLabel": "2026-12-16",
+    "audit": "Cites ISU Brașov: the 00:34 EET all-clear applied to Brașov, Mureș and Harghita; not a nationwide all-clear."
   }
 }
