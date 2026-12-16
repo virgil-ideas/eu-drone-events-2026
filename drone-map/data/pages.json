@@ -1330,7 +1330,7 @@
       "ALFA WATAN’s crew are missing, not confirmed dead. Reuters reported twelve Syrians missing on 7 October, then ten missing, including nine Syrians, on 8 October; the discrepancy is unresolved. All eighteen ABLE crew were rescued, two of them injured. Bulgaria halted the search on 7 October, and on 8 October Syria sought an independent investigation. A 9 October inspection found no identifiable drone remnants aboard ABLE, which was still afloat.",
       "NOVA reported on 20 October that ABLE had sunk off Turkey after disappearing from radar late on 19 October. The ship had left Bulgaria’s exclusive economic zone on 14 October. This reported later sinking remains a follow-up to the 6 October attack; no direct wreck survey or exact sinking position was retrieved."
     ],
-    "basis": "4aae611dca2b4246"
+    "basis": "d0499d4393712050"
   },
   "N074": {
     "slug": "2026-10-06-uav-airspace-violations-northeastern-southeastern-aegean-greece",
@@ -1400,7 +1400,7 @@
       "On 20 October, the prime minister reported examination of drone remains and chemical analysis. Chernomore/BGNES specifically reported fragments aboard the vessel and no ammunition or radiation found in initial checks; the BNR/BTA account was less specific about the minister’s recovery statement. Final weapon identification and operator remain unresolved. Chernomore also gives two injured, alongside the earlier four-injured and five-treated accounts; the differing figures are not added together.",
       "On 21 October, the defence minister clarified that recovered material could be from the ship, a drone or another object. NOVA and BNT reported partner teams already inspecting the vessel; fragment identification and explosive analysis were still pending. These developments update the same attack, not a new incident."
     ],
-    "basis": "c1342be5ea7df121"
+    "basis": "84ee3fa09895fdb5"
   },
   "N080": {
     "slug": "2026-10-13-drone-strike-ship-sinks-krapets-bulgaria",
@@ -1411,7 +1411,7 @@
       "Later reporting gives five sailors rescued and eleven missing, replacing the initial account of one rescue. Search-and-rescue operations continued at the time of that reporting. The missing sailors are not counted as confirmed dead. The identification and rescue update concern the same sinking, not another attack.",
       "The drone’s type and operator remain unresolved. Ukraine accused Russia, but Bulgarian authorities have not established responsibility conclusively. The vessel’s flag does not identify its crew’s nationalities. This incident remains separate from the CHELSEA 3 attack near Byala and the 6 October attacks on ALFA WATAN and ABLE."
     ],
-    "basis": "9c12f36deda2bd3d"
+    "basis": "1ae2cdd4779daf50"
   },
   "N081": {
     "slug": "2026-10-13-possible-drone-wreckage-karwia-beach-poland",
@@ -3121,6 +3121,105 @@
     "summary": [
       "Romania issued RO-Alerts and its defence ministry confirmed airspace entry. Pilots reported a possible weather balloon. Neither object was confirmed as a drone."
     ],
-    "basis": "94cea86abbff1746"
+    "basis": "320eeee2e6a39ba5"
+  },
+  "N255": {
+    "slug": "2026-12-15-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 15 December 2026",
+    "description": "Greek daily figures for UAVs: 4 aircraft; 4 national-airspace violations; 4 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 4 aircraft; 4 national-airspace violations; 4 separate Athens FIR infringements."
+    ],
+    "basis": "386a106d3f808ae6"
+  },
+  "N256": {
+    "slug": "2026-08-01-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 1 August 2026",
+    "description": "Greek daily figures for UAVs: 3 aircraft; 2 national-airspace violations; 3 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 3 aircraft; 2 national-airspace violations; 3 separate Athens FIR infringements."
+    ],
+    "basis": "9b54838bd5df368f"
+  },
+  "N257": {
+    "slug": "2026-08-05-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 5 August 2026",
+    "description": "Greek daily figures for UAVs: 3 aircraft; 6 national-airspace violations; 5 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 3 aircraft; 6 national-airspace violations; 5 separate Athens FIR infringements."
+    ],
+    "basis": "638af263eaffeb88"
+  },
+  "N258": {
+    "slug": "2026-08-08-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 8 August 2026",
+    "description": "Greek daily figures for UAVs: 3 aircraft; 7 national-airspace violations; 5 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 3 aircraft; 7 national-airspace violations; 5 separate Athens FIR infringements."
+    ],
+    "basis": "f864267536bf1bcb"
+  },
+  "N259": {
+    "slug": "2026-08-13-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 13 August 2026",
+    "description": "Greek daily figures for UAVs: 3 aircraft; 5 national-airspace violations; 7 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 3 aircraft; 5 national-airspace violations; 7 separate Athens FIR infringements."
+    ],
+    "basis": "0415990c2885a7e8"
+  },
+  "N260": {
+    "slug": "2026-08-14-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 14 August 2026",
+    "description": "Greek daily figures for UAVs: 2 aircraft; 1 national-airspace violations; 5 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 2 aircraft; 1 national-airspace violations; 5 separate Athens FIR infringements."
+    ],
+    "basis": "07f8e7b7e4d96696"
+  },
+  "N261": {
+    "slug": "2026-08-15-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 15 August 2026",
+    "description": "Greek daily figures for UAVs: 5 aircraft; 5 national-airspace violations; 9 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 5 aircraft; 5 national-airspace violations; 9 separate Athens FIR infringements."
+    ],
+    "basis": "0648b9e21635f67e"
+  },
+  "N262": {
+    "slug": "2026-08-16-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 16 August 2026",
+    "description": "Greek daily figures for UAVs: 3 aircraft; 1 national-airspace violations; 5 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 3 aircraft; 1 national-airspace violations; 5 separate Athens FIR infringements."
+    ],
+    "basis": "044ea171334f35c0"
+  },
+  "N263": {
+    "slug": "2026-08-20-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 20 August 2026",
+    "description": "Greek daily figures for UAVs: 3 aircraft; 1 national-airspace violations; 6 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 3 aircraft; 1 national-airspace violations; 6 separate Athens FIR infringements."
+    ],
+    "basis": "d296656ccb296f6a"
+  },
+  "N264": {
+    "slug": "2026-08-23-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 23 August 2026",
+    "description": "Greek daily figures for UAVs: 2 aircraft; 2 national-airspace violations; 2 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 2 aircraft; 2 national-airspace violations; 2 separate Athens FIR infringements."
+    ],
+    "basis": "985769efb3314d47"
+  },
+  "N265": {
+    "slug": "2026-08-30-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 30 August 2026",
+    "description": "Greek daily figures for UAVs: 4 aircraft; 2 national-airspace violations; 4 separate Athens FIR infringements.",
+    "summary": [
+      "Greek daily figures for UAVs: 4 aircraft; 2 national-airspace violations; 4 separate Athens FIR infringements."
+    ],
+    "basis": "8f4e783868197f86"
   }
 }

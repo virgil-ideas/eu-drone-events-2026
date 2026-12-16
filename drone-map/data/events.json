@@ -5202,7 +5202,7 @@
     "route": "Approximately 70 nautical miles east of Byala; no verified drone launch points or flight/surface tracks.",
     "circumstances": "Bulgarian government reported an aerial/maritime drone attack on two merchant ships. ALFA WATAN sank; nearby ferry DIOSCURIA witnessed an explosion and approached. ABLE caught fire and its crew was evacuated.",
     "payload": "Drone models, numbers and explosive payloads not established; no drone remains recovered in the 7 October report.",
-    "impact": "ALFA WATAN crew missing: Reuters on 7 October reported twelve Syrians; its 8 October report gives ten missing, including nine Syrians. The discrepancy is unresolved; missing people are not recorded as confirmed dead. All eighteen ABLE crew were rescued, two injured; BTA reports eleven Turkish and seven Indian nationals aboard ABLE. ABLE remained afloat and drifting in the 9 October account, with severe hull damage and engine-room flooding; sinking was possible, not confirmed. NOVA reported on 20 October that ABLE had sunk off Turkey after disappearing from radar late on 19 October; no exact sinking time or wreck position was provided.",
+    "impact": "ALFA WATAN crew missing: Reuters on 7 October reported twelve Syrians; its 8 October report gives ten missing, including nine Syrians. The discrepancy is unresolved; missing people are not recorded as confirmed dead. All eighteen ABLE crew were rescued, two injured; BTA reports eleven Turkish and seven Indian nationals aboard ABLE. ABLE remained afloat and drifting in the 9 October account, with severe hull damage and engine-room flooding; sinking was possible, not confirmed. NOVA reported on 20 October that ABLE had sunk off Turkey after disappearing from radar late on 19 October; no exact sinking time or wreck position was provided. Bulgaria’s transport ministry says ABLE was carrying 5,985 tonnes of barley from Romania to Türkiye. Loss of that cargo is not established.",
     "casualties": true,
     "response": "DIOSCURIA assisted, with Bulgarian naval, air, border-police and maritime-rescue teams responding. Injured ABLE survivors were taken to Varna. Authorities halted the ALFA WATAN search on 7 October after finding a boat, three liferafts and equipment, but no sailors or drone wreckage. On 8 October Syria sought an independent investigation into the attack and termination of the search. A Cougar helicopter and frigate Verni inspected ABLE; two personnel boarded but found no identifiable drone remnants (9 October reporting). NOVA reports that ABLE left Bulgaria’s EEZ on 14 October, citing the transport ministry; later sinking was reported off Turkey.",
     "uncertainty": "High confidence in the initial officially reported attack and rescue account. Operator, precise weapons and exact positions remain unresolved. Conflicting ALFA WATAN crew totals remain source-dated; no reconciled death toll inferred. EEZ location is not a confirmed incursion into Bulgarian sovereign territory. No drone fragments were identified aboard ABLE in the 9 October inspection. At that time officials differed on flooding extent and the Navy commander said its eventual sinking could not yet be determined. The separately discovered Sinemorets UAV debris (N077) has no established connection. The subsequent sinking is attributed to NOVA’s 20 October report; no direct wreck survey or Turkish authority confirmation was retrieved. Its offshore Turkish location is a follow-up, not an additional EU incursion.",
@@ -5215,7 +5215,8 @@
       "U040",
       "U041",
       "U046",
-      "U099"
+      "U099",
+      "U585"
     ],
     "title": "ALFA WATAN / ABLE · offshore drone attack",
     "category": "explosion",
@@ -5234,7 +5235,7 @@
     "positionNote": "Rounded editorial estimate for the reported offshore area, not verified vessel coordinates or a point within territorial waters.",
     "recordClass": "event",
     "recordType": "reported_offshore_drone_strike",
-    "reviewedOn": "2026-10-21",
+    "reviewedOn": "2026-12-16",
     "matchKey": "BG::2026-10-06::alfa-watan-able-byala-offshore"
   },
   {
@@ -5477,7 +5478,8 @@
       "U098",
       "U141",
       "U178",
-      "U179"
+      "U179",
+      "U586"
     ],
     "category": "strike",
     "stages": [
@@ -5486,7 +5488,7 @@
     ],
     "recordClass": "event",
     "recordType": "reported_offshore_drone_strike",
-    "reviewedOn": "2026-10-27",
+    "reviewedOn": "2026-12-16",
     "classificationNote": "Strike: reported damaging drone attack, shown in red. Petrov’s blast assessment is explicitly attributed and not treated as a final forensic finding. This offshore record does not establish a sovereign-territory incursion. Recovery is a secondary stage for the reported onboard fragments, not a second attack.",
     "provenance": "Added and reviewed 2026-10-13 against BNR Radio Varna and BgVesti reporting of the prime minister’s account (U050–U051). The initial review used the supplied 13 October 08:58 EEST check. Follow-up reviewed 19 October against BNR Burgas (U084); the tow updates this occurrence, not a new strike. Further attribution status reviewed 19 October against BNR's 18 October ministerial report. Damage and investigation follow-up reviewed 20 October against News.bg’s 19 October account of Petrov’s bTV interview (U092). Reviewed 21 October against BNR/BTA reporting of the 20 October investigation update (U098). Reviewed again 23 October against Chernomore/BGNES (U141); the onboard recovery updates this record and preserves the reporting discrepancies. Reviewed 27 October against NOVA and BNT’s 21 October reports; material identity remains unresolved.",
     "id": "N079",
@@ -5497,7 +5499,7 @@
     "categories": "Merchant-vessel drone strike; damage; crew evacuation; reported minor injuries; reported onboard fragment recovery",
     "vehicle": "Three aerial drones, models unknown, according to the crew account relayed by the prime minister. CHELSEA 3 is Maltese-flagged and reportedly Ukrainian-owned, registered in Odessa. On 19 October, maritime administration director Zhivko Petrov instead assessed a surface drone as most likely; the conflicting accounts await investigation.",
     "route": "Drone launch sites and flight tracks unknown. Reported offshore location does not establish a territorial-airspace crossing.",
-    "circumstances": "The prime minister reported strikes on the deck and hull. Varna’s maritime rescue centre responded to the distress call and Border Police evacuated the crew.",
+    "circumstances": "The prime minister reported strikes on the deck and hull. Varna’s maritime rescue centre responded to the distress call and Border Police evacuated the crew. Bulgaria’s transport ministry says the vessel was sailing in ballast and gives a distance of 17 nautical miles east of Byala, rather than the 18 cited elsewhere.",
     "impact": "Vessel damaged; towed into Burgas-West on 17 October with three hull breaches. All 15 crew rescued: seven Ukrainians and eight Azerbaijanis. Five received medical treatment for initially reported minor injuries. No deaths reported. Chernomore’s 20 October retrospective gives two injured, differing from earlier counts; this does not replace the five-treated figure or add casualties.",
     "casualties": true,
     "response": "Crew brought to Varna. No interception or EOD action reported in the initial account. BNR reports docking at 08:00 on 17 October after a state-coordinated tow; inspection and an independent investigation were announced. By 19 October, the vessel was stable at restricted berth 25; a military-prosecutor pretrial investigation and specialist inspections, including divers, were underway. On 20 October, Radev reported examination of drone remains and chemical analysis of explosive material. Allied specialist teams were expected on 21 October; their arrival was not confirmed in that report. Chernomore/BGNES’s 20 October account specifically reports drone fragments aboard the ship and no ammunition or radiation found in initial inspections. NOVA and BNT reported partner-service inspections underway on 21 October, including examination from onboard and boats beside the hull; explosive analysis remained pending.",
@@ -5526,7 +5528,9 @@
       "U051",
       "U054",
       "U055",
-      "U088"
+      "U088",
+      "U584",
+      "U586"
     ],
     "category": "strike",
     "stages": [
@@ -5534,7 +5538,7 @@
     ],
     "recordClass": "event",
     "recordType": "reported_offshore_drone_strike",
-    "reviewedOn": "2026-10-19",
+    "reviewedOn": "2026-12-16",
     "classificationNote": "Strike: reported damaging drone attack, shown in red. This classification does not infer an explosion, drone crash or sovereign-territory incursion.",
     "provenance": "Added 2026-10-13 from the initial BNR / BgVesti accounts (U050–U051), which reported an unidentified ship and one rescue. Reviewed 2026-10-14 using the supplied Reuters follow-up (U054; direct retrieval unavailable) and the accessible Helsinki Times report (U055). Retains the initial account as dated history and replaces the current figures with five rescued and eleven missing. This review falls within the supplied 13 October 08:58–14 October 08:52 EEST watch window. Further attribution status reviewed 19 October against BNR's 18 October ministerial report; it supplies no updated rescue, missing-person or death count.",
     "id": "N080",
@@ -5545,10 +5549,10 @@
     "categories": "Reported merchant-vessel drone attack; sinking; rescue",
     "vehicle": "Merchant vessel HS Dignity, sailing under the Guinea-Bissau flag. Drone number, model and aerial-versus-maritime type unconfirmed. The vessel’s flag does not establish crew nationality or ownership.",
     "route": "Weapon approach and vessel route unknown. The reported offshore strike is not a confirmed incursion into sovereign territory.",
-    "circumstances": "Radev initially announced that a second vessel had been struck east of Krapets and had sunk. Later reporting identified it as HS Dignity and updated the rescue and missing-person figures. The strike, sinking and rescue concern the same 13 October occurrence.",
+    "circumstances": "Radev initially announced that a second vessel had been struck east of Krapets and had sunk. Later reporting identified it as HS Dignity and updated the rescue and missing-person figures. The strike, sinking and rescue concern the same 13 October occurrence. Bulgaria’s transport ministry says the ship was sailing in ballast.",
     "impact": "Vessel sank. Updated reporting gives five sailors rescued and eleven missing, superseding the initial report of one rescued. Missing sailors are not recorded as confirmed dead; no confirmed death total or injury count is established in the reviewed update.",
     "casualties": true,
-    "response": "Search-and-rescue operations continued at the time of the 13 October follow-up. Five sailors were reported rescued. No interception, drone wreckage recovery or EOD information established in the reviewed reports.",
+    "response": "Search-and-rescue operations continued at the time of the 13 October follow-up. Five sailors were reported rescued. No interception, drone wreckage recovery or EOD information established in the reviewed reports. Bulgaria’s transport ministry says the search resumed on 14 October and was officially ended after weather worsened. No later outcome for missing crew was established in the reviewed source.",
     "uncertainty": "Vessel identification, sinking and updated rescue figures are supported by the reviewed reporting. Drone type, physical evidence and definitive operator attribution remain unresolved. Search status and casualty figures are a reporting-time snapshot, not a final outcome.",
     "deduplication": "One strike-and-sinking record, now identified as HS Dignity. The vessel name and updated rescue figures amend N080 in place; its ID, date and permanent URL remain unchanged. Distinct from CHELSEA 3 (N079) and the 6 October ALFA WATAN / ABLE attack (N073).",
     "positions": [
@@ -13202,21 +13206,508 @@
       }
     ],
     "positionNote": "Broad reference to one warning area, not a detection site, entry point or flight path.",
-    "vehicle": "Two aerial objects reported. Romanian pilots described the first as a possible weather balloon; MApN described the second as similar. Neither is confirmed as a drone.",
+    "vehicle": "The defence minister described both objects as balloons; pilots reported possible weather balloons. Neither object was confirmed as a drone.",
     "attribution": "Origin, operator, intended target and intent not established. Initial detection in Ukrainian airspace does not establish origin.",
     "route": "No independently established flight path. MApN first reported the initial object in Ukrainian airspace and subsequently reported monitoring it over Romania. The ministry confirmed a second object entered Romanian airspace.",
     "circumstances": "Authorities issued RO-Alerts in multiple counties. The Defence Ministry reported two unidentified aerial objects and said the second had entered national airspace.",
     "payload": "Unknown.",
     "impact": "Civil-protection alerts were issued. No crash, recovery, damage or injuries confirmed in the sources reviewed.",
-    "response": "Romanian fighter aircraft monitored the first object. RO-Alert for Suceava began at 22:09 EET. The ministry attributed the reported bangs in Ploiești to Romanian aircraft, not a confirmed impact.",
-    "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent, attribution or shoot-down. Reporting current as of review on 15 December.",
+    "response": "Romanian fighter aircraft monitored the first object. RO-Alert for Suceava began at 22:09 EET. The ministry attributed the reported bangs in Ploiești to Romanian aircraft, not a confirmed impact. MApN later said radar contact with the first object was lost over southern Dolj and alerts ended in Gorj, Dolj and Mehedinți.",
+    "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent, attribution or shoot-down. Reporting current as of review on 15 December. Radar loss does not establish a crash or exit. The second object’s final disposition was not established in reviewed sources.",
     "deduplication": "One linked civil-protection alert sequence with two reported objects. Do not count as two mapped events or two drone incursions.",
     "provenance": "Contemporaneous HotNews and AGERPRES reporting citing MApN; original communiqué not located in the public press archive at review.",
     "classificationNote": "Confirmed airspace and civil-protection incident, mapped under Alert / other. Not a confirmed drone incursion or attack.",
     "sources": [
       "U578",
-      "U579"
+      "U579",
+      "U582",
+      "U583"
     ],
-    "reviewedOn": "2026-12-15"
+    "reviewedOn": "2026-12-16"
+  },
+  {
+    "id": "N255",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 15 December reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek daily military tally reproduced by OnAlert and Makedonia",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "4 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 4 aircraft; 4 national-airspace violations; 4 separate Athens FIR infringements. The 9 national-airspace violations and 6 FIR infringements in the wider tally include crewed aircraft.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Two outlets reproduce the same HNDGS report. The 15 December row of the original archive was not independently reopened at review.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 4,
+    "reported_airspace_violations": 4,
+    "reported_FIR_infractions": 4,
+    "sources": [
+      "U580",
+      "U581"
+    ]
+  },
+  {
+    "id": "N256",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 1 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-01",
+    "dateLabel": "1 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "3 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 3 aircraft; 2 national-airspace violations; 3 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 2,
+    "reported_FIR_infractions": 3,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N257",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 5 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-05",
+    "dateLabel": "5 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "3 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 3 aircraft; 6 national-airspace violations; 5 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 6,
+    "reported_FIR_infractions": 5,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N258",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 8 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-08",
+    "dateLabel": "8 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "3 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 3 aircraft; 7 national-airspace violations; 5 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 7,
+    "reported_FIR_infractions": 5,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N259",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 13 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-13",
+    "dateLabel": "13 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "3 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 3 aircraft; 5 national-airspace violations; 7 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 5,
+    "reported_FIR_infractions": 7,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N260",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 14 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-14",
+    "dateLabel": "14 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "2 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 2 aircraft; 1 national-airspace violations; 5 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 2,
+    "reported_airspace_violations": 1,
+    "reported_FIR_infractions": 5,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N261",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 15 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-15",
+    "dateLabel": "15 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "5 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 5 aircraft; 5 national-airspace violations; 9 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 5,
+    "reported_airspace_violations": 5,
+    "reported_FIR_infractions": 9,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N262",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 16 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-16",
+    "dateLabel": "16 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "3 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 3 aircraft; 1 national-airspace violations; 5 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 1,
+    "reported_FIR_infractions": 5,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N263",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 20 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-20",
+    "dateLabel": "20 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "3 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 3 aircraft; 1 national-airspace violations; 6 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 3,
+    "reported_airspace_violations": 1,
+    "reported_FIR_infractions": 6,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N264",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 23 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-23",
+    "dateLabel": "23 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "2 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 2 aircraft; 2 national-airspace violations; 2 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 2,
+    "reported_airspace_violations": 2,
+    "reported_FIR_infractions": 2,
+    "sources": [
+      "U575"
+    ]
+  },
+  {
+    "id": "N265",
+    "reviewedOn": "2026-12-16",
+    "title": "Aegean · 30 August reported UAV activity",
+    "recordClass": "event",
+    "recordType": "reported_foreign_uav_activity",
+    "startDate": "2026-08-30",
+    "dateLabel": "30 August 2026",
+    "dateBasis": "Greek local date in the dated report.",
+    "countries": "Greece",
+    "location": "Aegean, Greece; broad regional reference.",
+    "status": "Greek military daily archive",
+    "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 37.5,
+        "lng": 26.0,
+        "precision": "region",
+        "label": "Aegean — broad regional reference"
+      }
+    ],
+    "positionNote": "Broad reference, not an exact crossing location or flight path.",
+    "vehicle": "4 UAVs in the Greek tally.",
+    "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+    "route": "Not established.",
+    "circumstances": "Greek daily figures for UAVs: 4 aircraft; 2 national-airspace violations; 4 separate Athens FIR infringements.",
+    "payload": "Not established.",
+    "impact": "No harm reported in the reviewed coverage.",
+    "response": "The Greek source describes routine identification and interception.",
+    "uncertainty": "These are national reporting figures, not independently verified individual tracks. Exact locations and intent are not established.",
+    "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+    "provenance": "Direct review of the original Greek daily table.",
+    "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+    "reported_UAVs": 4,
+    "reported_airspace_violations": 2,
+    "reported_FIR_infractions": 4,
+    "sources": [
+      "U575"
+    ]
   }
 ]

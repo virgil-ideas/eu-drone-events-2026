@@ -5466,7 +5466,7 @@
     "title": "Mesaje RO-Alert trimise în trei județe din nordul țării. A fost detectată o „țintă aeriană”",
     "url": "https://hotnews.ro/mesaje-ro-alert-trimise-in-trei-judete-din-nordul-tarii-a-fost-detectata-o-tinta-aeriana-ce-au-raportat-pilotii-de-pe-f-16-2433293",
     "dateLabel": "2026-12-15",
-    "audit": "Rolling report, updated 22:40 local in the version reviewed. Quotes MApN’s initial possible weather-balloon assessment, the subsequent monitoring over Romania and the statement that a second similar object entered national airspace. Suceava RO-Alert at 22:09 local. The original ministry notice was not located in the ministry’s public press archive at review."
+    "audit": "Rolling report updated at 00:42 EET on 16 December. Quotes the ministry on both reported entries, possible weather-balloon identification and the first object’s radar contact being lost. The 22:09 EET time refers to the Suceava warning."
   },
   "U579": {
     "id": "U579",
@@ -5475,5 +5475,61 @@
     "url": "https://agerpres.ro/social/2026/12/15/mapn-ro-alert-transmis-in-judetele-maramures-cluj-si-bistrita-nasaud-privind-o-tinta-aeriana-la-nord--1622764",
     "dateLabel": "2026-12-15",
     "audit": "Quotes the ministry’s initial radar detection in Ukrainian airspace and pilots’ provisional possible weather-balloon assessment. Same underlying ministry statement as the initial HotNews report; not independent object identification."
+  },
+  "U580": {
+    "id": "U580",
+    "publisher": "OnAlert",
+    "title": "Greek daily airspace figures for 15 December 2026",
+    "url": "https://www.onalert.gr/ellinotourkika/sto-kokkino-oi-tourkikes-prokliseis-sto-aigaio-paraviaseis-apo-f-4-kai-oplismena-f-16-emplokes-me-ellinika-maxitika/840392/",
+    "dateLabel": "2026-12-15",
+    "audit": "Reproduces HNDGS figures: four UAVs, four UAV-attributed national-airspace violations and four UAV-attributed FIR infringements. The figures of nine and six include crewed aircraft."
+  },
+  "U581": {
+    "id": "U581",
+    "publisher": "Makedonia",
+    "title": "Greek military tallies for 15 December 2026",
+    "url": "https://www.emakedonia.gr/oplismena-toyrkika-f-16-sto-aigaio-dyo-emplokes-me-ellinika-machitika-837763",
+    "dateLabel": "2026-12-15",
+    "audit": "Same underlying military tally as OnAlert; not independent tracking."
+  },
+  "U582": {
+    "id": "U582",
+    "publisher": "HotNews",
+    "title": "Defence minister describes both reported aerial objects as balloons",
+    "url": "https://hotnews.ro/ministrul-apararii-despre-alertele-aeriene-din-aceasta-seara-doua-baloane-au-intrat-in-tara-zboara-cu-viteza-vantului-nu-e-niciun-pericol-2433454",
+    "dateLabel": "2026-12-15",
+    "audit": "Reports the minister’s broadcast remarks. No verified recovery or operator."
+  },
+  "U583": {
+    "id": "U583",
+    "publisher": "AGERPRES",
+    "title": "MApN says radar contact with the first object was lost over southern Dolj",
+    "url": "https://agerpres.ro/social/2026/12/15/mapn-balonul-intrat-in-spatiul-aerian-al-romaniei-prin-maramures-a-disparut-de-pe-radare-in-sudul-ju--1622796",
+    "dateLabel": "2026-12-15",
+    "audit": "Quotes the ministry’s official Facebook statement; warnings ended in three counties."
+  },
+  "U584": {
+    "id": "U584",
+    "publisher": "Bulgarian Ministry of Transport and Communications",
+    "title": "Official end of the HS Dignity search and rescue operation",
+    "url": "https://www.mtc.government.bg/bg/category/1/obyaven-e-oficialen-kray-na-operaciyata-po-trsene-i-spasyavane-na-moryaci-ot-porazeniya-v-cherno-more-korab-hs-dignity",
+    "dateLabel": "2026-10-14",
+    "audit": "Search resumed on 14 October and was declared ended after the weather worsened. No new outcome for missing crew established."
+  },
+  "U585": {
+    "id": "U585",
+    "publisher": "Bulgarian Ministry of Transport and Communications",
+    "title": "ABLE left Bulgaria’s exclusive economic zone",
+    "url": "https://www.mtc.government.bg/bg/category/1/korabt-able-napusna-blgarskata-izklyuchitelna-ikonomicheska-zona",
+    "dateLabel": "2026-10-14",
+    "audit": "Confirms ABLE carried 5,985 tonnes of barley from Romania to Türkiye and its crew was rescued; does not state cargo was lost."
+  },
+  "U586": {
+    "id": "U586",
+    "publisher": "Bulgarian Ministry of Transport and Communications",
+    "title": "Technical information on vessels affected in Bulgarian maritime areas",
+    "url": "https://www.mtc.government.bg/en/category/1/technical-information-vessels-affected-and-those-provided-assistance-maritime-areas-republic-bulgaria-over-past-24-hours",
+    "dateLabel": "2026-10-13",
+    "audit": "Separate accounts of CHELSEA 3 and HS Dignity; both ships were in ballast. Distance references should not be merged with the differently described strike and sinking positions in other accounts."
   }
 }
