@@ -5434,7 +5434,7 @@
     "title": "December 2026 Greek daily airspace table",
     "url": "https://geetha.mil.gr/dekemvrios-2026-stoicheia-ana-imera-paraviaseon-eech-kai-paravaseon-kek-icao/",
     "dateLabel": "2026-12-02",
-    "audit": "Greek edition, directly read on 15 December. The browser view had rows through 13 December. Uses separate columns for total aircraft, UAVs, FIR rule infringements and national-airspace violations; mixed-aircraft totals are not broken down by platform."
+    "audit": "Greek edition, directly read on 15 December. The browser view had rows through 13 December. Uses separate columns for total aircraft, UAVs, FIR rule infringements and national-airspace violations; mixed-aircraft totals are not broken down by platform. Reopened 17 December: table runs through 15 December. The 14 December row has eight UAVs as all aircraft and eight each of national violations and FIR infringements. The 15 December mixed row has three UAVs among seven aircraft; nine national violations and six FIR infringements are totals across aircraft."
   },
   "U574": {
     "id": "U574",
@@ -5547,5 +5547,29 @@
     "url": "https://agerpres.ro/social/2026/12/16/update-mesaj-ro-alert-pentru-populatia-din-brasov-ca-urmare-a-observarii-unei-tinte-aeriene--1622821",
     "dateLabel": "2026-12-16",
     "audit": "Cites ISU Brașov: the 00:34 EET all-clear applied to Brașov, Mureș and Harghita; not a nationwide all-clear."
+  },
+  "U589": {
+    "id": "U589",
+    "publisher": "Restart News, citing the Mehedinți prefect",
+    "title": "Braniștea intervention ended and evacuated residents could return",
+    "url": "https://restartnews.ro/2026/12/16/interventia-din-branistea-s-a-incheiat-elementul-provenit-de-la-racheta-lansata-de-f-16-a-fost-recuperat-iar-localnicii-s-au-intors-acasa/",
+    "dateLabel": "2026-12-16",
+    "audit": "Attributes the account to the prefect. Defence specialists recovered a fragment from the Romanian interception, not identified as part of either aerial object. Evacuated residents could return. Original prefecture notice not independently located."
+  },
+  "U590": {
+    "id": "U590",
+    "publisher": "Actual Mehedinți",
+    "title": "Defence specialists recovered the Braniștea fragment; evacuated residents returned",
+    "url": "https://www.actualmehedinti.ro/din-judet/mapn-a-recuperat-fragmentul-de-racheta-din-mehedinti-localnicii-evacuati-s-au-intors-acasa/",
+    "dateLabel": "2026-12-16",
+    "audit": "Reproduces substantially the same account as U589; not an independent technical identification."
+  },
+  "U591": {
+    "id": "U591",
+    "publisher": "Latvian National Armed Forces (NBS)",
+    "title": "NBS statement on the uncrewed aircraft found in Liepna parish",
+    "url": "https://www.mil.lv/en/node/7388",
+    "dateLabel": "2026-10-24",
+    "audit": "Police confirmed the recovered object was a UAV; possible 18 October fall remained under investigation. NBS says that information at the time did not meet the threshold for a cell-broadcast warning about the Liepna object."
   }
 }
