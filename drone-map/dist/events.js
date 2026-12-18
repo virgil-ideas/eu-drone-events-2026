@@ -6645,15 +6645,19 @@ window.DRONE_DATA = {
       "circumstances": "Italian NATO fighter engaged drone.",
       "payload": "Lithuanian Defence Minister Robertas Kaunas said the drone carried an explosive, Reuters reported on 15 September; independent forensic findings were not reviewed.",
       "impact": "No casualties reported",
-      "response": "Italian NATO aircraft shot it down; Lithuanian authorities examined debris/electronics.",
+      "response": "Italian NATO aircraft shot it down; Lithuanian authorities examined debris/electronics. LT72 issued yellow warnings for Vilnius-area municipalities (00:08) and Kaunas County (00:21) and a white all-clear at 00:32 on 15 September, all local time.",
       "uncertainty": "Russian-type identification and intended-target assessment distinguished from proof of deliberate attack on Lithuania.",
       "deduplication": "Initial story dated 14 September and update 16 September concern same shoot-down.",
       "provenance": "Prior research; Reuters September 15 syndicated full body rechecked on 12 November for the explosive-payload statement.",
-      "sourceReferences": "[S49][S49]; [S50][S50]; [U283][U283]",
+      "sourceReferences": "[S49][S49]; [S50][S50]; [U283][U283]; [U593][U593]; [U594][U594]; [U595][U595]; [U596][U596]",
       "sources": [
         "S49",
         "S50",
-        "U283"
+        "U283",
+        "U593",
+        "U594",
+        "U595",
+        "U596"
       ],
       "startDate": "2026-09-15",
       "title": "Lithuania · near Pratkūnai",
@@ -6669,7 +6673,8 @@ window.DRONE_DATA = {
       "stages": [
         "shotdown",
         "flight",
-        "recovery"
+        "recovery",
+        "alert"
       ],
       "classificationNote": "",
       "recordClass": "event",
@@ -7276,7 +7281,8 @@ window.DRONE_DATA = {
         }
       ],
       "stages": [
-        "flight"
+        "flight",
+        "alert"
       ],
       "classificationNote": "Flight category: confirmed airspace entry. Radar loss is not a crash finding, and aircraft launches do not establish an armed engagement.",
       "positionNote": "Approximate regional anchor between the named localities; not an exact track, border crossing or impact location.",
@@ -7366,7 +7372,8 @@ window.DRONE_DATA = {
         }
       ],
       "stages": [
-        "flight"
+        "flight",
+        "alert"
       ],
       "classificationNote": "Flight category for confirmed airspace entry. Radar contact loss does not establish a crash; fighter launches do not establish an armed engagement.",
       "positionNote": "Rounded regional anchor between the named localities, not an exact radar track, crossing or impact point.",
@@ -8590,7 +8597,8 @@ window.DRONE_DATA = {
       "category": "flight",
       "stages": [
         "flight",
-        "shotdown"
+        "shotdown",
+        "alert"
       ],
       "recordClass": "event",
       "recordType": "reported_cross_border_incursion",
@@ -8633,7 +8641,8 @@ window.DRONE_DATA = {
       "title": "Northeast of Sulina · 17:38 incursion",
       "category": "flight",
       "stages": [
-        "flight"
+        "flight",
+        "alert"
       ],
       "recordClass": "event",
       "recordType": "reported_cross_border_incursion",
@@ -8677,7 +8686,8 @@ window.DRONE_DATA = {
       "category": "flight",
       "stages": [
         "flight",
-        "shotdown"
+        "shotdown",
+        "alert"
       ],
       "recordClass": "event",
       "recordType": "reported_cross_border_incursion",
@@ -10047,7 +10057,8 @@ window.DRONE_DATA = {
       "categories": "National-airspace incursion",
       "category": "flight",
       "stages": [
-        "flight"
+        "flight",
+        "alert"
       ],
       "positions": [
         {
@@ -10069,12 +10080,13 @@ window.DRONE_DATA = {
       "uncertainty": "Official confirmation of entry, not of attribution, engagement or crash. End of warnings does not establish final drone fate.",
       "deduplication": "One evening occurrence with two reported UAVs. Individual drones, launches and alerts are not separate event rows without distinct-episode evidence. Separate from September 8 northeastern Romania record E056.",
       "provenance": "MApN release 352 of 31 October, reviewed 1 November during a partial EU27 check. Airport-disruption follow-up checked against AGERPRES on 2 November.",
-      "classificationNote": "Flight only: launches do not establish weapons engagement, and last observation does not establish a crash.",
-      "sourceReferences": "[U207][U207]; [U211][U211]; [U551][U551]",
+      "classificationNote": "Flight with a secondary civil-warning stage; neither aircraft launches nor warnings establish a weapons engagement or crash.",
+      "sourceReferences": "[U207][U207]; [U211][U211]; [U551][U551]; [U597][U597]",
       "sources": [
         "U207",
         "U211",
-        "U551"
+        "U551",
+        "U597"
       ],
       "page": "events/2026-10-31-two-drone-entries-northeastern-romania/"
     },
@@ -11985,13 +11997,13 @@ window.DRONE_DATA = {
       "route": "Manager reports LPG loaded at Alexandria, Egypt, bound for Midia, Romania; no drone route established.",
       "circumstances": "Bulgarian authorities located an overturned vessel presumed to be GAS HUSKY and a nearby life raft. AP, citing Maritime.bg, reports the rescued captain saying four drones hit the vessel, while explicitly noting no official confirmation of the cause. Separate media attribute a drone-strike claim to the Romanian Naval Authority; its original statement was not located. Stealth Maritime, in a statement reproduced by Naftemporiki, says the vessel was struck early on 17 November in Bulgaria’s EEZ, without identifying the mechanism; its condition was unknown to the manager at the time. In an 18:06 report, Maritime.bg cites an unnamed source at the Greece-based management company alleging a combined surface- and aerial-drone attack; this more specific mechanism is not independently confirmed. In a bTV interview published 18 November, Varna governor Mario Smurkov asserted four impacts but described contradictory sailors’ accounts and said the drone types were not confirmed. Reuters’ 18 November dispatch additionally cites two unnamed maritime-security sources attributing the casualty to an unmanned-system strike; the governor reiterates four impacts without identifying drone types. In a signed 18 November SEC filing, owner StealthGas says its vessel was struck approximately 50 miles off Bulgaria; the filing does not identify a weapon. The owner’s 25 November results release reiterates that the ship was hit, crew evacuated and the company was cooperating with insurers. Separately, on the same day’s results call, CEO Harry Vafias described a drone as most likely, without establishing the cause. In interviews published by POLITICO on 2 December, crew members said they believed four maritime drones hit GAS HUSKY. The accounts do not confirm the cause or identify an operator.",
       "payload": "Alleged drone payload unknown. Bulgarian transport ministry reports 3400 tonnes of propane-butane cargo; cargo is not a drone payload.",
-      "impact": "All 19 crew rescued. At 10:50 UTC the primary warning described 45-degree listing, submerged bridge and an unmanned drifting vessel. This does not establish complete sinking, despite early reports. BNR reports two sailors to hospital and no pollution recorded at the briefing. In the 18 November morning bTV report, the governor said the vessels had not yet sunk and no pollution had been detected; this is a dated assessment, not a guarantee of later condition. The 18 November Reuters report describes the vessel as sunk, without a newer observation timestamp to reconcile the earlier reports. Bulgarian NAVWARN 858/26 gives a later observation at 13:30 UTC on 19 November: the vessel was listing about 45 degrees, bridge submerged, drifting without crew or control. This is not a final-condition or cause determination. NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism. Bulgarian NAVWARN 871/26 reports that at 11:00 UTC on 27 November the vessel was still adrift east of Cape Emine, listing 45 degrees with its bridge submerged, uncrewed and uncontrolled. That confirms a later navigation hazard, not complete sinking or drone causation.",
+      "impact": "All 19 crew rescued. At 10:50 UTC the primary warning described 45-degree listing, submerged bridge and an unmanned drifting vessel. This does not establish complete sinking, despite early reports. BNR reports two sailors to hospital and no pollution recorded at the briefing. In the 18 November morning bTV report, the governor said the vessels had not yet sunk and no pollution had been detected; this is a dated assessment, not a guarantee of later condition. The 18 November Reuters report describes the vessel as sunk, without a newer observation timestamp to reconcile the earlier reports. Bulgarian NAVWARN 858/26 gives a later observation at 13:30 UTC on 19 November: the vessel was listing about 45 degrees, bridge submerged, drifting without crew or control. This is not a final-condition or cause determination. NAVWARN 865/26 reports that at 12:38 UTC on 21 November, GAS HUSKY was still uncrewed and adrift, heavily listing and with its bridge submerged. The observation does not establish a sinking or the original mechanism. Bulgarian NAVWARN 871/26 reports that at 11:00 UTC on 27 November the vessel was still adrift east of Cape Emine, listing 45 degrees with its bridge submerged, uncrewed and uncontrolled. That confirms a later navigation hazard, not complete sinking or drone causation. Philippine Migrant Workers Secretary Hans Leo Cacdac reported two minor injuries among the 19 rescued, as quoted by the Philippine News Agency on 19 November.",
       "response": "Bulgarian air and maritime agencies mounted rescue; crew evacuated by helicopter to Chaika naval airbase. Transport ministry says search and rescue ended 13:15 local. Navigation warning remains distinct from rescue completion. Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review.",
       "uncertainty": "Drone involvement, weapon type, operator and precise attack time/location remain unconfirmed. No established link to BETUL 8 or other Black Sea casualties. EEZ is not equivalent to territorial waters; no EU territorial incursion established. The anonymous-source combined USV/UAV account is distinct from the public manager statement; neither drone types nor coordination are independently established. The governor’s four-impact account does not independently establish four drones or the anonymous-source combined mechanism.",
       "deduplication": "One separate GAS HUSKY casualty, not BETUL 8; beacon, rescue and later casualty observation are stages of one occurrence.",
       "provenance": "Primary transport-ministry statements and VTMIS NAVWARN 854/26 read 17 November 2026; BNR updated briefing and media-attributed ANR claim separately reviewed. Updated AP account of captain’s four-drone claim reviewed 17 November; original Maritime.bg inaccessible. Primary NAVWARN854/26 rechecked unchanged. Manager statement reproduced by Naftemporiki reviewed 17 November; does not confirm drone mechanism or final condition. Maritime.bg18:06 anonymous management-source report read via indexed text; no independent corroboration of combined mechanism located. Governor interview reported by bTV18November reviewed as attributed follow-up, not a new occurrence. Reuters follow-up reviewed 19 November via The Star; same occurrence. Primary NAVWARN 858/26 read for its dated 19 November follow-up. Read issuer NAVWARN 865/26 and its dated archive on 22 November. Philippine crew-welfare reporting reviewed 24 November; not a newer hull observation. The 26 November Manila Times report supplies an attributed airport send-off and expected arrivals, not a new hull observation. Bulgarian-language VTMIS NAVWARN 871/26 and its dated archive were read on 30 November; condition dated 27 November, distinct from the casualty position. The owner’s signed 18 November filing, 25 November release and 25 November earnings-call remarks were reviewed on 1 December; the company’s exclusion of the ship from fleet employment does not establish sinking. The 2 December POLITICO interviews were reviewed through a linked English extract and credited reproduction.",
       "classificationNote": "Provisional offshore candidate, Alert/other; confirmed maritime casualty is not a confirmed drone strike.",
-      "sourceReferences": "[U360][U360]; [U361][U361]; [U362][U362]; [U363][U363]; [U364][U364]; [U365][U365]; [U366][U366]; [U367][U367]; [U378][U378]; [U395][U395]; [U408][U408]; [U423][U423]; [U447][U447]; [U488][U488]; [U517][U517]; [U518][U518]; [U521][U521]; [U522][U522]; [U523][U523]; [U542][U542]",
+      "sourceReferences": "[U360][U360]; [U361][U361]; [U362][U362]; [U363][U363]; [U364][U364]; [U365][U365]; [U366][U366]; [U367][U367]; [U378][U378]; [U395][U395]; [U408][U408]; [U423][U423]; [U447][U447]; [U488][U488]; [U517][U517]; [U518][U518]; [U521][U521]; [U522][U522]; [U523][U523]; [U542][U542]; [U600][U600]",
       "sources": [
         "U360",
         "U361",
@@ -12012,7 +12024,8 @@ window.DRONE_DATA = {
         "U521",
         "U522",
         "U523",
-        "U542"
+        "U542",
+        "U600"
       ],
       "casualties": true,
       "page": "events/2026-11-17-gas-husky-offshore-casualty-unconfirmed-drone-claim-bulgaria/"
@@ -13853,15 +13866,15 @@ window.DRONE_DATA = {
       "vehicle": "Pilots identified the first object as a high-altitude balloon-like device. The ministry described the second object as similar. Neither was confirmed as a drone and their purpose was not established.",
       "attribution": "Origin, operator, intended target and intent not established. Initial detection in Ukrainian airspace does not establish origin.",
       "route": "No independently established flight path. MApN first reported the initial object in Ukrainian airspace and subsequently reported monitoring it over Romania. The ministry confirmed a second object entered Romanian airspace.",
-      "circumstances": "Romania’s defence ministry confirmed that two aerial objects entered national airspace and that authorities issued RO-Alerts in multiple counties.",
+      "circumstances": "Romania’s defence ministry confirmed that two aerial objects entered national airspace. Its chronology names 14 counties in 13 warning entries, with some warnings limited to parts of counties. That is not a count of separate broadcasts or phones reached.",
       "payload": "Unknown.",
-      "impact": "Civil-protection warnings were issued. Residents near a fragment found in Braniștea on 16 December were evacuated as a precaution and later allowed to return, according to the Mehedinți prefect’s account as reported by local media. No damage or injury was established in the sources reviewed.",
+      "impact": "Civil-protection warnings were issued. Residents near a fragment found in Braniștea on 16 December were evacuated as a precaution and later allowed to return, according to the Mehedinți prefect’s account as reported by local media. No damage or injury was established in the sources reviewed. ISU Prahova spokesperson Andreea Ursachi told Euronews România the bangs in and around Ploiești prompted more than 70 calls to 112; crews checked the area, including refineries, and found no emergency.",
       "response": "The defence ministry said Romanian forces shot down the first object near Cujmir, Mehedinți, on 15 December. The second object disappeared from radar east of Caracal early on 16 December. Reconnaissance was ordered. The 00:34 EET all-clear applied to Brașov, Mureș and Harghita only. The ministry attributed the bangs in Ploiești to Romanian aircraft, not an impact. On 16 December defence specialists recovered a fragment from Romania’s interception in Braniștea, according to the prefect’s account reported by Restart News.",
       "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent or attribution. The Braniștea fragment was attributed to the Romanian interception, not identified as part of either aerial object. The second object’s fate remains unknown.",
       "deduplication": "One linked civil-protection alert sequence with two reported objects. Do not count as two mapped events or two drone incursions.",
       "provenance": "Romanian defence ministry after-action release No. 413, published 16 December, supersedes earlier reporting on the first object’s outcome. Regional all-clear reported by AGERPRES citing ISU Brașov.",
       "classificationNote": "Purple marks the confirmed shoot-down of one balloon-like object. The RO-Alerts and both objects remain one linked airspace episode. This is not a confirmed drone incursion, drone shoot-down or attack.",
-      "sourceReferences": "[U587][U587]; [U588][U588]; [U589][U589]; [U590][U590]; [U578][U578]; [U579][U579]; [U582][U582]; [U583][U583]",
+      "sourceReferences": "[U587][U587]; [U588][U588]; [U589][U589]; [U590][U590]; [U578][U578]; [U579][U579]; [U582][U582]; [U583][U583]; [U598][U598]; [U599][U599]",
       "sources": [
         "U587",
         "U588",
@@ -13870,7 +13883,9 @@ window.DRONE_DATA = {
         "U578",
         "U579",
         "U582",
-        "U583"
+        "U583",
+        "U598",
+        "U599"
       ],
       "page": "events/2026-12-15-ro-alert-unidentified-aerial-objects-romania/"
     },
@@ -13918,6 +13933,52 @@ window.DRONE_DATA = {
         "U581"
       ],
       "page": "events/2026-12-15-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N266",
+      "title": "Aegean · 16 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-16",
+      "dateLabel": "16 December 2026",
+      "dateBasis": "Greek local date in the HNDGS monthly table, read on 18 December.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean, per the HNDGS archive.",
+      "status": "Greek military daily figures in the HNDGS archive",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 37.5,
+          "lng": 26.0,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "6 UAVs; all aircraft listed that day were UAVs.",
+      "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+      "route": "Not established.",
+      "circumstances": "HNDGS reports 6 UAVs, 9 national-airspace violations and 7 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
+      "uncertainty": "The directly reviewed HNDGS table gives 6 UAVs, 9 national-airspace violations and 7 FIR infringements. Earlier press figures gave 4 UAVs, 9 national-airspace violations and 5 FIR infringements for the same date. Reason for discrepancy and exact tracks not established.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "HNDGS December 2026 Greek edition, 16 December row directly read 18 December; earlier press figures retained as source history.",
+      "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+      "reported_UAVs": 6,
+      "reported_airspace_violations": 9,
+      "reported_FIR_infractions": 7,
+      "sourceReferences": "[U573][U573]; [U592][U592]",
+      "sources": [
+        "U573",
+        "U592"
+      ],
+      "page": "events/2026-12-16-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -14170,16 +14231,17 @@ window.DRONE_DATA = {
     {
       "id": "NA009",
       "countries": "Romania and Bulgaria (offshore)",
-      "dateLabel": "18 November 2026 IBF list",
+      "dateLabel": "18 November 2026 IBF list; 27 November update",
       "vehicle": "Commercial shipping and crews covered by applicable IBF agreements.",
       "status": "Non-additive maritime safety and labour context",
       "attribution": "International Bargaining Forum, Designation 6 / Chart 3.",
       "circumstances": "The revised High Risk Area extends offshore off Romania and Bulgaria, excluding their 12-nautical-mile coastal strip. For covered seafarers, benefits include transit-duration bonus pay and the right to decline passage.",
-      "uncertainty": "Designation is contractual, not a territorial claim, prohibition on navigation, attack count, or finding on any vessel’s fate or attack cause. The list prints inconsistent validity dates; no designation expiry established here.",
+      "uncertainty": "Contractual designation, not a territorial claim, navigation prohibition, attack count or finding on any vessel. The 27 November version continues to 23 January 2027, with further extension subject to mutual consent.",
       "deduplication": "Context only. Do not add another incident, infer linkage between vessels, or use this boundary as a strike position.",
-      "sourceReferences": "[U409][U409]",
+      "sourceReferences": "[U409][U409]; [U601][U601]",
       "sources": [
-        "U409"
+        "U409",
+        "U601"
       ]
     },
     {
@@ -19802,9 +19864,89 @@ window.DRONE_DATA = {
       "url": "https://www.mil.lv/en/node/7388",
       "dateLabel": "2026-10-24",
       "audit": "Police confirmed the recovered object was a UAV; possible 18 October fall remained under investigation. NBS says that information at the time did not meet the threshold for a cell-broadcast warning about the Liepna object."
+    },
+    "U592": {
+      "id": "U592",
+      "publisher": "Flight",
+      "title": "Early report on the 16 December Aegean UAV tally",
+      "url": "https://flight.com.gr/tourkika-uav-aigaio-ennea-paraviaseis-16-dekemvriou-2026/",
+      "dateLabel": "17 December 2026",
+      "audit": "Attributes 4 UAVs, 9 national-airspace violations and 5 FIR infringements to HNDGS. The directly reviewed monthly table gives 6, 9 and 7 respectively; the reason for the discrepancy is not established."
+    },
+    "U593": {
+      "id": "U593",
+      "publisher": "LT72",
+      "title": "Yellow air-danger notice for Vilnius-area municipalities",
+      "url": "https://lt72.lt/del-galimai-dromu-geltona-2/",
+      "dateLabel": "15 September 2026",
+      "audit": "Public notice at 00:08 local on 15 September."
+    },
+    "U594": {
+      "id": "U594",
+      "publisher": "LT72",
+      "title": "Yellow air-danger notice for Kaunas County",
+      "url": "https://lt72.lt/?p=35449",
+      "dateLabel": "15 September 2026",
+      "audit": "Public notice at 00:21 local on 15 September."
+    },
+    "U595": {
+      "id": "U595",
+      "publisher": "LT72",
+      "title": "White all-clear for the Vilnius-area and Kaunas warnings",
+      "url": "https://lt72.lt/oro-pavojaus-nera-balta-2/",
+      "dateLabel": "15 September 2026",
+      "audit": "Original all-clear at 00:32 local, distinct from times in reproductions."
+    },
+    "U596": {
+      "id": "U596",
+      "publisher": "LRT, citing the National Crisis Management Centre",
+      "title": "Probable air danger declared in Vilnius County",
+      "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3052419/vilniaus-apskrityje-skelbiamas-tiketinas-oro-pavojus",
+      "dateLabel": "15 September 2026",
+      "audit": "Links warnings to the same overnight episode, not a separate incursion."
+    },
+    "U597": {
+      "id": "U597",
+      "publisher": "Romanian General Inspectorate for Emergency Situations",
+      "title": "RO-Alert warnings in several counties",
+      "url": "https://igsu.ro/comunicate-de-presa/avertizare-ro-alert-in-mai-multe-judete-4262",
+      "dateLabel": "31 October 2026",
+      "audit": "Official notices name Iași, Neamț, Vaslui, Botoșani, Bacău and Suceava; not a count of aircraft."
+    },
+    "U598": {
+      "id": "U598",
+      "publisher": "Euronews România, interviewing ISU Prahova",
+      "title": "Ploiești bangs prompted more than 70 calls to 112",
+      "url": "https://www.euronews.ro/articole/ce-a-produs-zgomotul-auzit-in-ploiesti-marti-seara-explicatiile-ministerului-apar",
+      "dateLabel": "16 December 2026",
+      "audit": "ISU spokesperson Andreea Ursachi describes the calls and checks in and around Ploiești. No emergency was reported from the checks."
+    },
+    "U599": {
+      "id": "U599",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "English release No. 248: after-action account of the two unidentified aerial objects",
+      "url": "https://english.mapn.ro/cpresa/6928_Press-Release",
+      "dateLabel": "16 December 2026",
+      "audit": "Official English counterpart of Romanian release 413 (U587), not independent corroboration."
+    },
+    "U600": {
+      "id": "U600",
+      "publisher": "Philippine News Agency, interviewing the Migrant Workers Secretary",
+      "title": "Secretary Cacdac reports two minor injuries among 19 rescued GAS HUSKY crew",
+      "url": "https://www.pna.gov.ph/article/dmw-19-filipino-seafarers-rescued-in-black-sea-drone-attack",
+      "dateLabel": "19 November 2026",
+      "audit": "Crew and injury account attributed to Secretary Hans Leo Cacdac; tentative strike and sinking wording does not settle cause or later hull condition."
+    },
+    "U601": {
+      "id": "U601",
+      "publisher": "International Bargaining Forum via ITF Seafarers",
+      "title": "27 November 2026 list of designated risk areas, Designation 6",
+      "url": "https://www.itfseafarers.org/en/resources/ibf-warlike-and-high-risk-areas",
+      "dateLabel": "27 November 2026",
+      "audit": "Designation 6 in the linked English list, printed page 9, continues to 23 January 2027 with further extension subject to mutual consent. Contractual protections, not a navigation closure."
     }
   },
-  "cutoff": "2026-12-15",
+  "cutoff": "2026-12-16",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

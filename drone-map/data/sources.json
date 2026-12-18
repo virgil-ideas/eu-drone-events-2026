@@ -5571,5 +5571,85 @@
     "url": "https://www.mil.lv/en/node/7388",
     "dateLabel": "2026-10-24",
     "audit": "Police confirmed the recovered object was a UAV; possible 18 October fall remained under investigation. NBS says that information at the time did not meet the threshold for a cell-broadcast warning about the Liepna object."
+  },
+  "U592": {
+    "id": "U592",
+    "publisher": "Flight",
+    "title": "Early report on the 16 December Aegean UAV tally",
+    "url": "https://flight.com.gr/tourkika-uav-aigaio-ennea-paraviaseis-16-dekemvriou-2026/",
+    "dateLabel": "17 December 2026",
+    "audit": "Attributes 4 UAVs, 9 national-airspace violations and 5 FIR infringements to HNDGS. The directly reviewed monthly table gives 6, 9 and 7 respectively; the reason for the discrepancy is not established."
+  },
+  "U593": {
+    "id": "U593",
+    "publisher": "LT72",
+    "title": "Yellow air-danger notice for Vilnius-area municipalities",
+    "url": "https://lt72.lt/del-galimai-dromu-geltona-2/",
+    "dateLabel": "15 September 2026",
+    "audit": "Public notice at 00:08 local on 15 September."
+  },
+  "U594": {
+    "id": "U594",
+    "publisher": "LT72",
+    "title": "Yellow air-danger notice for Kaunas County",
+    "url": "https://lt72.lt/?p=35449",
+    "dateLabel": "15 September 2026",
+    "audit": "Public notice at 00:21 local on 15 September."
+  },
+  "U595": {
+    "id": "U595",
+    "publisher": "LT72",
+    "title": "White all-clear for the Vilnius-area and Kaunas warnings",
+    "url": "https://lt72.lt/oro-pavojaus-nera-balta-2/",
+    "dateLabel": "15 September 2026",
+    "audit": "Original all-clear at 00:32 local, distinct from times in reproductions."
+  },
+  "U596": {
+    "id": "U596",
+    "publisher": "LRT, citing the National Crisis Management Centre",
+    "title": "Probable air danger declared in Vilnius County",
+    "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3052419/vilniaus-apskrityje-skelbiamas-tiketinas-oro-pavojus",
+    "dateLabel": "15 September 2026",
+    "audit": "Links warnings to the same overnight episode, not a separate incursion."
+  },
+  "U597": {
+    "id": "U597",
+    "publisher": "Romanian General Inspectorate for Emergency Situations",
+    "title": "RO-Alert warnings in several counties",
+    "url": "https://igsu.ro/comunicate-de-presa/avertizare-ro-alert-in-mai-multe-judete-4262",
+    "dateLabel": "31 October 2026",
+    "audit": "Official notices name Iași, Neamț, Vaslui, Botoșani, Bacău and Suceava; not a count of aircraft."
+  },
+  "U598": {
+    "id": "U598",
+    "publisher": "Euronews România, interviewing ISU Prahova",
+    "title": "Ploiești bangs prompted more than 70 calls to 112",
+    "url": "https://www.euronews.ro/articole/ce-a-produs-zgomotul-auzit-in-ploiesti-marti-seara-explicatiile-ministerului-apar",
+    "dateLabel": "16 December 2026",
+    "audit": "ISU spokesperson Andreea Ursachi describes the calls and checks in and around Ploiești. No emergency was reported from the checks."
+  },
+  "U599": {
+    "id": "U599",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "English release No. 248: after-action account of the two unidentified aerial objects",
+    "url": "https://english.mapn.ro/cpresa/6928_Press-Release",
+    "dateLabel": "16 December 2026",
+    "audit": "Official English counterpart of Romanian release 413 (U587), not independent corroboration."
+  },
+  "U600": {
+    "id": "U600",
+    "publisher": "Philippine News Agency, interviewing the Migrant Workers Secretary",
+    "title": "Secretary Cacdac reports two minor injuries among 19 rescued GAS HUSKY crew",
+    "url": "https://www.pna.gov.ph/article/dmw-19-filipino-seafarers-rescued-in-black-sea-drone-attack",
+    "dateLabel": "19 November 2026",
+    "audit": "Crew and injury account attributed to Secretary Hans Leo Cacdac; tentative strike and sinking wording does not settle cause or later hull condition."
+  },
+  "U601": {
+    "id": "U601",
+    "publisher": "International Bargaining Forum via ITF Seafarers",
+    "title": "27 November 2026 list of designated risk areas, Designation 6",
+    "url": "https://www.itfseafarers.org/en/resources/ibf-warlike-and-high-risk-areas",
+    "dateLabel": "27 November 2026",
+    "audit": "Designation 6 in the linked English list, printed page 9, continues to 23 January 2027 with further extension subject to mutual consent. Contractual protections, not a navigation closure."
   }
 }

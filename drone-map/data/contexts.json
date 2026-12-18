@@ -242,17 +242,18 @@
   {
     "id": "NA009",
     "countries": "Romania and Bulgaria (offshore)",
-    "dateLabel": "18 November 2026 IBF list",
+    "dateLabel": "18 November 2026 IBF list; 27 November update",
     "vehicle": "Commercial shipping and crews covered by applicable IBF agreements.",
     "status": "Non-additive maritime safety and labour context",
     "attribution": "International Bargaining Forum, Designation 6 / Chart 3.",
     "circumstances": "The revised High Risk Area extends offshore off Romania and Bulgaria, excluding their 12-nautical-mile coastal strip. For covered seafarers, benefits include transit-duration bonus pay and the right to decline passage.",
-    "uncertainty": "Designation is contractual, not a territorial claim, prohibition on navigation, attack count, or finding on any vessel’s fate or attack cause. The list prints inconsistent validity dates; no designation expiry established here.",
+    "uncertainty": "Contractual designation, not a territorial claim, navigation prohibition, attack count or finding on any vessel. The 27 November version continues to 23 January 2027, with further extension subject to mutual consent.",
     "deduplication": "Context only. Do not add another incident, infer linkage between vessels, or use this boundary as a strike position.",
     "sources": [
-      "U409"
+      "U409",
+      "U601"
     ],
-    "reviewedOn": "2026-11-21"
+    "reviewedOn": "2026-12-18"
   },
   {
     "id": "NA010",

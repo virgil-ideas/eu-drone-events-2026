@@ -629,7 +629,7 @@
       "The drone was identified as a Gerbera, a type used by Russia. On 16 September Lithuania’s president assessed that it had likely been intended for a Ukrainian target. A possible diversion by Ukrainian electronic warfare has been put forward to explain how it reached Lithuania, but that causal account is an assessment. Neither the Russian-type identification nor the intended-target assessment is proof of a deliberate attack on Lithuania.",
       "Lithuanian Defence Minister Robertas Kaunas said the drone carried an explosive, Reuters reported on 15 September. This is an attributed official statement; independent forensic findings and the exact explosive load were not reviewed. It does not establish a deliberate attack on Lithuania."
     ],
-    "basis": "fa62cfa314a08146"
+    "basis": "78dd1386531efbec"
   },
   "E059": {
     "slug": "2026-09-24-drone-explodes-crashes-solca-suceava-romania",
@@ -1242,7 +1242,7 @@
       "The ministry called it an aerial target; Digi24 reported it as a drone, and its model has not been established. Military radar confirmed a cross-border entry, but the operator and nationality are unresolved, and the ministry release did not attribute it to Russia. Loss of radar contact does not show where the target went, and no crash, shoot-down, explosion or recovery has been confirmed.",
       "Two Spanish F-18s on NATO enhanced air-policing duty and a Romanian IAR-330 SOCAT helicopter took off to monitor it. An RO-Alert warning went out for northern Tulcea County at 23:32, and the alert ended at 00:48 on 27 September. The release gave no casualty or damage assessment."
     ],
-    "basis": "a1d5804bbbb37a18"
+    "basis": "faf4c2832c9fdf67"
   },
   "N066": {
     "slug": "2026-09-27-possible-uav-airspace-ceatalchioi-somova-romania",
@@ -1253,7 +1253,7 @@
       "Radar confirmed the cross-border entry, but the object’s operator and nationality are unresolved. It was described as a probable drone, but that has not been confirmed, and its type is unknown. Loss of radar contact does not establish a crash, and no shoot-down, explosion or wreckage recovery has been reported.",
       "Two Romanian F-16s took off from Borcea. An RO-Alert warning was issued at 20:35 and the air alert ended at 22:05. A specialist search was announced for the morning of 28 September; its outcome has not been established. The incursion came the evening after a separate aerial target was tracked between Chilia Veche and Pardina."
     ],
-    "basis": "7a625f51df6ce19a"
+    "basis": "2a7032bf68dc6828"
   },
   "N067": {
     "slug": "2026-09-29-possible-drone-debris-insula-mare-brailei-romania",
@@ -1444,7 +1444,7 @@
       "The unidentified target returned to Ukrainian airspace, where Ukrainian air defence shot it down, according to the ministry. The Romanian map marker identifies the incursion area, not the later shoot-down site. Its UAV identity and operator remain unresolved.",
       "The all-clear came at 11:22. This is separate from the 06:39 alert that involved no Romanian entry and from the afternoon and evening incursions. No Romanian casualties or damage were reported."
     ],
-    "basis": "e63023fe4e48d98a"
+    "basis": "d23704d32cce8287"
   },
   "N084": {
     "slug": "2026-10-14-afternoon-airspace-incursion-northeast-sulina-romania",
@@ -1455,7 +1455,7 @@
       "Two Romanian F-16s launched and a RO-Alert was issued at 17:39. The air alert ended at 19:03. No weapons engagement, shoot-down, damage or casualties were reported.",
       "This is a separate afternoon incursion. The official statement establishes the crossing and duration, while identification as a UAV, its model and operator remain unresolved."
     ],
-    "basis": "02bcbe9b61994afb"
+    "basis": "92656642c243a988"
   },
   "N085": {
     "slug": "2026-10-14-evening-two-target-incursion-tulcea-black-sea-romania",
@@ -1466,7 +1466,7 @@
       "Two Spanish F-18s launched. Warnings were issued for Tulcea at 20:02 and eastern Galați at 20:33; the all-clear came at 21:14. The targets’ models and operators remain unresolved.",
       "Both targets are retained in one timed incursion record. Radar loss does not prove a crash or a strike on YARA J, whose separate incident is recorded as N086. A connection remains unproven, and the records should not be interpreted as a verified count of distinct drones."
     ],
-    "basis": "fdb7a1fadac5bf5c"
+    "basis": "9a0c187c734889bf"
   },
   "N086": {
     "slug": "2026-10-14-yara-j-suspected-drone-strike-fire-sulina-romania",
@@ -1916,7 +1916,7 @@
       "Four F-16s and an IAR-330 SOCAT launched, and public warnings ended at 19:19 local. This is one occurrence involving two drones, not two verified attacks. Operator, model, intent and targets remain unknown; the map anchor is approximate.",
       "According to Iași airport’s director, a Wizz Air arrival from Eindhoven was rerouted to Suceava during the temporary airspace closure. This disruption belongs to the same episode, not another incursion."
     ],
-    "basis": "f9b0ef7683eba57e"
+    "basis": "680fa18edc024847"
   },
   "N130": {
     "slug": "2026-11-01-drone-crosses-kraslava-ludza-latvia",
@@ -2323,7 +2323,7 @@
       "Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review. This does not establish the vessel’s final condition or the original cause.",
       "In interviews published by POLITICO on 2 December, crew members said they believed four maritime drones hit GAS HUSKY. The accounts do not confirm the cause or identify an operator."
     ],
-    "basis": "b4bbe19d7aa6dd65"
+    "basis": "4cd79bfb5b60933a"
   },
   "N179": {
     "slug": "2026-11-17-aegean-reported-turkish-uav-activity-greece",
@@ -3121,7 +3121,7 @@
     "summary": [
       "Romania’s defence ministry says one balloon-like object was shot down and the second disappeared from radar. Neither was confirmed as a drone."
     ],
-    "basis": "6270ccbabf07d84d"
+    "basis": "e0a5050023256041"
   },
   "N255": {
     "slug": "2026-12-15-reported-aegean-uav-activity-greece",
@@ -3221,5 +3221,14 @@
       "Greek daily figures for UAVs: 4 aircraft; 2 national-airspace violations; 4 separate Athens FIR infringements."
     ],
     "basis": "8f4e783868197f86"
+  },
+  "N266": {
+    "slug": "2026-12-16-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 16 December 2026",
+    "description": "HNDGS reports 6 UAVs, 9 national-airspace violations and 7 separate Athens FIR infringements.",
+    "summary": [
+      "HNDGS reports 6 UAVs, 9 national-airspace violations and 7 separate Athens FIR infringements."
+    ],
+    "basis": "02b45cbd27e788c8"
   }
 }
