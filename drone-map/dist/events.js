@@ -14010,19 +14010,65 @@ window.DRONE_DATA = {
       "route": "No verified drone route.",
       "circumstances": "The tanker caught fire in Romanian territorial waters near Sulina. The deputy transport minister told Reuters that a drone struck it. ANR said the tanker was carrying no cargo.",
       "payload": "Unknown; the reported fire does not establish an explosive payload.",
-      "impact": "Fire aboard the ship. ANR reported 13 crew members safe and the captain missing at its 18 December update.",
+      "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update.",
       "response": "Romanian rescue and border authorities responded to the fire and searched for the captain.",
-      "uncertainty": "No confirmed drone type, operator, motive or link to separately reported drone incursions. No second or third vessel strike substantiated in the sources reviewed.",
+      "uncertainty": "No confirmed drone type, operator, motive or link to reported aerial contacts. The emergency chief reported strikes on GMA SULTAN and QUEEN B II in a separate episode, N268.",
       "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows.",
       "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
       "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion.",
-      "sourceReferences": "[U602][U602]; [U603][U603]",
+      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]",
       "sources": [
         "U602",
-        "U603"
+        "U603",
+        "U604",
+        "U606"
       ],
       "casualties": true,
       "page": "events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/"
+    },
+    {
+      "id": "N268",
+      "title": "GMA SULTAN and QUEEN B II · reported drone strikes near Sulina",
+      "recordClass": "event",
+      "recordType": "reported_maritime_drone_strike",
+      "startDate": "2026-12-18",
+      "dateLabel": "18 December 2026",
+      "dateBasis": "Both impacts reported on 18 December; exact impact times not established.",
+      "countries": "Romania (territorial waters)",
+      "location": "Black Sea near Sulina, described by TVR as Romanian territorial waters.",
+      "status": "Drone strikes reported by Romania’s emergency chief; identification and attribution not independently verified.",
+      "categories": "Reported maritime drone strikes; onboard fire; search and rescue",
+      "category": "strike",
+      "stages": [
+        "strike"
+      ],
+      "positions": [
+        {
+          "lat": 45.08,
+          "lng": 29.74,
+          "precision": "offshore",
+          "label": "Near Sulina — approximate area"
+        }
+      ],
+      "positionNote": "Single broad area marker for two vessels; not impact coordinates or a flight path.",
+      "vehicle": "Drones according to Romania’s emergency chief; models and number unconfirmed.",
+      "attribution": "Operator, origin and intent not established.",
+      "route": "No verified drone route.",
+      "circumstances": "Emergency chief Raed Arafat said drones hit GMA SULTAN and QUEEN B II near Sulina and reported them together, separately from ORIS SOFI.",
+      "payload": "Unknown.",
+      "impact": "GMA SULTAN caught fire with 16 aboard; final rescue outcome unverified at this update. QUEEN B II reported no fire or injuries and did not request assistance; damage extent unknown.",
+      "response": "The Romanian maritime rescue agency dispatched a vessel after GMA SULTAN issued a Mayday.",
+      "uncertainty": "No verified drone types, operator, common attribution or link to reported radar contacts. Exact impact times and the extent of damage are unverified.",
+      "deduplication": "One reported episode involving two named ships, distinct from N267. The Mayday, fire and response do not create extra rows.",
+      "provenance": "Reviewed the emergency chief’s briefing, the Naval Authority statement and the rescue agency’s dispatch account.",
+      "classificationNote": "Strike denotes an official report, not independent technical confirmation.",
+      "sourceReferences": "[U604][U604]; [U605][U605]; [U607][U607]",
+      "sources": [
+        "U604",
+        "U605",
+        "U607"
+      ],
+      "page": "events/2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina/"
     }
   ],
   "contexts": [
@@ -20004,6 +20050,38 @@ window.DRONE_DATA = {
       "url": "https://www.news.ro/eveniment/update-interventie-de-urgenta-in-marea-neagra-dupa-un-incendiu-izbucnit-la-bordul-unei-nave-aflate-in-zona-bara-sulina-comandantul-navei-cetatean-turc-este-dat-disparut-1922403418002026121423066503",
       "dateLabel": "18 December 2026",
       "audit": "Publishes ANR’s statements on the location, fire, no cargo, response, and 13 of 14 crew safe, with the captain missing at the update. ANR’s statements in this article do not establish the fire’s cause."
+    },
+    "U604": {
+      "id": "U604",
+      "publisher": "Department for Emergency Situations briefing via TVR",
+      "title": "Raed Arafat reports two separate maritime strike episodes near Sulina",
+      "url": "https://tvrinfo.ro/nave-lovite-in-apele-teritoriale-romanesti-in-doua-incidente-separate-situatia-la-zi-prezentata-de-seful-dsu/",
+      "dateLabel": "18 December 2026",
+      "audit": "Government briefing transcript identifies both GMA SULTAN and QUEEN B II as hit by drones in an episode separate from ORIS SOFI. It does not establish a drone operator or exact impact times."
+    },
+    "U605": {
+      "id": "U605",
+      "publisher": "Romanian Naval Authority via AGERPRES",
+      "title": "Two new maritime alerts near Bara Sulina",
+      "url": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623961",
+      "dateLabel": "18 December 2026",
+      "audit": "Original statement confirms fire and 16 aboard GMA SULTAN and no reported injuries or request for assistance from QUEEN B II. It does not identify a cause."
+    },
+    "U606": {
+      "id": "U606",
+      "publisher": "ARSVOM via AGERPRES",
+      "title": "ORIS SOFI firefighting and medical evacuation near Sulina",
+      "url": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---agentia-romana-de-salvare-a-vietii-omenesti-pe-mare-arsvom--1623972",
+      "dateLabel": "18 December 2026",
+      "audit": "Original rescue-agency statement confirms one crew member transferred to emergency medical care and the captain still missing at the statement."
+    },
+    "U607": {
+      "id": "U607",
+      "publisher": "ARSVOM via News.ro",
+      "title": "Rescue mission after GMA SULTAN Mayday",
+      "url": "https://www.news.ro/social/noua-misiune-a-arsvom-in-marea-neagra-dupa-primirea-unui-apel-mayday-1922400518382026121923067325",
+      "dateLabel": "18 December 2026",
+      "audit": "Quotes the Romanian rescue agency confirming deployment following the vessel’s Mayday call. No final rescue outcome in this report."
     }
   },
   "cutoff": "2026-12-18",

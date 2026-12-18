@@ -2942,5 +2942,14 @@
       "La Autoridad Naval Rumana informó de que el petrolero se incendió. Según su actualización del 18 de diciembre, 13 tripulantes estaban a salvo y el capitán seguía desaparecido."
     ],
     "basis": "56ddca1c51de922c"
+  },
+  "N268": {
+    "headline": "Un funcionario rumano informa de impactos de drones en otros dos buques cerca de Sulina",
+    "description": "El jefe de emergencias de Rumanía dijo que drones alcanzaron al GMA SULTAN y al QUEEN B II cerca de Sulina el 18 de diciembre. Se desconoce el operador.",
+    "summary": [
+      "El jefe de emergencias de Rumanía presentó los dos impactos como un episodio separado del incidente del ORIS SOFI.",
+      "El GMA SULTAN se incendió y emitió un Mayday. El QUEEN B II no notificó heridos ni solicitó ayuda."
+    ],
+    "basis": "3dca0c064e64904f"
   }
 }

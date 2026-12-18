@@ -13806,17 +13806,62 @@
     "route": "No verified drone route.",
     "circumstances": "The tanker caught fire in Romanian territorial waters near Sulina. The deputy transport minister told Reuters that a drone struck it. ANR said the tanker was carrying no cargo.",
     "payload": "Unknown; the reported fire does not establish an explosive payload.",
-    "impact": "Fire aboard the ship. ANR reported 13 crew members safe and the captain missing at its 18 December update.",
+    "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update.",
     "response": "Romanian rescue and border authorities responded to the fire and searched for the captain.",
-    "uncertainty": "No confirmed drone type, operator, motive or link to separately reported drone incursions. No second or third vessel strike substantiated in the sources reviewed.",
+    "uncertainty": "No confirmed drone type, operator, motive or link to reported aerial contacts. The emergency chief reported strikes on GMA SULTAN and QUEEN B II in a separate episode, N268.",
     "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows.",
     "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
     "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion.",
     "sources": [
       "U602",
-      "U603"
+      "U603",
+      "U604",
+      "U606"
     ],
     "reviewedOn": "2026-12-18",
     "casualties": true
+  },
+  {
+    "id": "N268",
+    "title": "GMA SULTAN and QUEEN B II · reported drone strikes near Sulina",
+    "recordClass": "event",
+    "recordType": "reported_maritime_drone_strike",
+    "startDate": "2026-12-18",
+    "dateLabel": "18 December 2026",
+    "dateBasis": "Both impacts reported on 18 December; exact impact times not established.",
+    "countries": "Romania (territorial waters)",
+    "location": "Black Sea near Sulina, described by TVR as Romanian territorial waters.",
+    "status": "Drone strikes reported by Romania’s emergency chief; identification and attribution not independently verified.",
+    "categories": "Reported maritime drone strikes; onboard fire; search and rescue",
+    "category": "strike",
+    "stages": [
+      "strike"
+    ],
+    "positions": [
+      {
+        "lat": 45.08,
+        "lng": 29.74,
+        "precision": "offshore",
+        "label": "Near Sulina — approximate area"
+      }
+    ],
+    "positionNote": "Single broad area marker for two vessels; not impact coordinates or a flight path.",
+    "vehicle": "Drones according to Romania’s emergency chief; models and number unconfirmed.",
+    "attribution": "Operator, origin and intent not established.",
+    "route": "No verified drone route.",
+    "circumstances": "Emergency chief Raed Arafat said drones hit GMA SULTAN and QUEEN B II near Sulina and reported them together, separately from ORIS SOFI.",
+    "payload": "Unknown.",
+    "impact": "GMA SULTAN caught fire with 16 aboard; final rescue outcome unverified at this update. QUEEN B II reported no fire or injuries and did not request assistance; damage extent unknown.",
+    "response": "The Romanian maritime rescue agency dispatched a vessel after GMA SULTAN issued a Mayday.",
+    "uncertainty": "No verified drone types, operator, common attribution or link to reported radar contacts. Exact impact times and the extent of damage are unverified.",
+    "deduplication": "One reported episode involving two named ships, distinct from N267. The Mayday, fire and response do not create extra rows.",
+    "provenance": "Reviewed the emergency chief’s briefing, the Naval Authority statement and the rescue agency’s dispatch account.",
+    "classificationNote": "Strike denotes an official report, not independent technical confirmation.",
+    "sources": [
+      "U604",
+      "U605",
+      "U607"
+    ],
+    "reviewedOn": "2026-12-18"
   }
 ]

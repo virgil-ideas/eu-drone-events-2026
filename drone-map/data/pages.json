@@ -3239,6 +3239,16 @@
       "Romania’s deputy transport minister said a drone hit ORIS SOFI in Romanian territorial waters near Sulina on 18 December 2026. The drone type and operator are unknown.",
       "The Romanian Naval Authority said the tanker caught fire. Thirteen crew members were safe and the captain was missing at its 18 December update."
     ],
-    "basis": "bfb58062a40680d0"
+    "basis": "2ab78fa92c46b603"
+  },
+  "N268": {
+    "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
+    "basis": "59d48a22f216d60c",
+    "headline": "Romanian official reports drone strikes on two more ships near Sulina",
+    "description": "Romania’s emergency chief said drones struck GMA SULTAN and QUEEN B II near Sulina on 18 December. The operator is unknown.",
+    "summary": [
+      "Romania’s emergency chief reported the two strikes as a separate episode from the ORIS SOFI incident.",
+      "GMA SULTAN caught fire and sent a Mayday. QUEEN B II reported no injuries and did not request help."
+    ]
   }
 }

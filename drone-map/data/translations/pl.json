@@ -2942,5 +2942,14 @@
       "Rumuński urząd morski poinformował, że tankowiec stanął w ogniu. Według jego komunikatu z 18 grudnia 13 członków załogi było bezpiecznych, a kapitan pozostawał zaginiony."
     ],
     "basis": "56ddca1c51de922c"
+  },
+  "N268": {
+    "headline": "Rumuński urzędnik poinformował o trafieniu przez drony dwóch kolejnych statków koło Suliny",
+    "description": "Szef rumuńskich służb ratunkowych powiedział, że 18 grudnia drony trafiły w GMA SULTAN i QUEEN B II koło Suliny. Operator jest nieznany.",
+    "summary": [
+      "Szef rumuńskich służb ratunkowych opisał oba trafienia jako zdarzenie odrębne od incydentu z ORIS SOFI.",
+      "Na GMA SULTAN wybuchł pożar i statek nadał sygnał Mayday. QUEEN B II nie zgłosił rannych i nie poprosił o pomoc."
+    ],
+    "basis": "3dca0c064e64904f"
   }
 }
