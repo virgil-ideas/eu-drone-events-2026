@@ -13979,6 +13979,50 @@ window.DRONE_DATA = {
         "U592"
       ],
       "page": "events/2026-12-16-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N267",
+      "title": "ORIS SOFI · reported drone strike near Sulina",
+      "recordClass": "event",
+      "recordType": "reported_maritime_drone_strike",
+      "startDate": "2026-12-18",
+      "dateLabel": "18 December 2026",
+      "dateBasis": "Fire and strike reported on 18 December; exact impact time not established.",
+      "countries": "Romania (territorial waters)",
+      "location": "Black Sea near Sulina, inside Romanian territorial waters according to Reuters.",
+      "status": "Drone strike reported by Romania’s deputy transport minister; type and operator unknown.",
+      "categories": "Reported maritime drone strike; onboard fire; search and rescue",
+      "category": "strike",
+      "stages": [
+        "strike"
+      ],
+      "positions": [
+        {
+          "lat": 45.08,
+          "lng": 29.74,
+          "precision": "offshore",
+          "label": "Near Sulina — approximate area"
+        }
+      ],
+      "positionNote": "Broad Sulina-area reference, not exact impact coordinates or a flight path.",
+      "vehicle": "Drone, according to the deputy transport minister; type unknown. ORIS SOFI is a Panama-flagged tanker.",
+      "attribution": "Drone operator, origin and intent not established.",
+      "route": "No verified drone route.",
+      "circumstances": "The tanker caught fire in Romanian territorial waters near Sulina. The deputy transport minister told Reuters that a drone struck it. ANR said the tanker was carrying no cargo.",
+      "payload": "Unknown; the reported fire does not establish an explosive payload.",
+      "impact": "Fire aboard the ship. ANR reported 13 crew members safe and the captain missing at its 18 December update.",
+      "response": "Romanian rescue and border authorities responded to the fire and searched for the captain.",
+      "uncertainty": "No confirmed drone type, operator, motive or link to separately reported drone incursions. No second or third vessel strike substantiated in the sources reviewed.",
+      "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows.",
+      "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
+      "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion.",
+      "sourceReferences": "[U602][U602]; [U603][U603]",
+      "sources": [
+        "U602",
+        "U603"
+      ],
+      "casualties": true,
+      "page": "events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/"
     }
   ],
   "contexts": [
@@ -19944,9 +19988,25 @@ window.DRONE_DATA = {
       "url": "https://www.itfseafarers.org/en/resources/ibf-warlike-and-high-risk-areas",
       "dateLabel": "27 November 2026",
       "audit": "Designation 6 in the linked English list, printed page 9, continues to 23 January 2027 with further extension subject to mutual consent. Contractual protections, not a navigation closure."
+    },
+    "U602": {
+      "id": "U602",
+      "publisher": "Reuters",
+      "title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
+      "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+      "dateLabel": "18 December 2026",
+      "audit": "Updated Reuters article directly quotes Deputy Transport Minister Marius Horia Tutuianu identifying a drone hit without identifying the type. It places the fire inside Romanian territorial waters. Nearby drone incursions are reported separately, with no established link to the hit."
+    },
+    "U603": {
+      "id": "U603",
+      "publisher": "Romanian Naval Authority via News.ro",
+      "title": "Emergency response and crew update for tanker ORIS SOFI near Sulina",
+      "url": "https://www.news.ro/eveniment/update-interventie-de-urgenta-in-marea-neagra-dupa-un-incendiu-izbucnit-la-bordul-unei-nave-aflate-in-zona-bara-sulina-comandantul-navei-cetatean-turc-este-dat-disparut-1922403418002026121423066503",
+      "dateLabel": "18 December 2026",
+      "audit": "Publishes ANR’s statements on the location, fire, no cargo, response, and 13 of 14 crew safe, with the captain missing at the update. ANR’s statements in this article do not establish the fire’s cause."
     }
   },
-  "cutoff": "2026-12-16",
+  "cutoff": "2026-12-18",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

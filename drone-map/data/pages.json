@@ -3230,5 +3230,15 @@
       "HNDGS reports 6 UAVs, 9 national-airspace violations and 7 separate Athens FIR infringements."
     ],
     "basis": "02b45cbd27e788c8"
+  },
+  "N267": {
+    "slug": "2026-12-18-oris-sofi-reported-drone-strike-sulina-romania",
+    "headline": "Romanian official reports drone strike on ORIS SOFI near Sulina",
+    "description": "Romania reported a drone strike on ORIS SOFI on 18 December. The tanker caught fire in Romanian waters; its captain was reported missing.",
+    "summary": [
+      "Romania’s deputy transport minister said a drone hit ORIS SOFI in Romanian territorial waters near Sulina on 18 December 2026. The drone type and operator are unknown.",
+      "The Romanian Naval Authority said the tanker caught fire. Thirteen crew members were safe and the captain was missing at its 18 December update."
+    ],
+    "basis": "bfb58062a40680d0"
   }
 }

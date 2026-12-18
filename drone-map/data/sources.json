@@ -5651,5 +5651,21 @@
     "url": "https://www.itfseafarers.org/en/resources/ibf-warlike-and-high-risk-areas",
     "dateLabel": "27 November 2026",
     "audit": "Designation 6 in the linked English list, printed page 9, continues to 23 January 2027 with further extension subject to mutual consent. Contractual protections, not a navigation closure."
+  },
+  "U602": {
+    "id": "U602",
+    "publisher": "Reuters",
+    "title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
+    "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+    "dateLabel": "18 December 2026",
+    "audit": "Updated Reuters article directly quotes Deputy Transport Minister Marius Horia Tutuianu identifying a drone hit without identifying the type. It places the fire inside Romanian territorial waters. Nearby drone incursions are reported separately, with no established link to the hit."
+  },
+  "U603": {
+    "id": "U603",
+    "publisher": "Romanian Naval Authority via News.ro",
+    "title": "Emergency response and crew update for tanker ORIS SOFI near Sulina",
+    "url": "https://www.news.ro/eveniment/update-interventie-de-urgenta-in-marea-neagra-dupa-un-incendiu-izbucnit-la-bordul-unei-nave-aflate-in-zona-bara-sulina-comandantul-navei-cetatean-turc-este-dat-disparut-1922403418002026121423066503",
+    "dateLabel": "18 December 2026",
+    "audit": "Publishes ANR’s statements on the location, fire, no cargo, response, and 13 of 14 crew safe, with the captain missing at the update. ANR’s statements in this article do not establish the fire’s cause."
   }
 }
