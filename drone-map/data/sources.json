@@ -5655,10 +5655,10 @@
   "U602": {
     "id": "U602",
     "publisher": "Reuters",
-    "title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
+    "title": "Three Black Sea ships struck by drones, Romania says",
     "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
     "dateLabel": "18 December 2026",
-    "audit": "Updated Reuters article directly quotes Deputy Transport Minister Marius Horia Tutuianu identifying a drone hit without identifying the type. It places the fire inside Romanian territorial waters. Nearby drone incursions are reported separately, with no established link to the hit."
+    "audit": "Updated Reuters body places ORIS SOFI’s reported impact outside Romanian territorial waters, attributing the location to Raed Arafat; its caption and earlier Naval Authority account describe the fire inside. TVR’s briefing transcript gives a different impact distance. These accounts do not resolve impact jurisdiction. The two later strikes are reported separately."
   },
   "U603": {
     "id": "U603",
@@ -5699,5 +5699,45 @@
     "url": "https://www.news.ro/social/noua-misiune-a-arsvom-in-marea-neagra-dupa-primirea-unui-apel-mayday-1922400518382026121923067325",
     "dateLabel": "18 December 2026",
     "audit": "Quotes the Romanian rescue agency confirming deployment following the vessel’s Mayday call. No final rescue outcome in this report."
+  },
+  "U608": {
+    "id": "U608",
+    "publisher": "ARSVOM via Replica",
+    "title": "ARSVOM reports GMA SULTAN fire extinguished and crew remained aboard",
+    "url": "https://www.replicaonline.ro/noi-alerte-maritime-in-zona-bara-sulina-alte-doua-nave-au-semnalat-ca-se-afla-in-pericol-video-677541/",
+    "dateLabel": "18 December 2026 response update",
+    "audit": "Reproduces the rescue agency’s statement: SAR APOLLO reported the fire out at 21:39 EET. All GMA SULTAN crew remained aboard afterward. The release does not establish injury status."
+  },
+  "U609": {
+    "id": "U609",
+    "publisher": "Veteranos",
+    "title": "Earlier press figures for the 17 December Aegean UAV report",
+    "url": "https://veteranos.gr/aigaio-nees-tourkikes-paraviaseis-me-exi-uav-anachaitistikan-apo-tin-polemiki-aeroporia/",
+    "dateLabel": "17 December 2026",
+    "audit": "Earlier figures differ from the original table. Retained for discrepancy history only."
+  },
+  "U610": {
+    "id": "U610",
+    "publisher": "Romanian defence minister via AGERPRES",
+    "title": "Defence minister reports four air-alert situations and seven radar targets",
+    "url": "https://agerpres.ro/social/2026/12/18/ministrul-apararii-patru-alerte-aeriene-in-cursul-zilei-de-vineri-ca-urmare-a-detectarii-a-sapte-tin--1623975",
+    "dateLabel": "18 December 2026",
+    "audit": "Direct government briefing quotation distinguishes the morning contact, two groups reported entering national airspace and a pair with no stated entry. Reports RO-Alert messages, but does not verify seven drones or identify a link to ship impacts."
+  },
+  "U611": {
+    "id": "U611",
+    "publisher": "ISU Delta Tulcea via AGERPRES",
+    "title": "Civil-protection statement on northern Tulcea warning",
+    "url": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---inspectoratul-pentru-situatii-de-urgenta-delta-tulcea--1623669",
+    "dateLabel": "18 December 2026",
+    "audit": "Original emergency inspectorate statement on the northern Tulcea RO-Alert, not an airspace incursion finding."
+  },
+  "U612": {
+    "id": "U612",
+    "publisher": "Romanian Maritime Hydrographic Directorate",
+    "title": "ARN 186/2026: navigation warning for ORIS SOFI near Sulina",
+    "url": "https://www.dhmfn.ro/ro/informatii-de-interes-public/avize-radio-pentru-navigatori/",
+    "dateLabel": "18 December 2026",
+    "audit": "Notice gives the vessel’s fire report time and asks passing vessels to stay clear of the evacuated tanker at anchor. The anchor position is not the strike location."
   }
 }

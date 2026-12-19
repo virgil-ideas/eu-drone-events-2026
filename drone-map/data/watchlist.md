@@ -1871,3 +1871,12 @@ reporting cutoff.
 - **Romania, 18 December, ORIS SOFI:** N267 is the single source-backed named tanker report in this targeted update. Do not equate separately reported drone entries with additional hits or assume a link. The inclusive cutoff advances for this row only; this is not a new EU27 coverage sweep and other gaps remain open.
 
 - **Romania, 18 December, later Sulina briefing:** The emergency chief subsequently reported two more ships hit by drones, GMA SULTAN and QUEEN B II, in one separate episode (N268). The earlier single-ship assessment was time-bounded and is superseded. No link to aerial contacts or common operator established. ARSVOM confirmed one ORIS SOFI survivor medically transferred and the captain still missing at its statement (N267). This targeted update does not extend the country-by-country search.
+
+- **Sulina maritime follow-up:** N267 remains an official report of a hit near Sulina, with impact jurisdiction unresolved after updated Reuters and TVR accounts diverged. The earlier location of the fire/rescue does not establish the impact position. N268 adds the rescue agency’s fire-extinguished update for GMA SULTAN, without an evacuation or injury inference. Neither is a new row.
+
+## 19 December follow-ups
+
+- Greece: the HNDGS table now includes 17 December and supersedes the initial press count. The 18 December row is still unavailable. Cyprus annex gaps remain open.
+- Romania: the 18 December warning chronology distinguishes four alert situations, seven radar contacts, and two pairs reported entering national airspace. No link to either maritime episode has been established.
+- Poland: the 18 December notices were precautionary; the Operational Command account reported no observed crossing. The separate scheduled siren test is not an incident.
+- Bulgaria: the [transport ministry’s 18 December statement](https://www.bta.bg/bg/news/bulgaria/oficial-messages/1270192-mts-prakticheskata-operatsiya-po-snemane-i-izvazhdane-na-tankera-kayros-e-zap) confirms refloating work on KAIROS had begun; it does not establish a completed tow or a new strike.
