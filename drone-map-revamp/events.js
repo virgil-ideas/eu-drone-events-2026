@@ -14042,7 +14042,7 @@ window.DRONE_DATA = {
       "dateBasis": "Fire and strike reported on 18 December; exact impact time not established.",
       "countries": "Romania (offshore; impact jurisdiction unresolved)",
       "location": "Black Sea near Sulina; the reported impact location and territorial-water status are unresolved.",
-      "status": "Drone strike reported by Romania’s deputy transport minister; type and operator unknown.",
+      "status": "Reported drone strike near Sulina; attributed to Russia by Romania’s president on 19 December.",
       "categories": "Reported maritime drone strike; onboard fire; search and rescue",
       "category": "strike",
       "stages": [
@@ -14058,23 +14058,24 @@ window.DRONE_DATA = {
       ],
       "positionNote": "Illustrative marker near Sulina, offset for readability. It does not show the actual ship or impact position; impact jurisdiction remains unresolved.",
       "vehicle": "Drone, according to the deputy transport minister; type unknown. ORIS SOFI is a Panama-flagged tanker.",
-      "attribution": "Drone operator, origin and intent not established.",
+      "attribution": "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed. This is an official attribution, not an independent technical finding.",
       "route": "No verified drone route.",
       "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred.",
       "payload": "Unknown; the reported fire does not establish an explosive payload.",
       "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update.",
       "response": "Romanian rescue and border authorities responded to the fire and searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep at least one nautical mile from the anchored tanker.",
-      "uncertainty": "No confirmed drone type, operator, motive or link to reported aerial contacts. The emergency chief reported strikes on GMA SULTAN and QUEEN B II in a separate episode, N268.",
+      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268.",
       "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows.",
       "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
       "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion. Romania is the reporting and rescue association, not a confirmed territorial-water impact.",
-      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]",
+      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]",
       "sources": [
         "U602",
         "U603",
         "U604",
         "U606",
-        "U612"
+        "U612",
+        "U613"
       ],
       "casualties": true,
       "page": "events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/"
@@ -14089,7 +14090,7 @@ window.DRONE_DATA = {
       "dateBasis": "Both impacts reported on 18 December; exact impact times not established.",
       "countries": "Romania (territorial waters)",
       "location": "Black Sea near Sulina, described by TVR as Romanian territorial waters.",
-      "status": "Drone strikes reported by Romania’s emergency chief; identification and attribution not independently verified.",
+      "status": "Reported drone strikes near Sulina; attributed to Russia by Romania’s president on 19 December.",
       "categories": "Reported maritime drone strikes; onboard fire; search and rescue",
       "category": "strike",
       "stages": [
@@ -14111,22 +14112,23 @@ window.DRONE_DATA = {
       ],
       "positionNote": "One illustrative marker per ship, spaced for readability near Sulina. The dots are not verified ship or impact positions. Both ships remain in the same incident record.",
       "vehicle": "Drones according to Romania’s emergency chief; models and number unconfirmed.",
-      "attribution": "Operator, origin and intent not established.",
+      "attribution": "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed. This is an official attribution, not an independent technical finding.",
       "route": "No verified drone route.",
       "circumstances": "Emergency chief Raed Arafat said drones hit GMA SULTAN and QUEEN B II near Sulina and reported them together, separately from ORIS SOFI.",
       "payload": "Unknown.",
       "impact": "GMA SULTAN caught fire with 16 aboard. ARSVOM said all crew remained aboard after the fire was put out; the statement did not establish injury status. QUEEN B II reported no fire or injuries and did not ask for assistance; damage extent unknown.",
       "response": "The rescue agency dispatched SAR APOLLO after a Mayday and reported the fire extinguished at 21:39 EET (19:39 UTC) on 18 December.",
-      "uncertainty": "No verified drone types, operator, common attribution or link to reported radar contacts. Exact impact times and the extent of damage are unverified.",
+      "uncertainty": "The attribution is official but not independently verified. Exact impact times, drone types, extent of damage and any link to reported radar contacts are unverified.",
       "deduplication": "One reported episode involving two named ships, distinct from N267. The Mayday, fire and response do not create extra rows.",
       "provenance": "Reviewed the emergency chief’s briefing, the Naval Authority statement and the rescue agency’s dispatch account.",
       "classificationNote": "Strike denotes an official report, not independent technical confirmation.",
-      "sourceReferences": "[U604][U604]; [U605][U605]; [U607][U607]; [U608][U608]",
+      "sourceReferences": "[U604][U604]; [U605][U605]; [U607][U607]; [U608][U608]; [U613][U613]",
       "sources": [
         "U604",
         "U605",
         "U607",
-        "U608"
+        "U608",
+        "U613"
       ],
       "page": "events/2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina/"
     },
@@ -20226,6 +20228,14 @@ window.DRONE_DATA = {
       "url": "https://www.dhmfn.ro/ro/informatii-de-interes-public/avize-radio-pentru-navigatori/",
       "dateLabel": "18 December 2026",
       "audit": "Notice gives the vessel’s fire report time and asks passing vessels to stay clear of the evacuated tanker at anchor. The anchor position is not the strike location."
+    },
+    "U613": {
+      "id": "U613",
+      "publisher": "President of Romania via AGERPRES",
+      "title": "Nicușor Dan attributes the Sulina ship strikes to Russia",
+      "url": "https://agerpres.ro/politic/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti-dovada-e-traiectoria-lor--1624058",
+      "dateLabel": "19 December 2026",
+      "audit": "On-camera remarks attribute the 18 December hits on commercial ships to Russia, citing flight tracks not published in the reviewed sources. The debris-analysis remarks refer to earlier Black Sea events, not these three hits."
     }
   },
   "cutoff": "2026-12-18",

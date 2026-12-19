@@ -5739,5 +5739,13 @@
     "url": "https://www.dhmfn.ro/ro/informatii-de-interes-public/avize-radio-pentru-navigatori/",
     "dateLabel": "18 December 2026",
     "audit": "Notice gives the vessel’s fire report time and asks passing vessels to stay clear of the evacuated tanker at anchor. The anchor position is not the strike location."
+  },
+  "U613": {
+    "id": "U613",
+    "publisher": "President of Romania via AGERPRES",
+    "title": "Nicușor Dan attributes the Sulina ship strikes to Russia",
+    "url": "https://agerpres.ro/politic/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti-dovada-e-traiectoria-lor--1624058",
+    "dateLabel": "19 December 2026",
+    "audit": "On-camera remarks attribute the 18 December hits on commercial ships to Russia, citing flight tracks not published in the reviewed sources. The debris-analysis remarks refer to earlier Black Sea events, not these three hits."
   }
 }
