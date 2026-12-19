@@ -325,6 +325,8 @@
 
   const eventLayer = L.layerGroup().addTo(map);
   const markers = new Map();
+  // Vessel names on the three illustrative Sulina anchors; these are not impact points.
+  const individualShipMarkers = new Set(['N267', 'N268']);
   function markerIcon(event, position) {
     return L.divIcon({
       className: `record-marker ${position.precision === 'region' ? 'regional' : ''} ${selectedId === event.id ? 'selected' : ''} ${!allMode && event.startDate === dayToDate(currentDay) ? 'today' : ''}`,
@@ -338,7 +340,7 @@
     markers.set(event.id, event.positions.map(position => {
       const marker = L.marker([position.lat, position.lng], {
         icon: markerIcon(event, position),
-        alt: `${event.id}, ${event.title}`,
+        alt: `${event.id}, ${individualShipMarkers.has(event.id) ? position.label : event.title}`,
         recordId: event.id,
         recordDate: event.startDate,
         keyboard: true,
@@ -405,12 +407,14 @@
       const position = event.positions[index];
       const copy = pageCopyFor(event);
       const classNote = event.recordClass === 'candidate' ? ` · ${recordClassLabel(event.recordClass)}` : '';
-      const title = `${event.id} · ${copy.headline} · ${categoryLabel(event.category)}${classNote}`;
+      const namedShip = individualShipMarkers.has(event.id);
+      const markerTitle = namedShip ? position.label : copy.headline;
+      const title = `${event.id} · ${markerTitle} · ${categoryLabel(event.category)}${classNote}`;
       const precision = position.precision === 'locality' ? 'tooltip.locality' : position.precision === 'offshore' ? 'tooltip.offshore' : 'tooltip.region';
       marker.options.title = title;
       marker.getElement()?.setAttribute('title', title);
       marker.setTooltipContent(
-        `<strong lang="${copy.lang}">${escape(copy.headline)}</strong>` +
+        `<strong lang="${namedShip ? 'en' : copy.lang}">${escape(markerTitle)}</strong>` +
         `<small>${escape(event.id)} · ${escape(shortDateYear(event.startDate))} · ${escape(categoryLabel(event.category))}${escape(classNote)}</small>` +
         (copy.lang === 'en' ? `<small lang="en">${escape(event.status)}</small>` : '') +
         `<small>${escape(t(precision))}</small>`

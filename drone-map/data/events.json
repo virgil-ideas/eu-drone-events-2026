@@ -13800,13 +13800,13 @@
     ],
     "positions": [
       {
-        "lat": 45.08,
-        "lng": 29.74,
+        "lat": 45.1,
+        "lng": 29.77,
         "precision": "offshore",
-        "label": "Near Sulina — approximate area"
+        "label": "ORIS SOFI · illustrative marker"
       }
     ],
-    "positionNote": "Broad Sulina-area reference, not exact impact coordinates or a flight path.",
+    "positionNote": "Illustrative marker near Sulina, offset for readability. It does not show the actual ship or impact position; impact jurisdiction remains unresolved.",
     "vehicle": "Drone, according to the deputy transport minister; type unknown. ORIS SOFI is a Panama-flagged tanker.",
     "attribution": "Drone operator, origin and intent not established.",
     "route": "No verified drone route.",
@@ -13846,13 +13846,19 @@
     ],
     "positions": [
       {
-        "lat": 45.08,
-        "lng": 29.74,
+        "lat": 45.05,
+        "lng": 29.72,
         "precision": "offshore",
-        "label": "Near Sulina — approximate area"
+        "label": "GMA SULTAN · illustrative marker"
+      },
+      {
+        "lat": 45.05,
+        "lng": 29.82,
+        "precision": "offshore",
+        "label": "QUEEN B II · illustrative marker"
       }
     ],
-    "positionNote": "Single broad area marker for two vessels; not impact coordinates or a flight path.",
+    "positionNote": "One illustrative marker per ship, spaced for readability near Sulina. The dots are not verified ship or impact positions. Both ships remain in the same incident record.",
     "vehicle": "Drones according to Romania’s emergency chief; models and number unconfirmed.",
     "attribution": "Operator, origin and intent not established.",
     "route": "No verified drone route.",

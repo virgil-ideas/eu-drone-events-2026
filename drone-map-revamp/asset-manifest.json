@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "assets": {
     "analytics.js": "5c514d0cea945c53",
-    "app.js": "fe2e3a608b043282",
+    "app.js": "b00050a4cfa3e12a",
     "asset-loader.js": "fe87e7c8436b2ecc",
     "charts.js": "f8b9de8fd69cf6ba",
-    "events.js": "9d48325fe0321b98",
+    "events.js": "eed1ccced9762c91",
     "geo-outline.js": "7a797e7d85757752",
     "i18n/bg.js": "4094a37c77c1f4f3",
     "i18n/cs.js": "6332f7c3bfebf858",
