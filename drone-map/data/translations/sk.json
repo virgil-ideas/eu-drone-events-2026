@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumunský námestník ministra dopravy uviedol, že 18. decembra 2026 pri Suline dron zasiahol ORIS SOFI. Správy o mieste zásahu sa líšia.",
       "Rumunský námorný úrad oznámil, že tanker začal horieť. Podľa jeho správy z 18. decembra bolo 13 členov posádky v bezpečí a kapitán bol nezvestný.",
-      "Rumunský prezident 19. decembra pripísal útoky Rusku a odvolal sa na letové dráhy nezverejnené v preverovaných zdrojoch."
+      "Rumunský prezident 19. decembra pripísal útoky Rusku a odvolal sa na letové dráhy nezverejnené v preverovaných zdrojoch.",
+      "Šéf rumunských záchranných zložiek uviedol, že záchranná loď SAR APOLLO hlásila pád dronu do mora a jeho výbuch v blízkosti lode počas záchrannej operácie pri lodi ORIS SOFI. Zásah lode SAR APOLLO nebol hlásený. Presné miesto nie je známe."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumunský predstaviteľ oznámil zásahy dronov na ďalších dvoch lodiach pri Suline",
@@ -2964,5 +2965,13 @@
       "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cieľov. Na brífingu tieto kontakty nespájali so zásahmi lodí."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumunsko hlási zostrelenie dronu nad Čiernym morom",
+    "description": "Rumunské ministerstvo obrany uviedlo, že 19. decembra jeden dron vnikol do vzdušného priestoru krajiny a bol zostrelený nad Čiernym morom. Jeho pôvod nie je známy.",
+    "summary": [
+      "Rumunské ministerstvo obrany uviedlo, že 19. decembra jeden dron vnikol do vzdušného priestoru krajiny a bol zostrelený nad Čiernym morom. Jeho pôvod nie je známy."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

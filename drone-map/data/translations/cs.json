@@ -2934,9 +2934,10 @@
     "summary": [
       "Náměstek rumunského ministra dopravy uvedl, že 18. prosince 2026 zasáhl dron ORIS SOFI u Suliny. Zprávy o místě zásahu se liší.",
       "Rumunský námořní úřad uvedl, že tanker začal hořet. Podle jeho zprávy z 18. prosince bylo 13 členů posádky v bezpečí a kapitán byl nezvěstný.",
-      "Rumunský prezident 19. prosince připsal zásahy Rusku a odkázal na letové dráhy, které v prověřených zdrojích nebyly zveřejněny."
+      "Rumunský prezident 19. prosince připsal zásahy Rusku a odkázal na letové dráhy, které v prověřených zdrojích nebyly zveřejněny.",
+      "Šéf rumunské služby pro mimořádné situace uvedl, že záchranná loď SAR APOLLO během záchranné operace u lodi ORIS SOFI ohlásila, že do moře spadl dron a poblíž explodoval. Zásah lodi SAR APOLLO nebyl hlášen. Přesné místo není známo."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumunský představitel informoval o zásahu dalších dvou lodí drony u Suliny",
@@ -2964,5 +2965,13 @@
       "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cílů. Na brífinku tyto kontakty nebyly spojeny se zásahy lodí."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumunsko hlásí sestřelení dronu nad Černým mořem",
+    "description": "Rumunské ministerstvo obrany uvedlo, že 19. prosince jeden dron pronikl do rumunského vzdušného prostoru a byl sestřelen nad Černým mořem. Jeho původ není znám.",
+    "summary": [
+      "Rumunské ministerstvo obrany uvedlo, že 19. prosince jeden dron pronikl do rumunského vzdušného prostoru a byl sestřelen nad Černým mořem. Jeho původ není znám."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

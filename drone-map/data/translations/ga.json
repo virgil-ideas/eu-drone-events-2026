@@ -2934,9 +2934,10 @@
     "summary": [
       "Dúirt leas-aire iompair na Rómáine gur bhuail drón ORIS SOFI gar do Sulina an 18 Nollaig 2026. Tá tuairiscí éagsúla ann faoi áit an bhuailte.",
       "Dúirt Údarás Cabhlaigh na Rómáine go ndeachaigh an tancaer trí thine. De réir an eolais a thug sé an 18 Nollaig, bhí 13 bhall den chriú slán agus bhí an captaen ar iarraidh.",
-      "Ar an 19 Nollaig, dúirt uachtarán na Rómáine gurbh í an Rúis a rinne na hionsaithe, agus luaigh sé conairí eitilte nár foilsíodh sna foinsí a scrúdaíodh."
+      "Ar an 19 Nollaig, dúirt uachtarán na Rómáine gurbh í an Rúis a rinne na hionsaithe, agus luaigh sé conairí eitilte nár foilsíodh sna foinsí a scrúdaíodh.",
+      "Dúirt ceannasaí seirbhísí éigeandála na Rómáine gur thuairiscigh an soitheach tarrthála SAR APOLLO gur thit drón san fharraige agus gur phléasc sé in aice leis le linn oibríocht tarrthála an ORIS SOFI. Níor tuairiscíodh gur buaileadh an SAR APOLLO. Ní fios cén áit go díreach ar tharla sé."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Tuairiscíonn oifigeach Rómánach gur bhuail ladrainn dhá long eile gar do Sulina",
@@ -2964,5 +2965,13 @@
       "Thuairiscigh an Rómáin foláirimh aeir agus teacht spriocanna aeir neamhaitheanta isteach san aerspás. Níor cheangail an cruinniú faisnéise na teagmhálacha sin leis na buillí ar na longa."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Tuairiscíonn an Rómáin gur scaoileadh drón anuas os cionn na Mara Duibhe",
+    "description": "Dúirt Aireacht Cosanta na Rómáine gur tháinig drón amháin isteach in aerspás náisiúnta na Rómáine an 19 Nollaig agus gur scaoileadh anuas é os cionn na Mara Duibhe. Ní fios cén áit as ar tháinig sé.",
+    "summary": [
+      "Dúirt Aireacht Cosanta na Rómáine gur tháinig drón amháin isteach in aerspás náisiúnta na Rómáine an 19 Nollaig agus gur scaoileadh anuas é os cionn na Mara Duibhe. Ní fios cén áit as ar tháinig sé."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

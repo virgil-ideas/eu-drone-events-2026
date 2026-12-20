@@ -2934,9 +2934,10 @@
     "summary": [
       "A román közlekedési miniszterhelyettes szerint 2026. december 18-án drón találta el az ORIS SOFI hajót Sulina közelében. A találat helyéről eltérnek a jelentések.",
       "A román hajózási hatóság közölte, hogy a tanker kigyulladt. December 18-i tájékoztatása szerint a személyzet 13 tagja biztonságban volt, a kapitány pedig eltűnt.",
-      "December 19-én Románia elnöke Oroszországnak tulajdonította a támadásokat, olyan repülési pályákra hivatkozva, amelyeket az áttekintett forrásokban nem hoztak nyilvánosságra."
+      "December 19-én Románia elnöke Oroszországnak tulajdonította a támadásokat, olyan repülési pályákra hivatkozva, amelyeket az áttekintett forrásokban nem hoztak nyilvánosságra.",
+      "A román katasztrófavédelem vezetője szerint a SAR APOLLO mentőhajó arról számolt be, hogy az ORIS SOFI mentése közben egy drón a tengerbe zuhant és a közelben felrobbant. Nem érkezett jelentés arról, hogy a SAR APOLLO találatot kapott volna. A pontos helyszín nem ismert."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Román tisztviselő szerint újabb két hajót ért dróntalálat Sulina közelében",
@@ -2964,5 +2965,13 @@
       "Románia légi riasztásokról és azonosítatlan légi célpontok belépéséről számolt be. A tájékoztatón nem hozták összefüggésbe ezeket az észleléseket a hajókat ért találatokkal."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Románia drón lelövéséről számolt be a Fekete-tenger felett",
+    "description": "A román védelmi minisztérium közlése szerint december 19-én egy drón belépett Románia légterébe, és a Fekete-tenger felett lelőtték. A drón eredete ismeretlen.",
+    "summary": [
+      "A román védelmi minisztérium közlése szerint december 19-én egy drón belépett Románia légterébe, és a Fekete-tenger felett lelőtték. A drón eredete ismeretlen."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

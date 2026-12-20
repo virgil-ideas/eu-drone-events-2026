@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumäniens biträdande transportminister uppgav att en drönare träffade ORIS SOFI nära Sulina den 18 december 2026. Uppgifterna om träffplatsen går isär.",
       "Den rumänska sjöfartsmyndigheten uppgav att tankfartyget började brinna. Enligt uppdateringen den 18 december var 13 besättningsmedlemmar i säkerhet och kaptenen saknades.",
-      "Den 19 december tillskrev Rumäniens president Ryssland attackerna och hänvisade till flygspår som inte offentliggjorts i de granskade källorna."
+      "Den 19 december tillskrev Rumäniens president Ryssland attackerna och hänvisade till flygspår som inte offentliggjorts i de granskade källorna.",
+      "Chefen för Rumäniens räddningstjänst sade att räddningsfartyget SAR APOLLO rapporterade att en drönare föll i havet och exploderade i närheten under räddningsinsatsen för ORIS SOFI. Det finns inga uppgifter om att SAR APOLLO träffades. Den exakta platsen är okänd."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumänsk tjänsteman uppger att drönare träffat ytterligare två fartyg nära Sulina",
@@ -2964,5 +2965,13 @@
       "Rumänien rapporterade flyglarm och intrång av oidentifierade luftmål. På pressträffen kopplades kontakterna inte till träffarna på fartygen."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumänien uppger att en drönare skjutits ned över Svarta havet",
+    "description": "Rumäniens försvarsministerium uppgav att en drönare tog sig in i landets luftrum den 19 december och sköts ned över Svarta havet. Drönarens ursprung är okänt.",
+    "summary": [
+      "Rumäniens försvarsministerium uppgav att en drönare tog sig in i landets luftrum den 19 december och sköts ned över Svarta havet. Drönarens ursprung är okänt."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

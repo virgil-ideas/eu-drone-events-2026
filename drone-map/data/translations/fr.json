@@ -2934,9 +2934,10 @@
     "summary": [
       "Le vice-ministre roumain des Transports a déclaré qu’un drone avait touché l’ORIS SOFI près de Sulina le 18 décembre 2026. Les sources divergent sur le lieu de l’impact.",
       "L’Autorité navale roumaine a indiqué que le pétrolier avait pris feu. Selon son point de situation du 18 décembre, 13 membres de l’équipage étaient en sécurité et le capitaine était porté disparu.",
-      "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des trajectoires de vol non rendues publiques dans les sources consultées."
+      "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des trajectoires de vol non rendues publiques dans les sources consultées.",
+      "Selon le responsable roumain des situations d’urgence, le navire de sauvetage SAR APOLLO a signalé qu’un drone était tombé en mer et avait explosé à proximité pendant l’opération de sauvetage de l’ORIS SOFI. Aucun impact sur le SAR APOLLO n’a été signalé. Le lieu exact est inconnu."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Un responsable roumain signale que deux autres navires ont été touchés par des drones près de Sulina",
@@ -2964,5 +2965,13 @@
       "La Roumanie a signalé des alertes aériennes et des entrées de cibles aériennes non identifiées. Le point de presse n’a pas relié ces contacts aux impacts sur les navires."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "La Roumanie annonce avoir abattu un drone au-dessus de la mer Noire",
+    "description": "Le ministère roumain de la Défense a indiqué qu’un drone était entré dans l’espace aérien national le 19 décembre et avait été abattu au-dessus de la mer Noire. Son origine est inconnue.",
+    "summary": [
+      "Le ministère roumain de la Défense a indiqué qu’un drone était entré dans l’espace aérien national le 19 décembre et avait été abattu au-dessus de la mer Noire. Son origine est inconnue."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

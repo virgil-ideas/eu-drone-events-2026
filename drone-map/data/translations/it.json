@@ -2934,9 +2934,10 @@
     "summary": [
       "Il viceministro dei Trasporti romeno ha dichiarato che un drone ha colpito la ORIS SOFI vicino a Sulina il 18 dicembre 2026. Le ricostruzioni divergono sul punto d’impatto.",
       "L’Autorità navale romena ha riferito che la petroliera ha preso fuoco. Nel suo aggiornamento del 18 dicembre, 13 membri dell’equipaggio erano al sicuro e il comandante risultava disperso.",
-      "Il 19 dicembre il presidente romeno ha attribuito gli attacchi alla Russia, citando traiettorie di volo non rese pubbliche nelle fonti consultate."
+      "Il 19 dicembre il presidente romeno ha attribuito gli attacchi alla Russia, citando traiettorie di volo non rese pubbliche nelle fonti consultate.",
+      "Il responsabile rumeno per le emergenze ha riferito che, durante le operazioni di soccorso all’ORIS SOFI, la nave SAR APOLLO ha segnalato che un drone era caduto in mare ed era esploso nelle vicinanze. Non risulta segnalato alcun impatto sulla SAR APOLLO. Il luogo esatto non è noto."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Un funzionario romeno riferisce che droni hanno colpito altre due navi vicino a Sulina",
@@ -2964,5 +2965,13 @@
       "La Romania ha riferito di allerte aeree e ingressi di bersagli aerei non identificati. Il briefing non ha collegato questi contatti agli impatti sulle navi."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "La Romania riferisce dell’abbattimento di un drone sul Mar Nero",
+    "description": "Il ministero della Difesa rumeno ha dichiarato che il 19 dicembre un drone è entrato nello spazio aereo nazionale ed è stato abbattuto sopra il Mar Nero. La sua origine è sconosciuta.",
+    "summary": [
+      "Il ministero della Difesa rumeno ha dichiarato che il 19 dicembre un drone è entrato nello spazio aereo nazionale ed è stato abbattuto sopra il Mar Nero. La sua origine è sconosciuta."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumeenia transpordiministri asetäitja ütles, et droon tabas ORIS SOFI-t Sulina lähistel 18. detsembril 2026. Andmed tabamiskoha kohta erinevad.",
       "Rumeenia merendusamet teatas, et tanker süttis. Ameti 18. detsembri teate järgi oli 13 meeskonnaliiget turvaliselt ja kapten kadunud.",
-      "19. detsembril omistas Rumeenia president tabamused Venemaale, viidates lennutrajektooridele, mida vaadatud allikates ei avaldatud."
+      "19. detsembril omistas Rumeenia president tabamused Venemaale, viidates lennutrajektooridele, mida vaadatud allikates ei avaldatud.",
+      "Rumeenia hädaolukordade ameti juht ütles, et päästelaev SAR APOLLO teatas ORIS SOFI päästeoperatsiooni ajal drooni merre kukkumisest ja plahvatusest laeva lähedal. SAR APOLLO tabamusest ei teatatud. Täpne asukoht pole teada."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumeenia ametnik teatas droonitabamustest veel kahel laeval Sulina lähistel",
@@ -2964,5 +2965,13 @@
       "Rumeenia teatas õhuhäiretest ja tuvastamata õhusihtmärkide sisenemisest. Briifingul ei seostatud neid kontakte laevade tabamustega."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumeenia teatas drooni allatulistamisest Musta mere kohal",
+    "description": "Rumeenia kaitseministeeriumi teatel sisenes 19. detsembril riigi õhuruumi üks droon, mis tulistati alla Musta mere kohal. Selle päritolu pole teada.",
+    "summary": [
+      "Rumeenia kaitseministeeriumi teatel sisenes 19. detsembril riigi õhuruumi üks droon, mis tulistati alla Musta mere kohal. Selle päritolu pole teada."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

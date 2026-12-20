@@ -2934,9 +2934,10 @@
     "summary": [
       "Zamjenik rumunjskog ministra prometa izjavio je da je dron pogodio ORIS SOFI kod Suline 18. prosinca 2026. Izvješća o mjestu udara se razlikuju.",
       "Rumunjska pomorska uprava priopćila je da se tanker zapalio. Prema njezinu izvješću od 18. prosinca, 13 članova posade bilo je na sigurnom, a kapetan je bio nestao.",
-      "Rumunjski predsjednik 19. prosinca pripisao je udare Rusiji, pozivajući se na putanje leta koje nisu objavljene u pregledanim izvorima."
+      "Rumunjski predsjednik 19. prosinca pripisao je udare Rusiji, pozivajući se na putanje leta koje nisu objavljene u pregledanim izvorima.",
+      "Čelnik rumunjske službe za izvanredne situacije rekao je da je spasilački brod SAR APOLLO prijavio da je dron tijekom akcije spašavanja broda ORIS SOFI pao u more i eksplodirao u blizini. Nije prijavljeno da je SAR APOLLO pogođen. Točna lokacija nije poznata."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumunjski dužnosnik izvijestio o udarima dronova na još dva broda kod Suline",
@@ -2964,5 +2965,13 @@
       "Rumunjska je izvijestila o zračnim upozorenjima i ulascima neidentificiranih zračnih ciljeva. Na brifingu ti kontakti nisu povezani s udarima na brodove."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumunjska izvijestila o obaranju drona iznad Crnog mora",
+    "description": "Rumunjsko Ministarstvo obrane priopćilo je da je jedan dron 19. prosinca ušao u nacionalni zračni prostor i da je oboren iznad Crnog mora. Njegovo podrijetlo nije poznato.",
+    "summary": [
+      "Rumunjsko Ministarstvo obrane priopćilo je da je jedan dron 19. prosinca ušao u nacionalni zračni prostor i da je oboren iznad Crnog mora. Njegovo podrijetlo nije poznato."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

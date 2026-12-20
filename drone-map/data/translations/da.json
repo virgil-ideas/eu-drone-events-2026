@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumæniens vicetransportminister sagde, at en drone ramte ORIS SOFI nær Sulina den 18. december 2026. Meldingerne om træfstedet er forskellige.",
       "Den rumænske søfartsmyndighed oplyste, at tankskibet brød i brand. Ifølge dens opdatering den 18. december var 13 besætningsmedlemmer i sikkerhed, og kaptajnen var savnet.",
-      "Den 19. december tilskrev Rumæniens præsident angrebene Rusland med henvisning til flyvespor, som ikke var offentliggjort i de gennemgåede kilder."
+      "Den 19. december tilskrev Rumæniens præsident angrebene Rusland med henvisning til flyvespor, som ikke var offentliggjort i de gennemgåede kilder.",
+      "Chefen for det rumænske beredskab oplyste, at redningsskibet SAR APOLLO meldte, at en drone faldt i havet og eksploderede i nærheden under redningsaktionen ved ORIS SOFI. Der blev ikke meldt om nogen træffer på SAR APOLLO. Det nøjagtige sted er ukendt."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumænsk embedsmand melder om droneangreb på yderligere to skibe nær Sulina",
@@ -2964,5 +2965,13 @@
       "Rumænien meldte om luftalarmer og indtrængen af uidentificerede luftmål. På briefingen blev kontakterne ikke knyttet til træfferne på skibene."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumænien melder om nedskydning af en drone over Sortehavet",
+    "description": "Rumæniens forsvarsministerium oplyste, at én drone trængte ind i det rumænske luftrum den 19. december og blev skudt ned over Sortehavet. Dens oprindelse er ukendt.",
+    "summary": [
+      "Rumæniens forsvarsministerium oplyste, at én drone trængte ind i det rumænske luftrum den 19. december og blev skudt ned over Sortehavet. Dens oprindelse er ukendt."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

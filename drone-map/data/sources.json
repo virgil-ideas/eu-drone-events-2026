@@ -5747,5 +5747,45 @@
     "url": "https://agerpres.ro/politic/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti-dovada-e-traiectoria-lor--1624058",
     "dateLabel": "19 December 2026",
     "audit": "On-camera remarks attribute the 18 December hits on commercial ships to Russia, citing flight tracks not published in the reviewed sources. The debris-analysis remarks refer to earlier Black Sea events, not these three hits."
+  },
+  "U614": {
+    "id": "U614",
+    "publisher": "Romanian Defence Ministry via AGERPRES",
+    "title": "Drone that entered Romanian airspace shot down over the Black Sea",
+    "url": "https://agerpres.ro/social/2026/12/19/mapn-drona-intrata-in-spatiul-romanesc-doborata-deasupra-marii-negre--1624100",
+    "dateLabel": "19 December 2026",
+    "audit": "Reproduces the ministry’s announcement of one drone entering national airspace and being shot down over the Black Sea. No origin, intended target, exact point or recovery stated."
+  },
+  "U615": {
+    "id": "U615",
+    "publisher": "Romanian Defence Ministry via AGERPRES",
+    "title": "New radar contacts prompt a second public warning in Tulcea",
+    "url": "https://agerpres.ro/social/2026/12/19/mapn-doua-noi-contacte-radar-detectate-la-nord-est-de-insula-serpilor-un-nou-mesaj-ro-alert-in-tulce--1624097",
+    "dateLabel": "19 December 2026",
+    "audit": "Ministry notice describes two new radar contacts and a warning for eastern Tulcea. It does not establish the identity of both returns or identify which return was engaged."
+  },
+  "U616": {
+    "id": "U616",
+    "publisher": "Observator",
+    "title": "Romania reports downing a drone after entry into national airspace",
+    "url": "https://observatornews.ro/eveniment/drona-intrata-in-spatiul-aerian-al-romaniei-doborata-de-pilotii-romani-deasupra-marii-negre-676176.html",
+    "dateLabel": "19 December 2026",
+    "audit": "Quotes the Defence Ministry and distinguishes the later contacts from the earlier warning. Same official basis, not an independent technical finding."
+  },
+  "U617": {
+    "id": "U617",
+    "publisher": "TVR Info",
+    "title": "Drone downed over the Black Sea; Tulcea public warning chronology",
+    "url": "https://tvrinfo.ro/drona-doborata-de-pilotii-romani-deasupra-marii-negre-doua-mesaje-ro-alert-au-fost-transmise-in-tulcea/",
+    "dateLabel": "19 December 2026",
+    "audit": "Updated account embeds the official announcement, records the first all-clear and describes a further warning. The other radar contacts are not additional confirmed entries or drones."
+  },
+  "U618": {
+    "id": "U618",
+    "publisher": "Romanian Defence Ministry and ISU Tulcea via AGERPRES",
+    "title": "Three offshore contacts prompt a public warning in Tulcea",
+    "url": "https://agerpres.ro/social/2026/12/19/mapn-trei-tinte-aeriene-detectate-in-apropierea-insulei-serpilor-doua-aeronave-f-16-ridicate-de-la-s--1624081",
+    "dateLabel": "19 December 2026",
+    "audit": "Confirms the earlier warning for northern and eastern Tulcea. Does not establish that the contacts entered Romanian airspace or were drones."
   }
 }

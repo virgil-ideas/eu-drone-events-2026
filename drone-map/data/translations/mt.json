@@ -2934,9 +2934,10 @@
     "summary": [
       "Id-deputat ministru tat-trasport tar-Rumanija qal li drone laqat lil ORIS SOFI qrib Sulina fit-18 ta’ Diċembru 2026. Ir-rapporti jvarjaw dwar il-post tal-impatt.",
       "L-Awtorità Navali Rumena qalet li t-tanker ħa n-nar. Skont l-aġġornament tagħha tat-18 ta’ Diċembru, 13-il membru tal-ekwipaġġ kienu fis-sigurtà u l-kaptan kien nieqes.",
-      "Fid-19 ta’ Diċembru, il-president tar-Rumanija attribwixxa l-attakki lir-Russja, billi semma rotot tat-titjir li ma kinux ippubblikati fis-sorsi eżaminati."
+      "Fid-19 ta’ Diċembru, il-president tar-Rumanija attribwixxa l-attakki lir-Russja, billi semma rotot tat-titjir li ma kinux ippubblikati fis-sorsi eżaminati.",
+      "Il-kap tas-servizzi ta’ emerġenza tar-Rumanija qal li l-vapur tas-salvataġġ SAR APOLLO irrapporta li drone waqa’ fil-baħar u sploda fil-qrib waqt is-salvataġġ tal-ORIS SOFI. Ma ġiex irrapportat li s-SAR APOLLO ntlaqat. Il-post eżatt mhuwiex magħruf."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Uffiċjal Rumen jirrapporta li drones laqtu żewġ vapuri oħra qrib Sulina",
@@ -2964,5 +2965,13 @@
       "Ir-Rumanija rrappurtat allerti tal-ajru u dħul ta’ miri tal-ajru mhux identifikati. Il-laqgħa ta’ tagħrif ma rabtitx dawn il-kuntatti mad-daqqiet fuq il-vapuri."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Ir-Rumanija tirrapporta li twaqqa’ drone fuq il-Baħar l-Iswed",
+    "description": "Il-Ministeru tad-Difiża tar-Rumanija qal li fid-19 ta’ Diċembru drone daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ fuq il-Baħar l-Iswed. L-oriġini tiegħu mhix magħrufa.",
+    "summary": [
+      "Il-Ministeru tad-Difiża tar-Rumanija qal li fid-19 ta’ Diċembru drone daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ fuq il-Baħar l-Iswed. L-oriġini tiegħu mhix magħrufa."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

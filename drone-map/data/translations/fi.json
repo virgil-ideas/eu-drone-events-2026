@@ -2934,9 +2934,10 @@
     "summary": [
       "Romanian apulaisliikenneministeri sanoi droonin osuneen ORIS SOFIin Sulinan lähellä 18. joulukuuta 2026. Tiedot osumapaikasta eroavat toisistaan.",
       "Romanian merenkulkuviranomainen ilmoitti säiliöaluksen syttyneen tuleen. Sen 18. joulukuuta antaman tilannepäivityksen mukaan 13 miehistön jäsentä oli turvassa ja kapteeni kateissa.",
-      "Romanian presidentti katsoi 19. joulukuuta Venäjän olevan iskujen takana ja viittasi lentoratoihin, joita ei julkaistu tarkastelluissa lähteissä."
+      "Romanian presidentti katsoi 19. joulukuuta Venäjän olevan iskujen takana ja viittasi lentoratoihin, joita ei julkaistu tarkastelluissa lähteissä.",
+      "Romanian pelastustoimen johtajan mukaan pelastusalus SAR APOLLO ilmoitti, että drooni putosi mereen ja räjähti aluksen lähellä ORIS SOFI -aluksen pelastusoperaation aikana. SAR APOLLO -alukseen ei ilmoitettu osumaa. Tarkkaa paikkaa ei tiedetä."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Romanian viranomainen kertoo droonien osuneen kahteen muuhun alukseen Sulinan lähellä",
@@ -2964,5 +2965,13 @@
       "Romania ilmoitti ilmahälytyksistä ja tunnistamattomien ilmakohteiden saapumisesta ilmatilaan. Tiedotustilaisuudessa havaintoja ei yhdistetty aluksiin osuneisiin iskuihin."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Romania kertoo droonin alasampumisesta Mustallamerellä",
+    "description": "Romanian puolustusministeriön mukaan yksi drooni saapui maan ilmatilaan 19. joulukuuta, ja se ammuttiin alas Mustanmeren yllä. Droonin alkuperä on tuntematon.",
+    "summary": [
+      "Romanian puolustusministeriön mukaan yksi drooni saapui maan ilmatilaan 19. joulukuuta, ja se ammuttiin alas Mustanmeren yllä. Droonin alkuperä on tuntematon."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

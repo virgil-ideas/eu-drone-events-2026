@@ -14060,14 +14060,14 @@ window.DRONE_DATA = {
       "vehicle": "Drone, according to the deputy transport minister; type unknown. ORIS SOFI is a Panama-flagged tanker.",
       "attribution": "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed. This is an official attribution, not an independent technical finding.",
       "route": "No verified drone route.",
-      "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred.",
+      "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred. Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
       "payload": "Unknown; the reported fire does not establish an explosive payload.",
       "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update.",
       "response": "Romanian rescue and border authorities responded to the fire and searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep at least one nautical mile from the anchored tanker.",
-      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268.",
-      "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows.",
+      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources.",
+      "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows. The separate reported detonation at sea is recorded with this rescue, without an additional event row.",
       "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
-      "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion. Romania is the reporting and rescue association, not a confirmed territorial-water impact.",
+      "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion. Romania is the reporting and rescue association, not a confirmed territorial-water impact. A separate reported explosion nearby during rescue is response context, not a fourth ship hit or an additional strike location.",
       "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]",
       "sources": [
         "U602",
@@ -14175,6 +14175,55 @@ window.DRONE_DATA = {
         "U611"
       ],
       "page": "events/2026-12-18-tulcea-ro-alerts-airspace-entries-romania/"
+    },
+    {
+      "id": "N271",
+      "title": "Black Sea · reported drone entry and shoot-down",
+      "recordClass": "event",
+      "recordType": "reported_airspace_incursion",
+      "startDate": "2026-12-19",
+      "dateLabel": "19 December 2026",
+      "dateBasis": "Romanian local date of the ministry’s report of airspace entry and shoot-down.",
+      "countries": "Romania",
+      "location": "Romanian national airspace and the western Black Sea; exact engagement location not released.",
+      "status": "Romanian Defence Ministry reports drone entry and shoot-down.",
+      "categories": "Reported drone incursion; shoot-down; associated public warning",
+      "category": "shotdown",
+      "stages": [
+        "shotdown",
+        "flight",
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.14,
+          "lng": 29.98,
+          "precision": "offshore",
+          "label": "Western Black Sea — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad offshore reference only; not the point of entry, interception or wreckage.",
+      "vehicle": "One drone in the Defence Ministry’s statement; type unspecified.",
+      "attribution": "Origin, operator, intent and intended target unknown.",
+      "route": "No verified flight path.",
+      "circumstances": "Romania’s Defence Ministry said one drone entered national airspace and was shot down over the Black Sea. The later east Tulcea RO-Alert followed two new radar contacts. The reviewed notices do not identify a specific radar return as the downed drone.",
+      "payload": "Unknown.",
+      "impact": "No damage, casualties or wreckage recovery established in the reviewed sources.",
+      "response": "Romania reported an air-policing response, the shoot-down and a public warning for eastern Tulcea.",
+      "uncertainty": "Exact entry and engagement points, drone origin, operator, target, intent and wreckage are unknown. No established link to the 18 December Sulina ship strikes.",
+      "deduplication": "One reported entry and shoot-down. The earlier warning had ended before this sequence; a subsequent RO-Alert concerned further unidentified contacts. Neither other warning is counted here as another entry.",
+      "provenance": "Romanian Defence Ministry announcements transcribed by AGERPRES and reported by Observator and TVR; checked 20 December 2026.",
+      "classificationNote": "Purple records the reported shoot-down of one drone after national-airspace entry; not a reported strike against a Romanian target or a count of the day’s radar contacts.",
+      "reported_UAVs": 1,
+      "sourceReferences": "[U614][U614]; [U615][U615]; [U616][U616]; [U617][U617]; [U618][U618]",
+      "sources": [
+        "U614",
+        "U615",
+        "U616",
+        "U617",
+        "U618"
+      ],
+      "page": "events/2026-12-19-drone-shot-down-black-sea-romania/"
     }
   ],
   "contexts": [
@@ -20236,9 +20285,49 @@ window.DRONE_DATA = {
       "url": "https://agerpres.ro/politic/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti-dovada-e-traiectoria-lor--1624058",
       "dateLabel": "19 December 2026",
       "audit": "On-camera remarks attribute the 18 December hits on commercial ships to Russia, citing flight tracks not published in the reviewed sources. The debris-analysis remarks refer to earlier Black Sea events, not these three hits."
+    },
+    "U614": {
+      "id": "U614",
+      "publisher": "Romanian Defence Ministry via AGERPRES",
+      "title": "Drone that entered Romanian airspace shot down over the Black Sea",
+      "url": "https://agerpres.ro/social/2026/12/19/mapn-drona-intrata-in-spatiul-romanesc-doborata-deasupra-marii-negre--1624100",
+      "dateLabel": "19 December 2026",
+      "audit": "Reproduces the ministry’s announcement of one drone entering national airspace and being shot down over the Black Sea. No origin, intended target, exact point or recovery stated."
+    },
+    "U615": {
+      "id": "U615",
+      "publisher": "Romanian Defence Ministry via AGERPRES",
+      "title": "New radar contacts prompt a second public warning in Tulcea",
+      "url": "https://agerpres.ro/social/2026/12/19/mapn-doua-noi-contacte-radar-detectate-la-nord-est-de-insula-serpilor-un-nou-mesaj-ro-alert-in-tulce--1624097",
+      "dateLabel": "19 December 2026",
+      "audit": "Ministry notice describes two new radar contacts and a warning for eastern Tulcea. It does not establish the identity of both returns or identify which return was engaged."
+    },
+    "U616": {
+      "id": "U616",
+      "publisher": "Observator",
+      "title": "Romania reports downing a drone after entry into national airspace",
+      "url": "https://observatornews.ro/eveniment/drona-intrata-in-spatiul-aerian-al-romaniei-doborata-de-pilotii-romani-deasupra-marii-negre-676176.html",
+      "dateLabel": "19 December 2026",
+      "audit": "Quotes the Defence Ministry and distinguishes the later contacts from the earlier warning. Same official basis, not an independent technical finding."
+    },
+    "U617": {
+      "id": "U617",
+      "publisher": "TVR Info",
+      "title": "Drone downed over the Black Sea; Tulcea public warning chronology",
+      "url": "https://tvrinfo.ro/drona-doborata-de-pilotii-romani-deasupra-marii-negre-doua-mesaje-ro-alert-au-fost-transmise-in-tulcea/",
+      "dateLabel": "19 December 2026",
+      "audit": "Updated account embeds the official announcement, records the first all-clear and describes a further warning. The other radar contacts are not additional confirmed entries or drones."
+    },
+    "U618": {
+      "id": "U618",
+      "publisher": "Romanian Defence Ministry and ISU Tulcea via AGERPRES",
+      "title": "Three offshore contacts prompt a public warning in Tulcea",
+      "url": "https://agerpres.ro/social/2026/12/19/mapn-trei-tinte-aeriene-detectate-in-apropierea-insulei-serpilor-doua-aeronave-f-16-ridicate-de-la-s--1624081",
+      "dateLabel": "19 December 2026",
+      "audit": "Confirms the earlier warning for northern and eastern Tulcea. Does not establish that the contacts entered Romanian airspace or were drones."
     }
   },
-  "cutoff": "2026-12-18",
+  "cutoff": "2026-12-19",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

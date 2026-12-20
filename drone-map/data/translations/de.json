@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumäniens stellvertretender Verkehrsminister sagte, eine Drohne habe ORIS SOFI am 18. Dezember 2026 vor Sulina getroffen. Die Angaben zum Ort des Treffers gehen auseinander.",
       "Die rumänische Schifffahrtsbehörde teilte mit, dass der Tanker in Brand geraten sei. Laut ihrer Meldung vom 18. Dezember waren 13 Besatzungsmitglieder in Sicherheit; der Kapitän wurde vermisst.",
-      "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den geprüften Quellen nicht veröffentlicht wurden."
+      "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den geprüften Quellen nicht veröffentlicht wurden.",
+      "Der Leiter des rumänischen Katastrophenschutzes erklärte, das Rettungsschiff SAR APOLLO habe während des Rettungseinsatzes für die ORIS SOFI gemeldet, dass eine Drohne ins Meer gestürzt und in der Nähe explodiert sei. Ein Treffer auf der SAR APOLLO wurde nicht gemeldet. Der genaue Ort ist unbekannt."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumänischer Behördenvertreter meldet Drohnentreffer auf zwei weitere Schiffe vor Sulina",
@@ -2964,5 +2965,13 @@
       "Rumänien meldete Luftalarme und das Eindringen nicht identifizierter Flugobjekte. Bei der Unterrichtung wurden die Kontakte nicht mit den Treffern auf die Schiffe in Verbindung gebracht."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumänien meldet Abschuss einer Drohne über dem Schwarzen Meer",
+    "description": "Nach Angaben des rumänischen Verteidigungsministeriums drang am 19. Dezember eine Drohne in den rumänischen Luftraum ein und wurde über dem Schwarzen Meer abgeschossen. Ihre Herkunft ist unbekannt.",
+    "summary": [
+      "Nach Angaben des rumänischen Verteidigungsministeriums drang am 19. Dezember eine Drohne in den rumänischen Luftraum ein und wurde über dem Schwarzen Meer abgeschossen. Ihre Herkunft ist unbekannt."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

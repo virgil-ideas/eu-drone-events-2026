@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumunijos transporto viceministras sakė, kad 2026 m. gruodžio 18 d. dronas pataikė į ORIS SOFI prie Sulinos. Pranešimai apie smūgio vietą skiriasi.",
       "Rumunijos jūrų administracija pranešė, kad tanklaivis užsidegė. Jos gruodžio 18 d. duomenimis, 13 įgulos narių buvo saugūs, o kapitonas buvo dingęs.",
-      "Gruodžio 19 d. Rumunijos prezidentas smūgius priskyrė Rusijai, remdamasis skrydžio trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paskelbtos."
+      "Gruodžio 19 d. Rumunijos prezidentas smūgius priskyrė Rusijai, remdamasis skrydžio trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paskelbtos.",
+      "Rumunijos ekstremaliųjų situacijų tarnybos vadovas sakė, kad gelbėjimo laivas „SAR APOLLO“ pranešė, jog per „ORIS SOFI“ gelbėjimo operaciją dronas nukrito į jūrą ir sprogo netoliese. Nebuvo pranešta, kad į „SAR APOLLO“ būtų pataikyta. Tiksli vieta nežinoma."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumunijos pareigūnas pranešė apie dronų smūgius dar dviem laivams prie Sulinos",
@@ -2964,5 +2965,13 @@
       "Rumunija pranešė apie oro pavojaus perspėjimus ir neatpažintų oro taikinių įskridimus. Per spaudos konferenciją šie kontaktai nebuvo susieti su smūgiais į laivus."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumunija praneša virš Juodosios jūros numušusi droną",
+    "description": "Rumunijos gynybos ministerija pranešė, kad gruodžio 19 d. vienas dronas įskrido į šalies oro erdvę ir buvo numuštas virš Juodosios jūros. Jo kilmė nežinoma.",
+    "summary": [
+      "Rumunijos gynybos ministerija pranešė, kad gruodžio 19 d. vienas dronas įskrido į šalies oro erdvę ir buvo numuštas virš Juodosios jūros. Jo kilmė nežinoma."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

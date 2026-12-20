@@ -2934,9 +2934,10 @@
     "summary": [
       "Rumānijas transporta ministra vietnieks sacīja, ka 2026. gada 18. decembrī pie Sulinas drons trāpīja ORIS SOFI. Ziņas par trāpījuma vietu atšķiras.",
       "Rumānijas jūrniecības iestāde paziņoja, ka tankkuģis aizdedzies. Saskaņā ar tās 18. decembra ziņojumu 13 apkalpes locekļi bija drošībā, bet kapteinis bija pazudis.",
-      "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojuma trajektorijām, kas pārbaudītajos avotos netika publiskotas."
+      "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojuma trajektorijām, kas pārbaudītajos avotos netika publiskotas.",
+      "Rumānijas ārkārtas situāciju dienesta vadītājs sacīja, ka glābšanas kuģis “SAR APOLLO” ziņojis: kuģa “ORIS SOFI” glābšanas operācijas laikā drons iekritis jūrā un netālu eksplodējis. Nav ziņots par trāpījumu kuģim “SAR APOLLO”. Precīza vieta nav zināma."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Rumānijas amatpersona ziņo, ka pie Sulinas droni trāpījuši vēl diviem kuģiem",
@@ -2964,5 +2965,13 @@
       "Rumānija ziņoja par gaisa trauksmēm un neidentificētu gaisa mērķu ielidošanu. Preses brīfingā šie kontakti netika saistīti ar triecieniem kuģiem."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumānija ziņo, ka virs Melnās jūras notriekts drons",
+    "description": "Rumānijas Aizsardzības ministrija paziņoja, ka 19. decembrī viens drons ielidoja valsts gaisa telpā un tika notriekts virs Melnās jūras. Tā izcelsme nav zināma.",
+    "summary": [
+      "Rumānijas Aizsardzības ministrija paziņoja, ka 19. decembrī viens drons ielidoja valsts gaisa telpā un tika notriekts virs Melnās jūras. Tā izcelsme nav zināma."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

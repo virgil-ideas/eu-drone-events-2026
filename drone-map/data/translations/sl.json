@@ -2934,9 +2934,10 @@
     "summary": [
       "Namestnik romunskega ministra za promet je dejal, da je dron 18. decembra 2026 pri Sulini zadel ORIS SOFI. Poročila o kraju zadetka se razlikujejo.",
       "Romunska pomorska uprava je sporočila, da je tanker zagorel. Po njenem obvestilu z 18. decembra je bilo 13 članov posadke na varnem, kapitan pa je bil pogrešan.",
-      "Romunski predsednik je 19. decembra napade pripisal Rusiji in se skliceval na poti leta, ki v pregledanih virih niso bile objavljene."
+      "Romunski predsednik je 19. decembra napade pripisal Rusiji in se skliceval na poti leta, ki v pregledanih virih niso bile objavljene.",
+      "Vodja romunskih služb za izredne razmere je povedal, da je reševalna ladja SAR APOLLO poročala, da je med reševanjem ladje ORIS SOFI dron padel v morje in eksplodiral v bližini. Ni bilo poročil, da bi bila ladja SAR APOLLO zadeta. Natančna lokacija ni znana."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Romunski uradnik poroča, da so droni zadeli še dve ladji pri Sulini",
@@ -2964,5 +2965,13 @@
       "Romunija je poročala o zračnih opozorilih in vstopih neidentificiranih zračnih ciljev. Na brifingu teh stikov niso povezali z zadetki ladij."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Romunija poroča o sestrelitvi drona nad Črnim morjem",
+    "description": "Romunsko obrambno ministrstvo je sporočilo, da je 19. decembra en dron vstopil v romunski zračni prostor in bil sestreljen nad Črnim morjem. Njegov izvor ni znan.",
+    "summary": [
+      "Romunsko obrambno ministrstvo je sporočilo, da je 19. decembra en dron vstopil v romunski zračni prostor in bil sestreljen nad Črnim morjem. Njegov izvor ni znan."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

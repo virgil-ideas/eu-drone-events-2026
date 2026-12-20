@@ -2934,9 +2934,10 @@
     "summary": [
       "De Roemeense onderminister van Transport zei dat een drone op 18 december 2026 de ORIS SOFI bij Sulina trof. De berichten over de inslaglocatie lopen uiteen.",
       "De Roemeense scheepvaartautoriteit meldde dat de tanker in brand vloog. Volgens haar update van 18 december waren 13 bemanningsleden veilig en werd de kapitein vermist.",
-      "Op 19 december schreef de Roemeense president de aanvallen toe aan Rusland, met verwijzing naar vluchttrajecten die in de geraadpleegde bronnen niet openbaar zijn gemaakt."
+      "Op 19 december schreef de Roemeense president de aanvallen toe aan Rusland, met verwijzing naar vluchttrajecten die in de geraadpleegde bronnen niet openbaar zijn gemaakt.",
+      "De Roemeense chef van de hulpdiensten zei dat het reddingsschip SAR APOLLO had gemeld dat tijdens de reddingsoperatie voor de ORIS SOFI een drone in zee was gevallen en in de buurt was ontploft. Er is niet gemeld dat de SAR APOLLO werd geraakt. De exacte locatie is onbekend."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Roemeense functionaris meldt drone-inslagen op nog twee schepen bij Sulina",
@@ -2964,5 +2965,13 @@
       "Roemenië meldde luchtalarmen en het binnendringen van ongeïdentificeerde luchtdoelen. Tijdens de briefing werden die contacten niet gekoppeld aan de inslagen op de schepen."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Roemenië meldt dat een drone boven de Zwarte Zee is neergehaald",
+    "description": "Het Roemeense ministerie van Defensie zei dat op 19 december één drone het nationale luchtruim binnendrong en boven de Zwarte Zee werd neergehaald. De herkomst van de drone is onbekend.",
+    "summary": [
+      "Het Roemeense ministerie van Defensie zei dat op 19 december één drone het nationale luchtruim binnendrong en boven de Zwarte Zee werd neergehaald. De herkomst van de drone is onbekend."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

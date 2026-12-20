@@ -2934,9 +2934,10 @@
     "summary": [
       "Secretarul de stat român din Ministerul Transporturilor a declarat că o dronă a lovit ORIS SOFI lângă Sulina pe 18 decembrie 2026. Relatările diferă asupra locului impactului.",
       "Autoritatea Navală Română a anunțat că petrolierul a luat foc. Conform informării sale din 18 decembrie, 13 membri ai echipajului erau teferi, iar comandantul era dat dispărut.",
-      "Pe 19 decembrie, președintele României a atribuit loviturile Rusiei, invocând traiectorii de zbor care nu au fost publicate în sursele consultate."
+      "Pe 19 decembrie, președintele României a atribuit loviturile Rusiei, invocând traiectorii de zbor care nu au fost publicate în sursele consultate.",
+      "Șeful Departamentului pentru Situații de Urgență a declarat că nava de salvare SAR APOLLO a raportat că o dronă a căzut în mare și a explodat în apropiere în timpul operațiunii de salvare a navei ORIS SOFI. Nu s-a raportat că nava SAR APOLLO ar fi fost lovită. Locul exact nu este cunoscut."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Un oficial român anunță că alte două nave au fost lovite de drone lângă Sulina",
@@ -2964,5 +2965,13 @@
       "România a raportat alerte aeriene și pătrunderi ale unor ținte aeriene neidentificate. Informarea nu a legat aceste contacte de loviturile asupra navelor."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "România anunță doborârea unei drone deasupra Mării Negre",
+    "description": "Ministerul Apărării Naționale a anunțat că o dronă a intrat în spațiul aerian național pe 19 decembrie și a fost doborâtă deasupra Mării Negre. Originea dronei este necunoscută.",
+    "summary": [
+      "Ministerul Apărării Naționale a anunțat că o dronă a intrat în spațiul aerian național pe 19 decembrie și a fost doborâtă deasupra Mării Negre. Originea dronei este necunoscută."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

@@ -2934,9 +2934,10 @@
     "summary": [
       "El viceministro de Transporte de Rumanía dijo que un dron alcanzó al ORIS SOFI cerca de Sulina el 18 de diciembre de 2026. Las versiones difieren sobre el lugar del impacto.",
       "La Autoridad Naval Rumana informó de que el petrolero se incendió. Según su actualización del 18 de diciembre, 13 tripulantes estaban a salvo y el capitán seguía desaparecido.",
-      "El 19 de diciembre, el presidente de Rumanía atribuyó los ataques a Rusia y citó trayectorias de vuelo que no se hicieron públicas en las fuentes consultadas."
+      "El 19 de diciembre, el presidente de Rumanía atribuyó los ataques a Rusia y citó trayectorias de vuelo que no se hicieron públicas en las fuentes consultadas.",
+      "El responsable rumano de emergencias afirmó que el buque de rescate SAR APOLLO informó de que un dron cayó al mar y explotó cerca del buque durante la operación de rescate del ORIS SOFI. No se informó de ningún impacto en el SAR APOLLO. Se desconoce el lugar exacto."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Un funcionario rumano informa de impactos de drones en otros dos buques cerca de Sulina",
@@ -2964,5 +2965,13 @@
       "Rumanía informó de alertas aéreas y de entradas de objetivos aéreos no identificados. La comparecencia no vinculó esos contactos con los impactos en los buques."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Rumanía informa del derribo de un dron sobre el mar Negro",
+    "description": "El Ministerio de Defensa rumano informó de que un dron entró en el espacio aéreo nacional el 19 de diciembre y fue derribado sobre el mar Negro. Se desconoce su origen.",
+    "summary": [
+      "El Ministerio de Defensa rumano informó de que un dron entró en el espacio aéreo nacional el 19 de diciembre y fue derribado sobre el mar Negro. Se desconoce su origen."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

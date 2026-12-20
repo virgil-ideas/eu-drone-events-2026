@@ -2934,9 +2934,10 @@
     "summary": [
       "O vice-ministro dos Transportes da Roménia afirmou que um drone atingiu o ORIS SOFI perto de Sulina a 18 de dezembro de 2026. Os relatos divergem sobre o local do impacto.",
       "A Autoridade Naval Romena informou que o petroleiro se incendiou. Segundo o seu comunicado de 18 de dezembro, 13 tripulantes estavam em segurança e o comandante estava desaparecido.",
-      "A 19 de dezembro, o presidente romeno atribuiu os ataques à Rússia, citando trajetórias de voo que não foram divulgadas nas fontes consultadas."
+      "A 19 de dezembro, o presidente romeno atribuiu os ataques à Rússia, citando trajetórias de voo que não foram divulgadas nas fontes consultadas.",
+      "O responsável romeno pelos serviços de emergência disse que o navio de salvamento SAR APOLLO comunicou que um drone caiu no mar e explodiu nas proximidades durante a operação de salvamento do ORIS SOFI. Não houve relatos de que o SAR APOLLO tenha sido atingido. O local exato é desconhecido."
     ],
-    "basis": "9ca563dbf0a41ec2"
+    "basis": "d98e1b4c30578e47"
   },
   "N268": {
     "headline": "Responsável romeno relata que drones atingiram mais dois navios perto de Sulina",
@@ -2964,5 +2965,13 @@
       "A Roménia comunicou alertas aéreos e entradas de alvos aéreos não identificados. Na conferência de imprensa, esses contactos não foram associados aos impactos nos navios."
     ],
     "basis": "a76a5c3b0c723b2c"
+  },
+  "N271": {
+    "headline": "Roménia anuncia abate de um drone sobre o mar Negro",
+    "description": "O Ministério da Defesa da Roménia afirmou que um drone entrou no espaço aéreo nacional em 19 de dezembro e foi abatido sobre o mar Negro. A sua origem é desconhecida.",
+    "summary": [
+      "O Ministério da Defesa da Roménia afirmou que um drone entrou no espaço aéreo nacional em 19 de dezembro e foi abatido sobre o mar Negro. A sua origem é desconhecida."
+    ],
+    "basis": "2e291d06d02d2685"
   }
 }

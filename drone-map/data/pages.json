@@ -3232,9 +3232,10 @@
     "summary": [
       "Romania’s deputy transport minister said a drone hit ORIS SOFI near Sulina on 18 December 2026. Reports differ on where it struck.",
       "The Romanian Naval Authority said the tanker caught fire. Thirteen crew members were safe and the captain was missing at its 18 December update.",
-      "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed."
+      "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed.",
+      "Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown."
     ],
-    "basis": "cb55954479d724ce"
+    "basis": "f8d7e0ad7c52cf3a"
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
@@ -3265,5 +3266,14 @@
       "Romania reported air alerts and entries by unidentified aerial targets. The briefing did not link those contacts to the ship strikes."
     ],
     "basis": "846cba1eefe30694"
+  },
+  "N271": {
+    "slug": "2026-12-19-drone-shot-down-black-sea-romania",
+    "headline": "Romania reports a drone shoot-down over the Black Sea",
+    "description": "Romania’s Defence Ministry said one drone entered national airspace on 19 December and was shot down over the Black Sea. Its origin is unknown.",
+    "summary": [
+      "Romania’s Defence Ministry said one drone entered national airspace on 19 December and was shot down over the Black Sea. Its origin is unknown."
+    ],
+    "basis": "bb1e9f947d400be0"
   }
 }
