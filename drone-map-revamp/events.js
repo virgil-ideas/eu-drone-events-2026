@@ -2776,21 +2776,22 @@ window.DRONE_DATA = {
       "countries": "Romania",
       "location": "Sfântu Gheorghe/Tulcea coastal sector; EU airspace",
       "status": "Reported foreign",
-      "categories": "Brief incursion; fighter shoot-down",
+      "categories": "Brief incursion; shoot-down; subsequent fragment recovery and controlled disposal",
       "vehicle": "1 UAV",
       "attribution": "Reported Russian; detailed model/payload under investigation",
       "route": "Short entry from Ukraine-war operational area",
       "circumstances": "Second consecutive day of a Romanian kinetic interception.",
       "payload": "Not reported",
       "impact": "No casualties reported",
-      "response": "Romanian fighter destroyed drone; fragments sought.",
+      "response": "A Romanian fighter downed the drone. On 29 July, the ministry reported that specialists had found and safely disposed of fragments from the 25 July interception near Sfântu Gheorghe.",
       "uncertainty": "Technical identification under investigation in contemporary account.",
-      "deduplication": "Separate vehicle/day from E035 and E037.",
-      "provenance": "Prior research; not independently rechecked in full for this export",
-      "sourceReferences": "[S31][S31]; [S32][S32]",
+      "deduplication": "Separate vehicle/day from E035 and E037. Recovery and disposal are follow-up to this same interception, separate from the 29 July Plauru debris finding (N272).",
+      "provenance": "Prior interception sources, updated with the Defence Ministry’s 29 July recovery and disposal statement.",
+      "sourceReferences": "[S31][S31]; [S32][S32]; [U619][U619]",
       "sources": [
         "S31",
-        "S32"
+        "S32",
+        "U619"
       ],
       "startDate": "2026-07-25",
       "title": "Tulcea coastal sector",
@@ -2805,9 +2806,11 @@ window.DRONE_DATA = {
       ],
       "stages": [
         "shotdown",
-        "flight"
+        "flight",
+        "recovery",
+        "disposal"
       ],
-      "classificationNote": "",
+      "classificationNote": "The 29 July fragment recovery and disposal do not add a separate shoot-down.",
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-07-25-drone-shot-down-tulcea-coast-romania/"
@@ -2982,6 +2985,49 @@ window.DRONE_DATA = {
         "U477"
       ],
       "page": "events/2026-07-29-smuggling-drone-norviliskes-daulenai-lithuania/"
+    },
+    {
+      "id": "N272",
+      "title": "Plauru · drone debris and controlled disposal",
+      "recordClass": "event",
+      "recordType": "reported_drone_debris_disposal",
+      "startDate": "2026-07-29",
+      "dateLabel": "29 July 2026",
+      "dateBasis": "Ministry report and controlled disposal date; the time and date of the fall are unestablished.",
+      "countries": "Romania",
+      "location": "Near Plauru, Tulcea County; exact discovery point not published.",
+      "status": "Romanian Defence Ministry reported drone debris and controlled disposal.",
+      "categories": "Drone debris discovery; controlled disposal",
+      "category": "disposal",
+      "stages": [
+        "disposal",
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 45.33,
+          "lng": 28.8,
+          "precision": "region",
+          "label": "Plauru · approximate locality"
+        }
+      ],
+      "positionNote": "Broad locality reference only, not exact debris coordinates.",
+      "vehicle": "Drone fragments, according to the ministry; model unknown.",
+      "attribution": "The ministry associated the debris with Russian attacks on infrastructure in Ukraine. The individual operator, intended target and route are not established.",
+      "route": "No tracked flight or Romanian airspace crossing established by the debris report.",
+      "circumstances": "Drone debris was reported near Plauru on 29 July, according to the Romanian Defence Ministry.",
+      "payload": "The ministry reported a charge; its type was not established.",
+      "impact": "No injury or damage assessment was given in the statement.",
+      "response": "Border Police secured the site and specialists carried out a controlled disposal.",
+      "uncertainty": "No exact fall date, flight path, intended target or independently established operator.",
+      "deduplication": "Separate from the 25 July interception near Sfântu Gheorghe (E036), which was also discussed in the bulletin, and from the August and October Plauru records (E064, N069).",
+      "provenance": "Romanian Defence Ministry release 223, checked against the ministry archive and full-text reproduction.",
+      "classificationNote": "Controlled disposal is an official response, not an incident explosion, strike or confirmed airspace entry.",
+      "sourceReferences": "[U619][U619]",
+      "sources": [
+        "U619"
+      ],
+      "page": "events/2026-07-29-plauru-drone-debris-controlled-disposal-romania/"
     },
     {
       "id": "N180",
@@ -14062,20 +14108,21 @@ window.DRONE_DATA = {
       "route": "No verified drone route.",
       "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred. Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
       "payload": "Unknown; the reported fire does not establish an explosive payload.",
-      "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update.",
+      "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update. Tulcea’s hospital director identified the person transferred for care as the chief engineer; the exam found no bodily injury.",
       "response": "Romanian rescue and border authorities responded to the fire and searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep at least one nautical mile from the anchored tanker.",
       "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources.",
       "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows. The separate reported detonation at sea is recorded with this rescue, without an additional event row.",
       "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
       "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion. Romania is the reporting and rescue association, not a confirmed territorial-water impact. A separate reported explosion nearby during rescue is response context, not a fourth ship hit or an additional strike location.",
-      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]",
+      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]; [U622][U622]",
       "sources": [
         "U602",
         "U603",
         "U604",
         "U606",
         "U612",
-        "U613"
+        "U613",
+        "U622"
       ],
       "casualties": true,
       "page": "events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/"
@@ -14164,7 +14211,7 @@ window.DRONE_DATA = {
       "circumstances": "The defence minister reported a morning contact in Ukrainian airspace and three later pairs of radar targets over the Black Sea. He reported national-airspace entry by the first and last of those pairs, not for the middle pair.",
       "payload": "Unknown.",
       "impact": "RO-Alerts were issued. The briefing did not establish that these contacts caused any ship impacts.",
-      "response": "Romania’s defence ministry reported air-policing responses and public warnings.",
+      "response": "Romania’s defence ministry reported air-policing responses and public warnings. The defence minister said the final air alert ended at 19:19 local time on 18 December.",
       "uncertainty": "Object identity, exact tracks and any relationship to reported maritime strikes remain unestablished. Air-alert situations are not a count of RO-Alert broadcasts.",
       "deduplication": "One dated regional warning chronology for the four situations, not four independent drone incidents. Keep separate from the two maritime episodes, N267 and N268.",
       "provenance": "Romanian defence minister’s government briefing and original Tulcea inspectorate statement, reviewed 19 December.",
@@ -14209,19 +14256,20 @@ window.DRONE_DATA = {
       "circumstances": "Romania’s Defence Ministry said one drone entered national airspace and was shot down over the Black Sea. The later east Tulcea RO-Alert followed two new radar contacts. The reviewed notices do not identify a specific radar return as the downed drone.",
       "payload": "Unknown.",
       "impact": "No damage, casualties or wreckage recovery established in the reviewed sources.",
-      "response": "Romania reported an air-policing response, the shoot-down and a public warning for eastern Tulcea.",
+      "response": "Romania reported an air-policing response, the shoot-down and a public warning for eastern Tulcea. The Defence Ministry said the subsequent air alert ended at 17:19 local time on 19 December. It concerned further unidentified contacts, not another confirmed drone entry.",
       "uncertainty": "Exact entry and engagement points, drone origin, operator, target, intent and wreckage are unknown. No established link to the 18 December Sulina ship strikes.",
       "deduplication": "One reported entry and shoot-down. The earlier warning had ended before this sequence; a subsequent RO-Alert concerned further unidentified contacts. Neither other warning is counted here as another entry.",
       "provenance": "Romanian Defence Ministry announcements transcribed by AGERPRES and reported by Observator and TVR; checked 20 December 2026.",
       "classificationNote": "Purple records the reported shoot-down of one drone after national-airspace entry; not a reported strike against a Romanian target or a count of the day’s radar contacts.",
       "reported_UAVs": 1,
-      "sourceReferences": "[U614][U614]; [U615][U615]; [U616][U616]; [U617][U617]; [U618][U618]",
+      "sourceReferences": "[U614][U614]; [U615][U615]; [U616][U616]; [U617][U617]; [U618][U618]; [U620][U620]",
       "sources": [
         "U614",
         "U615",
         "U616",
         "U617",
-        "U618"
+        "U618",
+        "U620"
       ],
       "page": "events/2026-12-19-drone-shot-down-black-sea-romania/"
     }
@@ -14511,13 +14559,14 @@ window.DRONE_DATA = {
       "status": "Non-additive VSAT aggregate",
       "vehicle": "75 smuggling aircraft intercepted in the first eleven months of 2026; 59 in all of 2025 and 54 in all of 2024.",
       "attribution": "Lithuanian State Border Guard Service reporting on aircraft used to smuggle cigarettes from Belarus.",
-      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. VSAT reported 76 on 4 December; its headline, initially 75th, was corrected. On 7 December VSAT reported 77. Both later snapshots are separate from the 75-through-November total.",
+      "uncertainty": "Aircraft interceptions, not unique smuggling operations, attempted crossings or attacks. VSAT reported 76 on 4 December; its headline, initially 75th, was corrected. On 7 December VSAT reported 77. Both later snapshots are separate from the 75-through-November total. On 20 December, VSAT reported 79 to date; these are successive snapshots of the same series, not additional dated incident records.",
       "deduplication": "A later snapshot of the same series as A001 and NA001. Do not add this total to any earlier aggregate or to dated event rows.",
-      "sourceReferences": "[U524][U524]; [U545][U545]; [U564][U564]",
+      "sourceReferences": "[U524][U524]; [U545][U545]; [U564][U564]; [U621][U621]",
       "sources": [
         "U524",
         "U545",
-        "U564"
+        "U564",
+        "U621"
       ]
     },
     {
@@ -20260,7 +20309,7 @@ window.DRONE_DATA = {
       "title": "Defence minister reports four air-alert situations and seven radar targets",
       "url": "https://agerpres.ro/social/2026/12/18/ministrul-apararii-patru-alerte-aeriene-in-cursul-zilei-de-vineri-ca-urmare-a-detectarii-a-sapte-tin--1623975",
       "dateLabel": "18 December 2026",
-      "audit": "Direct government briefing quotation distinguishes the morning contact, two groups reported entering national airspace and a pair with no stated entry. Reports RO-Alert messages, but does not verify seven drones or identify a link to ship impacts."
+      "audit": "Direct government briefing quotation distinguishes the morning contact, two groups reported entering national airspace and a pair with no stated entry. Reports RO-Alert messages, but does not verify seven drones or identify a link to ship impacts. The minister reported the last air alert ended at 19:19 Romanian local time."
     },
     "U611": {
       "id": "U611",
@@ -20325,6 +20374,38 @@ window.DRONE_DATA = {
       "url": "https://agerpres.ro/social/2026/12/19/mapn-trei-tinte-aeriene-detectate-in-apropierea-insulei-serpilor-doua-aeronave-f-16-ridicate-de-la-s--1624081",
       "dateLabel": "19 December 2026",
       "audit": "Confirms the earlier warning for northern and eastern Tulcea. Does not establish that the contacts entered Romanian airspace or were drones."
+    },
+    "U619": {
+      "id": "U619",
+      "publisher": "Romanian Defence Ministry release 223, reproduced by stiri.gov2.ro",
+      "title": "Drone debris reported near Plauru; separate 25 July interception debris found and disposed of",
+      "url": "https://stiri.gov2.ro/a/4622/",
+      "dateLabel": "29 July 2026",
+      "audit": "Full text of the ministry statement, also indexed in the ministry archive. Separately describes the Plauru report and fragments associated with the 25 July interception near Sfântu Gheorghe. No date of fall or tracked entry for the Plauru wreckage."
+    },
+    "U620": {
+      "id": "U620",
+      "publisher": "Romanian Defence Ministry via News.ro",
+      "title": "All-clear after later unidentified contacts over the Black Sea",
+      "url": "https://www.news.ro/eveniment/update-autoritatile-au-emis-un-nou-mesaj-ro-alert-pentru-judetul-tulcea-mapn-trei-tinte-aeriene-detectate-in-apropiere-de-insula-serpilor-doua-noi-contacte-radar-detectate-alerta-aeriana-a-incetat-1922402919002026121323069544",
+      "dateLabel": "19 December 2026",
+      "audit": "Quotes the ministry on the final air alert ending at 17:19 local time. This closeout follows further contacts, not another established drone entry."
+    },
+    "U621": {
+      "id": "U621",
+      "publisher": "Lithuanian State Border Guard Service (VSAT)",
+      "title": "20 December release updates cumulative drone-smuggling totals",
+      "url": "https://vsat.lrv.lt/lt/naujienos/sestadieni-perimti-6-is-baltarusijos-balionais-skraidinti-tukstantiniai-kontrabandos-kroviniai-maV/",
+      "dateLabel": "20 December 2026",
+      "audit": "Release principally covers balloon cargo. It separately reports 79 smuggling drones brought down in 2026 to date, 59 in 2025 and 54 in 2024. Cumulative totals do not identify additional dated individual incidents."
+    },
+    "U622": {
+      "id": "U622",
+      "publisher": "Tulcea hospital director via AGERPRES",
+      "title": "Chief engineer treated ashore after ORIS SOFI fire",
+      "url": "https://agerpres.ro/social/2026/12/18/tulcea-marinarii-de-pe-nava-incendiata-sunt-in-afara-pericolului--1623946",
+      "dateLabel": "18 December 2026",
+      "audit": "Hospital director identified the transferred sailor as the chief engineer and reported no bodily injury on examination. This is not a recovery of the missing captain."
     }
   },
   "cutoff": "2026-12-19",

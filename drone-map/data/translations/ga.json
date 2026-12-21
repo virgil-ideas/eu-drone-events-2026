@@ -353,9 +353,10 @@
     "summary": [
       "Ar an 25 Iúil 2026 rinne drón (UAV) ionradh gearr ar spás aeir na Rómáine os cionn earnáil chósta Sfântu Gheorghe agus Tulcea agus scrios scairdeitleán comhraic Rómánach é. Bhí iontráil ghearr déanta aige ó limistéar oibríochtúil an chogaidh san Úcráin. Cuardaíodh blúirí ina dhiaidh sin.",
       "Tuairiscíodh gur drón Rúiseach a bhí ann. Bhí a shamhail agus a lasta á n-imscrúdú, agus ní raibh a shainaithint theicniúil críochnaithe i gcuntais chomhaimseartha.",
-      "Níor tuairiscíodh aon taismigh."
+      "Níor tuairiscíodh aon taismigh.",
+      "An 29 Iúil, thuairiscigh an aireacht gur aimsigh speisialtóirí blúirí ón idircheapadh a tharla in aice le Sfântu Gheorghe an 25 Iúil agus gur dhiúscair siad go sábháilte iad."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Scaoileann an Rómáin anuas drón a d’aithin sí mar dhrón Rúiseach amach ó Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Foláirimh aeir in Tulcea · 18 Nollaig 2026",
     "description": "Thuairiscigh an Rómáin foláirimh aeir agus teacht spriocanna aeir neamhaitheanta isteach san aerspás. Níor cheangail an cruinniú faisnéise na teagmhálacha sin leis na buillí ar na longa.",
     "summary": [
-      "Thuairiscigh an Rómáin foláirimh aeir agus teacht spriocanna aeir neamhaitheanta isteach san aerspás. Níor cheangail an cruinniú faisnéise na teagmhálacha sin leis na buillí ar na longa."
+      "Thuairiscigh an Rómáin foláirimh aeir agus teacht spriocanna aeir neamhaitheanta isteach san aerspás. Níor cheangail an cruinniú faisnéise na teagmhálacha sin leis na buillí ar na longa.",
+      "Dúirt an tAire Cosanta gur tháinig deireadh leis an bhfoláireamh aeir deireanach ag 19:19 am áitiúil an 18 Nollaig."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Tuairiscíonn an Rómáin gur scaoileadh drón anuas os cionn na Mara Duibhe",
     "description": "Dúirt Aireacht Cosanta na Rómáine gur tháinig drón amháin isteach in aerspás náisiúnta na Rómáine an 19 Nollaig agus gur scaoileadh anuas é os cionn na Mara Duibhe. Ní fios cén áit as ar tháinig sé.",
     "summary": [
-      "Dúirt Aireacht Cosanta na Rómáine gur tháinig drón amháin isteach in aerspás náisiúnta na Rómáine an 19 Nollaig agus gur scaoileadh anuas é os cionn na Mara Duibhe. Ní fios cén áit as ar tháinig sé."
+      "Dúirt Aireacht Cosanta na Rómáine gur tháinig drón amháin isteach in aerspás náisiúnta na Rómáine an 19 Nollaig agus gur scaoileadh anuas é os cionn na Mara Duibhe. Ní fios cén áit as ar tháinig sé.",
+      "Dúirt an Aireacht Cosanta gur tháinig deireadh leis an bhfoláireamh aeir ina dhiaidh sin ag 17:19 am áitiúil an 19 Nollaig. Bhain sé le teagmhálacha breise nár sainaithníodh, ní le hiontráil dheimhnithe eile dróin."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Tuairiscíonn an Rómáin smionagar dróin agus diúscairt rialaithe in aice le Plauru",
+    "description": "Thuairiscigh Aireacht Cosanta na Rómáine smionagar dróin agus diúscairt rialaithe in aice le Plauru, contae Tulcea, an 29 Iúil 2026.",
+    "summary": [
+      "Dúirt Aireacht Cosanta na Rómáine gur tuairiscíodh smionagar dróin in aice le Plauru an 29 Iúil. Dhaingnigh na Póilíní Teorann an ceantar agus rinne speisialtóirí diúscairt rialaithe.",
+      "Cheangail an aireacht an smionagar le hionsaithe na Rúise san Úcráin. Níor suíodh sa tuarascáil cathain a thit sé ná conas a shroich sé an Rómáin."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

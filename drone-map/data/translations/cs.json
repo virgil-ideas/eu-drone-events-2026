@@ -353,9 +353,10 @@
     "summary": [
       "Dne 25. července 2026 dron (UAV) krátce vnikl do rumunského vzdušného prostoru nad pobřežním úsekem Sfântu Gheorghe a Tulcea a byl zničen rumunskou stíhačkou. Do vzdušného prostoru krátce vstoupil z operační oblasti války na Ukrajině. Poté se hledaly úlomky.",
       "Dron byl hlášen jako ruský. Jeho model a nálož se vyšetřovaly a jeho technická identifikace nebyla v dobových zprávách dokončena.",
-      "Nebyly hlášeny žádné oběti."
+      "Nebyly hlášeny žádné oběti.",
+      "Ministerstvo 29. července oznámilo, že specialisté našli a bezpečně zlikvidovali úlomky z incidentu, při němž byl 25. července u Sfântu Gheorghe zachycen dron."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumunsko sestřelilo u Sulina dron, který označilo za ruský",
@@ -2962,16 +2963,27 @@
     "headline": "Letecké výstrahy v Tulcei · 18. prosince 2026",
     "description": "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cílů. Na brífinku tyto kontakty nebyly spojeny se zásahy lodí.",
     "summary": [
-      "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cílů. Na brífinku tyto kontakty nebyly spojeny se zásahy lodí."
+      "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cílů. Na brífinku tyto kontakty nebyly spojeny se zásahy lodí.",
+      "Ministr obrany uvedl, že poslední letecký poplach skončil 18. prosince v 19:19 místního času."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumunsko hlásí sestřelení dronu nad Černým mořem",
     "description": "Rumunské ministerstvo obrany uvedlo, že 19. prosince jeden dron pronikl do rumunského vzdušného prostoru a byl sestřelen nad Černým mořem. Jeho původ není znám.",
     "summary": [
-      "Rumunské ministerstvo obrany uvedlo, že 19. prosince jeden dron pronikl do rumunského vzdušného prostoru a byl sestřelen nad Černým mořem. Jeho původ není znám."
+      "Rumunské ministerstvo obrany uvedlo, že 19. prosince jeden dron pronikl do rumunského vzdušného prostoru a byl sestřelen nad Černým mořem. Jeho původ není znám.",
+      "Ministerstvo obrany uvedlo, že následný letecký poplach skončil 19. prosince v 17:19 místního času. Týkal se dalších neidentifikovaných kontaktů, nikoli dalšího potvrzeného vniknutí dronu."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumunsko hlásí trosky dronu a jejich řízenou likvidaci u Plauru",
+    "description": "Rumunské ministerstvo obrany 29. července 2026 oznámilo nález trosek dronu a jejich řízenou likvidaci u Plauru v župě Tulcea.",
+    "summary": [
+      "Rumunské ministerstvo obrany uvedlo, že trosky dronu byly u Plauru hlášeny 29. července. Pohraniční policie oblast zajistila a specialisté provedli řízenou likvidaci.",
+      "Ministerstvo spojilo trosky s ruskými útoky na Ukrajině. Zpráva neupřesnila, kdy spadly ani jak se dostaly do Rumunska."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

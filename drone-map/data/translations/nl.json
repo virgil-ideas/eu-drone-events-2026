@@ -353,9 +353,10 @@
     "summary": [
       "Op 25 juli 2026 drong een drone (UAV) kort het Roemeense luchtruim binnen boven de kustsector van Sfântu Gheorghe en Tulcea en werd door een Roemeens gevechtsvliegtuig vernietigd. Hij was kort binnengekomen vanuit het operatiegebied van de oorlog in Oekraïne. Daarna werd naar fragmenten gezocht.",
       "De drone werd als Russisch gemeld. Zijn model en lading werden onderzocht en zijn technische identificatie was in de berichten van die tijd nog niet voltooid.",
-      "Er werden geen slachtoffers gemeld."
+      "Er werden geen slachtoffers gemeld.",
+      "Op 29 juli meldde het ministerie dat specialisten fragmenten van de onderschepping van 25 juli bij Sfântu Gheorghe hadden gevonden en veilig geruimd."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Roemenië schiet drone neer die het als Russisch identificeerde bij Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Luchtalarmen in Tulcea · 18 december 2026",
     "description": "Roemenië meldde luchtalarmen en het binnendringen van ongeïdentificeerde luchtdoelen. Tijdens de briefing werden die contacten niet gekoppeld aan de inslagen op de schepen.",
     "summary": [
-      "Roemenië meldde luchtalarmen en het binnendringen van ongeïdentificeerde luchtdoelen. Tijdens de briefing werden die contacten niet gekoppeld aan de inslagen op de schepen."
+      "Roemenië meldde luchtalarmen en het binnendringen van ongeïdentificeerde luchtdoelen. Tijdens de briefing werden die contacten niet gekoppeld aan de inslagen op de schepen.",
+      "De minister van Defensie zei dat het laatste luchtalarm op 18 december om 19.19 uur lokale tijd afliep."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Roemenië meldt dat een drone boven de Zwarte Zee is neergehaald",
     "description": "Het Roemeense ministerie van Defensie zei dat op 19 december één drone het nationale luchtruim binnendrong en boven de Zwarte Zee werd neergehaald. De herkomst van de drone is onbekend.",
     "summary": [
-      "Het Roemeense ministerie van Defensie zei dat op 19 december één drone het nationale luchtruim binnendrong en boven de Zwarte Zee werd neergehaald. De herkomst van de drone is onbekend."
+      "Het Roemeense ministerie van Defensie zei dat op 19 december één drone het nationale luchtruim binnendrong en boven de Zwarte Zee werd neergehaald. De herkomst van de drone is onbekend.",
+      "Het ministerie van Defensie zei dat het daaropvolgende luchtalarm op 19 december om 17.19 uur lokale tijd afliep. Het betrof verdere ongeïdentificeerde contacten, geen nieuwe bevestigde binnendringing door een drone."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Roemenië meldt dronebrokstukken en gecontroleerde ruiming bij Plauru",
+    "description": "Het Roemeense ministerie van Defensie meldde op 29 juli 2026 dronebrokstukken en een gecontroleerde ruiming bij Plauru, in het district Tulcea.",
+    "summary": [
+      "Volgens het Roemeense ministerie van Defensie zijn op 29 juli dronebrokstukken gemeld bij Plauru. De grenspolitie zette het gebied af en specialisten voerden een gecontroleerde ruiming uit.",
+      "Het ministerie bracht de brokstukken in verband met Russische aanvallen in Oekraïne. Uit de melding bleek niet wanneer ze waren neergekomen of hoe ze in Roemenië terechtkwamen."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

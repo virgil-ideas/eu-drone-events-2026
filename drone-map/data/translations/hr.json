@@ -353,9 +353,10 @@
     "summary": [
       "Dana 25. srpnja 2026. dron (UAV) kratko je upao u rumunjski zračni prostor iznad obalnog sektora Sfântu Gheorghe i Tulcea te ga je uništio rumunjski borbeni zrakoplov. Kratko je ušao s područja operacija rata u Ukrajini. Nakon toga traženi su ulomci.",
       "Dron je prijavljen kao ruski. Njegov model i teret bili su u istrazi, a njegova tehnička identifikacija nije bila dovršena u suvremenim izvješćima.",
-      "Nisu prijavljene žrtve."
+      "Nisu prijavljene žrtve.",
+      "Ministarstvo je 29. srpnja izvijestilo da su stručnjaci pronašli i sigurno zbrinuli fragmente od presretanja 25. srpnja kod Sfântu Gheorghea."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumunjska obara dron koji je identificirala kao ruski kod Suline",
@@ -2962,16 +2963,27 @@
     "headline": "Zračna upozorenja u Tulcei · 18. prosinca 2026.",
     "description": "Rumunjska je izvijestila o zračnim upozorenjima i ulascima neidentificiranih zračnih ciljeva. Na brifingu ti kontakti nisu povezani s udarima na brodove.",
     "summary": [
-      "Rumunjska je izvijestila o zračnim upozorenjima i ulascima neidentificiranih zračnih ciljeva. Na brifingu ti kontakti nisu povezani s udarima na brodove."
+      "Rumunjska je izvijestila o zračnim upozorenjima i ulascima neidentificiranih zračnih ciljeva. Na brifingu ti kontakti nisu povezani s udarima na brodove.",
+      "Ministar obrane rekao je da je posljednja zračna uzbuna završila 18. prosinca u 19:19 po lokalnom vremenu."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumunjska izvijestila o obaranju drona iznad Crnog mora",
     "description": "Rumunjsko Ministarstvo obrane priopćilo je da je jedan dron 19. prosinca ušao u nacionalni zračni prostor i da je oboren iznad Crnog mora. Njegovo podrijetlo nije poznato.",
     "summary": [
-      "Rumunjsko Ministarstvo obrane priopćilo je da je jedan dron 19. prosinca ušao u nacionalni zračni prostor i da je oboren iznad Crnog mora. Njegovo podrijetlo nije poznato."
+      "Rumunjsko Ministarstvo obrane priopćilo je da je jedan dron 19. prosinca ušao u nacionalni zračni prostor i da je oboren iznad Crnog mora. Njegovo podrijetlo nije poznato.",
+      "Ministarstvo obrane navelo je da je sljedeća zračna uzbuna završila 19. prosinca u 17:19 po lokalnom vremenu. Odnosila se na dodatne neidentificirane kontakte, a ne na još jedan potvrđeni ulazak drona."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumunjska izvijestila o ostacima drona i kontroliranom zbrinjavanju kod Plaurua",
+    "description": "Rumunjsko ministarstvo obrane izvijestilo je o ostacima drona i kontroliranom zbrinjavanju kod Plaurua u okrugu Tulcea 29. srpnja 2026.",
+    "summary": [
+      "Rumunjsko ministarstvo obrane navelo je da su ostaci drona kod Plaurua prijavljeni 29. srpnja. Granična policija osigurala je područje, a stručnjaci su proveli kontrolirano zbrinjavanje.",
+      "Ministarstvo je ostatke povezalo s ruskim napadima u Ukrajini. U priopćenju nije utvrđeno kada su pali ni kako su dospjeli u Rumunjsku."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

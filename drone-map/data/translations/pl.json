@@ -353,9 +353,10 @@
     "summary": [
       "25 lipca 2026 r. dron (BSP) dokonał krótkiego wlotu w rumuńską przestrzeń powietrzną nad przybrzeżnym odcinkiem Sfântu Gheorghe i Tulcea i został zniszczony przez rumuński myśliwiec. Krótko wleciał z rejonu działań wojennych na Ukrainie. Potem poszukiwano fragmentów.",
       "Dron wskazywano jako rosyjski. Jego model i ładunek były badane, a identyfikacja techniczna nie została ukończona w ówczesnych relacjach.",
-      "Nie zgłoszono ofiar."
+      "Nie zgłoszono ofiar.",
+      "29 lipca ministerstwo poinformowało, że specjaliści znaleźli i bezpiecznie unieszkodliwili fragmenty z przechwycenia z 25 lipca w pobliżu Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumunia zestrzeliwuje dron, który zidentyfikowała jako rosyjski, koło Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Alarmy powietrzne w Tulczy · 18 grudnia 2026 r.",
     "description": "Rumunia poinformowała o alarmach powietrznych i wtargnięciach niezidentyfikowanych celów powietrznych. Na briefingu nie powiązano tych kontaktów z trafieniami w statki.",
     "summary": [
-      "Rumunia poinformowała o alarmach powietrznych i wtargnięciach niezidentyfikowanych celów powietrznych. Na briefingu nie powiązano tych kontaktów z trafieniami w statki."
+      "Rumunia poinformowała o alarmach powietrznych i wtargnięciach niezidentyfikowanych celów powietrznych. Na briefingu nie powiązano tych kontaktów z trafieniami w statki.",
+      "Minister obrony poinformował, że ostatni alarm lotniczy zakończył się 18 grudnia o godz. 19.19 czasu lokalnego."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumunia informuje o zestrzeleniu drona nad Morzem Czarnym",
     "description": "Rumuńskie ministerstwo obrony podało, że 19 grudnia jeden dron wleciał w przestrzeń powietrzną kraju i został zestrzelony nad Morzem Czarnym. Jego pochodzenie jest nieznane.",
     "summary": [
-      "Rumuńskie ministerstwo obrony podało, że 19 grudnia jeden dron wleciał w przestrzeń powietrzną kraju i został zestrzelony nad Morzem Czarnym. Jego pochodzenie jest nieznane."
+      "Rumuńskie ministerstwo obrony podało, że 19 grudnia jeden dron wleciał w przestrzeń powietrzną kraju i został zestrzelony nad Morzem Czarnym. Jego pochodzenie jest nieznane.",
+      "Ministerstwo obrony poinformowało, że kolejny alarm lotniczy zakończył się 19 grudnia o godz. 17.19 czasu lokalnego. Dotyczył dalszych niezidentyfikowanych kontaktów, a nie kolejnego potwierdzonego wtargnięcia drona."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumunia informuje o szczątkach drona i ich kontrolowanym unieszkodliwieniu w pobliżu Plauru",
+    "description": "Rumuńskie ministerstwo obrony poinformowało o szczątkach drona i ich kontrolowanym unieszkodliwieniu w pobliżu Plauru w okręgu Tulcza 29 lipca 2026 r.",
+    "summary": [
+      "Według rumuńskiego ministerstwa obrony 29 lipca zgłoszono obecność szczątków drona w pobliżu Plauru. Policja graniczna zabezpieczyła teren, a specjaliści przeprowadzili kontrolowane unieszkodliwienie.",
+      "Ministerstwo powiązało szczątki z rosyjskimi atakami na Ukrainę. W komunikacie nie ustalono, kiedy spadły ani jak znalazły się w Rumunii."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

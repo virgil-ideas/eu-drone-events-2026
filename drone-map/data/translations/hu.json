@@ -353,9 +353,10 @@
     "summary": [
       "2026. július 25-én egy drón (UAV) rövid időre román légtérbe lépett a Sfântu Gheorghe és Tulcea tengerparti szektor felett, és egy román vadászgép megsemmisítette. Az ukrajnai háború műveleti területéről rövid időre lépett be. Utána töredékek után kutattak.",
       "A drónt orosznak jelentették. Típusát és hasznos terhét vizsgálták, műszaki azonosítása a korabeli beszámolók szerint még nem fejeződött be.",
-      "Áldozatokról nem számoltak be."
+      "Áldozatokról nem számoltak be.",
+      "A minisztérium július 29-én arról számolt be, hogy a szakemberek megtalálták és biztonságosan ártalmatlanították a július 25-én, Sfântu Gheorghe közelében történt elfogásból származó törmeléket."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Románia lelőtt egy orosznak azonosított drónt Sulina előtt",
@@ -2962,16 +2963,27 @@
     "headline": "Légi riasztások Tulceában · 2026. december 18.",
     "description": "Románia légi riasztásokról és azonosítatlan légi célpontok belépéséről számolt be. A tájékoztatón nem hozták összefüggésbe ezeket az észleléseket a hajókat ért találatokkal.",
     "summary": [
-      "Románia légi riasztásokról és azonosítatlan légi célpontok belépéséről számolt be. A tájékoztatón nem hozták összefüggésbe ezeket az észleléseket a hajókat ért találatokkal."
+      "Románia légi riasztásokról és azonosítatlan légi célpontok belépéséről számolt be. A tájékoztatón nem hozták összefüggésbe ezeket az észleléseket a hajókat ért találatokkal.",
+      "A védelmi miniszter szerint az utolsó légi riasztás december 18-án, helyi idő szerint 19:19-kor ért véget."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Románia drón lelövéséről számolt be a Fekete-tenger felett",
     "description": "A román védelmi minisztérium közlése szerint december 19-én egy drón belépett Románia légterébe, és a Fekete-tenger felett lelőtték. A drón eredete ismeretlen.",
     "summary": [
-      "A román védelmi minisztérium közlése szerint december 19-én egy drón belépett Románia légterébe, és a Fekete-tenger felett lelőtték. A drón eredete ismeretlen."
+      "A román védelmi minisztérium közlése szerint december 19-én egy drón belépett Románia légterébe, és a Fekete-tenger felett lelőtték. A drón eredete ismeretlen.",
+      "A védelmi minisztérium szerint a következő légi riasztás december 19-én, helyi idő szerint 17:19-kor ért véget. További azonosítatlan észlelésekhez kapcsolódott, nem egy újabb megerősített drónbehatoláshoz."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Románia drónroncsokról és ellenőrzött ártalmatlanításról számolt be Plauru közelében",
+    "description": "A román védelmi minisztérium 2026. július 29-én drónroncsokról és ellenőrzött ártalmatlanításról számolt be a Tulcea megyei Plauru közelében.",
+    "summary": [
+      "A román védelmi minisztérium közölte, hogy július 29-én drónroncsokat jelentettek Plauru közelében. A határrendészet biztosította a területet, a szakemberek pedig ellenőrzött ártalmatlanítást végeztek.",
+      "A minisztérium a roncsokat az Ukrajnában végrehajtott orosz támadásokkal hozta összefüggésbe. A közlemény nem állapította meg, mikor zuhantak le, vagy hogyan jutottak Romániába."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

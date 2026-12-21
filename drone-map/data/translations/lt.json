@@ -353,9 +353,10 @@
     "summary": [
       "2026 m. liepos 25 d. dronas (bepilotis orlaivis) trumpam įskrido į Rumunijos oro erdvę virš Sfântu Gheorghe ir Tulčėjos pakrantės sektoriaus ir buvo sunaikintas Rumunijos naikintuvo. Jis trumpam įskrido iš karo Ukrainoje operacinės zonos. Vėliau ieškota nuolaužų.",
       "Pranešta, kad dronas rusiškas. Jo modelis ir krovinys buvo tiriami, o jo techninis nustatymas tuometiniuose pranešimuose nebuvo baigtas.",
-      "Nukentėjusiųjų nepranešta."
+      "Nukentėjusiųjų nepranešta.",
+      "Liepos 29 d. ministerija pranešė, kad specialistai rado ir saugiai nukenksmino fragmentus po liepos 25 d. perėmimo netoli Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumunija numušė droną, kurį nustatė kaip rusišką, prie Sulinos",
@@ -2962,16 +2963,27 @@
     "headline": "Oro pavojaus perspėjimai Tulčoje · 2026 m. gruodžio 18 d.",
     "description": "Rumunija pranešė apie oro pavojaus perspėjimus ir neatpažintų oro taikinių įskridimus. Per spaudos konferenciją šie kontaktai nebuvo susieti su smūgiais į laivus.",
     "summary": [
-      "Rumunija pranešė apie oro pavojaus perspėjimus ir neatpažintų oro taikinių įskridimus. Per spaudos konferenciją šie kontaktai nebuvo susieti su smūgiais į laivus."
+      "Rumunija pranešė apie oro pavojaus perspėjimus ir neatpažintų oro taikinių įskridimus. Per spaudos konferenciją šie kontaktai nebuvo susieti su smūgiais į laivus.",
+      "Gynybos ministras sakė, kad paskutinis oro pavojus atšauktas gruodžio 18 d. 19:19 val. vietos laiku."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumunija praneša virš Juodosios jūros numušusi droną",
     "description": "Rumunijos gynybos ministerija pranešė, kad gruodžio 19 d. vienas dronas įskrido į šalies oro erdvę ir buvo numuštas virš Juodosios jūros. Jo kilmė nežinoma.",
     "summary": [
-      "Rumunijos gynybos ministerija pranešė, kad gruodžio 19 d. vienas dronas įskrido į šalies oro erdvę ir buvo numuštas virš Juodosios jūros. Jo kilmė nežinoma."
+      "Rumunijos gynybos ministerija pranešė, kad gruodžio 19 d. vienas dronas įskrido į šalies oro erdvę ir buvo numuštas virš Juodosios jūros. Jo kilmė nežinoma.",
+      "Gynybos ministerija pranešė, kad vėlesnis oro pavojus atšauktas gruodžio 19 d. 17:19 val. vietos laiku. Jis buvo paskelbtas dėl papildomų neatpažintų kontaktų, o ne dėl dar vieno patvirtinto drono įskridimo."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumunija praneša apie drono nuolaužas ir kontroliuojamą jų nukenksminimą netoli Plauru",
+    "description": "Rumunijos gynybos ministerija pranešė, kad 2026 m. liepos 29 d. netoli Plauru, Tulčos apskrityje, aptikta drono nuolaužų ir atliktas kontroliuojamas nukenksminimas.",
+    "summary": [
+      "Rumunijos gynybos ministerija nurodė, kad liepos 29 d. gauta pranešimų apie drono nuolaužas netoli Plauru. Pasienio policija apsaugojo teritoriją, o specialistai atliko kontroliuojamą nukenksminimą.",
+      "Ministerija susiejo nuolaužas su Rusijos išpuoliais Ukrainoje. Pranešime nenustatyta, kada jos nukrito ar kaip pateko į Rumuniją."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

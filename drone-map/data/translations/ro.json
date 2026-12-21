@@ -353,9 +353,10 @@
     "summary": [
       "La 25 iulie 2026, o dronă (UAV) a făcut o scurtă incursiune în spațiul aerian românesc deasupra sectorului de coastă Sfântu Gheorghe și Tulcea și a fost distrusă de un avion de vânătoare românesc. Intrase pentru scurt timp dinspre zona operațională a războiului din Ucraina. Ulterior au fost căutate fragmente.",
       "Drona a fost raportată ca fiind rusă. Modelul și încărcătura ei erau în curs de investigare, iar identificarea ei tehnică nu fusese finalizată în relatările din acel moment.",
-      "Nu au fost raportate victime."
+      "Nu au fost raportate victime.",
+      "La 29 iulie, ministerul a anunțat că specialiștii au găsit și neutralizat în siguranță fragmente rezultate în urma interceptării din 25 iulie, de lângă Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "România doboară în largul Sulinei o dronă pe care a identificat-o drept rusă",
@@ -2962,16 +2963,27 @@
     "headline": "Alerte aeriene în Tulcea · 18 decembrie 2026",
     "description": "România a raportat alerte aeriene și pătrunderi ale unor ținte aeriene neidentificate. Informarea nu a legat aceste contacte de loviturile asupra navelor.",
     "summary": [
-      "România a raportat alerte aeriene și pătrunderi ale unor ținte aeriene neidentificate. Informarea nu a legat aceste contacte de loviturile asupra navelor."
+      "România a raportat alerte aeriene și pătrunderi ale unor ținte aeriene neidentificate. Informarea nu a legat aceste contacte de loviturile asupra navelor.",
+      "Ministrul apărării a declarat că ultima alertă aeriană s-a încheiat la 18 decembrie, la ora locală 19:19."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "România anunță doborârea unei drone deasupra Mării Negre",
     "description": "Ministerul Apărării Naționale a anunțat că o dronă a intrat în spațiul aerian național pe 19 decembrie și a fost doborâtă deasupra Mării Negre. Originea dronei este necunoscută.",
     "summary": [
-      "Ministerul Apărării Naționale a anunțat că o dronă a intrat în spațiul aerian național pe 19 decembrie și a fost doborâtă deasupra Mării Negre. Originea dronei este necunoscută."
+      "Ministerul Apărării Naționale a anunțat că o dronă a intrat în spațiul aerian național pe 19 decembrie și a fost doborâtă deasupra Mării Negre. Originea dronei este necunoscută.",
+      "Ministerul Apărării a precizat că alerta aeriană ulterioară s-a încheiat la 19 decembrie, la ora locală 17:19. Aceasta a vizat alte contacte neidentificate, nu o nouă pătrundere confirmată a unei drone."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "România raportează fragmente de dronă și neutralizarea lor controlată lângă Plauru",
+    "description": "Ministerul Apărării Naționale a raportat fragmente de dronă și o neutralizare controlată lângă Plauru, județul Tulcea, la 29 iulie 2026.",
+    "summary": [
+      "Ministerul Apărării Naționale a precizat că, pe 29 iulie, au fost semnalate fragmente de dronă lângă Plauru. Poliția de Frontieră a securizat zona, iar specialiștii au efectuat o neutralizare controlată.",
+      "Ministerul a asociat fragmentele cu atacurile rusești din Ucraina. Comunicatul nu a stabilit când au căzut sau cum au ajuns în România."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

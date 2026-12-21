@@ -353,9 +353,10 @@
     "summary": [
       "El 25 de julio de 2026 un dron (UAV) realizó una breve incursión en el espacio aéreo rumano sobre el sector costero de Sfântu Gheorghe y Tulcea y fue destruido por un caza rumano. Había entrado brevemente desde la zona de operaciones de la guerra en Ucrania. Después se buscaron fragmentos.",
       "El dron fue notificado como ruso. Su modelo y su carga estaban siendo investigados, y su identificación técnica no se había completado en los relatos contemporáneos.",
-      "No se notificaron víctimas."
+      "No se notificaron víctimas.",
+      "El 29 de julio, el ministerio informó de que los especialistas habían localizado y eliminado de forma segura fragmentos de la interceptación del 25 de julio cerca de Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumanía derriba frente a Sulina un dron que identificó como ruso",
@@ -2962,16 +2963,27 @@
     "headline": "Alertas aéreas en Tulcea · 18 de diciembre de 2026",
     "description": "Rumanía informó de alertas aéreas y de entradas de objetivos aéreos no identificados. La comparecencia no vinculó esos contactos con los impactos en los buques.",
     "summary": [
-      "Rumanía informó de alertas aéreas y de entradas de objetivos aéreos no identificados. La comparecencia no vinculó esos contactos con los impactos en los buques."
+      "Rumanía informó de alertas aéreas y de entradas de objetivos aéreos no identificados. La comparecencia no vinculó esos contactos con los impactos en los buques.",
+      "El ministro de Defensa indicó que la última alerta aérea terminó a las 19:19, hora local, el 18 de diciembre."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumanía informa del derribo de un dron sobre el mar Negro",
     "description": "El Ministerio de Defensa rumano informó de que un dron entró en el espacio aéreo nacional el 19 de diciembre y fue derribado sobre el mar Negro. Se desconoce su origen.",
     "summary": [
-      "El Ministerio de Defensa rumano informó de que un dron entró en el espacio aéreo nacional el 19 de diciembre y fue derribado sobre el mar Negro. Se desconoce su origen."
+      "El Ministerio de Defensa rumano informó de que un dron entró en el espacio aéreo nacional el 19 de diciembre y fue derribado sobre el mar Negro. Se desconoce su origen.",
+      "El Ministerio de Defensa indicó que la alerta aérea posterior terminó a las 17:19, hora local, el 19 de diciembre. Se refería a otros contactos no identificados, no a otra entrada confirmada de un dron."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumanía informa de restos de un dron y de su eliminación controlada cerca de Plauru",
+    "description": "El Ministerio de Defensa de Rumanía informó de restos de un dron y de una eliminación controlada cerca de Plauru, en el condado de Tulcea, el 29 de julio de 2026.",
+    "summary": [
+      "El Ministerio de Defensa de Rumanía indicó que el 29 de julio se notificó la presencia de restos de un dron cerca de Plauru. La Policía Fronteriza aseguró la zona y los especialistas realizaron una eliminación controlada.",
+      "El ministerio relacionó los restos con ataques rusos en Ucrania. El informe no estableció cuándo cayeron ni cómo llegaron a Rumanía."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

@@ -353,9 +353,10 @@
     "summary": [
       "2026. gada 25. jūlijā drons (bezpilota lidaparāts) īslaicīgi ielidoja Rumānijas gaisa telpā virs Sfântu Gheorghe un Tulcea piekrastes sektora, un Rumānijas iznīcinātājs to iznīcināja. Tas bija īslaicīgi ielidojis no kara darbības rajona Ukrainā. Pēc tam tika meklēti fragmenti.",
       "Par dronu tika ziņots kā par Krievijas dronu. Tā modelis un kravas lādiņš tika izmeklēti, un tā tehniskā identifikācija tā laika ziņojumos nebija pabeigta.",
-      "Par cietušajiem netika ziņots."
+      "Par cietušajiem netika ziņots.",
+      "29. jūlijā ministrija ziņoja, ka speciālisti atraduši un droši neitralizējuši fragmentus no 25. jūlija pārtveršanas pie Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumānija notriec dronu, ko identificēja kā Krievijas, pie Sulinas",
@@ -2962,16 +2963,27 @@
     "headline": "Gaisa trauksmes Tulčā · 2026. gada 18. decembris",
     "description": "Rumānija ziņoja par gaisa trauksmēm un neidentificētu gaisa mērķu ielidošanu. Preses brīfingā šie kontakti netika saistīti ar triecieniem kuģiem.",
     "summary": [
-      "Rumānija ziņoja par gaisa trauksmēm un neidentificētu gaisa mērķu ielidošanu. Preses brīfingā šie kontakti netika saistīti ar triecieniem kuģiem."
+      "Rumānija ziņoja par gaisa trauksmēm un neidentificētu gaisa mērķu ielidošanu. Preses brīfingā šie kontakti netika saistīti ar triecieniem kuģiem.",
+      "Aizsardzības ministrs sacīja, ka pēdējā gaisa trauksme beidzās 18. decembrī plkst. 19.19 pēc vietējā laika."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumānija ziņo, ka virs Melnās jūras notriekts drons",
     "description": "Rumānijas Aizsardzības ministrija paziņoja, ka 19. decembrī viens drons ielidoja valsts gaisa telpā un tika notriekts virs Melnās jūras. Tā izcelsme nav zināma.",
     "summary": [
-      "Rumānijas Aizsardzības ministrija paziņoja, ka 19. decembrī viens drons ielidoja valsts gaisa telpā un tika notriekts virs Melnās jūras. Tā izcelsme nav zināma."
+      "Rumānijas Aizsardzības ministrija paziņoja, ka 19. decembrī viens drons ielidoja valsts gaisa telpā un tika notriekts virs Melnās jūras. Tā izcelsme nav zināma.",
+      "Aizsardzības ministrija paziņoja, ka nākamā gaisa trauksme beidzās 19. decembrī plkst. 17.19 pēc vietējā laika. Tā attiecās uz papildu neatpazītiem kontaktiem, nevis uz vēl vienu apstiprinātu drona ielidošanu."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumānija ziņo par drona atlūzām un kontrolētu neitralizēšanu pie Plauru",
+    "description": "Rumānijas Aizsardzības ministrija ziņoja par drona atlūzām un kontrolētu neitralizēšanu pie Plauru, Tulčas apriņķī, 2026. gada 29. jūlijā.",
+    "summary": [
+      "Rumānijas Aizsardzības ministrija norādīja, ka 29. jūlijā tika ziņots par drona atlūzām pie Plauru. Robežpolicija norobežoja teritoriju, un speciālisti veica kontrolētu neitralizēšanu.",
+      "Ministrija saistīja atlūzas ar Krievijas uzbrukumiem Ukrainā. Ziņojumā nebija noteikts, kad tās nokrita vai kā tās nonāca Rumānijā."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

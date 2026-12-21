@@ -353,9 +353,10 @@
     "summary": [
       "Em 25 de julho de 2026, um drone (UAV) fez uma breve incursão no espaço aéreo romeno sobre o setor costeiro de Sfântu Gheorghe e Tulcea e foi destruído por um caça romeno. Tinha feito uma curta entrada vindo da zona de operações da guerra na Ucrânia. Os fragmentos foram procurados depois.",
       "O drone foi indicado como russo. O modelo e a carga estavam sob investigação, e a sua identificação técnica não estava concluída nos relatos da época.",
-      "Não foram comunicadas vítimas."
+      "Não foram comunicadas vítimas.",
+      "Em 29 de julho, o ministério comunicou que especialistas tinham encontrado e neutralizado em segurança fragmentos da interceção de 25 de julho perto de Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Roménia abate drone que identificou como russo ao largo de Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Alertas aéreos em Tulcea · 18 de dezembro de 2026",
     "description": "A Roménia comunicou alertas aéreos e entradas de alvos aéreos não identificados. Na conferência de imprensa, esses contactos não foram associados aos impactos nos navios.",
     "summary": [
-      "A Roménia comunicou alertas aéreos e entradas de alvos aéreos não identificados. Na conferência de imprensa, esses contactos não foram associados aos impactos nos navios."
+      "A Roménia comunicou alertas aéreos e entradas de alvos aéreos não identificados. Na conferência de imprensa, esses contactos não foram associados aos impactos nos navios.",
+      "O ministro da Defesa afirmou que o último alerta aéreo terminou às 19h19, hora local, em 18 de dezembro."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Roménia anuncia abate de um drone sobre o mar Negro",
     "description": "O Ministério da Defesa da Roménia afirmou que um drone entrou no espaço aéreo nacional em 19 de dezembro e foi abatido sobre o mar Negro. A sua origem é desconhecida.",
     "summary": [
-      "O Ministério da Defesa da Roménia afirmou que um drone entrou no espaço aéreo nacional em 19 de dezembro e foi abatido sobre o mar Negro. A sua origem é desconhecida."
+      "O Ministério da Defesa da Roménia afirmou que um drone entrou no espaço aéreo nacional em 19 de dezembro e foi abatido sobre o mar Negro. A sua origem é desconhecida.",
+      "O Ministério da Defesa afirmou que o alerta aéreo seguinte terminou às 17h19, hora local, em 19 de dezembro. O alerta dizia respeito a outros contactos não identificados, e não a uma nova entrada confirmada de um drone."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Roménia comunica destroços de drone e neutralização controlada perto de Plauru",
+    "description": "O Ministério da Defesa da Roménia comunicou destroços de um drone e uma neutralização controlada perto de Plauru, no distrito de Tulcea, em 29 de julho de 2026.",
+    "summary": [
+      "O Ministério da Defesa da Roménia afirmou que, em 29 de julho, foram comunicados destroços de um drone perto de Plauru. A Polícia de Fronteiras isolou a área e especialistas efetuaram uma neutralização controlada.",
+      "O ministério relacionou os destroços com ataques russos na Ucrânia. O comunicado não estabeleceu quando caíram nem como chegaram à Roménia."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

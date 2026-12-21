@@ -353,9 +353,10 @@
     "summary": [
       "Am 25. Juli 2026 flog eine Drohne (UAV) kurz über dem Küstenabschnitt Sfântu Gheorghe und Tulcea in den rumänischen Luftraum ein und wurde von einem rumänischen Kampfjet zerstört. Sie war kurz aus dem Operationsgebiet des Krieges in der Ukraine eingeflogen. Anschließend wurde nach Trümmerteilen gesucht.",
       "Die Drohne wurde als russisch gemeldet. Ihr Modell und ihre Nutzlast wurden untersucht, und ihre technische Identifizierung war in den zeitnahen Berichten nicht abgeschlossen.",
-      "Opfer wurden nicht gemeldet."
+      "Opfer wurden nicht gemeldet.",
+      "Am 29. Juli meldete das Ministerium, dass Fachkräfte Trümmerteile des Abfangvorgangs vom 25. Juli bei Sfântu Gheorghe gefunden und sicher beseitigt hatten."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumänien schießt vor Sulina eine Drohne ab, die es als russisch identifizierte",
@@ -2962,16 +2963,27 @@
     "headline": "Luftalarme in Tulcea · 18. Dezember 2026",
     "description": "Rumänien meldete Luftalarme und das Eindringen nicht identifizierter Flugobjekte. Bei der Unterrichtung wurden die Kontakte nicht mit den Treffern auf die Schiffe in Verbindung gebracht.",
     "summary": [
-      "Rumänien meldete Luftalarme und das Eindringen nicht identifizierter Flugobjekte. Bei der Unterrichtung wurden die Kontakte nicht mit den Treffern auf die Schiffe in Verbindung gebracht."
+      "Rumänien meldete Luftalarme und das Eindringen nicht identifizierter Flugobjekte. Bei der Unterrichtung wurden die Kontakte nicht mit den Treffern auf die Schiffe in Verbindung gebracht.",
+      "Der Verteidigungsminister erklärte, dass der letzte Luftalarm am 18. Dezember um 19:19 Uhr Ortszeit endete."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumänien meldet Abschuss einer Drohne über dem Schwarzen Meer",
     "description": "Nach Angaben des rumänischen Verteidigungsministeriums drang am 19. Dezember eine Drohne in den rumänischen Luftraum ein und wurde über dem Schwarzen Meer abgeschossen. Ihre Herkunft ist unbekannt.",
     "summary": [
-      "Nach Angaben des rumänischen Verteidigungsministeriums drang am 19. Dezember eine Drohne in den rumänischen Luftraum ein und wurde über dem Schwarzen Meer abgeschossen. Ihre Herkunft ist unbekannt."
+      "Nach Angaben des rumänischen Verteidigungsministeriums drang am 19. Dezember eine Drohne in den rumänischen Luftraum ein und wurde über dem Schwarzen Meer abgeschossen. Ihre Herkunft ist unbekannt.",
+      "Das Verteidigungsministerium teilte mit, dass der darauffolgende Luftalarm am 19. Dezember um 17:19 Uhr Ortszeit endete. Er betraf weitere nicht identifizierte Kontakte, keinen weiteren bestätigten Drohneneinflug."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumänien meldet Drohnentrümmer und kontrollierte Beseitigung bei Plauru",
+    "description": "Das rumänische Verteidigungsministerium meldete am 29. Juli 2026 Drohnentrümmer und eine kontrollierte Beseitigung bei Plauru im Kreis Tulcea.",
+    "summary": [
+      "Das rumänische Verteidigungsministerium teilte mit, dass am 29. Juli Drohnentrümmer bei Plauru gemeldet wurden. Die Grenzpolizei sicherte das Gebiet, und Fachkräfte führten eine kontrollierte Beseitigung durch.",
+      "Das Ministerium brachte die Trümmer mit russischen Angriffen in der Ukraine in Verbindung. Aus dem Bericht ging nicht hervor, wann sie niedergegangen oder wie sie nach Rumänien gelangt waren."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

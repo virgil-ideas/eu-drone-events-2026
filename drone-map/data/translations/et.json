@@ -353,9 +353,10 @@
     "summary": [
       "25. juulil 2026 tegi droon (UAV) lühikese sissetungi Rumeenia õhuruumi Sfântu Gheorghe ja Tulcea rannikulõigu kohal ning Rumeenia hävitaja hävitas selle. See oli teinud lühikese sisenemise Ukraina sõja operatsioonialalt. Hiljem otsiti kilde.",
       "Droonist teatati kui Vene droonist. Selle mudelit ja lasti uuriti ning selle tehnilist tuvastamist ei olnud kaasaegsetes kirjeldustes lõpule viidud.",
-      "Kannatanuid ei teatatud."
+      "Kannatanuid ei teatatud.",
+      "Ministeerium teatas 29. juulil, et spetsialistid leidsid Sfântu Gheorghe lähedal 25. juulil toimunud tõrjumise käigus tekkinud tükid ja kõrvaldasid need ohutult."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumeenia tulistas Sulina lähedal alla drooni, mille ta tuvastas Vene omana",
@@ -2962,16 +2963,27 @@
     "headline": "Õhuhäired Tulceas · 18. detsember 2026",
     "description": "Rumeenia teatas õhuhäiretest ja tuvastamata õhusihtmärkide sisenemisest. Briifingul ei seostatud neid kontakte laevade tabamustega.",
     "summary": [
-      "Rumeenia teatas õhuhäiretest ja tuvastamata õhusihtmärkide sisenemisest. Briifingul ei seostatud neid kontakte laevade tabamustega."
+      "Rumeenia teatas õhuhäiretest ja tuvastamata õhusihtmärkide sisenemisest. Briifingul ei seostatud neid kontakte laevade tabamustega.",
+      "Kaitseministri sõnul lõppes viimane õhuhäire 18. detsembril kohaliku aja järgi kell 19.19."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumeenia teatas drooni allatulistamisest Musta mere kohal",
     "description": "Rumeenia kaitseministeeriumi teatel sisenes 19. detsembril riigi õhuruumi üks droon, mis tulistati alla Musta mere kohal. Selle päritolu pole teada.",
     "summary": [
-      "Rumeenia kaitseministeeriumi teatel sisenes 19. detsembril riigi õhuruumi üks droon, mis tulistati alla Musta mere kohal. Selle päritolu pole teada."
+      "Rumeenia kaitseministeeriumi teatel sisenes 19. detsembril riigi õhuruumi üks droon, mis tulistati alla Musta mere kohal. Selle päritolu pole teada.",
+      "Kaitseministeeriumi sõnul lõppes järgnev õhuhäire 19. detsembril kohaliku aja järgi kell 17.19. See puudutas täiendavaid tuvastamata kontakte, mitte uut kinnitatud drooni sisenemist õhuruumi."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumeenia teatas Plauru lähedal droonirusudest ja kontrollitud kõrvaldamisest",
+    "description": "Rumeenia kaitseministeerium teatas 29. juulil 2026 Tulcea maakonnas Plauru lähedal droonirusudest ja kontrollitud kõrvaldamisest.",
+    "summary": [
+      "Rumeenia kaitseministeeriumi teatel teatati 29. juulil Plauru lähedal droonirusudest. Piiripolitsei turvas ala ja spetsialistid kõrvaldasid rusud kontrollitud viisil.",
+      "Ministeerium seostas rusud Venemaa rünnakutega Ukrainas. Teates ei selgunud, millal rusud alla kukkusid ega kuidas need Rumeeniasse jõudsid."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

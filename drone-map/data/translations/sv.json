@@ -353,9 +353,10 @@
     "summary": [
       "Den 25 juli 2026 gjorde en drönare (UAV) ett kort intrång i rumänskt luftrum över kustsektorn vid Sfântu Gheorghe och Tulcea och förstördes av ett rumänskt stridsflygplan. Den hade gjort en kort inflygning från krigets operationsområde i Ukraina. Fragment eftersöktes därefter.",
       "Drönaren uppgavs vara rysk. Dess modell och nyttolast utreddes, och dess tekniska identifiering hade inte slutförts i samtida redogörelser.",
-      "Inga offer rapporterades."
+      "Inga offer rapporterades.",
+      "Den 29 juli rapporterade ministeriet att specialister hade hittat och oskadliggjort fragment från ingripandet den 25 juli nära Sfântu Gheorghe på ett säkert sätt."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumänien skjuter ned drönare som landet identifierat som rysk utanför Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Flyglarm i Tulcea · 18 december 2026",
     "description": "Rumänien rapporterade flyglarm och intrång av oidentifierade luftmål. På pressträffen kopplades kontakterna inte till träffarna på fartygen.",
     "summary": [
-      "Rumänien rapporterade flyglarm och intrång av oidentifierade luftmål. På pressträffen kopplades kontakterna inte till träffarna på fartygen."
+      "Rumänien rapporterade flyglarm och intrång av oidentifierade luftmål. På pressträffen kopplades kontakterna inte till träffarna på fartygen.",
+      "Försvarsministern uppgav att det sista flyglarmet upphörde klockan 19.19 lokal tid den 18 december."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumänien uppger att en drönare skjutits ned över Svarta havet",
     "description": "Rumäniens försvarsministerium uppgav att en drönare tog sig in i landets luftrum den 19 december och sköts ned över Svarta havet. Drönarens ursprung är okänt.",
     "summary": [
-      "Rumäniens försvarsministerium uppgav att en drönare tog sig in i landets luftrum den 19 december och sköts ned över Svarta havet. Drönarens ursprung är okänt."
+      "Rumäniens försvarsministerium uppgav att en drönare tog sig in i landets luftrum den 19 december och sköts ned över Svarta havet. Drönarens ursprung är okänt.",
+      "Försvarsministeriet uppgav att det efterföljande flyglarmet upphörde klockan 17.19 lokal tid den 19 december. Det gällde ytterligare oidentifierade kontakter, inte ett nytt bekräftat drönarintrång."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumänien rapporterar drönarvrakdelar och kontrollerad oskadliggöring nära Plauru",
+    "description": "Rumäniens försvarsministerium rapporterade om drönarvrakdelar och en kontrollerad oskadliggöring nära Plauru i Tulcea län den 29 juli 2026.",
+    "summary": [
+      "Enligt Rumäniens försvarsministerium rapporterades drönarvrakdelar nära Plauru den 29 juli. Gränspolisen säkrade området och specialister genomförde en kontrollerad oskadliggöring.",
+      "Ministeriet kopplade vrakdelarna till ryska attacker i Ukraina. Rapporten fastställde inte när de föll eller hur de hamnade i Rumänien."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

@@ -353,9 +353,10 @@
     "summary": [
       "Fil-25 ta’ Lulju 2026 drone (UAV) għamel inkursjoni qasira fl-ispazju tal-ajru Rumen fuq is-settur kostali ta’ Sfântu Gheorghe u Tulcea u ġie meqrud minn ajruplan tal-ġlied Rumen. Kien għamel dħul qasir miż-żona operattiva tal-gwerra fl-Ukrajna. Wara saret tfittxija għall-frammenti.",
       "Id-drone ġie rrappurtat bħala Russu. Il-mudell u t-tagħbija tiegħu kienu qed jiġu investigati, u l-identifikazzjoni teknika tiegħu ma kinitx kompluta fir-rakkonti kontemporanji.",
-      "Ma ġiet irrappurtata l-ebda vittma."
+      "Ma ġiet irrappurtata l-ebda vittma.",
+      "Fid-29 ta’ Lulju, il-ministeru rrapporta li l-ispeċjalisti sabu u rmew b’mod sikur frammenti mill-interċettazzjoni tal-25 ta’ Lulju qrib Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Ir-Rumanija twaqqa’ drone li identifikat bħala Russu quddiem Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Allerti tal-ajru f’Tulcea · 18 ta’ Diċembru 2026",
     "description": "Ir-Rumanija rrappurtat allerti tal-ajru u dħul ta’ miri tal-ajru mhux identifikati. Il-laqgħa ta’ tagħrif ma rabtitx dawn il-kuntatti mad-daqqiet fuq il-vapuri.",
     "summary": [
-      "Ir-Rumanija rrappurtat allerti tal-ajru u dħul ta’ miri tal-ajru mhux identifikati. Il-laqgħa ta’ tagħrif ma rabtitx dawn il-kuntatti mad-daqqiet fuq il-vapuri."
+      "Ir-Rumanija rrappurtat allerti tal-ajru u dħul ta’ miri tal-ajru mhux identifikati. Il-laqgħa ta’ tagħrif ma rabtitx dawn il-kuntatti mad-daqqiet fuq il-vapuri.",
+      "Il-ministru tad-Difiża qal li l-aħħar twissija tal-ajru ntemmet fis-19:19 ħin lokali fit-18 ta’ Diċembru."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Ir-Rumanija tirrapporta li twaqqa’ drone fuq il-Baħar l-Iswed",
     "description": "Il-Ministeru tad-Difiża tar-Rumanija qal li fid-19 ta’ Diċembru drone daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ fuq il-Baħar l-Iswed. L-oriġini tiegħu mhix magħrufa.",
     "summary": [
-      "Il-Ministeru tad-Difiża tar-Rumanija qal li fid-19 ta’ Diċembru drone daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ fuq il-Baħar l-Iswed. L-oriġini tiegħu mhix magħrufa."
+      "Il-Ministeru tad-Difiża tar-Rumanija qal li fid-19 ta’ Diċembru drone daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ fuq il-Baħar l-Iswed. L-oriġini tiegħu mhix magħrufa.",
+      "Il-Ministeru tad-Difiża qal li t-twissija tal-ajru sussegwenti ntemmet fis-17:19 ħin lokali fid-19 ta’ Diċembru. Kienet tikkonċerna kuntatti oħra mhux identifikati, mhux każ ieħor ikkonfermat ta’ dħul ta’ dron."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Ir-Rumanija tirrapporta fdalijiet ta’ dron u rimi kkontrollat qrib Plauru",
+    "description": "Il-Ministeru tad-Difiża tar-Rumanija rrapporta fdalijiet ta’ dron u rimi kkontrollat qrib Plauru, fid-distrett ta’ Tulcea, fid-29 ta’ Lulju 2026.",
+    "summary": [
+      "Il-Ministeru tad-Difiża tar-Rumanija qal li fid-29 ta’ Lulju ġew irrapportati fdalijiet ta’ dron qrib Plauru. Il-Pulizija tal-Fruntiera assigurat iż-żona u l-ispeċjalisti wettqu rimi kkontrollat.",
+      "Il-ministeru rabat il-fdalijiet mal-attakki Russi fl-Ukrajna. Ir-rapport ma stabbiliex meta waqgħu jew kif waslu fir-Rumanija."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

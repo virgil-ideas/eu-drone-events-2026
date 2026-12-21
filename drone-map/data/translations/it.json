@@ -353,9 +353,10 @@
     "summary": [
       "Il 25 luglio 2026 un drone (UAV) ha compiuto una breve incursione nello spazio aereo rumeno sul settore costiero di Sfântu Gheorghe e Tulcea ed è stato distrutto da un caccia rumeno. Era entrato brevemente dall’area operativa della guerra in Ucraina. In seguito sono stati cercati dei frammenti.",
       "Il drone è stato segnalato come russo. Il modello e il carico erano oggetto di indagine e la sua identificazione tecnica non era stata completata nei resoconti dell’epoca.",
-      "Non sono state segnalate vittime."
+      "Non sono state segnalate vittime.",
+      "Il 29 luglio il ministero ha riferito che gli specialisti avevano trovato e smaltito in sicurezza frammenti dell’intercettazione del 25 luglio vicino a Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "La Romania abbatte un drone che ha identificato come russo al largo di Sulina",
@@ -2962,16 +2963,27 @@
     "headline": "Allerte aeree a Tulcea · 18 dicembre 2026",
     "description": "La Romania ha riferito di allerte aeree e ingressi di bersagli aerei non identificati. Il briefing non ha collegato questi contatti agli impatti sulle navi.",
     "summary": [
-      "La Romania ha riferito di allerte aeree e ingressi di bersagli aerei non identificati. Il briefing non ha collegato questi contatti agli impatti sulle navi."
+      "La Romania ha riferito di allerte aeree e ingressi di bersagli aerei non identificati. Il briefing non ha collegato questi contatti agli impatti sulle navi.",
+      "Il ministro della Difesa ha dichiarato che l’ultima allerta aerea si è conclusa alle 19:19 ora locale del 18 dicembre."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "La Romania riferisce dell’abbattimento di un drone sul Mar Nero",
     "description": "Il ministero della Difesa rumeno ha dichiarato che il 19 dicembre un drone è entrato nello spazio aereo nazionale ed è stato abbattuto sopra il Mar Nero. La sua origine è sconosciuta.",
     "summary": [
-      "Il ministero della Difesa rumeno ha dichiarato che il 19 dicembre un drone è entrato nello spazio aereo nazionale ed è stato abbattuto sopra il Mar Nero. La sua origine è sconosciuta."
+      "Il ministero della Difesa rumeno ha dichiarato che il 19 dicembre un drone è entrato nello spazio aereo nazionale ed è stato abbattuto sopra il Mar Nero. La sua origine è sconosciuta.",
+      "Il ministero della Difesa ha dichiarato che la successiva allerta aerea si è conclusa alle 17:19 ora locale del 19 dicembre. Riguardava ulteriori contatti non identificati, non un altro ingresso confermato di un drone."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "La Romania segnala frammenti di un drone e uno smaltimento controllato vicino a Plauru",
+    "description": "Il ministero della Difesa romeno ha segnalato frammenti di un drone e uno smaltimento controllato vicino a Plauru, nella contea di Tulcea, il 29 luglio 2026.",
+    "summary": [
+      "Il ministero della Difesa romeno ha riferito che il 29 luglio sono stati segnalati frammenti di un drone vicino a Plauru. La polizia di frontiera ha messo in sicurezza la zona e gli specialisti hanno effettuato uno smaltimento controllato.",
+      "Il ministero ha collegato i frammenti agli attacchi russi in Ucraina. Il resoconto non stabilisce quando siano caduti né come siano arrivati in Romania."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

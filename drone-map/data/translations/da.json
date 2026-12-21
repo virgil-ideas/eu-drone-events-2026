@@ -353,9 +353,10 @@
     "summary": [
       "Den 25. juli 2026 foretog en drone (UAV) en kort indtrængning i rumænsk luftrum over kystsektoren ved Sfântu Gheorghe og Tulcea og blev destrueret af et rumænsk jagerfly. Den var kommet kortvarigt ind fra krigens operationsområde i Ukraine. Der blev bagefter søgt efter fragmenter.",
       "Dronen blev rapporteret som russisk. Dens model og nyttelast blev undersøgt, og dens tekniske identifikation var ikke afsluttet i de samtidige beretninger.",
-      "Der blev ikke rapporteret om tilskadekomne."
+      "Der blev ikke rapporteret om tilskadekomne.",
+      "Den 29. juli oplyste ministeriet, at specialister havde fundet og bortskaffet fragmenter fra afværgelsen den 25. juli nær Sfântu Gheorghe på sikker vis."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumænien skyder drone ned ud for Sulina, som det identificerede som russisk",
@@ -2962,16 +2963,27 @@
     "headline": "Luftalarmer i Tulcea · 18. december 2026",
     "description": "Rumænien meldte om luftalarmer og indtrængen af uidentificerede luftmål. På briefingen blev kontakterne ikke knyttet til træfferne på skibene.",
     "summary": [
-      "Rumænien meldte om luftalarmer og indtrængen af uidentificerede luftmål. På briefingen blev kontakterne ikke knyttet til træfferne på skibene."
+      "Rumænien meldte om luftalarmer og indtrængen af uidentificerede luftmål. På briefingen blev kontakterne ikke knyttet til træfferne på skibene.",
+      "Forsvarsministeren oplyste, at den sidste luftalarm ophørte den 18. december kl. 19.19 lokal tid."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumænien melder om nedskydning af en drone over Sortehavet",
     "description": "Rumæniens forsvarsministerium oplyste, at én drone trængte ind i det rumænske luftrum den 19. december og blev skudt ned over Sortehavet. Dens oprindelse er ukendt.",
     "summary": [
-      "Rumæniens forsvarsministerium oplyste, at én drone trængte ind i det rumænske luftrum den 19. december og blev skudt ned over Sortehavet. Dens oprindelse er ukendt."
+      "Rumæniens forsvarsministerium oplyste, at én drone trængte ind i det rumænske luftrum den 19. december og blev skudt ned over Sortehavet. Dens oprindelse er ukendt.",
+      "Forsvarsministeriet oplyste, at den efterfølgende luftalarm ophørte den 19. december kl. 17.19 lokal tid. Den vedrørte yderligere uidentificerede kontakter, ikke en ny bekræftet droneindtrængen."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumænien melder om dronerester og kontrolleret bortskaffelse nær Plauru",
+    "description": "Rumæniens forsvarsministerium meldte om dronerester og en kontrolleret bortskaffelse nær Plauru i Tulcea den 29. juli 2026.",
+    "summary": [
+      "Rumæniens forsvarsministerium oplyste, at der den 29. juli blev meldt om dronerester nær Plauru. Grænsepolitiet sikrede området, og specialister gennemførte en kontrolleret bortskaffelse.",
+      "Ministeriet satte resterne i forbindelse med russiske angreb i Ukraine. Rapporten fastslog ikke, hvornår de faldt ned, eller hvordan de nåede Rumænien."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

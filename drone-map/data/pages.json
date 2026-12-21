@@ -389,9 +389,10 @@
     "summary": [
       "On 25 July 2026 a drone (UAV) made a brief incursion into Romanian airspace over the Sfântu Gheorghe and Tulcea coastal sector and was destroyed by a Romanian fighter jet. It had made a short entry from the operational area of the war in Ukraine. Fragments were sought afterwards.",
       "The drone was reported as Russian. Its model and payload were under investigation, and its technical identification had not been completed in contemporary accounts.",
-      "No casualties were reported."
+      "No casualties were reported.",
+      "On 29 July, the ministry reported that specialists had found and safely disposed of fragments from the 25 July interception near Sfântu Gheorghe."
     ],
-    "basis": "7f95250ae1a3f9c9"
+    "basis": "2c1e2cc4188466c9"
   },
   "E037": {
     "slug": "2026-07-26-drone-shot-down-sulina-romania",
@@ -3235,7 +3236,7 @@
       "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed.",
       "Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown."
     ],
-    "basis": "f8d7e0ad7c52cf3a"
+    "basis": "02a2f32d89073057"
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
@@ -3263,17 +3264,29 @@
     "headline": "Tulcea air alerts · 18 December 2026",
     "description": "Romania reported air alerts and entries by unidentified aerial targets. The briefing did not link those contacts to the ship strikes.",
     "summary": [
-      "Romania reported air alerts and entries by unidentified aerial targets. The briefing did not link those contacts to the ship strikes."
+      "Romania reported air alerts and entries by unidentified aerial targets. The briefing did not link those contacts to the ship strikes.",
+      "The defence minister said the final air alert ended at 19:19 local time on 18 December."
     ],
-    "basis": "846cba1eefe30694"
+    "basis": "2a5fd950d5ead655"
   },
   "N271": {
     "slug": "2026-12-19-drone-shot-down-black-sea-romania",
     "headline": "Romania reports a drone shoot-down over the Black Sea",
     "description": "Romania’s Defence Ministry said one drone entered national airspace on 19 December and was shot down over the Black Sea. Its origin is unknown.",
     "summary": [
-      "Romania’s Defence Ministry said one drone entered national airspace on 19 December and was shot down over the Black Sea. Its origin is unknown."
+      "Romania’s Defence Ministry said one drone entered national airspace on 19 December and was shot down over the Black Sea. Its origin is unknown.",
+      "The Defence Ministry said the subsequent air alert ended at 17:19 local time on 19 December. It concerned further unidentified contacts, not another confirmed drone entry."
     ],
-    "basis": "bb1e9f947d400be0"
+    "basis": "d7c8258b4714543e"
+  },
+  "N272": {
+    "slug": "2026-07-29-plauru-drone-debris-controlled-disposal-romania",
+    "headline": "Romania reports drone debris and controlled disposal near Plauru",
+    "description": "Romania’s Defence Ministry reported drone debris and a controlled disposal near Plauru, Tulcea County, on 29 July 2026.",
+    "summary": [
+      "Romania’s Defence Ministry said drone debris was reported near Plauru on 29 July. Border Police secured the area and specialists carried out a controlled disposal.",
+      "The ministry linked the debris to Russian attacks in Ukraine. The report did not establish when it fell or how it reached Romania."
+    ],
+    "basis": "fe4c287c92537978"
   }
 }

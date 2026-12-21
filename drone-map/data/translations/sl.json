@@ -353,9 +353,10 @@
     "summary": [
       "25. julija 2026 je dron (UAV) za kratek čas vdrl v romunski zračni prostor nad obalnim sektorjem Sfântu Gheorghe in Tulcea, uničil pa ga je romunski lovec. V zračni prostor je za kratek čas vstopil z operativnega območja vojne v Ukrajini. Delce so pozneje iskali.",
       "Za dron so poročali, da je ruski. Njegov model in tovor sta se preiskovala, njegova tehnična opredelitev pa v sočasnih poročilih ni bila dokončana.",
-      "O žrtvah niso poročali."
+      "O žrtvah niso poročali.",
+      "Ministrstvo je 29. julija poročalo, da so strokovnjaki našli in varno uničili drobce s prestrezanja 25. julija pri kraju Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Romunija sestrelila dron pri kraju Sulina, ki ga je opredelila kot ruskega",
@@ -2962,16 +2963,27 @@
     "headline": "Zračna opozorila v Tulcei · 18. december 2026",
     "description": "Romunija je poročala o zračnih opozorilih in vstopih neidentificiranih zračnih ciljev. Na brifingu teh stikov niso povezali z zadetki ladij.",
     "summary": [
-      "Romunija je poročala o zračnih opozorilih in vstopih neidentificiranih zračnih ciljev. Na brifingu teh stikov niso povezali z zadetki ladij."
+      "Romunija je poročala o zračnih opozorilih in vstopih neidentificiranih zračnih ciljev. Na brifingu teh stikov niso povezali z zadetki ladij.",
+      "Obrambni minister je dejal, da se je zadnji zračni alarm končal 18. decembra ob 19.19 po lokalnem času."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Romunija poroča o sestrelitvi drona nad Črnim morjem",
     "description": "Romunsko obrambno ministrstvo je sporočilo, da je 19. decembra en dron vstopil v romunski zračni prostor in bil sestreljen nad Črnim morjem. Njegov izvor ni znan.",
     "summary": [
-      "Romunsko obrambno ministrstvo je sporočilo, da je 19. decembra en dron vstopil v romunski zračni prostor in bil sestreljen nad Črnim morjem. Njegov izvor ni znan."
+      "Romunsko obrambno ministrstvo je sporočilo, da je 19. decembra en dron vstopil v romunski zračni prostor in bil sestreljen nad Črnim morjem. Njegov izvor ni znan.",
+      "Obrambno ministrstvo je sporočilo, da se je poznejši zračni alarm končal 19. decembra ob 17.19 po lokalnem času. Nanašal se je na dodatne neidentificirane stike, ne na še en potrjen vstop drona."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Romunija poroča o ostankih drona in nadzorovanem uničenju pri Plauruju",
+    "description": "Romunsko obrambno ministrstvo je 29. julija 2026 poročalo o ostankih drona in nadzorovanem uničenju pri Plauruju v okrožju Tulcea.",
+    "summary": [
+      "Romunsko obrambno ministrstvo je sporočilo, da so 29. julija pri Plauruju poročali o ostankih drona. Mejna policija je zavarovala območje, strokovnjaki pa so izvedli nadzorovano uničenje.",
+      "Ministrstvo je ostanke povezalo z ruskimi napadi v Ukrajini. Poročilo ne ugotavlja, kdaj so padli ali kako so prišli v Romunijo."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

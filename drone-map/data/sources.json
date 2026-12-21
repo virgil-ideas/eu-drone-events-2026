@@ -5722,7 +5722,7 @@
     "title": "Defence minister reports four air-alert situations and seven radar targets",
     "url": "https://agerpres.ro/social/2026/12/18/ministrul-apararii-patru-alerte-aeriene-in-cursul-zilei-de-vineri-ca-urmare-a-detectarii-a-sapte-tin--1623975",
     "dateLabel": "18 December 2026",
-    "audit": "Direct government briefing quotation distinguishes the morning contact, two groups reported entering national airspace and a pair with no stated entry. Reports RO-Alert messages, but does not verify seven drones or identify a link to ship impacts."
+    "audit": "Direct government briefing quotation distinguishes the morning contact, two groups reported entering national airspace and a pair with no stated entry. Reports RO-Alert messages, but does not verify seven drones or identify a link to ship impacts. The minister reported the last air alert ended at 19:19 Romanian local time."
   },
   "U611": {
     "id": "U611",
@@ -5787,5 +5787,37 @@
     "url": "https://agerpres.ro/social/2026/12/19/mapn-trei-tinte-aeriene-detectate-in-apropierea-insulei-serpilor-doua-aeronave-f-16-ridicate-de-la-s--1624081",
     "dateLabel": "19 December 2026",
     "audit": "Confirms the earlier warning for northern and eastern Tulcea. Does not establish that the contacts entered Romanian airspace or were drones."
+  },
+  "U619": {
+    "id": "U619",
+    "publisher": "Romanian Defence Ministry release 223, reproduced by stiri.gov2.ro",
+    "title": "Drone debris reported near Plauru; separate 25 July interception debris found and disposed of",
+    "url": "https://stiri.gov2.ro/a/4622/",
+    "dateLabel": "29 July 2026",
+    "audit": "Full text of the ministry statement, also indexed in the ministry archive. Separately describes the Plauru report and fragments associated with the 25 July interception near Sfântu Gheorghe. No date of fall or tracked entry for the Plauru wreckage."
+  },
+  "U620": {
+    "id": "U620",
+    "publisher": "Romanian Defence Ministry via News.ro",
+    "title": "All-clear after later unidentified contacts over the Black Sea",
+    "url": "https://www.news.ro/eveniment/update-autoritatile-au-emis-un-nou-mesaj-ro-alert-pentru-judetul-tulcea-mapn-trei-tinte-aeriene-detectate-in-apropiere-de-insula-serpilor-doua-noi-contacte-radar-detectate-alerta-aeriana-a-incetat-1922402919002026121323069544",
+    "dateLabel": "19 December 2026",
+    "audit": "Quotes the ministry on the final air alert ending at 17:19 local time. This closeout follows further contacts, not another established drone entry."
+  },
+  "U621": {
+    "id": "U621",
+    "publisher": "Lithuanian State Border Guard Service (VSAT)",
+    "title": "20 December release updates cumulative drone-smuggling totals",
+    "url": "https://vsat.lrv.lt/lt/naujienos/sestadieni-perimti-6-is-baltarusijos-balionais-skraidinti-tukstantiniai-kontrabandos-kroviniai-maV/",
+    "dateLabel": "20 December 2026",
+    "audit": "Release principally covers balloon cargo. It separately reports 79 smuggling drones brought down in 2026 to date, 59 in 2025 and 54 in 2024. Cumulative totals do not identify additional dated individual incidents."
+  },
+  "U622": {
+    "id": "U622",
+    "publisher": "Tulcea hospital director via AGERPRES",
+    "title": "Chief engineer treated ashore after ORIS SOFI fire",
+    "url": "https://agerpres.ro/social/2026/12/18/tulcea-marinarii-de-pe-nava-incendiata-sunt-in-afara-pericolului--1623946",
+    "dateLabel": "18 December 2026",
+    "audit": "Hospital director identified the transferred sailor as the chief engineer and reported no bodily injury on examination. This is not a recovery of the missing captain."
   }
 }

@@ -353,9 +353,10 @@
     "summary": [
       "Dňa 25. júla 2026 dron (UAV) krátko vniknul do rumunského vzdušného priestoru nad pobrežným sektorom Sfântu Gheorghe a Tulcea a zničila ho rumunská stíhačka. Vstúpil krátko z operačnej oblasti vojny na Ukrajine. Následne sa hľadali fragmenty.",
       "Dron bol hlásený ako ruský. Jeho model a nálož sa vyšetrovali a jeho technická identifikácia nebola v dobových správach dokončená.",
-      "Neboli hlásené žiadne obete."
+      "Neboli hlásené žiadne obete.",
+      "Ministerstvo 29. júla informovalo, že odborníci našli a bezpečne zlikvidovali úlomky zo zásahu z 25. júla pri Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Rumunsko zostrelilo pri Sulina dron, ktorý označilo za ruský",
@@ -2962,16 +2963,27 @@
     "headline": "Letecké výstrahy v Tulcei · 18. decembra 2026",
     "description": "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cieľov. Na brífingu tieto kontakty nespájali so zásahmi lodí.",
     "summary": [
-      "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cieľov. Na brífingu tieto kontakty nespájali so zásahmi lodí."
+      "Rumunsko hlásilo letecké výstrahy a vstupy neidentifikovaných vzdušných cieľov. Na brífingu tieto kontakty nespájali so zásahmi lodí.",
+      "Minister obrany uviedol, že posledný letecký poplach sa skončil 18. decembra o 19:19 miestneho času."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Rumunsko hlási zostrelenie dronu nad Čiernym morom",
     "description": "Rumunské ministerstvo obrany uviedlo, že 19. decembra jeden dron vnikol do vzdušného priestoru krajiny a bol zostrelený nad Čiernym morom. Jeho pôvod nie je známy.",
     "summary": [
-      "Rumunské ministerstvo obrany uviedlo, že 19. decembra jeden dron vnikol do vzdušného priestoru krajiny a bol zostrelený nad Čiernym morom. Jeho pôvod nie je známy."
+      "Rumunské ministerstvo obrany uviedlo, že 19. decembra jeden dron vnikol do vzdušného priestoru krajiny a bol zostrelený nad Čiernym morom. Jeho pôvod nie je známy.",
+      "Ministerstvo obrany uviedlo, že následný letecký poplach sa skončil 19. decembra o 17:19 miestneho času. Týkal sa ďalších neidentifikovaných kontaktov, nie ďalšieho potvrdeného vniknutia dronu."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Rumunsko hlási trosky dronu a ich riadenú likvidáciu pri Plauru",
+    "description": "Rumunské ministerstvo obrany 29. júla 2026 informovalo o troskách dronu a ich riadenej likvidácii pri Plauru v župe Tulcea.",
+    "summary": [
+      "Rumunské ministerstvo obrany uviedlo, že 29. júla boli pri Plauru hlásené trosky dronu. Pohraničná polícia zaistila priestor a odborníci vykonali riadenú likvidáciu.",
+      "Ministerstvo spojilo trosky s ruskými útokmi na Ukrajine. Správa neurčila, kedy spadli ani ako sa dostali do Rumunska."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

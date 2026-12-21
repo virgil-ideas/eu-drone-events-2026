@@ -353,9 +353,10 @@
     "summary": [
       "Le 25 juillet 2026, un drone (UAV) a fait une brève incursion dans l’espace aérien roumain au-dessus du secteur côtier de Sfântu Gheorghe et de Tulcea, et a été détruit par un avion de chasse roumain. Il était entré brièvement depuis la zone d’opérations de la guerre en Ukraine. Des fragments ont été recherchés ensuite.",
       "Le drone a été signalé comme russe. Son modèle et sa charge faisaient l’objet d’une enquête, et son identification technique n’était pas terminée dans les comptes rendus de l’époque.",
-      "Aucune victime n’a été signalée."
+      "Aucune victime n’a été signalée.",
+      "Le 29 juillet, le ministère a indiqué que des spécialistes avaient retrouvé et éliminé en toute sécurité des fragments issus de l’interception du 25 juillet près de Sfântu Gheorghe."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "La Roumanie abat au large de Sulina un drone qu’elle a identifié comme russe",
@@ -2962,16 +2963,27 @@
     "headline": "Alertes aériennes à Tulcea · 18 décembre 2026",
     "description": "La Roumanie a signalé des alertes aériennes et des entrées de cibles aériennes non identifiées. Le point de presse n’a pas relié ces contacts aux impacts sur les navires.",
     "summary": [
-      "La Roumanie a signalé des alertes aériennes et des entrées de cibles aériennes non identifiées. Le point de presse n’a pas relié ces contacts aux impacts sur les navires."
+      "La Roumanie a signalé des alertes aériennes et des entrées de cibles aériennes non identifiées. Le point de presse n’a pas relié ces contacts aux impacts sur les navires.",
+      "Le ministre de la Défense a indiqué que la dernière alerte aérienne avait pris fin le 18 décembre à 19 h 19, heure locale."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "La Roumanie annonce avoir abattu un drone au-dessus de la mer Noire",
     "description": "Le ministère roumain de la Défense a indiqué qu’un drone était entré dans l’espace aérien national le 19 décembre et avait été abattu au-dessus de la mer Noire. Son origine est inconnue.",
     "summary": [
-      "Le ministère roumain de la Défense a indiqué qu’un drone était entré dans l’espace aérien national le 19 décembre et avait été abattu au-dessus de la mer Noire. Son origine est inconnue."
+      "Le ministère roumain de la Défense a indiqué qu’un drone était entré dans l’espace aérien national le 19 décembre et avait été abattu au-dessus de la mer Noire. Son origine est inconnue.",
+      "Le ministère de la Défense a indiqué que l’alerte aérienne suivante avait pris fin le 19 décembre à 17 h 19, heure locale. Elle concernait d’autres contacts non identifiés, et non une nouvelle entrée confirmée d’un drone."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "La Roumanie signale des débris de drone et leur neutralisation contrôlée près de Plauru",
+    "description": "Le ministère roumain de la Défense a signalé des débris de drone et une neutralisation contrôlée près de Plauru, dans le județ de Tulcea, le 29 juillet 2026.",
+    "summary": [
+      "Le ministère roumain de la Défense a indiqué que des débris de drone avaient été signalés près de Plauru le 29 juillet. La police aux frontières a sécurisé la zone et des spécialistes ont procédé à une neutralisation contrôlée.",
+      "Le ministère a lié les débris à des attaques russes en Ukraine. Le communiqué n’établissait ni quand ils étaient tombés ni comment ils étaient arrivés en Roumanie."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }

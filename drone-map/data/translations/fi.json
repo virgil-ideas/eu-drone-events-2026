@@ -353,9 +353,10 @@
     "summary": [
       "Drooni (UAV) teki 25. heinäkuuta 2026 lyhyen ilmatilaloukkauksen Romanian ilmatilaan Sfântu Gheorghen ja Tulcean rannikkoalueen yllä, ja Romanian hävittäjä tuhosi sen. Se oli tullut lyhyesti sisään Ukrainan sodan toiminta-alueelta. Osia etsittiin jälkeenpäin.",
       "Drooni ilmoitettiin venäläiseksi. Sen mallia ja hyötykuormaa tutkittiin, eikä sen teknistä tunnistusta ollut saatu päätökseen tuolloisissa selostuksissa.",
-      "Uhreista ei ilmoitettu."
+      "Uhreista ei ilmoitettu.",
+      "Ministeriö ilmoitti 29. heinäkuuta, että asiantuntijat olivat löytäneet ja hävittäneet turvallisesti 25. heinäkuuta Sfântu Gheorghen lähellä tapahtuneen torjunnan jäänteitä."
     ],
-    "basis": "c583c1bfc2b123be"
+    "basis": "d5177dc5d9252be1"
   },
   "E037": {
     "headline": "Romania ampuu alas venäläiseksi tunnistamansa droonin Sulinan edustalla",
@@ -2962,16 +2963,27 @@
     "headline": "Ilmahälytykset Tulceassa · 18. joulukuuta 2026",
     "description": "Romania ilmoitti ilmahälytyksistä ja tunnistamattomien ilmakohteiden saapumisesta ilmatilaan. Tiedotustilaisuudessa havaintoja ei yhdistetty aluksiin osuneisiin iskuihin.",
     "summary": [
-      "Romania ilmoitti ilmahälytyksistä ja tunnistamattomien ilmakohteiden saapumisesta ilmatilaan. Tiedotustilaisuudessa havaintoja ei yhdistetty aluksiin osuneisiin iskuihin."
+      "Romania ilmoitti ilmahälytyksistä ja tunnistamattomien ilmakohteiden saapumisesta ilmatilaan. Tiedotustilaisuudessa havaintoja ei yhdistetty aluksiin osuneisiin iskuihin.",
+      "Puolustusministerin mukaan viimeinen ilmahälytys päättyi 18. joulukuuta kello 19.19 paikallista aikaa."
     ],
-    "basis": "a76a5c3b0c723b2c"
+    "basis": "227e73dca7157adf"
   },
   "N271": {
     "headline": "Romania kertoo droonin alasampumisesta Mustallamerellä",
     "description": "Romanian puolustusministeriön mukaan yksi drooni saapui maan ilmatilaan 19. joulukuuta, ja se ammuttiin alas Mustanmeren yllä. Droonin alkuperä on tuntematon.",
     "summary": [
-      "Romanian puolustusministeriön mukaan yksi drooni saapui maan ilmatilaan 19. joulukuuta, ja se ammuttiin alas Mustanmeren yllä. Droonin alkuperä on tuntematon."
+      "Romanian puolustusministeriön mukaan yksi drooni saapui maan ilmatilaan 19. joulukuuta, ja se ammuttiin alas Mustanmeren yllä. Droonin alkuperä on tuntematon.",
+      "Puolustusministeriön mukaan seuraava ilmahälytys päättyi 19. joulukuuta kello 17.19 paikallista aikaa. Se koski muita tunnistamattomia havaintoja, ei toista vahvistettua droonin tunkeutumista ilmatilaan."
     ],
-    "basis": "2e291d06d02d2685"
+    "basis": "5b3aa2190658dd95"
+  },
+  "N272": {
+    "headline": "Romania ilmoitti droonin jäänteistä ja hallitusta hävittämisestä Plaurun lähellä",
+    "description": "Romanian puolustusministeriö ilmoitti 29. heinäkuuta 2026 droonin jäänteistä ja hallitusta hävittämisestä Plaurun lähellä Tulcean piirikunnassa.",
+    "summary": [
+      "Romanian puolustusministeriön mukaan Plaurun lähellä havaituista droonin jäänteistä ilmoitettiin 29. heinäkuuta. Rajapoliisi eristi alueen, ja asiantuntijat hävittivät jäänteet hallitusti.",
+      "Ministeriö yhdisti jäänteet Venäjän hyökkäyksiin Ukrainassa. Tiedotteessa ei selvitetty, milloin ne putosivat tai miten ne päätyivät Romaniaan."
+    ],
+    "basis": "7e51c2779aebe252"
   }
 }
