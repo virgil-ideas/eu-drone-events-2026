@@ -2936,9 +2936,10 @@
       "Le vice-ministre roumain des Transports a déclaré qu’un drone avait touché l’ORIS SOFI près de Sulina le 18 décembre 2026. Les sources divergent sur le lieu de l’impact.",
       "L’Autorité navale roumaine a indiqué que le pétrolier avait pris feu. Selon son point de situation du 18 décembre, 13 membres de l’équipage étaient en sécurité et le capitaine était porté disparu.",
       "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des trajectoires de vol non rendues publiques dans les sources consultées.",
-      "Selon le responsable roumain des situations d’urgence, le navire de sauvetage SAR APOLLO a signalé qu’un drone était tombé en mer et avait explosé à proximité pendant l’opération de sauvetage de l’ORIS SOFI. Aucun impact sur le SAR APOLLO n’a été signalé. Le lieu exact est inconnu."
+      "Selon le responsable roumain des situations d’urgence, le navire de sauvetage SAR APOLLO a signalé qu’un drone était tombé en mer et avait explosé à proximité pendant l’opération de sauvetage de l’ORIS SOFI. Aucun impact sur le SAR APOLLO n’a été signalé. Le lieu exact est inconnu.",
+      "L’Administration fluviale du Bas-Danube a indiqué que son remorqueur SULINA 2 avait recueilli les 13 survivants. L’un a été transféré sur le SAR APOLLO pour recevoir des soins ; les 12 autres sont revenus à bord du remorqueur."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Un responsable roumain signale que deux autres navires ont été touchés par des drones près de Sulina",
@@ -2985,5 +2986,29 @@
       "Le ministère a lié les débris à des attaques russes en Ukraine. Le communiqué n’établissait ni quand ils étaient tombés ni comment ils étaient arrivés en Roumanie."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Activité de drones en mer Égée · 18 décembre 2026",
+    "description": "L’état-major grec signale 10 drones, 6 violations de l’espace aérien national et 12 infractions distinctes dans la FIR d’Athènes.",
+    "summary": [
+      "L’état-major grec signale 10 drones, 6 violations de l’espace aérien national et 12 infractions distinctes dans la FIR d’Athènes."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Activité de drones en mer Égée · 19 décembre 2026",
+    "description": "L’état-major grec signale 4 drones, 3 violations de l’espace aérien national et 5 infractions distinctes dans la FIR d’Athènes.",
+    "summary": [
+      "L’état-major grec signale 4 drones, 3 violations de l’espace aérien national et 5 infractions distinctes dans la FIR d’Athènes."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Activité de drones en mer Égée · 20 décembre 2026",
+    "description": "L’état-major grec signale 3 drones, 3 violations de l’espace aérien national et 3 infractions distinctes dans la FIR d’Athènes.",
+    "summary": [
+      "L’état-major grec signale 3 drones, 3 violations de l’espace aérien national et 3 infractions distinctes dans la FIR d’Athènes."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

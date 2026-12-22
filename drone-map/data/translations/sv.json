@@ -2936,9 +2936,10 @@
       "Rumäniens biträdande transportminister uppgav att en drönare träffade ORIS SOFI nära Sulina den 18 december 2026. Uppgifterna om träffplatsen går isär.",
       "Den rumänska sjöfartsmyndigheten uppgav att tankfartyget började brinna. Enligt uppdateringen den 18 december var 13 besättningsmedlemmar i säkerhet och kaptenen saknades.",
       "Den 19 december tillskrev Rumäniens president Ryssland attackerna och hänvisade till flygspår som inte offentliggjorts i de granskade källorna.",
-      "Chefen för Rumäniens räddningstjänst sade att räddningsfartyget SAR APOLLO rapporterade att en drönare föll i havet och exploderade i närheten under räddningsinsatsen för ORIS SOFI. Det finns inga uppgifter om att SAR APOLLO träffades. Den exakta platsen är okänd."
+      "Chefen för Rumäniens räddningstjänst sade att räddningsfartyget SAR APOLLO rapporterade att en drönare föll i havet och exploderade i närheten under räddningsinsatsen för ORIS SOFI. Det finns inga uppgifter om att SAR APOLLO träffades. Den exakta platsen är okänd.",
+      "Nedre Donaus flodförvaltning uppgav att dess bogserbåt SULINA 2 tog ombord alla 13 överlevande. En fördes över till SAR APOLLO för vård; de övriga 12 återvände med bogserbåten."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumänsk tjänsteman uppger att drönare träffat ytterligare två fartyg nära Sulina",
@@ -2985,5 +2986,29 @@
       "Ministeriet kopplade vrakdelarna till ryska attacker i Ukraina. Rapporten fastställde inte när de föll eller hur de hamnade i Rumänien."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Drönaraktivitet i Egeiska havet · 18 december 2026",
+    "description": "Greklands försvarsstab rapporterar 10 drönare, 6 kränkningar av det nationella luftrummet och 12 separata regelöverträdelser i Atens FIR.",
+    "summary": [
+      "Greklands försvarsstab rapporterar 10 drönare, 6 kränkningar av det nationella luftrummet och 12 separata regelöverträdelser i Atens FIR."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Drönaraktivitet i Egeiska havet · 19 december 2026",
+    "description": "Greklands försvarsstab rapporterar 4 drönare, 3 kränkningar av det nationella luftrummet och 5 separata regelöverträdelser i Atens FIR.",
+    "summary": [
+      "Greklands försvarsstab rapporterar 4 drönare, 3 kränkningar av det nationella luftrummet och 5 separata regelöverträdelser i Atens FIR."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Drönaraktivitet i Egeiska havet · 20 december 2026",
+    "description": "Greklands försvarsstab rapporterar 3 drönare, 3 kränkningar av det nationella luftrummet och 3 separata regelöverträdelser i Atens FIR.",
+    "summary": [
+      "Greklands försvarsstab rapporterar 3 drönare, 3 kränkningar av det nationella luftrummet och 3 separata regelöverträdelser i Atens FIR."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

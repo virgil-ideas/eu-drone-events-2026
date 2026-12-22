@@ -2936,9 +2936,10 @@
       "Rumäniens stellvertretender Verkehrsminister sagte, eine Drohne habe ORIS SOFI am 18. Dezember 2026 vor Sulina getroffen. Die Angaben zum Ort des Treffers gehen auseinander.",
       "Die rumänische Schifffahrtsbehörde teilte mit, dass der Tanker in Brand geraten sei. Laut ihrer Meldung vom 18. Dezember waren 13 Besatzungsmitglieder in Sicherheit; der Kapitän wurde vermisst.",
       "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den geprüften Quellen nicht veröffentlicht wurden.",
-      "Der Leiter des rumänischen Katastrophenschutzes erklärte, das Rettungsschiff SAR APOLLO habe während des Rettungseinsatzes für die ORIS SOFI gemeldet, dass eine Drohne ins Meer gestürzt und in der Nähe explodiert sei. Ein Treffer auf der SAR APOLLO wurde nicht gemeldet. Der genaue Ort ist unbekannt."
+      "Der Leiter des rumänischen Katastrophenschutzes erklärte, das Rettungsschiff SAR APOLLO habe während des Rettungseinsatzes für die ORIS SOFI gemeldet, dass eine Drohne ins Meer gestürzt und in der Nähe explodiert sei. Ein Treffer auf der SAR APOLLO wurde nicht gemeldet. Der genaue Ort ist unbekannt.",
+      "Die Verwaltung der Unteren Donau teilte mit, dass ihr Schlepper SULINA 2 alle 13 Überlebenden an Bord nahm. Einer wurde zur medizinischen Versorgung auf die SAR APOLLO gebracht; die anderen 12 kehrten mit dem Schlepper zurück."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumänischer Behördenvertreter meldet Drohnentreffer auf zwei weitere Schiffe vor Sulina",
@@ -2985,5 +2986,29 @@
       "Das Ministerium brachte die Trümmer mit russischen Angriffen in der Ukraine in Verbindung. Aus dem Bericht ging nicht hervor, wann sie niedergegangen oder wie sie nach Rumänien gelangt waren."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Drohnenaktivität in der Ägäis · 18. Dezember 2026",
+    "description": "Griechenlands Generalstab meldet 10 Drohnen, 6 Verletzungen des nationalen Luftraums und 12 separate Regelverstöße im FIR Athen.",
+    "summary": [
+      "Griechenlands Generalstab meldet 10 Drohnen, 6 Verletzungen des nationalen Luftraums und 12 separate Regelverstöße im FIR Athen."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Drohnenaktivität in der Ägäis · 19. Dezember 2026",
+    "description": "Griechenlands Generalstab meldet 4 Drohnen, 3 Verletzungen des nationalen Luftraums und 5 separate Regelverstöße im FIR Athen.",
+    "summary": [
+      "Griechenlands Generalstab meldet 4 Drohnen, 3 Verletzungen des nationalen Luftraums und 5 separate Regelverstöße im FIR Athen."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Drohnenaktivität in der Ägäis · 20. Dezember 2026",
+    "description": "Griechenlands Generalstab meldet 3 Drohnen, 3 Verletzungen des nationalen Luftraums und 3 separate Regelverstöße im FIR Athen.",
+    "summary": [
+      "Griechenlands Generalstab meldet 3 Drohnen, 3 Verletzungen des nationalen Luftraums und 3 separate Regelverstöße im FIR Athen."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

@@ -2936,9 +2936,10 @@
       "Secretarul de stat român din Ministerul Transporturilor a declarat că o dronă a lovit ORIS SOFI lângă Sulina pe 18 decembrie 2026. Relatările diferă asupra locului impactului.",
       "Autoritatea Navală Română a anunțat că petrolierul a luat foc. Conform informării sale din 18 decembrie, 13 membri ai echipajului erau teferi, iar comandantul era dat dispărut.",
       "Pe 19 decembrie, președintele României a atribuit loviturile Rusiei, invocând traiectorii de zbor care nu au fost publicate în sursele consultate.",
-      "Șeful Departamentului pentru Situații de Urgență a declarat că nava de salvare SAR APOLLO a raportat că o dronă a căzut în mare și a explodat în apropiere în timpul operațiunii de salvare a navei ORIS SOFI. Nu s-a raportat că nava SAR APOLLO ar fi fost lovită. Locul exact nu este cunoscut."
+      "Șeful Departamentului pentru Situații de Urgență a declarat că nava de salvare SAR APOLLO a raportat că o dronă a căzut în mare și a explodat în apropiere în timpul operațiunii de salvare a navei ORIS SOFI. Nu s-a raportat că nava SAR APOLLO ar fi fost lovită. Locul exact nu este cunoscut.",
+      "Administrația Fluvială a Dunării de Jos a anunțat că remorcherul său SULINA 2 i-a luat la bord pe toți cei 13 supraviețuitori. Unul a fost transferat pe SAR APOLLO pentru îngrijiri medicale; ceilalți 12 s-au întors cu remorcherul."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Un oficial român anunță că alte două nave au fost lovite de drone lângă Sulina",
@@ -2985,5 +2986,29 @@
       "Ministerul a asociat fragmentele cu atacurile rusești din Ucraina. Comunicatul nu a stabilit când au căzut sau cum au ajuns în România."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Activitate a dronelor în Marea Egee · 18 decembrie 2026",
+    "description": "Statul Major elen raportează 10 drone, 6 încălcări ale spațiului aerian național și 12 abateri distincte de la regulile de zbor în FIR Atena.",
+    "summary": [
+      "Statul Major elen raportează 10 drone, 6 încălcări ale spațiului aerian național și 12 abateri distincte de la regulile de zbor în FIR Atena."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Activitate a dronelor în Marea Egee · 19 decembrie 2026",
+    "description": "Statul Major elen raportează 4 drone, 3 încălcări ale spațiului aerian național și 5 abateri distincte de la regulile de zbor în FIR Atena.",
+    "summary": [
+      "Statul Major elen raportează 4 drone, 3 încălcări ale spațiului aerian național și 5 abateri distincte de la regulile de zbor în FIR Atena."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Activitate a dronelor în Marea Egee · 20 decembrie 2026",
+    "description": "Statul Major elen raportează 3 drone, 3 încălcări ale spațiului aerian național și 3 abateri distincte de la regulile de zbor în FIR Atena.",
+    "summary": [
+      "Statul Major elen raportează 3 drone, 3 încălcări ale spațiului aerian național și 3 abateri distincte de la regulile de zbor în FIR Atena."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

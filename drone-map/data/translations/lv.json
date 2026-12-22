@@ -2936,9 +2936,10 @@
       "Rumānijas transporta ministra vietnieks sacīja, ka 2026. gada 18. decembrī pie Sulinas drons trāpīja ORIS SOFI. Ziņas par trāpījuma vietu atšķiras.",
       "Rumānijas jūrniecības iestāde paziņoja, ka tankkuģis aizdedzies. Saskaņā ar tās 18. decembra ziņojumu 13 apkalpes locekļi bija drošībā, bet kapteinis bija pazudis.",
       "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojuma trajektorijām, kas pārbaudītajos avotos netika publiskotas.",
-      "Rumānijas ārkārtas situāciju dienesta vadītājs sacīja, ka glābšanas kuģis “SAR APOLLO” ziņojis: kuģa “ORIS SOFI” glābšanas operācijas laikā drons iekritis jūrā un netālu eksplodējis. Nav ziņots par trāpījumu kuģim “SAR APOLLO”. Precīza vieta nav zināma."
+      "Rumānijas ārkārtas situāciju dienesta vadītājs sacīja, ka glābšanas kuģis “SAR APOLLO” ziņojis: kuģa “ORIS SOFI” glābšanas operācijas laikā drons iekritis jūrā un netālu eksplodējis. Nav ziņots par trāpījumu kuģim “SAR APOLLO”. Precīza vieta nav zināma.",
+      "Donavas lejteces pārvalde paziņoja, ka tās velkonis “SULINA 2” uzņēma uz klāja visus 13 izglābtos. Vienu pārveda uz “SAR APOLLO”, lai sniegtu medicīnisko palīdzību; pārējie 12 atgriezās ar velkoni."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumānijas amatpersona ziņo, ka pie Sulinas droni trāpījuši vēl diviem kuģiem",
@@ -2985,5 +2986,29 @@
       "Ministrija saistīja atlūzas ar Krievijas uzbrukumiem Ukrainā. Ziņojumā nebija noteikts, kad tās nokrita vai kā tās nonāca Rumānijā."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Dronu aktivitāte Egejas jūrā · 2026. gada 18. decembris",
+    "description": "Grieķijas ģenerālštābs ziņo par 10 droniem, 6 valsts gaisa telpas pārkāpumiem un 12 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR.",
+    "summary": [
+      "Grieķijas ģenerālštābs ziņo par 10 droniem, 6 valsts gaisa telpas pārkāpumiem un 12 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Dronu aktivitāte Egejas jūrā · 2026. gada 19. decembris",
+    "description": "Grieķijas ģenerālštābs ziņo par 4 droniem, 3 valsts gaisa telpas pārkāpumiem un 5 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR.",
+    "summary": [
+      "Grieķijas ģenerālštābs ziņo par 4 droniem, 3 valsts gaisa telpas pārkāpumiem un 5 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Dronu aktivitāte Egejas jūrā · 2026. gada 20. decembris",
+    "description": "Grieķijas ģenerālštābs ziņo par 3 droniem, 3 valsts gaisa telpas pārkāpumiem un 3 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR.",
+    "summary": [
+      "Grieķijas ģenerālštābs ziņo par 3 droniem, 3 valsts gaisa telpas pārkāpumiem un 3 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

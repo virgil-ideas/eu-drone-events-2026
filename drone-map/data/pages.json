@@ -3011,7 +3011,7 @@
     "basis": "c059a4c4d5b2038c"
   },
   "N243": {
-    "basis": "18d44a84cdb76768",
+    "basis": "bcf07804016ab5a5",
     "slug": "2026-12-08-reported-aegean-uav-activity-greece",
     "headline": "Aegean UAV activity · 8 December 2026",
     "description": "Greek daily figures: 8 UAVs; 8 national-airspace violations; 9 separate Athens FIR infringements.",
@@ -3234,9 +3234,10 @@
       "Romania’s deputy transport minister said a drone hit ORIS SOFI near Sulina on 18 December 2026. Reports differ on where it struck.",
       "The Romanian Naval Authority said the tanker caught fire. Thirteen crew members were safe and the captain was missing at its 18 December update.",
       "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed.",
-      "Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown."
+      "Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
+      "The Lower Danube River Administration said its tug SULINA 2 took aboard all 13 survivors. One was transferred to SAR APOLLO for medical care; the other 12 returned on the tug."
     ],
-    "basis": "02a2f32d89073057"
+    "basis": "d7c606823c8e6d85"
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
@@ -3288,5 +3289,32 @@
       "The ministry linked the debris to Russian attacks in Ukraine. The report did not establish when it fell or how it reached Romania."
     ],
     "basis": "fe4c287c92537978"
+  },
+  "N273": {
+    "slug": "2026-12-18-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 18 December 2026",
+    "description": "HNDGS reports 10 UAVs, 6 national-airspace violations and 12 separate Athens FIR infringements.",
+    "summary": [
+      "HNDGS reports 10 UAVs, 6 national-airspace violations and 12 separate Athens FIR infringements."
+    ],
+    "basis": "c2b867cb214ad43f"
+  },
+  "N274": {
+    "slug": "2026-12-19-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 19 December 2026",
+    "description": "HNDGS reports 4 UAVs, 3 national-airspace violations and 5 separate Athens FIR infringements.",
+    "summary": [
+      "HNDGS reports 4 UAVs, 3 national-airspace violations and 5 separate Athens FIR infringements."
+    ],
+    "basis": "5550172a35c4a9d1"
+  },
+  "N275": {
+    "slug": "2026-12-20-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 20 December 2026",
+    "description": "HNDGS reports 3 UAVs, 3 national-airspace violations and 3 separate Athens FIR infringements.",
+    "summary": [
+      "HNDGS reports 3 UAVs, 3 national-airspace violations and 3 separate Athens FIR infringements."
+    ],
+    "basis": "6936f964f88c5d86"
   }
 }

@@ -2936,9 +2936,10 @@
       "De Roemeense onderminister van Transport zei dat een drone op 18 december 2026 de ORIS SOFI bij Sulina trof. De berichten over de inslaglocatie lopen uiteen.",
       "De Roemeense scheepvaartautoriteit meldde dat de tanker in brand vloog. Volgens haar update van 18 december waren 13 bemanningsleden veilig en werd de kapitein vermist.",
       "Op 19 december schreef de Roemeense president de aanvallen toe aan Rusland, met verwijzing naar vluchttrajecten die in de geraadpleegde bronnen niet openbaar zijn gemaakt.",
-      "De Roemeense chef van de hulpdiensten zei dat het reddingsschip SAR APOLLO had gemeld dat tijdens de reddingsoperatie voor de ORIS SOFI een drone in zee was gevallen en in de buurt was ontploft. Er is niet gemeld dat de SAR APOLLO werd geraakt. De exacte locatie is onbekend."
+      "De Roemeense chef van de hulpdiensten zei dat het reddingsschip SAR APOLLO had gemeld dat tijdens de reddingsoperatie voor de ORIS SOFI een drone in zee was gevallen en in de buurt was ontploft. Er is niet gemeld dat de SAR APOLLO werd geraakt. De exacte locatie is onbekend.",
+      "De Dienst voor de Beneden-Donau meldde dat zijn sleepboot SULINA 2 alle 13 overlevenden aan boord nam. Eén werd voor medische zorg overgebracht naar de SAR APOLLO; de andere 12 keerden terug met de sleepboot."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Roemeense functionaris meldt drone-inslagen op nog twee schepen bij Sulina",
@@ -2985,5 +2986,29 @@
       "Het ministerie bracht de brokstukken in verband met Russische aanvallen in Oekraïne. Uit de melding bleek niet wanneer ze waren neergekomen of hoe ze in Roemenië terechtkwamen."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Droneactiviteit in de Egeïsche Zee · 18 december 2026",
+    "description": "De Griekse generale staf meldt 10 drones, 6 schendingen van het nationale luchtruim en 12 afzonderlijke regelovertredingen in de FIR Athene.",
+    "summary": [
+      "De Griekse generale staf meldt 10 drones, 6 schendingen van het nationale luchtruim en 12 afzonderlijke regelovertredingen in de FIR Athene."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Droneactiviteit in de Egeïsche Zee · 19 december 2026",
+    "description": "De Griekse generale staf meldt 4 drones, 3 schendingen van het nationale luchtruim en 5 afzonderlijke regelovertredingen in de FIR Athene.",
+    "summary": [
+      "De Griekse generale staf meldt 4 drones, 3 schendingen van het nationale luchtruim en 5 afzonderlijke regelovertredingen in de FIR Athene."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Droneactiviteit in de Egeïsche Zee · 20 december 2026",
+    "description": "De Griekse generale staf meldt 3 drones, 3 schendingen van het nationale luchtruim en 3 afzonderlijke regelovertredingen in de FIR Athene.",
+    "summary": [
+      "De Griekse generale staf meldt 3 drones, 3 schendingen van het nationale luchtruim en 3 afzonderlijke regelovertredingen in de FIR Athene."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

@@ -2936,9 +2936,10 @@
       "Rumæniens vicetransportminister sagde, at en drone ramte ORIS SOFI nær Sulina den 18. december 2026. Meldingerne om træfstedet er forskellige.",
       "Den rumænske søfartsmyndighed oplyste, at tankskibet brød i brand. Ifølge dens opdatering den 18. december var 13 besætningsmedlemmer i sikkerhed, og kaptajnen var savnet.",
       "Den 19. december tilskrev Rumæniens præsident angrebene Rusland med henvisning til flyvespor, som ikke var offentliggjort i de gennemgåede kilder.",
-      "Chefen for det rumænske beredskab oplyste, at redningsskibet SAR APOLLO meldte, at en drone faldt i havet og eksploderede i nærheden under redningsaktionen ved ORIS SOFI. Der blev ikke meldt om nogen træffer på SAR APOLLO. Det nøjagtige sted er ukendt."
+      "Chefen for det rumænske beredskab oplyste, at redningsskibet SAR APOLLO meldte, at en drone faldt i havet og eksploderede i nærheden under redningsaktionen ved ORIS SOFI. Der blev ikke meldt om nogen træffer på SAR APOLLO. Det nøjagtige sted er ukendt.",
+      "Nedre Donaus flodadministration oplyste, at dens slæbebåd SULINA 2 tog alle 13 overlevende om bord. Én blev overført til SAR APOLLO for at få lægehjælp; de øvrige 12 vendte tilbage med slæbebåden."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumænsk embedsmand melder om droneangreb på yderligere to skibe nær Sulina",
@@ -2985,5 +2986,29 @@
       "Ministeriet satte resterne i forbindelse med russiske angreb i Ukraine. Rapporten fastslog ikke, hvornår de faldt ned, eller hvordan de nåede Rumænien."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Droneaktivitet i Det Ægæiske Hav · 18. december 2026",
+    "description": "Grækenlands forsvarsstab rapporterer 10 droner, 6 krænkelser af det nationale luftrum og 12 særskilte overtrædelser i Athens FIR.",
+    "summary": [
+      "Grækenlands forsvarsstab rapporterer 10 droner, 6 krænkelser af det nationale luftrum og 12 særskilte overtrædelser i Athens FIR."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Droneaktivitet i Det Ægæiske Hav · 19. december 2026",
+    "description": "Grækenlands forsvarsstab rapporterer 4 droner, 3 krænkelser af det nationale luftrum og 5 særskilte overtrædelser i Athens FIR.",
+    "summary": [
+      "Grækenlands forsvarsstab rapporterer 4 droner, 3 krænkelser af det nationale luftrum og 5 særskilte overtrædelser i Athens FIR."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Droneaktivitet i Det Ægæiske Hav · 20. december 2026",
+    "description": "Grækenlands forsvarsstab rapporterer 3 droner, 3 krænkelser af det nationale luftrum og 3 særskilte overtrædelser i Athens FIR.",
+    "summary": [
+      "Grækenlands forsvarsstab rapporterer 3 droner, 3 krænkelser af det nationale luftrum og 3 særskilte overtrædelser i Athens FIR."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

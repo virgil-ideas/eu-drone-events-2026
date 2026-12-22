@@ -2936,9 +2936,10 @@
       "Rumunský námestník ministra dopravy uviedol, že 18. decembra 2026 pri Suline dron zasiahol ORIS SOFI. Správy o mieste zásahu sa líšia.",
       "Rumunský námorný úrad oznámil, že tanker začal horieť. Podľa jeho správy z 18. decembra bolo 13 členov posádky v bezpečí a kapitán bol nezvestný.",
       "Rumunský prezident 19. decembra pripísal útoky Rusku a odvolal sa na letové dráhy nezverejnené v preverovaných zdrojoch.",
-      "Šéf rumunských záchranných zložiek uviedol, že záchranná loď SAR APOLLO hlásila pád dronu do mora a jeho výbuch v blízkosti lode počas záchrannej operácie pri lodi ORIS SOFI. Zásah lode SAR APOLLO nebol hlásený. Presné miesto nie je známe."
+      "Šéf rumunských záchranných zložiek uviedol, že záchranná loď SAR APOLLO hlásila pád dronu do mora a jeho výbuch v blízkosti lode počas záchrannej operácie pri lodi ORIS SOFI. Zásah lode SAR APOLLO nebol hlásený. Presné miesto nie je známe.",
+      "Správa dolného Dunaja uviedla, že jej remorkér SULINA 2 vzal na palubu všetkých 13 preživších. Jedného previezli na SAR APOLLO kvôli zdravotnej starostlivosti; zvyšných 12 sa vrátilo remorkérom."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumunský predstaviteľ oznámil zásahy dronov na ďalších dvoch lodiach pri Suline",
@@ -2985,5 +2986,29 @@
       "Ministerstvo spojilo trosky s ruskými útokmi na Ukrajine. Správa neurčila, kedy spadli ani ako sa dostali do Rumunska."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Aktivita dronov v Egejskom mori · 18. decembra 2026",
+    "description": "Grécky generálny štáb hlási 10 dronov, 6 narušení národného vzdušného priestoru a 12 samostatných porušení pravidiel vo FIR Atény.",
+    "summary": [
+      "Grécky generálny štáb hlási 10 dronov, 6 narušení národného vzdušného priestoru a 12 samostatných porušení pravidiel vo FIR Atény."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Aktivita dronov v Egejskom mori · 19. decembra 2026",
+    "description": "Grécky generálny štáb hlási 4 dronov, 3 narušení národného vzdušného priestoru a 5 samostatných porušení pravidiel vo FIR Atény.",
+    "summary": [
+      "Grécky generálny štáb hlási 4 dronov, 3 narušení národného vzdušného priestoru a 5 samostatných porušení pravidiel vo FIR Atény."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Aktivita dronov v Egejskom mori · 20. decembra 2026",
+    "description": "Grécky generálny štáb hlási 3 dronov, 3 narušení národného vzdušného priestoru a 3 samostatných porušení pravidiel vo FIR Atény.",
+    "summary": [
+      "Grécky generálny štáb hlási 3 dronov, 3 narušení národného vzdušného priestoru a 3 samostatných porušení pravidiel vo FIR Atény."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

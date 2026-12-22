@@ -2936,9 +2936,10 @@
       "Rumeenia transpordiministri asetäitja ütles, et droon tabas ORIS SOFI-t Sulina lähistel 18. detsembril 2026. Andmed tabamiskoha kohta erinevad.",
       "Rumeenia merendusamet teatas, et tanker süttis. Ameti 18. detsembri teate järgi oli 13 meeskonnaliiget turvaliselt ja kapten kadunud.",
       "19. detsembril omistas Rumeenia president tabamused Venemaale, viidates lennutrajektooridele, mida vaadatud allikates ei avaldatud.",
-      "Rumeenia hädaolukordade ameti juht ütles, et päästelaev SAR APOLLO teatas ORIS SOFI päästeoperatsiooni ajal drooni merre kukkumisest ja plahvatusest laeva lähedal. SAR APOLLO tabamusest ei teatatud. Täpne asukoht pole teada."
+      "Rumeenia hädaolukordade ameti juht ütles, et päästelaev SAR APOLLO teatas ORIS SOFI päästeoperatsiooni ajal drooni merre kukkumisest ja plahvatusest laeva lähedal. SAR APOLLO tabamusest ei teatatud. Täpne asukoht pole teada.",
+      "Alam-Doonau jõeameti teatel võttis selle puksiir SULINA 2 pardale kõik 13 ellujäänut. Üks viidi arstiabi saamiseks üle laevale SAR APOLLO; ülejäänud 12 naasid puksiiriga."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumeenia ametnik teatas droonitabamustest veel kahel laeval Sulina lähistel",
@@ -2985,5 +2986,29 @@
       "Ministeerium seostas rusud Venemaa rünnakutega Ukrainas. Teates ei selgunud, millal rusud alla kukkusid ega kuidas need Rumeeniasse jõudsid."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Droonitegevus Egeuse merel · 18. detsember 2026",
+    "description": "Kreeka kaitseväe peastaap teatas 10 droonist, 6 riigi õhuruumi rikkumisest ja 12 eraldi lennureeglite rikkumisest Ateena FIR-is.",
+    "summary": [
+      "Kreeka kaitseväe peastaap teatas 10 droonist, 6 riigi õhuruumi rikkumisest ja 12 eraldi lennureeglite rikkumisest Ateena FIR-is."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Droonitegevus Egeuse merel · 19. detsember 2026",
+    "description": "Kreeka kaitseväe peastaap teatas 4 droonist, 3 riigi õhuruumi rikkumisest ja 5 eraldi lennureeglite rikkumisest Ateena FIR-is.",
+    "summary": [
+      "Kreeka kaitseväe peastaap teatas 4 droonist, 3 riigi õhuruumi rikkumisest ja 5 eraldi lennureeglite rikkumisest Ateena FIR-is."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Droonitegevus Egeuse merel · 20. detsember 2026",
+    "description": "Kreeka kaitseväe peastaap teatas 3 droonist, 3 riigi õhuruumi rikkumisest ja 3 eraldi lennureeglite rikkumisest Ateena FIR-is.",
+    "summary": [
+      "Kreeka kaitseväe peastaap teatas 3 droonist, 3 riigi õhuruumi rikkumisest ja 3 eraldi lennureeglite rikkumisest Ateena FIR-is."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

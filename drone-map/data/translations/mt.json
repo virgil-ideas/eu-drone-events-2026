@@ -2936,9 +2936,10 @@
       "Id-deputat ministru tat-trasport tar-Rumanija qal li drone laqat lil ORIS SOFI qrib Sulina fit-18 ta’ Diċembru 2026. Ir-rapporti jvarjaw dwar il-post tal-impatt.",
       "L-Awtorità Navali Rumena qalet li t-tanker ħa n-nar. Skont l-aġġornament tagħha tat-18 ta’ Diċembru, 13-il membru tal-ekwipaġġ kienu fis-sigurtà u l-kaptan kien nieqes.",
       "Fid-19 ta’ Diċembru, il-president tar-Rumanija attribwixxa l-attakki lir-Russja, billi semma rotot tat-titjir li ma kinux ippubblikati fis-sorsi eżaminati.",
-      "Il-kap tas-servizzi ta’ emerġenza tar-Rumanija qal li l-vapur tas-salvataġġ SAR APOLLO irrapporta li drone waqa’ fil-baħar u sploda fil-qrib waqt is-salvataġġ tal-ORIS SOFI. Ma ġiex irrapportat li s-SAR APOLLO ntlaqat. Il-post eżatt mhuwiex magħruf."
+      "Il-kap tas-servizzi ta’ emerġenza tar-Rumanija qal li l-vapur tas-salvataġġ SAR APOLLO irrapporta li drone waqa’ fil-baħar u sploda fil-qrib waqt is-salvataġġ tal-ORIS SOFI. Ma ġiex irrapportat li s-SAR APOLLO ntlaqat. Il-post eżatt mhuwiex magħruf.",
+      "L-Amministrazzjoni tax-Xmara tad-Danubju t’Isfel qalet li r-rimorkjatur tagħha SULINA 2 tella’ abbord lit-13-il superstiti kollha. Wieħed ġie ttrasferit fuq is-SAR APOLLO għall-kura medika; it-12 l-oħra rritornaw bir-rimorkjatur."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Uffiċjal Rumen jirrapporta li drones laqtu żewġ vapuri oħra qrib Sulina",
@@ -2985,5 +2986,29 @@
       "Il-ministeru rabat il-fdalijiet mal-attakki Russi fl-Ukrajna. Ir-rapport ma stabbiliex meta waqgħu jew kif waslu fir-Rumanija."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Attività ta’ droni fl-Eġew · 18 ta’ Diċembru 2026",
+    "description": "L-Istaff Ġenerali Grieg jirrapporta 10 droni, 6 ksur tal-ispazju tal-ajru nazzjonali u 12 ksur separat tar-regoli fil-FIR ta’ Ateni.",
+    "summary": [
+      "L-Istaff Ġenerali Grieg jirrapporta 10 droni, 6 ksur tal-ispazju tal-ajru nazzjonali u 12 ksur separat tar-regoli fil-FIR ta’ Ateni."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Attività ta’ droni fl-Eġew · 19 ta’ Diċembru 2026",
+    "description": "L-Istaff Ġenerali Grieg jirrapporta 4 droni, 3 ksur tal-ispazju tal-ajru nazzjonali u 5 ksur separat tar-regoli fil-FIR ta’ Ateni.",
+    "summary": [
+      "L-Istaff Ġenerali Grieg jirrapporta 4 droni, 3 ksur tal-ispazju tal-ajru nazzjonali u 5 ksur separat tar-regoli fil-FIR ta’ Ateni."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Attività ta’ droni fl-Eġew · 20 ta’ Diċembru 2026",
+    "description": "L-Istaff Ġenerali Grieg jirrapporta 3 droni, 3 ksur tal-ispazju tal-ajru nazzjonali u 3 ksur separat tar-regoli fil-FIR ta’ Ateni.",
+    "summary": [
+      "L-Istaff Ġenerali Grieg jirrapporta 3 droni, 3 ksur tal-ispazju tal-ajru nazzjonali u 3 ksur separat tar-regoli fil-FIR ta’ Ateni."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

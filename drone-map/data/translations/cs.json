@@ -2936,9 +2936,10 @@
       "Náměstek rumunského ministra dopravy uvedl, že 18. prosince 2026 zasáhl dron ORIS SOFI u Suliny. Zprávy o místě zásahu se liší.",
       "Rumunský námořní úřad uvedl, že tanker začal hořet. Podle jeho zprávy z 18. prosince bylo 13 členů posádky v bezpečí a kapitán byl nezvěstný.",
       "Rumunský prezident 19. prosince připsal zásahy Rusku a odkázal na letové dráhy, které v prověřených zdrojích nebyly zveřejněny.",
-      "Šéf rumunské služby pro mimořádné situace uvedl, že záchranná loď SAR APOLLO během záchranné operace u lodi ORIS SOFI ohlásila, že do moře spadl dron a poblíž explodoval. Zásah lodi SAR APOLLO nebyl hlášen. Přesné místo není známo."
+      "Šéf rumunské služby pro mimořádné situace uvedl, že záchranná loď SAR APOLLO během záchranné operace u lodi ORIS SOFI ohlásila, že do moře spadl dron a poblíž explodoval. Zásah lodi SAR APOLLO nebyl hlášen. Přesné místo není známo.",
+      "Správa dolního Dunaje uvedla, že její remorkér SULINA 2 vzal na palubu všech 13 přeživších. Jeden byl převezen na SAR APOLLO kvůli lékařské péči, zbývajících 12 se vrátilo remorkérem."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumunský představitel informoval o zásahu dalších dvou lodí drony u Suliny",
@@ -2985,5 +2986,29 @@
       "Ministerstvo spojilo trosky s ruskými útoky na Ukrajině. Zpráva neupřesnila, kdy spadly ani jak se dostaly do Rumunska."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Aktivita UAV v Egejském moři · 18. prosince 2026",
+    "description": "Řecký generální štáb hlásí 10 UAV, 6 narušení národního vzdušného prostoru a 12 samostatných porušení pravidel v FIR Athény.",
+    "summary": [
+      "Řecký generální štáb hlásí 10 UAV, 6 narušení národního vzdušného prostoru a 12 samostatných porušení pravidel v FIR Athény."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Aktivita UAV v Egejském moři · 19. prosince 2026",
+    "description": "Řecký generální štáb hlásí 4 UAV, 3 narušení národního vzdušného prostoru a 5 samostatných porušení pravidel v FIR Athény.",
+    "summary": [
+      "Řecký generální štáb hlásí 4 UAV, 3 narušení národního vzdušného prostoru a 5 samostatných porušení pravidel v FIR Athény."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Aktivita UAV v Egejském moři · 20. prosince 2026",
+    "description": "Řecký generální štáb hlásí 3 UAV, 3 narušení národního vzdušného prostoru a 3 samostatná porušení pravidel v FIR Athény.",
+    "summary": [
+      "Řecký generální štáb hlásí 3 UAV, 3 narušení národního vzdušného prostoru a 3 samostatná porušení pravidel v FIR Athény."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

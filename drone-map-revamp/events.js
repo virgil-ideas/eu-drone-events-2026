@@ -13667,7 +13667,7 @@ window.DRONE_DATA = {
       "dateLabel": "8 December 2026",
       "dateBasis": "Greek local date in the dated report.",
       "countries": "Greece",
-      "location": "Northeastern and central Aegean, per the reported daily table.",
+      "location": "Northeastern, central and southeastern Aegean, per the HNDGS archive.",
       "status": "Greek military daily archive",
       "categories": "Reported national-airspace violations and separate Athens FIR infringements",
       "category": "flight",
@@ -14109,12 +14109,12 @@ window.DRONE_DATA = {
       "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred. Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
       "payload": "Unknown; the reported fire does not establish an explosive payload.",
       "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update. Tulcea’s hospital director identified the person transferred for care as the chief engineer; the exam found no bodily injury.",
-      "response": "Romanian rescue and border authorities responded to the fire and searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep at least one nautical mile from the anchored tanker.",
-      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources.",
+      "response": "The Lower Danube River Administration said its SULINA 2 tug took aboard the 13 rescued sailors in a joint operation with ARSVOM. One transferred to SAR APOLLO for urgent medical assistance, and the other 12 returned to Sulina on the tug. Romanian authorities also searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep clear of the anchored tanker.",
+      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources. Panama relayed a preliminary Romanian location report, not independent impact evidence. The shipowner, quoted on 21 December without a date for its statement, also reported the captain missing; no later confirmed outcome was found.",
       "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows. The separate reported detonation at sea is recorded with this rescue, without an additional event row.",
       "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
       "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion. Romania is the reporting and rescue association, not a confirmed territorial-water impact. A separate reported explosion nearby during rescue is response context, not a fourth ship hit or an additional strike location.",
-      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]; [U622][U622]",
+      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]; [U622][U622]; [U624][U624]; [U625][U625]; [U626][U626]",
       "sources": [
         "U602",
         "U603",
@@ -14122,7 +14122,10 @@ window.DRONE_DATA = {
         "U606",
         "U612",
         "U613",
-        "U622"
+        "U622",
+        "U624",
+        "U625",
+        "U626"
       ],
       "casualties": true,
       "page": "events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/"
@@ -14224,6 +14227,52 @@ window.DRONE_DATA = {
       "page": "events/2026-12-18-tulcea-ro-alerts-airspace-entries-romania/"
     },
     {
+      "id": "N273",
+      "title": "Aegean · 18 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-18",
+      "dateLabel": "18 December 2026",
+      "dateBasis": "Greek local date in the HNDGS monthly table, directly read on 22 December.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean, per the HNDGS archive.",
+      "status": "Greek military daily figures in the HNDGS archive",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 37.5,
+          "lng": 26.0,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "10 UAVs; all aircraft listed that day were UAVs.",
+      "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+      "route": "Not established.",
+      "circumstances": "HNDGS reports 10 UAVs, 6 national-airspace violations and 12 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Earlier press coverage gave 7 UAVs, 4 national-airspace violations and 9 FIR infringements; the reason for the discrepancy is not established.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "HNDGS December 2026 Greek edition, 18 December row directly reviewed on 22 December.",
+      "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+      "reported_UAVs": 10,
+      "reported_airspace_violations": 6,
+      "reported_FIR_infractions": 12,
+      "sourceReferences": "[U573][U573]; [U623][U623]",
+      "sources": [
+        "U573",
+        "U623"
+      ],
+      "page": "events/2026-12-18-reported-aegean-uav-activity-greece/"
+    },
+    {
       "id": "N271",
       "title": "Black Sea · reported drone entry and shoot-down",
       "recordClass": "event",
@@ -14272,6 +14321,96 @@ window.DRONE_DATA = {
         "U620"
       ],
       "page": "events/2026-12-19-drone-shot-down-black-sea-romania/"
+    },
+    {
+      "id": "N274",
+      "title": "Aegean · 19 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-19",
+      "dateLabel": "19 December 2026",
+      "dateBasis": "Greek local date in the HNDGS monthly table, directly read on 22 December.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean, per the HNDGS archive.",
+      "status": "Greek military daily figures in the HNDGS archive",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 37.5,
+          "lng": 26.0,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "4 UAVs; all aircraft listed that day were UAVs.",
+      "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+      "route": "Not established.",
+      "circumstances": "HNDGS reports 4 UAVs, 3 national-airspace violations and 5 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "HNDGS December 2026 Greek edition, 19 December row directly reviewed on 22 December.",
+      "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+      "reported_UAVs": 4,
+      "reported_airspace_violations": 3,
+      "reported_FIR_infractions": 5,
+      "sourceReferences": "[U573][U573]",
+      "sources": [
+        "U573"
+      ],
+      "page": "events/2026-12-19-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N275",
+      "title": "Aegean · 20 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-20",
+      "dateLabel": "20 December 2026",
+      "dateBasis": "Greek local date in the HNDGS monthly table, directly read on 22 December.",
+      "countries": "Greece",
+      "location": "Northeastern and central Aegean, per the HNDGS archive.",
+      "status": "Greek military daily figures in the HNDGS archive",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "3 UAVs; all aircraft listed that day were UAVs.",
+      "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+      "route": "Not established.",
+      "circumstances": "HNDGS reports 3 UAVs, 3 national-airspace violations and 3 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "HNDGS December 2026 Greek edition, 20 December row directly reviewed on 22 December.",
+      "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+      "reported_UAVs": 3,
+      "reported_airspace_violations": 3,
+      "reported_FIR_infractions": 3,
+      "sourceReferences": "[U573][U573]",
+      "sources": [
+        "U573"
+      ],
+      "page": "events/2026-12-20-reported-aegean-uav-activity-greece/"
     }
   ],
   "contexts": [
@@ -20406,9 +20545,41 @@ window.DRONE_DATA = {
       "url": "https://agerpres.ro/social/2026/12/18/tulcea-marinarii-de-pe-nava-incendiata-sunt-in-afara-pericolului--1623946",
       "dateLabel": "18 December 2026",
       "audit": "Hospital director identified the transferred sailor as the chief engineer and reported no bodily injury on examination. This is not a recovery of the missing captain."
+    },
+    "U623": {
+      "id": "U623",
+      "publisher": "Veteranos",
+      "title": "Earlier press figures for the 18 December Aegean UAV report",
+      "url": "https://veteranos.gr/ameiotes-oi-tourkikes-paraviaseis-kai-paravaseis-se-olokliro-to-aigaio/",
+      "dateLabel": "18 December 2026",
+      "audit": "Reproduces an attributed Greek tally of 7 UAVs, 4 national-airspace violations and 9 FIR infringements. The directly reviewed HNDGS monthly archive gives 10, 6 and 12 respectively. Retained as earlier reporting of the same date, not independent tracks."
+    },
+    "U624": {
+      "id": "U624",
+      "publisher": "Lower Danube River Administration (AFDJ)",
+      "title": "Sulina 2 tug rescue and separate safe pilotage operation",
+      "url": "https://www.afdj.ro/sites/default/files/comunicate_de_presa/Comunicat%20presa%20-%2021.12.2026.pdf",
+      "dateLabel": "21 December 2026",
+      "audit": "Read both pages of the official scanned communiqué. SULINA 2 took aboard 13 rescued ORIS SOFI sailors in a joint operation; one was transferred to SAR APOLLO for urgent medical assistance, and the other 12 returned on the tug. The escort of three other tankers is separate. This does not resolve the captain’s fate."
+    },
+    "U625": {
+      "id": "U625",
+      "publisher": "Panama Maritime Authority",
+      "title": "Flag-state statement on the ORIS tanker emergency",
+      "url": "https://www.amp.gob.pa/noticias/notas-de-prensa/comunicado-56/",
+      "dateLabel": "18 December 2026",
+      "audit": "Lists the captain as missing and confirms coordination with the operator and Romanian authorities. The preliminary location comes from Romanian reports; the early count of 12 safe does not replace the later 13-rescued tally."
+    },
+    "U626": {
+      "id": "U626",
+      "publisher": "Oris Maritime via Riviera Maritime Media",
+      "title": "Shipowner statement on the ORIS SOFI strike and missing captain",
+      "url": "https://www.rivieramm.com/news-content-hub/chemical-tanker-captain-missing-after-black-sea-drone-strike-as-romania-accuses-russia-of-attacks-90932",
+      "dateLabel": "21 December 2026",
+      "audit": "Riviera quotes the shipowner confirming the drone strike and stating the captain remained missing at the time of its statement. The date of the underlying owner statement is not supplied."
     }
   },
-  "cutoff": "2026-12-19",
+  "cutoff": "2026-12-20",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

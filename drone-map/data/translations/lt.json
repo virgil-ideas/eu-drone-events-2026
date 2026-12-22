@@ -2936,9 +2936,10 @@
       "Rumunijos transporto viceministras sakė, kad 2026 m. gruodžio 18 d. dronas pataikė į ORIS SOFI prie Sulinos. Pranešimai apie smūgio vietą skiriasi.",
       "Rumunijos jūrų administracija pranešė, kad tanklaivis užsidegė. Jos gruodžio 18 d. duomenimis, 13 įgulos narių buvo saugūs, o kapitonas buvo dingęs.",
       "Gruodžio 19 d. Rumunijos prezidentas smūgius priskyrė Rusijai, remdamasis skrydžio trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paskelbtos.",
-      "Rumunijos ekstremaliųjų situacijų tarnybos vadovas sakė, kad gelbėjimo laivas „SAR APOLLO“ pranešė, jog per „ORIS SOFI“ gelbėjimo operaciją dronas nukrito į jūrą ir sprogo netoliese. Nebuvo pranešta, kad į „SAR APOLLO“ būtų pataikyta. Tiksli vieta nežinoma."
+      "Rumunijos ekstremaliųjų situacijų tarnybos vadovas sakė, kad gelbėjimo laivas „SAR APOLLO“ pranešė, jog per „ORIS SOFI“ gelbėjimo operaciją dronas nukrito į jūrą ir sprogo netoliese. Nebuvo pranešta, kad į „SAR APOLLO“ būtų pataikyta. Tiksli vieta nežinoma.",
+      "Dunojaus žemupio administracija pranešė, kad jos vilkikas „SULINA 2“ priėmė į denį visus 13 išgyvenusiųjų. Vienas buvo perkeltas į „SAR APOLLO“ suteikti medicinos pagalbos, o kiti 12 grįžo vilkiku."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumunijos pareigūnas pranešė apie dronų smūgius dar dviem laivams prie Sulinos",
@@ -2985,5 +2986,29 @@
       "Ministerija susiejo nuolaužas su Rusijos išpuoliais Ukrainoje. Pranešime nenustatyta, kada jos nukrito ar kaip pateko į Rumuniją."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Dronų veikla Egėjo jūroje · 2026 m. gruodžio 18 d.",
+    "description": "Graikijos gynybos štabas praneša apie 10 dronus, 6 nacionalinės oro erdvės pažeidimus ir 12 atskirų skrydžių taisyklių pažeidimų Atėnų FIR.",
+    "summary": [
+      "Graikijos gynybos štabas praneša apie 10 dronus, 6 nacionalinės oro erdvės pažeidimus ir 12 atskirų skrydžių taisyklių pažeidimų Atėnų FIR."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Dronų veikla Egėjo jūroje · 2026 m. gruodžio 19 d.",
+    "description": "Graikijos gynybos štabas praneša apie 4 dronus, 3 nacionalinės oro erdvės pažeidimus ir 5 atskirų skrydžių taisyklių pažeidimų Atėnų FIR.",
+    "summary": [
+      "Graikijos gynybos štabas praneša apie 4 dronus, 3 nacionalinės oro erdvės pažeidimus ir 5 atskirų skrydžių taisyklių pažeidimų Atėnų FIR."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Dronų veikla Egėjo jūroje · 2026 m. gruodžio 20 d.",
+    "description": "Graikijos gynybos štabas praneša apie 3 dronus, 3 nacionalinės oro erdvės pažeidimus ir 3 atskirų skrydžių taisyklių pažeidimų Atėnų FIR.",
+    "summary": [
+      "Graikijos gynybos štabas praneša apie 3 dronus, 3 nacionalinės oro erdvės pažeidimus ir 3 atskirų skrydžių taisyklių pažeidimų Atėnų FIR."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

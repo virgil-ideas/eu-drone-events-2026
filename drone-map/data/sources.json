@@ -5819,5 +5819,37 @@
     "url": "https://agerpres.ro/social/2026/12/18/tulcea-marinarii-de-pe-nava-incendiata-sunt-in-afara-pericolului--1623946",
     "dateLabel": "18 December 2026",
     "audit": "Hospital director identified the transferred sailor as the chief engineer and reported no bodily injury on examination. This is not a recovery of the missing captain."
+  },
+  "U623": {
+    "id": "U623",
+    "publisher": "Veteranos",
+    "title": "Earlier press figures for the 18 December Aegean UAV report",
+    "url": "https://veteranos.gr/ameiotes-oi-tourkikes-paraviaseis-kai-paravaseis-se-olokliro-to-aigaio/",
+    "dateLabel": "18 December 2026",
+    "audit": "Reproduces an attributed Greek tally of 7 UAVs, 4 national-airspace violations and 9 FIR infringements. The directly reviewed HNDGS monthly archive gives 10, 6 and 12 respectively. Retained as earlier reporting of the same date, not independent tracks."
+  },
+  "U624": {
+    "id": "U624",
+    "publisher": "Lower Danube River Administration (AFDJ)",
+    "title": "Sulina 2 tug rescue and separate safe pilotage operation",
+    "url": "https://www.afdj.ro/sites/default/files/comunicate_de_presa/Comunicat%20presa%20-%2021.12.2026.pdf",
+    "dateLabel": "21 December 2026",
+    "audit": "Read both pages of the official scanned communiqué. SULINA 2 took aboard 13 rescued ORIS SOFI sailors in a joint operation; one was transferred to SAR APOLLO for urgent medical assistance, and the other 12 returned on the tug. The escort of three other tankers is separate. This does not resolve the captain’s fate."
+  },
+  "U625": {
+    "id": "U625",
+    "publisher": "Panama Maritime Authority",
+    "title": "Flag-state statement on the ORIS tanker emergency",
+    "url": "https://www.amp.gob.pa/noticias/notas-de-prensa/comunicado-56/",
+    "dateLabel": "18 December 2026",
+    "audit": "Lists the captain as missing and confirms coordination with the operator and Romanian authorities. The preliminary location comes from Romanian reports; the early count of 12 safe does not replace the later 13-rescued tally."
+  },
+  "U626": {
+    "id": "U626",
+    "publisher": "Oris Maritime via Riviera Maritime Media",
+    "title": "Shipowner statement on the ORIS SOFI strike and missing captain",
+    "url": "https://www.rivieramm.com/news-content-hub/chemical-tanker-captain-missing-after-black-sea-drone-strike-as-romania-accuses-russia-of-attacks-90932",
+    "dateLabel": "21 December 2026",
+    "audit": "Riviera quotes the shipowner confirming the drone strike and stating the captain remained missing at the time of its statement. The date of the underlying owner statement is not supplied."
   }
 }

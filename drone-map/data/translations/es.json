@@ -2936,9 +2936,10 @@
       "El viceministro de Transporte de Rumanía dijo que un dron alcanzó al ORIS SOFI cerca de Sulina el 18 de diciembre de 2026. Las versiones difieren sobre el lugar del impacto.",
       "La Autoridad Naval Rumana informó de que el petrolero se incendió. Según su actualización del 18 de diciembre, 13 tripulantes estaban a salvo y el capitán seguía desaparecido.",
       "El 19 de diciembre, el presidente de Rumanía atribuyó los ataques a Rusia y citó trayectorias de vuelo que no se hicieron públicas en las fuentes consultadas.",
-      "El responsable rumano de emergencias afirmó que el buque de rescate SAR APOLLO informó de que un dron cayó al mar y explotó cerca del buque durante la operación de rescate del ORIS SOFI. No se informó de ningún impacto en el SAR APOLLO. Se desconoce el lugar exacto."
+      "El responsable rumano de emergencias afirmó que el buque de rescate SAR APOLLO informó de que un dron cayó al mar y explotó cerca del buque durante la operación de rescate del ORIS SOFI. No se informó de ningún impacto en el SAR APOLLO. Se desconoce el lugar exacto.",
+      "La Administración Fluvial del Bajo Danubio informó de que su remolcador SULINA 2 recogió a los 13 supervivientes. Uno fue trasladado al SAR APOLLO para recibir atención médica; los otros 12 regresaron en el remolcador."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Un funcionario rumano informa de impactos de drones en otros dos buques cerca de Sulina",
@@ -2985,5 +2986,29 @@
       "El ministerio relacionó los restos con ataques rusos en Ucrania. El informe no estableció cuándo cayeron ni cómo llegaron a Rumanía."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Actividad de drones en el Egeo · 18 de diciembre de 2026",
+    "description": "El Estado Mayor griego informa de 10 drones, 6 violaciones del espacio aéreo nacional y 12 infracciones distintas en la FIR de Atenas.",
+    "summary": [
+      "El Estado Mayor griego informa de 10 drones, 6 violaciones del espacio aéreo nacional y 12 infracciones distintas en la FIR de Atenas."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Actividad de drones en el Egeo · 19 de diciembre de 2026",
+    "description": "El Estado Mayor griego informa de 4 drones, 3 violaciones del espacio aéreo nacional y 5 infracciones distintas en la FIR de Atenas.",
+    "summary": [
+      "El Estado Mayor griego informa de 4 drones, 3 violaciones del espacio aéreo nacional y 5 infracciones distintas en la FIR de Atenas."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Actividad de drones en el Egeo · 20 de diciembre de 2026",
+    "description": "El Estado Mayor griego informa de 3 drones, 3 violaciones del espacio aéreo nacional y 3 infracciones distintas en la FIR de Atenas.",
+    "summary": [
+      "El Estado Mayor griego informa de 3 drones, 3 violaciones del espacio aéreo nacional y 3 infracciones distintas en la FIR de Atenas."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

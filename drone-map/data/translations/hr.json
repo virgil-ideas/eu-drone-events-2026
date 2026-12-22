@@ -2936,9 +2936,10 @@
       "Zamjenik rumunjskog ministra prometa izjavio je da je dron pogodio ORIS SOFI kod Suline 18. prosinca 2026. Izvješća o mjestu udara se razlikuju.",
       "Rumunjska pomorska uprava priopćila je da se tanker zapalio. Prema njezinu izvješću od 18. prosinca, 13 članova posade bilo je na sigurnom, a kapetan je bio nestao.",
       "Rumunjski predsjednik 19. prosinca pripisao je udare Rusiji, pozivajući se na putanje leta koje nisu objavljene u pregledanim izvorima.",
-      "Čelnik rumunjske službe za izvanredne situacije rekao je da je spasilački brod SAR APOLLO prijavio da je dron tijekom akcije spašavanja broda ORIS SOFI pao u more i eksplodirao u blizini. Nije prijavljeno da je SAR APOLLO pogođen. Točna lokacija nije poznata."
+      "Čelnik rumunjske službe za izvanredne situacije rekao je da je spasilački brod SAR APOLLO prijavio da je dron tijekom akcije spašavanja broda ORIS SOFI pao u more i eksplodirao u blizini. Nije prijavljeno da je SAR APOLLO pogođen. Točna lokacija nije poznata.",
+      "Uprava za donji Dunav priopćila je da je njezin tegljač SULINA 2 primio na brod svih 13 preživjelih. Jedan je prebačen na SAR APOLLO radi medicinske skrbi, a ostalih 12 vratilo se tegljačem."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumunjski dužnosnik izvijestio o udarima dronova na još dva broda kod Suline",
@@ -2985,5 +2986,29 @@
       "Ministarstvo je ostatke povezalo s ruskim napadima u Ukrajini. U priopćenju nije utvrđeno kada su pali ni kako su dospjeli u Rumunjsku."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Aktivnost bespilotnih letjelica na Egejskom moru · 18. prosinca 2026.",
+    "description": "Grčki glavni stožer navodi 10 bespilotnih letjelica, 6 povreda nacionalnog zračnog prostora i 12 zasebnih kršenja pravila u FIR-u Atena.",
+    "summary": [
+      "Grčki glavni stožer navodi 10 bespilotnih letjelica, 6 povreda nacionalnog zračnog prostora i 12 zasebnih kršenja pravila u FIR-u Atena."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Aktivnost bespilotnih letjelica na Egejskom moru · 19. prosinca 2026.",
+    "description": "Grčki glavni stožer navodi 4 bespilotnih letjelica, 3 povreda nacionalnog zračnog prostora i 5 zasebnih kršenja pravila u FIR-u Atena.",
+    "summary": [
+      "Grčki glavni stožer navodi 4 bespilotnih letjelica, 3 povreda nacionalnog zračnog prostora i 5 zasebnih kršenja pravila u FIR-u Atena."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Aktivnost bespilotnih letjelica na Egejskom moru · 20. prosinca 2026.",
+    "description": "Grčki glavni stožer navodi 3 bespilotnih letjelica, 3 povreda nacionalnog zračnog prostora i 3 zasebna kršenja pravila u FIR-u Atena.",
+    "summary": [
+      "Grčki glavni stožer navodi 3 bespilotnih letjelica, 3 povreda nacionalnog zračnog prostora i 3 zasebna kršenja pravila u FIR-u Atena."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

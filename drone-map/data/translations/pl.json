@@ -2936,9 +2936,10 @@
       "Rumuński wiceminister transportu powiedział, że 18 grudnia 2026 r. dron trafił w ORIS SOFI koło Suliny. Doniesienia o miejscu trafienia są rozbieżne.",
       "Rumuński urząd morski poinformował, że tankowiec stanął w ogniu. Według jego komunikatu z 18 grudnia 13 członków załogi było bezpiecznych, a kapitan pozostawał zaginiony.",
       "19 grudnia prezydent Rumunii przypisał ataki Rosji, powołując się na trajektorie lotu, których nie ujawniono w sprawdzonych źródłach.",
-      "Szef rumuńskich służb ratunkowych powiedział, że statek ratowniczy SAR APOLLO zgłosił, iż podczas akcji ratunkowej ORIS SOFI dron wpadł do morza i eksplodował w pobliżu. Nie zgłoszono trafienia SAR APOLLO. Dokładne miejsce nie jest znane."
+      "Szef rumuńskich służb ratunkowych powiedział, że statek ratowniczy SAR APOLLO zgłosił, iż podczas akcji ratunkowej ORIS SOFI dron wpadł do morza i eksplodował w pobliżu. Nie zgłoszono trafienia SAR APOLLO. Dokładne miejsce nie jest znane.",
+      "Zarząd Dolnego Dunaju poinformował, że jego holownik SULINA 2 podjął na pokład wszystkich 13 ocalałych. Jednego przeniesiono na SAR APOLLO w celu udzielenia pomocy medycznej; pozostałych 12 wróciło holownikiem."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Rumuński urzędnik poinformował o trafieniu przez drony dwóch kolejnych statków koło Suliny",
@@ -2985,5 +2986,29 @@
       "Ministerstwo powiązało szczątki z rosyjskimi atakami na Ukrainę. W komunikacie nie ustalono, kiedy spadły ani jak znalazły się w Rumunii."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Aktywność dronów nad Morzem Egejskim · 18 grudnia 2026 r.",
+    "description": "Grecki sztab generalny podaje 10 dronów, 6 naruszeń krajowej przestrzeni powietrznej i 12 odrębnych naruszeń przepisów w FIR Ateny.",
+    "summary": [
+      "Grecki sztab generalny podaje 10 dronów, 6 naruszeń krajowej przestrzeni powietrznej i 12 odrębnych naruszeń przepisów w FIR Ateny."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Aktywność dronów nad Morzem Egejskim · 19 grudnia 2026 r.",
+    "description": "Grecki sztab generalny podaje 4 drony, 3 naruszenia krajowej przestrzeni powietrznej i 5 odrębnych naruszeń przepisów w FIR Ateny.",
+    "summary": [
+      "Grecki sztab generalny podaje 4 drony, 3 naruszenia krajowej przestrzeni powietrznej i 5 odrębnych naruszeń przepisów w FIR Ateny."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Aktywność dronów nad Morzem Egejskim · 20 grudnia 2026 r.",
+    "description": "Grecki sztab generalny podaje 3 drony, 3 naruszenia krajowej przestrzeni powietrznej i 3 odrębne naruszenia przepisów w FIR Ateny.",
+    "summary": [
+      "Grecki sztab generalny podaje 3 drony, 3 naruszenia krajowej przestrzeni powietrznej i 3 odrębne naruszenia przepisów w FIR Ateny."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

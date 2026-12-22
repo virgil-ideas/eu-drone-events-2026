@@ -2936,9 +2936,10 @@
       "Dúirt leas-aire iompair na Rómáine gur bhuail drón ORIS SOFI gar do Sulina an 18 Nollaig 2026. Tá tuairiscí éagsúla ann faoi áit an bhuailte.",
       "Dúirt Údarás Cabhlaigh na Rómáine go ndeachaigh an tancaer trí thine. De réir an eolais a thug sé an 18 Nollaig, bhí 13 bhall den chriú slán agus bhí an captaen ar iarraidh.",
       "Ar an 19 Nollaig, dúirt uachtarán na Rómáine gurbh í an Rúis a rinne na hionsaithe, agus luaigh sé conairí eitilte nár foilsíodh sna foinsí a scrúdaíodh.",
-      "Dúirt ceannasaí seirbhísí éigeandála na Rómáine gur thuairiscigh an soitheach tarrthála SAR APOLLO gur thit drón san fharraige agus gur phléasc sé in aice leis le linn oibríocht tarrthála an ORIS SOFI. Níor tuairiscíodh gur buaileadh an SAR APOLLO. Ní fios cén áit go díreach ar tharla sé."
+      "Dúirt ceannasaí seirbhísí éigeandála na Rómáine gur thuairiscigh an soitheach tarrthála SAR APOLLO gur thit drón san fharraige agus gur phléasc sé in aice leis le linn oibríocht tarrthála an ORIS SOFI. Níor tuairiscíodh gur buaileadh an SAR APOLLO. Ní fios cén áit go díreach ar tharla sé.",
+      "Dúirt Riarachán Abhann na Danóibe Íochtaraí gur thóg a thuga SULINA 2 an 13 mharthanóir ar bord. Aistríodh duine amháin chuig SAR APOLLO le haghaidh cúram leighis; d’fhill an 12 eile ar an tuga."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Tuairiscíonn oifigeach Rómánach gur bhuail ladrainn dhá long eile gar do Sulina",
@@ -2985,5 +2986,29 @@
       "Cheangail an aireacht an smionagar le hionsaithe na Rúise san Úcráin. Níor suíodh sa tuarascáil cathain a thit sé ná conas a shroich sé an Rómáin."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Gníomhaíocht drón sa Mhuir Aeigéach · 18 Nollaig 2026",
+    "description": "Thuairiscigh foireann ghinearálta chosanta na Gréige 10 ndrón, 6 sárú ar an aerspás náisiúnta agus 12 sárú ar leith ar rialacha eitilte in FIR na hAithne.",
+    "summary": [
+      "Thuairiscigh foireann ghinearálta chosanta na Gréige 10 ndrón, 6 sárú ar an aerspás náisiúnta agus 12 sárú ar leith ar rialacha eitilte in FIR na hAithne."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Gníomhaíocht drón sa Mhuir Aeigéach · 19 Nollaig 2026",
+    "description": "Thuairiscigh foireann ghinearálta chosanta na Gréige 4 dhrón, 3 sárú ar an aerspás náisiúnta agus 5 sárú ar leith ar rialacha eitilte in FIR na hAithne.",
+    "summary": [
+      "Thuairiscigh foireann ghinearálta chosanta na Gréige 4 dhrón, 3 sárú ar an aerspás náisiúnta agus 5 sárú ar leith ar rialacha eitilte in FIR na hAithne."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Gníomhaíocht drón sa Mhuir Aeigéach · 20 Nollaig 2026",
+    "description": "Thuairiscigh foireann ghinearálta chosanta na Gréige 3 dhrón, 3 sárú ar an aerspás náisiúnta agus 3 sárú ar leith ar rialacha eitilte in FIR na hAithne.",
+    "summary": [
+      "Thuairiscigh foireann ghinearálta chosanta na Gréige 3 dhrón, 3 sárú ar an aerspás náisiúnta agus 3 sárú ar leith ar rialacha eitilte in FIR na hAithne."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }

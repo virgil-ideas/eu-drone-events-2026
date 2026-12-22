@@ -2936,9 +2936,10 @@
       "Namestnik romunskega ministra za promet je dejal, da je dron 18. decembra 2026 pri Sulini zadel ORIS SOFI. Poročila o kraju zadetka se razlikujejo.",
       "Romunska pomorska uprava je sporočila, da je tanker zagorel. Po njenem obvestilu z 18. decembra je bilo 13 članov posadke na varnem, kapitan pa je bil pogrešan.",
       "Romunski predsednik je 19. decembra napade pripisal Rusiji in se skliceval na poti leta, ki v pregledanih virih niso bile objavljene.",
-      "Vodja romunskih služb za izredne razmere je povedal, da je reševalna ladja SAR APOLLO poročala, da je med reševanjem ladje ORIS SOFI dron padel v morje in eksplodiral v bližini. Ni bilo poročil, da bi bila ladja SAR APOLLO zadeta. Natančna lokacija ni znana."
+      "Vodja romunskih služb za izredne razmere je povedal, da je reševalna ladja SAR APOLLO poročala, da je med reševanjem ladje ORIS SOFI dron padel v morje in eksplodiral v bližini. Ni bilo poročil, da bi bila ladja SAR APOLLO zadeta. Natančna lokacija ni znana.",
+      "Uprava za spodnjo Donavo je sporočila, da je njena vlačilka SULINA 2 sprejela na krov vseh 13 preživelih. Enega so premestili na SAR APOLLO zaradi zdravstvene oskrbe, preostalih 12 pa se je vrnilo z vlačilko."
     ],
-    "basis": "d98e1b4c30578e47"
+    "basis": "c2caef9a9d70a0e7"
   },
   "N268": {
     "headline": "Romunski uradnik poroča, da so droni zadeli še dve ladji pri Sulini",
@@ -2985,5 +2986,29 @@
       "Ministrstvo je ostanke povezalo z ruskimi napadi v Ukrajini. Poročilo ne ugotavlja, kdaj so padli ali kako so prišli v Romunijo."
     ],
     "basis": "7e51c2779aebe252"
+  },
+  "N273": {
+    "headline": "Dejavnost dronov v Egejskem morju · 18. december 2026",
+    "description": "Grški generalštab poroča o 10 dronih, 6 kršitvah nacionalnega zračnega prostora in 12 ločenih kršitvah pravil v FIR Atene.",
+    "summary": [
+      "Grški generalštab poroča o 10 dronih, 6 kršitvah nacionalnega zračnega prostora in 12 ločenih kršitvah pravil v FIR Atene."
+    ],
+    "basis": "3442ecfaff855a0e"
+  },
+  "N274": {
+    "headline": "Dejavnost dronov v Egejskem morju · 19. december 2026",
+    "description": "Grški generalštab poroča o 4 dronih, 3 kršitvah nacionalnega zračnega prostora in 5 ločenih kršitvah pravil v FIR Atene.",
+    "summary": [
+      "Grški generalštab poroča o 4 dronih, 3 kršitvah nacionalnega zračnega prostora in 5 ločenih kršitvah pravil v FIR Atene."
+    ],
+    "basis": "b4f107c1a7afb3c2"
+  },
+  "N275": {
+    "headline": "Dejavnost dronov v Egejskem morju · 20. december 2026",
+    "description": "Grški generalštab poroča o 3 dronih, 3 kršitvah nacionalnega zračnega prostora in 3 ločenih kršitvah pravil v FIR Atene.",
+    "summary": [
+      "Grški generalštab poroča o 3 dronih, 3 kršitvah nacionalnega zračnega prostora in 3 ločenih kršitvah pravil v FIR Atene."
+    ],
+    "basis": "21e78fe63509ee57"
   }
 }
