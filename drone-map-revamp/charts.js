@@ -72,7 +72,7 @@
 
   // Stacked columns, one per item. Every column total sits on its cap.
   function columns({width, height = 250, items, max, valueText = String}) {
-    const top = 24, bottom = 28, side = 2;
+    const top = 24, bottom = 38, side = 2;
     const plotH = height - top - bottom;
     const base = top + plotH;
     const band = (width - side * 2) / Math.max(1, items.length);
@@ -93,7 +93,14 @@
         y -= h;
       });
       if (item.total) shapes.push(text(x + barW / 2, y - 7, valueText(item.total), {size: labelSize + 0.5, weight: 600, anchor: 'middle'}));
-      shapes.push(text(x + barW / 2, height - 9, item.label, {size: labelSize, fill: C.muted, anchor: 'middle'}));
+      const monthYear = /^(.*?) ('\d{2})$/.exec(item.label);
+      const opts = {size: labelSize, fill: C.muted, anchor: 'middle'};
+      if (monthYear && band < 53) {
+        shapes.push(text(x + barW / 2, height - 21, fit(monthYear[1], labelSize, 400, Math.max(12, band - 2)), opts));
+        shapes.push(text(x + barW / 2, height - 8, monthYear[2], opts));
+      } else {
+        shapes.push(text(x + barW / 2, height - 9, item.label, opts));
+      }
       shapes.push(hit(side + band * i, 0, band, height, item.tip, item.data));
     });
     return {width, height, shapes};

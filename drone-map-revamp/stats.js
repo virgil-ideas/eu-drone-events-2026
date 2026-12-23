@@ -82,8 +82,8 @@
   }
 
   // One entry per calendar day from 1 January of the first record's year to the cutoff.
-  function daily(events, cutoff) {
-    const start = Date.parse(`${monthsBetween(events, cutoff)[0].slice(0, 4)}-01-01T00:00:00Z`);
+  function daily(events, cutoff, firstDate = '2026-01-01') {
+    const start = Date.parse(`${firstDate}T00:00:00Z`);
     const end = Date.parse(`${cutoff}T00:00:00Z`);
     const byDate = new Map();
     for (const event of events) {

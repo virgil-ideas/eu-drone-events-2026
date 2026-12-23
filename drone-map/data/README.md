@@ -62,7 +62,8 @@ offshore incidents.
    `importAction`, `normalizedLocality` or `sourceFile`; these are optional legacy
    research metadata, not required for a new directly sourced record.
 5. Advance `dataset.json.cutoff` if the reporting window has grown. Dates must
-   remain within the calendar year of that cutoff. For new research snapshots,
+   remain between 2026-01-01 (the original register start) and that cutoff,
+   including later calendar years. Preserve the earlier records and URLs. For new research snapshots,
    add a new Markdown file at the repository root and register its filename/hash;
    do not replace or rehash an old snapshot to accommodate an accidental edit.
 6. Set `casualties: true` on any new or updated record whose sources report deaths,

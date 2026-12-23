@@ -175,8 +175,8 @@ def validate_database(database, research_root=ROOT.parent):
                 continue
             start = iso_date(record['startDate'], path + '.startDate')
             end = iso_date(record.get('endDate', record['startDate']), path + '.endDate')
-            require(date(cutoff.year, 1, 1) <= start <= end <= cutoff, path,
-                    'dates must be ordered and within January 1 through the dataset cutoff')
+            require(date(2026, 1, 1) <= start <= end <= cutoff, path,
+                    'dates must be ordered and within 2026-01-01 through the dataset cutoff')
             choice(record['recordClass'], {'event', 'candidate', 'excluded'}, path + '.recordClass')
             if record['recordClass'] == 'excluded':
                 require(bool(record.get('exclusionReason', '').strip()), path + '.exclusionReason',

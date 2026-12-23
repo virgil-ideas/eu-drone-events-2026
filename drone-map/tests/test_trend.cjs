@@ -81,13 +81,13 @@ test('monthly splits count boundary dates once and retain records with several p
 });
 
 test('year-start, leap-day and full-year cutoffs cover each UTC date exactly once', () => {
-  for (const cutoff of ['2026-01-01', '2026-03-31', '2028-02-29', '2026-12-31', '2028-12-31']) {
+  for (const cutoff of ['2026-01-01', '2026-03-31', '2027-01-01', '2028-02-29', '2026-12-31', '2028-12-31']) {
     const events = [];
-    for (let date = Date.parse(cutoff.slice(0, 4) + '-01-01'); date <= Date.parse(cutoff); date += 86400000) {
+    for (let date = Date.parse('2026-01-01'); date <= Date.parse(cutoff); date += 86400000) {
       events.push({startDate: new Date(date).toISOString().slice(0, 10)});
     }
     const {blocks, months} = ninetyDayBreakdown(events, cutoff);
-    assert.equal(blocks[0].start, cutoff.slice(0, 4) + '-01-01');
+    assert.equal(blocks[0].start, '2026-01-01');
     assert.equal(blocks.at(-1).end, cutoff);
     assert.equal(blocks.reduce((n, block) => n + block.days, 0), events.length);
     for (const block of blocks) {
@@ -97,7 +97,7 @@ test('year-start, leap-day and full-year cutoffs cover each UTC date exactly onc
     }
     for (let i = 1; i < blocks.length; i++) assert.equal(Date.parse(blocks[i].start) - Date.parse(blocks[i - 1].end), 86400000);
     assert.equal(months.reduce((n, month) => n + month.total, 0), events.length);
-    if (cutoff.endsWith('12-31')) assert.equal(blocks.length, 5);
+    assert.equal(blocks.length, Math.ceil(events.length / 90));
   }
 });
 
@@ -107,4 +107,17 @@ test('empty periods remain visible with zero totals and finite daily averages', 
   assert.equal(months.length, 11);
   assert.ok(blocks.every(block => block.total === 0 && block.dailyAverage === 0));
   assert.ok(months.every(month => month.total === 0));
+});
+
+test('January 2027 retains twelve archive months and a valid rolling comparison', () => {
+  const events = ['2026-01-18', '2026-09-10', '2026-12-31', '2027-01-01'].map(startDate => ({startDate}));
+  const cutoff = '2027-01-03';
+  const {months} = ninetyDayBreakdown(events, cutoff);
+  assert.equal(months.length, 13);
+  assert.deepEqual(months.slice(-2).map(m => [m.month, m.total]), [['2026-12', 1], ['2027-01', 1]]);
+  assert.equal(months.reduce((sum, m) => sum + m.total, 0), 4);
+  const comparison = rollingComparison(events, cutoff);
+  assert.equal(comparison.hasComparison, true);
+  assert.equal(comparison.recentTotal, 2);
+  assert.equal(comparison.previousTotal, 1);
 });

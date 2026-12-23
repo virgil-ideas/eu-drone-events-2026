@@ -88,6 +88,7 @@
   function t(key, vars = {}) {
     let text = translations[lang]?.[key] ?? translations.en[key] ?? key;
     if (typeof text === 'object') text = text[format.plural.select(vars.n ?? vars.total ?? 0)] ?? text.other;
+    vars = {years: coverageYears, ...vars};
     return text.replace(/\{(\w+)\}/g, (match, name) => {
       if (!Object.hasOwn(vars, name)) return match;
       return typeof vars[name] === 'number' ? format.number.format(vars[name]) : vars[name];
@@ -120,7 +121,8 @@
   const REPLAY_DAYS_PER_SECOND = 8;
   const dateValue = date => Date.parse(date + 'T00:00:00Z');
   const utcDate = date => new Date(dateValue(date));
-  const firstDateStr = cutoff.slice(0, 4) + '-01-01';
+  const firstDateStr = window.DRONE_TREND.REGISTER_START;
+  const coverageYears = firstDateStr.slice(0, 4) === cutoff.slice(0, 4) ? cutoff.slice(0, 4) : `${firstDateStr.slice(0, 4)}–${cutoff.slice(0, 4)}`;
   const firstTime = dateValue(firstDateStr);
   const lastTime = dateValue(cutoff);
   const totalDays = Math.round((lastTime - firstTime) / DAY);
@@ -691,7 +693,7 @@
           let heading = '';
           if (month !== previousMonth) {
             previousMonth = month;
-            heading = `<h2 class="event-month">${escape(format.monthYear.format(utcDate(event.startDate)).toLocaleUpperCase(locale))}</h2>`;
+            heading = `<h2 class="event-month">${escape((`${format.monthLong.format(utcDate(event.startDate))} '${month.slice(2, 4)}`).toLocaleUpperCase(locale))}</h2>`;
           }
           const copy = pageCopyFor(event);
           const dayLabel = shortDate(event.startDate) + (event.dateLabel !== event.startDate ? ` · ${t('card.dateNotes')}` : '');
@@ -1099,17 +1101,19 @@
   }
 
   // Monthly bars & rolling 90-day trend comparison
-  const year = Number(cutoff.slice(0, 4));
-  const breakdown = window.DRONE_TREND.ninetyDayBreakdown(events, cutoff);
+    const breakdown = window.DRONE_TREND.ninetyDayBreakdown(events, cutoff);
   const months = breakdown.months.map(item => item.month);
   const monthTotals = breakdown.months.map(item => item.total);
   const maxMonthTotal = Math.max(1, ...monthTotals);
   const comparison = window.DRONE_TREND.rollingComparison(events, cutoff);
   const {recentTotal, previousTotal, change, hasComparison} = comparison;
   const trendGroup = date => window.DRONE_TREND.windowForDate(date, comparison);
-  const monthStart = index => new Date(Date.UTC(year, index, 1));
-  const monthEnd = index => new Date(Date.UTC(year, index + 1, 0));
-  const formatRange = (from, to) => format.short.formatRange ? format.short.formatRange(from, to) : `${format.short.format(from)} – ${format.short.format(to)}`;
+  const monthStart = index => utcDate(`${months[index]}-01`);
+  const monthEnd = index => new Date(Date.UTC(monthStart(index).getUTCFullYear(), monthStart(index).getUTCMonth() + 1, 0));
+  const formatRange = (from, to) => {
+    const formatter = from.getUTCFullYear() === to.getUTCFullYear() ? format.short : format.shortYear;
+    return formatter.formatRange ? formatter.formatRange(from, to) : `${formatter.format(from)} – ${formatter.format(to)}`;
+  };
 
   function renderTrend() {
     document.querySelector('.trend-figure').hidden = !hasComparison;
@@ -1136,12 +1140,11 @@
       previousRange: formatRange(utcDate(comparison.previousStart), utcDate(comparison.previousEnd))
     });
     const partialMonth = cutoff !== monthEnd(months.length - 1).toISOString().slice(0, 10);
-    const monthLabel = index => format.monthLong.format(monthStart(index));
+    const monthLabel = index => format.monthYear.format(monthStart(index));
     const partialNote = t('trend.partialNote', {month: monthLabel(months.length - 1), date: shortDate(cutoff)});
     $('trend-partial').hidden = !partialMonth;
     $('trend-partial').textContent = partialNote;
-    const shortMonths = months.map((_, i) => format.month.format(monthStart(i)).replace(/\.$/, ''));
-    const columnMonths = shortMonths.some(name => name.length > 4) ? months.map((_, i) => format.monthNarrow.format(monthStart(i))) : shortMonths;
+    const columnMonths = months.map(month => shortMonth(month));
     $('trend-chart').style.setProperty('--months', months.length);
     const blockRange = block => formatRange(utcDate(block.start), utcDate(block.end));
     const monthDescription = i => {
@@ -1221,7 +1224,7 @@
     const focusedCount = maritimeEscalation.records.length;
     const vars = {
       range: `${shortDate(DARK_TURN_DATE)} – ${shortDate(maritimeEscalation.endDate)}`,
-      rangeYear: `${shortDate(DARK_TURN_DATE)} – ${shortDateYear(maritimeEscalation.endDate)}`,
+      rangeYear: DARK_TURN_DATE.slice(0, 4) === maritimeEscalation.endDate.slice(0, 4) ? `${shortDate(DARK_TURN_DATE)} – ${shortDateYear(maritimeEscalation.endDate)}` : `${shortDateYear(DARK_TURN_DATE)} – ${shortDateYear(maritimeEscalation.endDate)}`,
       count: t('revamp.recordsInInterval', {n: focusedCount})
     };
     document.querySelectorAll('[data-maritime-i18n]').forEach(element => {
@@ -1312,7 +1315,7 @@
     updateFilterBanner();
     updateFilterChips();
 
-    const startStr = shortDate(dayToDate(intervalStartDay));
+    const startStr = dayToDate(intervalStartDay).slice(0, 4) === dayToDate(intervalEndDay).slice(0, 4) ? shortDate(dayToDate(intervalStartDay)) : shortDateYear(dayToDate(intervalStartDay));
     const endStr = shortDateYear(dayToDate(intervalEndDay));
     const isFullYear = intervalStartDay === 0 && intervalEndDay === totalDays;
 
@@ -1578,10 +1581,11 @@
 
   // The cutoff's month so far, and the whole month before it.
   function presetMonth(preset) {
-    const month = Number(cutoff.slice(5, 7)) - (preset === 'prevmonth' ? 1 : 0);
-    if (month < 1) return [0, 0];
-    const first = `${year}-${String(month).padStart(2, '0')}-01`;
-    const last = new Date(Date.UTC(year, month, 0)).toISOString().slice(0, 10);
+    const [cutoffYear, cutoffMonth] = cutoff.split('-').map(Number);
+    const month = cutoffMonth - (preset === 'prevmonth' ? 1 : 0);
+    const first = new Date(Date.UTC(cutoffYear, month - 1, 1)).toISOString().slice(0, 10);
+    if (first < firstDateStr) return [0, 0];
+    const last = new Date(Date.UTC(cutoffYear, month, 0)).toISOString().slice(0, 10);
     return [dayOf(first), dayOf(last < cutoff ? last : cutoff)];
   }
 
@@ -1590,9 +1594,10 @@
     for (const preset of ['month', 'prevmonth']) {
       const chip = document.querySelector(`.preset-chip[data-preset="${preset}"]`);
       const [start] = presetMonth(preset);
-      const text = name.format(utcDate(dayToDate(start)));
+      const date = utcDate(dayToDate(start));
+      const text = `${name.format(date)} '${String(date.getUTCFullYear()).slice(-2)}`;
       chip.textContent = text.charAt(0).toLocaleUpperCase(locale) + text.slice(1);
-      chip.hidden = preset === 'prevmonth' && Number(cutoff.slice(5, 7)) === 1;
+      chip.hidden = preset === 'prevmonth' && cutoff.slice(0, 7) === firstDateStr.slice(0, 7);
     }
   }
 
@@ -2148,7 +2153,7 @@
   const STATS = window.DRONE_STATS;
   const CHARTS = window.DRONE_CHARTS;
   const statsMonths = STATS.monthsBetween(events, cutoff);
-  const dataYear = cutoff.slice(0, 4);
+  const dataYear = coverageYears;
   let chartsScope = '';
   let chartsRegistry = {};
   let chartsDirty = true;
@@ -2156,7 +2161,7 @@
   let chartsHashBefore = '';
   let shareFormat = 'square';
   const monthDate = month => utcDate(`${month}-01`);
-  const monthName = month => format.monthLong.format(monthDate(month));
+  const monthName = month => format.monthYear.format(monthDate(month));
   const capitalize = value => value.charAt(0).toLocaleUpperCase(locale) + value.slice(1);
   // Intl gives some country names with a lowercase article ("an Rómáin", "ir-Rumanija");
   // capitalise them where they start a label or sentence.
@@ -2164,14 +2169,13 @@
   const leading = (text, country) => country && text.startsWith(country) ? capitalize(text) : text;
   const dateRange = (from, to) => from === to ? shortDateYear(from)
     : format.shortYear.formatRange ? format.shortYear.formatRange(utcDate(from), utcDate(to)) : `${shortDateYear(from)} – ${shortDateYear(to)}`;
-  const shortRange = (from, to) => from === to ? shortDate(from)
-    : format.short.formatRange ? format.short.formatRange(utcDate(from), utcDate(to)) : `${shortDate(from)} – ${shortDate(to)}`;
+  const shortRange = (from, to) => from === to ? shortDateYear(from) : formatRange(utcDate(from), utcDate(to));
   const monthEndDate = month => { const end = `${month}-${String(STATS.lastDayOf(month)).padStart(2, '0')}`; return end > cutoff ? cutoff : end; };
   const share = (n, total) => format.percent.format(total ? n / total : 0);
   const scopeSlug = () => (chartsScope || 'eu').toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const scopedEvents = () => STATS.inScope(events, chartsScope);
   const shipsInScope = () => maritimeEscalation.records.filter(event => !chartsScope || STATS.countriesOf(event).includes(chartsScope));
-  const shortMonth = month => format.month.format(monthDate(month)).replace(/\.$/, '');
+  const shortMonth = (month, narrow = false) => `${(narrow ? format.monthNarrow : format.month).format(monthDate(month)).replace(/\.$/, '')} '${month.slice(2, 4)}`;
 
   // The figures behind "By the numbers", each with a sentence that names the source.
   function figureTiles(records, scope, compact = false) {
@@ -2251,7 +2255,7 @@
     const registry = {};
     const monthLabels = width => {
       const band = width / statsMonths.length;
-      return statsMonths.map(month => band >= 40 ? shortMonth(month) : format.monthNarrow.format(monthDate(month)));
+      return statsMonths.map(month => shortMonth(month));
     };
 
     // Records per month, split by what happened.
@@ -2319,7 +2323,7 @@
     };
 
     // Every day of the year.
-    const days = STATS.daily(records, cutoff);
+    const days = STATS.daily(records, cutoff, firstDateStr);
     const activeDays = days.filter(day => day.n).length;
     const busiestDay = days.reduce((best, day) => day.n > best.n ? day : best, days[0]);
     registry.calendar = {
@@ -2556,7 +2560,7 @@
     const counted = period === 'year' ? records : records.filter(event => event.startDate.startsWith(period));
     const countedIds = new Set(counted.map(event => event.id));
     const n = counted.length;
-    let detail = period === 'year' ? dateRange(`${dataYear}-01-01`, cutoff) : dateRange(`${period}-01`, monthEndDate(period));
+    let detail = period === 'year' ? dateRange(firstDateStr, cutoff) : dateRange(`${period}-01`, monthEndDate(period));
     if (period !== 'year') {
       const previous = STATS.previousMonth(period);
       const partial = monthEndDate(period) === cutoff && Number(cutoff.slice(8)) < STATS.lastDayOf(period);
@@ -2577,7 +2581,7 @@
       label: t('charts.share.label', {n}),
       detail,
       months: STATS.monthly(records, statsMonths).map(item => ({
-        label: statsMonths.length > 12 ? format.monthNarrow.format(monthDate(item.month)) : shortMonth(item.month),
+        label: shortMonth(item.month, statsMonths.length > 12),
         value: item.total, valueText: format.number.format(item.total),
         highlight: period === 'year' || item.month === period
       })),
@@ -2656,14 +2660,15 @@
   function renderMonthLabels() {
     const labels = document.querySelector('.month-labels');
     if (!labels) return;
-    const shortNames = months.map((_, i) => format.month.format(monthStart(i)).replace(/\.$/, ''));
-    const monthGap = labels.offsetWidth * 28 * DAY / (lastTime - firstTime);
-    const names = monthGap && monthGap < Math.max(...shortNames.map(name => name.length)) * 7.5 + 8
-      ? months.map((_, i) => format.monthNarrow.format(monthStart(i)))
-      : shortNames;
-    labels.innerHTML = months.map((_, i) => {
+    const monthGap = labels.offsetWidth * 28 * DAY / Math.max(DAY, lastTime - firstTime);
+    const narrow = monthGap < 56;
+    const stride = Math.max(1, Math.ceil(33 / Math.max(1, monthGap)));
+    labels.innerHTML = months.map((month, i) => {
+      if (i % stride !== 0 && !month.endsWith('-01') && i !== months.length - 1) return '';
+      if (i !== months.length - 1 && i > 0 && months.length - 1 - i < stride && !month.endsWith('-01')) return '';
       const time = monthStart(i).getTime();
-      return `<span style="left:${(time - firstTime) / (lastTime - firstTime) * 100}%">${escape(names[i].toLocaleUpperCase(locale))}</span>`;
+      const left = (time - firstTime) / Math.max(DAY, lastTime - firstTime) * 100;
+      return `<span style="left:${left}%;${left > 95 ? 'transform:translateX(-100%)' : ''}">${escape(shortMonth(month, narrow).toLocaleUpperCase(locale))}</span>`;
     }).join('');
   }
 
@@ -3179,7 +3184,7 @@
     register({
       name: 'set_drone_timeline_interval',
       title: 'Set the timeline interval',
-      description: 'Filter the map and incident feed to a custom start and end date in 2026.',
+      description: 'Filter the map and incident feed to a custom start and end date within the register coverage.',
       inputSchema: {type:'object', properties:{startDate:{type:'string', format:'date'}, endDate:{type:'string', format:'date'}}, required:['startDate','endDate'], additionalProperties:false},
       annotations: {readOnlyHint:false, untrustedContentHint:false},
       execute(input) {

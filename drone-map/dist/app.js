@@ -67,7 +67,7 @@
   const REPLAY_DAYS_PER_SECOND = 8;
   const dateValue = date => Date.parse(date + 'T00:00:00Z');
   const utcDate = date => new Date(dateValue(date));
-  const firstTime = dateValue(cutoff.slice(0,4) + '-01-01');
+  const firstTime = dateValue(window.DRONE_TREND.REGISTER_START);
   const lastTime = dateValue(cutoff);
   const totalDays = Math.round((lastTime - firstTime) / DAY);
   const shortDate = date => format.short.format(utcDate(date));
@@ -560,8 +560,8 @@
   }
 
   // Monthly bars provide context; the comparison uses two equal 90-day windows.
-  const year = Number(cutoff.slice(0,4));
-  const months = Array.from({length:Number(cutoff.slice(5,7))}, (_,i) => `${year}-${String(i + 1).padStart(2,'0')}`);
+  const year = Number(window.DRONE_TREND.REGISTER_START.slice(0,4));
+  const months = window.DRONE_TREND.ninetyDayBreakdown(events, cutoff).months.map(item => item.month);
   const monthTotals = months.map(month => events.filter(event => event.startDate.startsWith(month)).length);
   const maxMonthTotal = Math.max(1, ...monthTotals);
   const comparison = window.DRONE_TREND.rollingComparison(events, cutoff);
@@ -580,13 +580,13 @@
     $('trend-compare').textContent = t('trend.compare',{recent:recentTotal, previous:previousTotal, recentRange:formatRange(utcDate(comparison.recentStart), utcDate(comparison.recentEnd)), previousRange:formatRange(utcDate(comparison.previousStart), utcDate(comparison.previousEnd))});
     $('trend-share').textContent = t('trend.share',{share:format.percent.format(recentTotal / events.length)});
     const partialMonth = cutoff !== monthEnd(months.length - 1).toISOString().slice(0,10);
-    const monthLabel = index => format.monthLong.format(monthStart(index));
+    const monthLabel = index => format.monthYear.format(monthStart(index));
     const partialNote = t('trend.partialNote',{month:monthLabel(months.length - 1), date:shortDate(cutoff)});
     $('trend-partial').hidden = !partialMonth;
     $('trend-partial').textContent = `* ${partialNote}`;
     // Short month names where they fit the columns; otherwise narrow initials.
-    const shortMonths = months.map((_,i) => format.month.format(monthStart(i)).replace(/\.$/,''));
-    const columnMonths = shortMonths.some(name => name.length > 4) ? months.map((_,i) => format.monthNarrow.format(monthStart(i))) : shortMonths;
+    const shortMonths = months.map((_,i) => format.month.format(monthStart(i)).replace(/\.$/,'') + ` '${months[i].slice(2,4)}`);
+    const columnMonths = shortMonths.some(name => name.length > 4) ? months.map((_,i) => format.monthNarrow.format(monthStart(i)) + ` '${months[i].slice(2,4)}`) : shortMonths;
     $('trend-chart').style.setProperty('--months', months.length);
     $('trend-chart').setAttribute('aria-label', t('trend.chartLabel',{list:format.list.format(months.map((_,i) => `${monthLabel(i)} ${format.number.format(monthTotals[i])}`))}) + (partialMonth ? `. ${partialNote}` : ''));
     $('trend-chart').innerHTML = `<div class="trend-columns" aria-hidden="true">${months.map((month,i) => {
@@ -765,10 +765,10 @@
   }
   function renderMonthLabels() {
     const labels = document.querySelector('.month-labels');
-    const shortNames = months.map((_,i) => format.month.format(monthStart(i)).replace(/\.$/,''));
+    const shortNames = months.map((_,i) => format.month.format(monthStart(i)).replace(/\.$/,'') + ` '${months[i].slice(2,4)}`);
     // Narrow initials when the shortest month gap cannot hold the longest name.
     const monthGap = labels.offsetWidth * 28 * DAY / (lastTime - firstTime);
-    const names = monthGap && monthGap < Math.max(...shortNames.map(name => name.length)) * 7.5 + 8 ? months.map((_,i) => format.monthNarrow.format(monthStart(i))) : shortNames;
+    const names = monthGap && monthGap < Math.max(...shortNames.map(name => name.length)) * 7.5 + 8 ? months.map((_,i) => format.monthNarrow.format(monthStart(i)) + ` '${months[i].slice(2,4)}`) : shortNames;
     labels.innerHTML = months.map((_,i) => {
       const time = monthStart(i).getTime();
       return `<span style="left:${(time - firstTime) / (lastTime - firstTime) * 100}%">${escape(names[i].toLocaleUpperCase(locale))}</span>`;
@@ -889,7 +889,7 @@
       try { Promise.resolve(context.registerTool(tool,{signal:lifecycle.signal})).catch(() => {}); } catch { /* Optional browser API. */ }
     };
     register({name:'navigate_drone_event',title:'Open an event',description:'Select a register record, reveal it on the map and open its source-backed details. Pauses replay.',inputSchema:{type:'object',properties:{id:{type:'string',pattern:'^[EN]\\d{3}$'}},required:['id'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:true},execute(input){if (!input || typeof input.id !== 'string' || !events.some(e => e.id === input.id)) throw new Error('Supply a valid E-series or N-series record ID from the register.');selectEvent(input.id);return {selectedId,visibleRecords:visibleEvents.length};}});
-    register({name:'set_drone_timeline_date',title:'Set the timeline date',description:'Pause playback and show records through a calendar date in the 2026 register.',inputSchema:{type:'object',properties:{date:{type:'string',format:'date'}},required:['date'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},execute(input){if (!input || typeof input.date !== 'string' || !/^2026-\d{2}-\d{2}$/.test(input.date)) throw new Error('Supply a 2026 date in YYYY-MM-DD form.');const day = (dateValue(input.date)-firstTime)/DAY;if (!Number.isInteger(day) || day < 0 || day > totalDays || dayToDate(day) !== input.date) throw new Error(`Date must be between ${dayToDate(0)} and ${cutoff}.`);setDay(day);return {date:dayToDate(currentDay),visibleRecords:visibleEvents.length};}});
+    register({name:'set_drone_timeline_date',title:'Set the timeline date',description:'Pause playback and show records through a calendar date within the register.',inputSchema:{type:'object',properties:{date:{type:'string',format:'date'}},required:['date'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},execute(input){if (!input || typeof input.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(input.date)) throw new Error('Supply a date in YYYY-MM-DD form.');const day = (dateValue(input.date)-firstTime)/DAY;if (!Number.isInteger(day) || day < 0 || day > totalDays || dayToDate(day) !== input.date) throw new Error(`Date must be between ${dayToDate(0)} and ${cutoff}.`);setDay(day);return {date:dayToDate(currentDay),visibleRecords:visibleEvents.length};}});
     register({name:'set_interface_language',title:'Set the interface language',description:'Switch the interface to one of the 24 official EU languages. Record fields stay in English.',inputSchema:{type:'object',properties:{language:{type:'string',enum:Object.keys(LANGUAGES)}},required:['language'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},async execute(input){if (!input || !Object.hasOwn(LANGUAGES,input.language)) throw new Error('Supply an EU language code such as de, fr or ro.');$('language').value = input.language;await changeLanguage(input.language);return {language:lang};}});
     window.addEventListener('pagehide',() => lifecycle.abort(),{once:true});
   }

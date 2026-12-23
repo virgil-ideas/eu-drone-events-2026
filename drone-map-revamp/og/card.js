@@ -17,7 +17,7 @@
   const overview = new URLSearchParams(window.location.search).get('view') === 'overview';
 
   $('brand-title').innerHTML = `${strings['brand.primary']} <span>${strings['brand.secondary']}</span>`;
-  $('edition').textContent = strings.edition;
+  $('edition').textContent = t('edition', {years: cutoff.startsWith('2026') ? '2026' : `2026–${cutoff.slice(0, 4)}`});
 
   // The same rolling comparison as the trend pill on the map.
   const comparison = window.DRONE_TREND.rollingComparison(events, cutoff);
@@ -31,7 +31,7 @@
     $('delta').classList.toggle('flat', comparison.change === 0);
     $('delta-value').textContent = delta.format(comparison.change);
     $('delta-label').textContent = t('trend.deltaLabel');
-    const range = (from, to) => shortDate.formatRange(day(from), day(to));
+    const range = (from, to) => (from.slice(0,4) === to.slice(0,4) ? shortDate : longDate).formatRange(day(from), day(to));
     // The coral dot doubles as the map legend: coral markers are the last 90 days.
     $('compare').innerHTML = t('trend.compare', {
       recent: '<i class="dot"></i>' + number.format(comparison.recentTotal),

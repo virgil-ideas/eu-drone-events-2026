@@ -4800,3 +4800,9 @@ dialog p.stats-foot {
     display: none;
   }
 }
+
+/* Keep the month + year readable across the continuous register. */
+.trend-columns { min-width: calc(var(--months, 10) * 54px); }
+#trend-chart { overflow-x: auto; padding-bottom: 4px; }
+.trend-month { white-space: nowrap; }
+.month-labels span { white-space: nowrap; }

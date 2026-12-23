@@ -75,6 +75,30 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(exported['events'][1]['response'], 'Reviewed correction')
         self.assertEqual(len(exported['contexts']), 1)
 
+    def test_new_year_keeps_archive_and_publishes_january(self):
+        self.save()
+        self.build()
+        old_urls = json.loads((self.data_dir / 'page-urls.json').read_text())
+        self.database['dataset']['cutoff'] = '2027-01-04'
+        added = copy.deepcopy(self.database['events'][0])
+        added.update(id='N064', startDate='2027-01-01', dateLabel='2027-01-01')
+        self.database['events'].append(added)
+        self.save()
+        self.validate()
+        self.build()
+        self.build(check=True)
+        urls = json.loads((self.data_dir / 'page-urls.json').read_text())
+        self.assertEqual(urls['E001'], old_urls['E001'])
+        self.assertTrue(urls['N064'].startswith('2027-01-01'))
+        index = self.published()['events/index.html'].decode()
+        self.assertIn("January &#39;27", index)
+        self.assertIn("January &#39;26", index)
+        self.assertLess(index.index("January &#39;27"), index.index("January &#39;26"))
+        self.assertEqual([e['id'] for e in browser_data(self.database)['events']], ['E001', 'N064'])
+        added['startDate'] = '2027-01-05'
+        with self.assertRaises(DataError):
+            self.validate()
+
     def test_duplicate_record_ids_and_match_keys_fail(self):
         event = self.database['events'][0]
         self.database['events'].append(copy.deepcopy(event))

@@ -84,7 +84,7 @@ test('incident cards mark qualified dates while exact dates stay compact', () =>
     selectedId:null,allMode:true,colors:{},sources:{},pageCopyFor:()=>({headline:'Test',description:'Summary'}),
     shortDate:()=> '28 Jan',utcDate:date=>new Date(date),t:key=>key==='card.dateNotes'?'date notes':key,
     allCountriesOf:()=>['Romania'],countryName:x=>x,mediaFor:()=>[],isMaritimeVessel:()=>false,hasCasualties:()=>false,
-    format:{monthYear:{format:()=> 'January'},number:{format:String}},categoryLabel:x=>x,escape:String};
+    format:{monthYear:{format:()=> 'January'},monthLong:{format:()=> 'January'},number:{format:String}},categoryLabel:x=>x,escape:String};
   vm.createContext(context);
   vm.runInContext(section('  function renderList', '  // Render Dedicated News')+'renderList();',context);
   assert.match($('event-list').innerHTML,/28 Jan · date notes · Romania/);
@@ -253,7 +253,7 @@ test('outcome presets split records into strikes and crashes versus the rest, an
 
 test('month presets cover the cutoff month so far and the whole month before it', () => {
   const firstTime=Date.parse('2026-01-01T00:00:00Z'),totalDays=330;
-  const context={cutoff:'2026-11-27',year:2026,
+  const context={cutoff:'2026-11-27',firstDateStr:'2026-01-01',
     dayOf:date=>Math.round((Date.parse(date+'T00:00:00Z')-firstTime)/86400000),
     dayToDate:day=>new Date(firstTime+day*86400000).toISOString().slice(0,10)};
   vm.createContext(context);
@@ -261,6 +261,9 @@ test('month presets cover the cutoff month so far and the whole month before it'
   assert.deepEqual(Array.from(context.presetMonth('month'),context.dayToDate),['2026-11-01','2026-11-27']);
   assert.deepEqual(Array.from(context.presetMonth('prevmonth'),context.dayToDate),['2026-10-01','2026-10-31']);
   assert.equal(totalDays,context.dayOf('2026-11-27'));
+  context.cutoff='2027-01-14';
+  assert.deepEqual(Array.from(context.presetMonth('month'),context.dayToDate),['2027-01-01','2027-01-14']);
+  assert.deepEqual(Array.from(context.presetMonth('prevmonth'),context.dayToDate),['2026-12-01','2026-12-31']);
 });
 
 test('casualty badges come from the database flag, not an ID list in the interface', () => {

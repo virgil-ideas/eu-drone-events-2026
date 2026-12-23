@@ -1,6 +1,7 @@
 'use strict';
 (() => {
   const DAY = 86400000;
+  const REGISTER_START = '2026-01-01';
   const iso = time => new Date(time).toISOString().slice(0, 10);
 
   function windowForDate(date, comparison) {
@@ -17,9 +18,9 @@
       previousStart: iso(end - 179 * DAY), previousEnd: iso(end - 90 * DAY),
       recentTotal: 0, previousTotal: 0
     };
-    // The register covers one calendar year. Do not invent a zero baseline
+    // The register is continuous from its original coverage start. Do not invent a zero baseline
     // when part of the preceding window falls before its coverage starts.
-    comparison.hasComparison = comparison.previousStart >= cutoff.slice(0, 4) + '-01-01';
+    comparison.hasComparison = comparison.previousStart >= REGISTER_START;
     for (const event of events) {
       const group = windowForDate(event.startDate, comparison);
       if (group === 'recent') comparison.recentTotal++;
@@ -33,7 +34,7 @@
   // Every calendar day belongs to exactly one block, anchored at the published
   // cutoff. The oldest block stops at January 1 rather than inventing history.
   function ninetyDayBreakdown(events, cutoff) {
-    const yearStart = cutoff.slice(0, 4) + '-01-01';
+    const yearStart = REGISTER_START;
     const firstDay = Date.parse(yearStart + 'T00:00:00Z');
     const blocks = [];
     for (let end = Date.parse(cutoff + 'T00:00:00Z'); end >= firstDay;) {
@@ -43,15 +44,16 @@
       end = start - DAY;
     }
     blocks.reverse();
-    const months = Array.from({length: Number(cutoff.slice(5, 7))}, (_, i) => ({
-      month: `${cutoff.slice(0, 4)}-${String(i + 1).padStart(2, '0')}`,
-      total: 0, counts: blocks.map(() => 0)
-    }));
+    const months = [];
+    for (let month = new Date(firstDay); iso(month.getTime()) <= cutoff; month.setUTCMonth(month.getUTCMonth() + 1)) {
+      months.push({month: iso(month.getTime()).slice(0, 7), total: 0, counts: blocks.map(() => 0)});
+    }
+    const byMonth = new Map(months.map(month => [month.month, month]));
     for (const event of events) {
       if (event.recordClass === 'excluded' || event.startDate < yearStart || event.startDate > cutoff) continue;
       const index = blocks.findIndex(block => event.startDate >= block.start && event.startDate <= block.end);
       if (index === -1) continue;
-      const month = months[Number(event.startDate.slice(5, 7)) - 1];
+      const month = byMonth.get(event.startDate.slice(0, 7));
       month.counts[index]++;
       month.total++;
       blocks[index].total++;
@@ -60,7 +62,7 @@
     return {blocks, months};
   }
 
-  const api = {rollingComparison, windowForDate, ninetyDayBreakdown};
+  const api = {REGISTER_START, rollingComparison, windowForDate, ninetyDayBreakdown};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_TREND = api;
 })();

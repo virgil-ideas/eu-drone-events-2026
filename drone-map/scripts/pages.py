@@ -400,6 +400,8 @@ def index_item(record, pages, slugs, sources):
 def index_page(database, pages, slugs):
     ordered = sorted(mapped_events(database), key=lambda record: (record['startDate'], record['id']), reverse=True)
     cutoff = long_date(database['dataset']['cutoff'])
+    end_year = database['dataset']['cutoff'][:4]
+    years = '2026' if end_year == '2026' else f'2026–{end_year}'
     tally, months = {}, {}
     for record in ordered:
         for country in dict.fromkeys(countries(record)):
@@ -409,18 +411,18 @@ def index_page(database, pages, slugs):
     for month, records in months.items():
         year, number = month.split('-')
         items = ''.join(index_item(record, pages, slugs, database['sources']) for record in records)
-        sections += (f'<section><h2>{MONTHS[int(number) - 1]} {year} <small>{len(records)}</small></h2>'
+        sections += (f'<section><h2>{MONTHS[int(number) - 1]} &#39;{year[-2:]} <small>{len(records)}</small></h2>'
                      f'<ul class="record-index">{items}</ul></section>')
     country_list = ''.join(f'<li><strong>{count}</strong> {esc(name)}</li>'
                            for name, count in sorted(tally.items(), key=lambda item: (-item[1], item[0])))
     total = len(ordered)
-    description = (f'All {total} records associated with {len(tally)} EU countries in 2026: '
+    description = (f'All {total} records associated with {len(tally)} EU countries in {years}: '
                    'incursions, alerts, discoveries and selected offshore incidents, newest first.')
     body = f"""  <main class="page">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Map</a><span aria-hidden="true">/</span><span>All records</span></nav>
     <header class="index-head">
-      <p class="eyebrow">THE EVENT REGISTER · 1 JANUARY – {cutoff.upper()}</p>
-      <h1>Foreign drone incidents in the EU, 2026</h1>
+      <p class="eyebrow">THE EVENT REGISTER · 1 JANUARY 2026 – {cutoff.upper()}</p>
+      <h1>Foreign drone incidents in the EU, {years}</h1>
       <p class="lede">{total} records associated with EU countries, including incursions, alerts without confirmed entry, discoveries and selected offshore incidents. Each record has its own page with a summary, the attribution as reported and its sources. Ordinary drone sightings, like most airport disruptions, are not included.</p>
       <p class="map-cta"><a class="button" href="../">Open the interactive map →</a></p>
       <ul class="country-tally" aria-label="Records per country">{country_list}</ul>
@@ -428,7 +430,7 @@ def index_page(database, pages, slugs):
     {sections}
   </main>"""
     structured = breadcrumbs(('Map', f'{SITE}/'), ('All records', f'{SITE}/events/'))
-    return document(title=f'Foreign drone incidents in the EU, 2026: all {total} records · {SITE_NAME}',
+    return document(title=f'Foreign drone incidents in the EU, {years}: all {total} records · {SITE_NAME}',
                     description=description, canonical=f'{SITE}/events/', root='../', body=body,
                     structured=structured, og_type='website')
 

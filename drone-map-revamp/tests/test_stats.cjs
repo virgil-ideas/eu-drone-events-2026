@@ -138,3 +138,16 @@ test('chart scenes render to SVG with escaped tooltips and no invalid numbers', 
   const cells = charts.toSVG(scenes[2]).match(/data-day=/g) || [];
   assert.equal(cells.length, stats.daily(events, cutoff).filter(day => day.n).length);
 });
+
+test('January compares with December and the calendar retains 2026', () => {
+  const sample = [record('A', '2026-01-02'), record('B', '2026-12-02'), record('C', '2027-01-02')];
+  const cutoff = '2027-01-03';
+  const figures = stats.keyFigures(sample, cutoff);
+  assert.equal(figures.total, 3);
+  assert.equal(figures.previousMonth, '2026-12');
+  assert.equal(figures.previousSameDays, 1);
+  assert.equal(figures.monthTotal, 1);
+  assert.equal(stats.monthsBetween(sample, cutoff).length, 13);
+  assert.equal(stats.daily(sample, cutoff)[0].date, '2026-01-01');
+  assert.equal(stats.daily(sample, cutoff).at(-1).date, cutoff);
+});
