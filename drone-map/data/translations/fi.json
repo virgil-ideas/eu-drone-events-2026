@@ -323,9 +323,10 @@
       "Liberian lipun alla purjehtivalla LPG-tankkerilla GAS LISBON tapahtui räjähdys ja tulipalo Sfântu Gheorghen edustalla Romanian talousvyöhykkeellä, sen aluevesien ulkopuolella. Merenkulkuviranomainen kirjasi hätähälytyksen paikallista aikaa 00:05 21. heinäkuuta; tämä ei ole varmennettu räjähdysaika.",
       "Kaksi miehistön jäsentä kuvasi yöllistä kolmen droonin hyökkäystä. Heidän kertomustaan käsitellään väitteenä, ei aseen lopullisena tunnistuksena: droonin tyyppiä, käytettyjä laitteita ja latauksia, laukaisupaikkaa sekä operaattoria tai kansallisuutta ei ole tunnistettu, eikä droonia ole vahvistettu syyksi.",
       "Tapaus on erillinen 24. heinäkuuta sattuneesta irtolastialuksen hätätilanteesta ja elokuun PROGRESS IV -alusonnettomuudesta.",
-      "Kaikki 17 miehistön jäsentä evakuoitiin. Kolme loukkaantui; yksi heistä kuoli 23. heinäkuuta Tulcean sairaalassa, Romanian terveysministeriö kertoi AGERPRESille. Filippiinien hallituksen tiedot tukivat tietoa kuolemasta ja kahden muun loukkaantuneen merenkulkijan kotiinpaluusta. Uhreja koskeva lopputulos ei osoita droonia syyksi."
+      "Kaikki 17 miehistön jäsentä evakuoitiin. Kolme loukkaantui; yksi heistä kuoli 23. heinäkuuta Tulcean sairaalassa, Romanian terveysministeriö kertoi AGERPRESille. Filippiinien hallituksen tiedot tukivat tietoa kuolemasta ja kahden muun loukkaantuneen merenkulkijan kotiinpaluusta. Uhreja koskeva lopputulos ei osoita droonia syyksi.",
+      "Tulcean pelastusviranomainen nimesi SAR APOLLOn alukseksi, joka evakuoi kaikki 17 miehistön jäsentä."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Irtolastialus Christina B vaurioituu Romanian edustalla; miina vai drooni selvittämättä",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Romanian viranomaisen mukaan drooni osui ORIS SOFI -alukseen Sulinan lähellä",
-    "description": "Romanian viranomainen kertoi droonin osuneen ORIS SOFIin Sulinan lähellä 18. joulukuuta. Osumapaikasta on ristiriitaisia tietoja. Kapteeni ilmoitettiin kadonneeksi.",
+    "description": "ORIS SOFIin ilmoitettiin kohdistuneen drooni-isku Sulinan lähellä 18. joulukuuta. Turkin varustamoyhdistys ilmoitti myöhemmin kapteenin kuolemasta.",
     "summary": [
       "Romanian apulaisliikenneministeri sanoi droonin osuneen ORIS SOFIin Sulinan lähellä 18. joulukuuta 2026. Tiedot osumapaikasta eroavat toisistaan.",
       "Romanian merenkulkuviranomainen ilmoitti säiliöaluksen syttyneen tuleen. Sen 18. joulukuuta antaman tilannepäivityksen mukaan 13 miehistön jäsentä oli turvassa ja kapteeni kateissa.",
       "Romanian presidentti katsoi 19. joulukuuta Venäjän olevan iskujen takana ja viittasi lentoratoihin, joita ei julkaistu tarkastelluissa lähteissä.",
       "Romanian pelastustoimen johtajan mukaan pelastusalus SAR APOLLO ilmoitti, että drooni putosi mereen ja räjähti aluksen lähellä ORIS SOFI -aluksen pelastusoperaation aikana. SAR APOLLO -alukseen ei ilmoitettu osumaa. Tarkkaa paikkaa ei tiedetä.",
-      "Ala-Tonavan jokihallinnon mukaan sen hinaaja SULINA 2 otti alukselle kaikki 13 selviytynyttä. Yksi siirrettiin SAR APOLLO -alukselle hoitoon, muut 12 palasivat hinaajalla."
+      "Ala-Tonavan jokihallinnon mukaan sen hinaaja SULINA 2 otti alukselle kaikki 13 selviytynyttä. Yksi siirrettiin SAR APOLLO -alukselle hoitoon, muut 12 palasivat hinaajalla.",
+      "Turkin varustamoyhdistys ilmoitti myöhemmin kapteeni Koray Öztürkin kuolemasta. Ruumiin löytymisen ajankohta, paikka ja olosuhteet ovat edelleen varmistamatta."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Romanian viranomainen kertoo droonien osuneen kahteen muuhun alukseen Sulinan lähellä",
@@ -3010,5 +3012,31 @@
       "Kreikan puolustusvoimien pääesikunta ilmoitti 3 droonista, 3 kansallisen ilmatilan loukkauksesta ja 3 erillisestä sääntörikkomuksesta Ateenan FIR-alueella."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Droonitoiminta Egeanmerellä · 21. joulukuuta 2026",
+    "description": "Kreikan puolustusvoimien pääesikunta ilmoitti 2 droonista, 1 kansallisen ilmatilan loukkauksesta ja 3 erillisestä sääntörikkomuksesta Ateenan FIR-alueella.",
+    "summary": [
+      "Kreikan puolustusvoimien pääesikunta ilmoitti 2 droonista, 1 kansallisen ilmatilan loukkauksesta ja 3 erillisestä sääntörikkomuksesta Ateenan FIR-alueella."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Suomi ampui tunnistamattoman lentävän kohteen alas Pyhäjärven lähellä",
+    "description": "Suomen viranomaiset vahvistivat ilmatilaan saapumisen ja alasampumisen 23. joulukuuta. Kohde saattoi olla drooni tai ohjus.",
+    "summary": [
+      "Suomen viranomaiset vahvistivat 23. joulukuuta kohteen saapuneen Suomen ilmatilaan Venäjältä ja tulleen ammutuksi alas Pyhäjärven lähellä Pohjois-Pohjanmaalla. Kohde saattoi olla drooni tai ohjus; sen käyttäjää ei tunneta.",
+      "Poliisi kertoi 24. joulukuuta Ylelle löytäneensä kohteen. Sisäministeriö kertoi harkinneensa vaaratiedotteen antamista, mutta tiedotetta ei annettu."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulceassa RO-Alert tunnistamattoman ilmamaalin havaitsemisen jälkeen",
+    "description": "Romania ilmoitti 23. joulukuuta ilmamaalista Käärmesaaren lähellä ja antoi Tulcean alueelle varoituksen. Drooniksi tunnistamista tai ilmatilaan saapumista ei vahvistettu.",
+    "summary": [
+      "Romanian puolustusministeriö ilmoitti 23. joulukuuta ilmamaalista Käärmesaaren lähellä. Tulcean piirikunnalle annettu RO-Alert-varoitus päättyi samana iltapäivänä.",
+      "Ministeriö ei vahvistanut, että kyseessä oli drooni, että kohde saapui Romanian ilmatilaan tai että siihen kohdistettiin aseellista torjuntaa."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

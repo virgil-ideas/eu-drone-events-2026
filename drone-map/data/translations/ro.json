@@ -323,9 +323,10 @@
       "Nava-cisternă LPG GAS LISBON, sub pavilion liberian, a suferit o explozie și un incendiu în largul localității Sfântu Gheorghe, în ZEE a României, în afara apelor teritoriale ale acesteia. Autoritatea Navală a înregistrat alerta de pericol la ora 00:05, ora locală, la 21 iulie; aceasta nu este ora verificată a exploziei.",
       "Doi membri ai echipajului au descris un atac nocturn cu trei drone. Relatarea lor este tratată ca o acuzație, nu ca o identificare finală a armei: tipul de dronă, dispozitivele și încărcăturile folosite, punctul de lansare și operatorul sau naționalitatea nu au fost identificate, iar cauza prin drone nu a fost confirmată.",
       "Incidentul este separat de urgența vrachierului din 24 iulie și de accidentul PROGRESS IV din august.",
-      "Toți cei 17 membri ai echipajului au fost evacuați. Trei au fost răniți; unul dintre ei a murit la 23 iulie la spitalul din Tulcea, a declarat Ministerul Sănătății din România pentru AGERPRES. Rapoarte ale guvernului filipinez au coroborat decesul și întoarcerea acasă a celorlalți doi marinari răniți. Bilanțul victimelor nu stabilește că drone au fost cauza."
+      "Toți cei 17 membri ai echipajului au fost evacuați. Trei au fost răniți; unul dintre ei a murit la 23 iulie la spitalul din Tulcea, a declarat Ministerul Sănătății din România pentru AGERPRES. Rapoarte ale guvernului filipinez au coroborat decesul și întoarcerea acasă a celorlalți doi marinari răniți. Bilanțul victimelor nu stabilește că drone au fost cauza.",
+      "Inspectoratul pentru Situații de Urgență Tulcea a identificat SAR APOLLO drept nava care a evacuat toți cei 17 membri ai echipajului."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Vrachierul Christina B, avariat în largul României; mină sau dronă, nerezolvat",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Un oficial român spune că o dronă a lovit ORIS SOFI lângă Sulina",
-    "description": "Un oficial român a raportat că o dronă a lovit ORIS SOFI lângă Sulina pe 18 decembrie. Relatările diferă asupra locului impactului; comandantul a fost dat dispărut.",
+    "description": "Pe 18 decembrie s-a raportat o lovitură cu dronă asupra ORIS SOFI lângă Sulina. Asociația armatorilor turci a anunțat ulterior decesul comandantului.",
     "summary": [
       "Secretarul de stat român din Ministerul Transporturilor a declarat că o dronă a lovit ORIS SOFI lângă Sulina pe 18 decembrie 2026. Relatările diferă asupra locului impactului.",
       "Autoritatea Navală Română a anunțat că petrolierul a luat foc. Conform informării sale din 18 decembrie, 13 membri ai echipajului erau teferi, iar comandantul era dat dispărut.",
       "Pe 19 decembrie, președintele României a atribuit loviturile Rusiei, invocând traiectorii de zbor care nu au fost publicate în sursele consultate.",
       "Șeful Departamentului pentru Situații de Urgență a declarat că nava de salvare SAR APOLLO a raportat că o dronă a căzut în mare și a explodat în apropiere în timpul operațiunii de salvare a navei ORIS SOFI. Nu s-a raportat că nava SAR APOLLO ar fi fost lovită. Locul exact nu este cunoscut.",
-      "Administrația Fluvială a Dunării de Jos a anunțat că remorcherul său SULINA 2 i-a luat la bord pe toți cei 13 supraviețuitori. Unul a fost transferat pe SAR APOLLO pentru îngrijiri medicale; ceilalți 12 s-au întors cu remorcherul."
+      "Administrația Fluvială a Dunării de Jos a anunțat că remorcherul său SULINA 2 i-a luat la bord pe toți cei 13 supraviețuitori. Unul a fost transferat pe SAR APOLLO pentru îngrijiri medicale; ceilalți 12 s-au întors cu remorcherul.",
+      "Asociația armatorilor turci a anunțat ulterior decesul comandantului Koray Öztürk. Data, locul și circumstanțele recuperării trupului rămân neconfirmate."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Un oficial român anunță că alte două nave au fost lovite de drone lângă Sulina",
@@ -3010,5 +3012,31 @@
       "Statul Major elen raportează 3 drone, 3 încălcări ale spațiului aerian național și 3 abateri distincte de la regulile de zbor în FIR Atena."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Activitate a dronelor în Marea Egee · 21 decembrie 2026",
+    "description": "Statul Major elen raportează 2 drone, 1 încălcare a spațiului aerian național și 3 abateri distincte de la regulile de zbor în FIR Atena.",
+    "summary": [
+      "Statul Major elen raportează 2 drone, 1 încălcare a spațiului aerian național și 3 abateri distincte de la regulile de zbor în FIR Atena."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finlanda a doborât un obiect aerian neidentificat în apropiere de Pyhäjärvi",
+    "description": "Autoritățile finlandeze au confirmat pătrunderea în spațiul aerian și doborârea unui obiect la 23 decembrie. Obiectul ar fi putut fi o dronă sau o rachetă.",
+    "summary": [
+      "Autoritățile finlandeze au confirmat că la 23 decembrie un obiect a pătruns în spațiul aerian dinspre Rusia și a fost doborât în apropiere de Pyhäjärvi, în Ostrobotnia de Nord. Obiectul ar fi putut fi o dronă sau o rachetă; operatorul său rămâne necunoscut.",
+      "La 24 decembrie, poliția a declarat pentru Yle că a localizat obiectul. Ministerul de Interne a declarat că a luat în considerare emiterea unei avertizări publice de pericol, dar nu a emis-o."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea a primit un mesaj RO-Alert după detectarea unei ținte aeriene neidentificate",
+    "description": "România a raportat o țintă aeriană în apropierea Insulei Șerpilor la 23 decembrie și a emis o avertizare pentru Tulcea. Nu s-a confirmat că ținta era o dronă sau că a pătruns în spațiul aerian românesc.",
+    "summary": [
+      "Ministerul Apărării Naționale din România a raportat o țintă aeriană în apropierea Insulei Șerpilor la 23 decembrie. Pentru județul Tulcea a fost emis un mesaj RO-Alert, iar alerta a încetat în aceeași după-amiază.",
+      "Ministerul nu a confirmat că ținta era o dronă, că a pătruns în spațiul aerian românesc sau că a fost angajată."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

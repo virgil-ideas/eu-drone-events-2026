@@ -323,9 +323,10 @@
       "Tanker na LPG GAS LISBON plující pod liberijskou vlajkou utrpěl výbuch a požár u Sfântu Gheorghe ve výhradní hospodářské zóně Rumunska, mimo jeho teritoriální vody. Námořní úřad zaznamenal nouzový signál v 00:05 místního času dne 21. července; nejde o ověřený čas výbuchu.",
       "Dva členové posádky popsali noční útok třemi drony. Jejich výpověď se posuzuje jako tvrzení, nikoli jako konečná identifikace zbraně: typ dronu, použitá zařízení a nálože, místo vypuštění a provozovatel či státní příslušnost nebyly určeny a příčina dronem nebyla potvrzena.",
       "Jde o samostatný případ od nouzové situace lodi pro sypký náklad 24. července a od srpnové havárie PROGRESS IV.",
-      "Všech 17 členů posádky bylo evakuováno. Tři byli zraněni; jeden z nich zemřel 23. července v nemocnici ve městě Tulcea, jak rumunské ministerstvo zdravotnictví sdělilo agentuře AGERPRES. Zprávy filipínské vlády potvrdily úmrtí i návrat dalších dvou zraněných námořníků domů. Úmrtí samo o sobě nestanovuje, že příčinou byl dron."
+      "Všech 17 členů posádky bylo evakuováno. Tři byli zraněni; jeden z nich zemřel 23. července v nemocnici ve městě Tulcea, jak rumunské ministerstvo zdravotnictví sdělilo agentuře AGERPRES. Zprávy filipínské vlády potvrdily úmrtí i návrat dalších dvou zraněných námořníků domů. Úmrtí samo o sobě nestanovuje, že příčinou byl dron.",
+      "Inspektorát pro mimořádné události v Tulcei uvedl, že všech 17 členů posádky evakuovala loď SAR APOLLO."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Loď pro sypké náklady Christina B poškozena u Rumunska; mina nebo dron nevyřešeno",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumunský představitel informuje o zásahu ORIS SOFI dronem u Suliny",
-    "description": "Rumunský představitel informoval o zásahu ORIS SOFI dronem u Suliny 18. prosince. Místo zásahu je sporné; kapitán byl hlášen jako nezvěstný.",
+    "description": "Dne 18. prosince byl hlášen zásah ORIS SOFI dronem u Suliny. Turecké sdružení rejdařů později oznámilo úmrtí kapitána.",
     "summary": [
       "Náměstek rumunského ministra dopravy uvedl, že 18. prosince 2026 zasáhl dron ORIS SOFI u Suliny. Zprávy o místě zásahu se liší.",
       "Rumunský námořní úřad uvedl, že tanker začal hořet. Podle jeho zprávy z 18. prosince bylo 13 členů posádky v bezpečí a kapitán byl nezvěstný.",
       "Rumunský prezident 19. prosince připsal zásahy Rusku a odkázal na letové dráhy, které v prověřených zdrojích nebyly zveřejněny.",
       "Šéf rumunské služby pro mimořádné situace uvedl, že záchranná loď SAR APOLLO během záchranné operace u lodi ORIS SOFI ohlásila, že do moře spadl dron a poblíž explodoval. Zásah lodi SAR APOLLO nebyl hlášen. Přesné místo není známo.",
-      "Správa dolního Dunaje uvedla, že její remorkér SULINA 2 vzal na palubu všech 13 přeživších. Jeden byl převezen na SAR APOLLO kvůli lékařské péči, zbývajících 12 se vrátilo remorkérem."
+      "Správa dolního Dunaje uvedla, že její remorkér SULINA 2 vzal na palubu všech 13 přeživších. Jeden byl převezen na SAR APOLLO kvůli lékařské péči, zbývajících 12 se vrátilo remorkérem.",
+      "Turecké sdružení rejdařů následně oznámilo úmrtí kapitána Koraye Öztürka. Datum, místo a okolnosti nalezení těla zůstávají neověřené."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumunský představitel informoval o zásahu dalších dvou lodí drony u Suliny",
@@ -3010,5 +3012,31 @@
       "Řecký generální štáb hlásí 3 UAV, 3 narušení národního vzdušného prostoru a 3 samostatná porušení pravidel v FIR Athény."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Aktivita UAV v Egejském moři · 21. prosince 2026",
+    "description": "Řecký generální štáb hlásí 2 UAV, 1 narušení národního vzdušného prostoru a 3 samostatná porušení pravidel v FIR Athény.",
+    "summary": [
+      "Řecký generální štáb hlásí 2 UAV, 1 narušení národního vzdušného prostoru a 3 samostatná porušení pravidel v FIR Athény."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finsko sestřelilo neidentifikovaný vzdušný objekt poblíž Pyhäjärvi",
+    "description": "Finské úřady potvrdily vstup do vzdušného prostoru a sestřelení objektu 23. prosince. Mohlo jít o dron nebo střelu.",
+    "summary": [
+      "Finské úřady potvrdily, že 23. prosince do finského vzdušného prostoru pronikl objekt z Ruska a byl sestřelen poblíž Pyhäjärvi v Severní Ostrobotnii. Mohlo jít o dron nebo střelu; jeho provozovatel není znám.",
+      "Policie 24. prosince sdělila Yle, že objekt nalezla. Ministerstvo vnitra sdělilo, že zvažovalo vydání veřejného varování před nebezpečím, ale nevydalo je."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea obdržela výstrahu RO-Alert po zjištění neidentifikovaného vzdušného cíle",
+    "description": "Rumunsko 23. prosince oznámilo zjištění vzdušného cíle poblíž Hadího ostrova a vydalo výstrahu pro Tulceu. Není potvrzeno, že šlo o dron ani že objekt vstoupil do rumunského vzdušného prostoru.",
+    "summary": [
+      "Rumunské ministerstvo obrany 23. prosince oznámilo zjištění vzdušného cíle poblíž Hadího ostrova. Pro župu Tulcea byla vydána výstraha RO-Alert, která skončila téhož odpoledne.",
+      "Ministerstvo nepotvrdilo, že šlo o dron, že objekt vstoupil do rumunského vzdušného prostoru nebo že proti němu bylo ozbrojeně zasaženo."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

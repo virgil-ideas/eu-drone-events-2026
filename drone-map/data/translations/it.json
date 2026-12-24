@@ -323,9 +323,10 @@
       "La petroliera GPL GAS LISBON, battente bandiera liberiana, ha subito un’esplosione e un incendio al largo di Sfântu Gheorghe, nella ZEE della Romania, fuori dalle sue acque territoriali. L’Autorità navale ha registrato l’allarme di soccorso alle 00:05 ora locale del 21 luglio, che non è l’ora verificata dell’esplosione.",
       "Due membri dell’equipaggio hanno descritto un attacco notturno con tre droni. Il loro racconto è trattato come un’accusa, non come un’identificazione definitiva dell’arma: il tipo di drone, i dispositivi e le cariche usati, il punto di lancio e l’operatore o la nazionalità non sono stati identificati, e una causa da drone non è stata confermata.",
       "L’incidente è distinto dall’emergenza della nave portarinfuse del 24 luglio e dal sinistro della PROGRESS IV in agosto.",
-      "Tutti i 17 membri dell’equipaggio sono stati evacuati. Tre sono rimasti feriti; uno di loro è morto il 23 luglio nell’ospedale di Tulcea, ha riferito il ministero della Salute rumeno ad AGERPRES. Rapporti del governo filippino hanno corroborato il decesso e il rientro in patria degli altri due marittimi feriti. L’esito in termini di vittime non stabilisce una causa da drone."
+      "Tutti i 17 membri dell’equipaggio sono stati evacuati. Tre sono rimasti feriti; uno di loro è morto il 23 luglio nell’ospedale di Tulcea, ha riferito il ministero della Salute rumeno ad AGERPRES. Rapporti del governo filippino hanno corroborato il decesso e il rientro in patria degli altri due marittimi feriti. L’esito in termini di vittime non stabilisce una causa da drone.",
+      "L'ispettorato per le emergenze di Tulcea ha identificato la SAR APOLLO come l'unità che ha evacuato tutti i 17 membri dell'equipaggio."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Nave portarinfuse Christina B danneggiata al largo della Romania; mina o drone non chiariti",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Un funzionario romeno riferisce che un drone ha colpito la ORIS SOFI vicino a Sulina",
-    "description": "Un funzionario romeno ha riferito che un drone ha colpito la ORIS SOFI vicino a Sulina il 18 dicembre. Il punto d’impatto è controverso; il capitano è stato dato per disperso.",
+    "description": "Il 18 dicembre è stato segnalato un attacco con drone contro ORIS SOFI vicino a Sulina. L'associazione degli armatori turchi ha poi riferito la morte del comandante.",
     "summary": [
       "Il viceministro dei Trasporti romeno ha dichiarato che un drone ha colpito la ORIS SOFI vicino a Sulina il 18 dicembre 2026. Le ricostruzioni divergono sul punto d’impatto.",
       "L’Autorità navale romena ha riferito che la petroliera ha preso fuoco. Nel suo aggiornamento del 18 dicembre, 13 membri dell’equipaggio erano al sicuro e il comandante risultava disperso.",
       "Il 19 dicembre il presidente romeno ha attribuito gli attacchi alla Russia, citando traiettorie di volo non rese pubbliche nelle fonti consultate.",
       "Il responsabile rumeno per le emergenze ha riferito che, durante le operazioni di soccorso all’ORIS SOFI, la nave SAR APOLLO ha segnalato che un drone era caduto in mare ed era esploso nelle vicinanze. Non risulta segnalato alcun impatto sulla SAR APOLLO. Il luogo esatto non è noto.",
-      "L’Amministrazione fluviale del Basso Danubio ha riferito che il suo rimorchiatore SULINA 2 ha preso a bordo tutti e 13 i superstiti. Uno è stato trasferito sulla SAR APOLLO per ricevere cure mediche; gli altri 12 sono rientrati sul rimorchiatore."
+      "L’Amministrazione fluviale del Basso Danubio ha riferito che il suo rimorchiatore SULINA 2 ha preso a bordo tutti e 13 i superstiti. Uno è stato trasferito sulla SAR APOLLO per ricevere cure mediche; gli altri 12 sono rientrati sul rimorchiatore.",
+      "L'associazione degli armatori turchi ha successivamente riferito la morte del comandante Koray Öztürk. La data, il luogo e le circostanze del recupero della salma restano non verificati."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Un funzionario romeno riferisce che droni hanno colpito altre due navi vicino a Sulina",
@@ -3010,5 +3012,31 @@
       "Lo Stato maggiore greco riferisce di 3 droni, 3 violazioni dello spazio aereo nazionale e 3 distinte infrazioni nella FIR di Atene."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Attività di droni nell’Egeo · 21 dicembre 2026",
+    "description": "Lo Stato maggiore greco riferisce di 2 droni, 1 violazione dello spazio aereo nazionale e 3 distinte infrazioni nella FIR di Atene.",
+    "summary": [
+      "Lo Stato maggiore greco riferisce di 2 droni, 1 violazione dello spazio aereo nazionale e 3 distinte infrazioni nella FIR di Atene."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "La Finlandia abbatte un oggetto aereo non identificato vicino a Pyhäjärvi",
+    "description": "Le autorità finlandesi hanno confermato un ingresso nello spazio aereo e un abbattimento il 23 dicembre. L’oggetto potrebbe essere un drone o un missile.",
+    "summary": [
+      "Le autorità finlandesi hanno confermato un ingresso nello spazio aereo dalla Russia e un abbattimento vicino a Pyhäjärvi, nell’Ostrobotnia settentrionale, il 23 dicembre. L’oggetto potrebbe essere un drone o un missile; il suo operatore è sconosciuto.",
+      "Il 24 dicembre la polizia ha riferito a Yle di aver localizzato l’oggetto. Il ministero dell’Interno ha dichiarato di aver valutato, senza emetterlo, un avviso pubblico di pericolo."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea riceve un RO-Alert dopo il rilevamento di un bersaglio aereo non identificato",
+    "description": "La Romania ha segnalato un bersaglio aereo vicino all’Isola dei Serpenti il 23 dicembre e ha allertato Tulcea. Non è confermato che fosse un drone né che sia entrato nel paese.",
+    "summary": [
+      "Il ministero della Difesa romeno ha segnalato un bersaglio aereo vicino all’Isola dei Serpenti il 23 dicembre. È stato emesso un RO-Alert per il distretto di Tulcea, cessato nel pomeriggio dello stesso giorno.",
+      "Il ministero non ha confermato che si trattasse di un drone, che fosse entrato nello spazio aereo romeno o che vi fosse stato un ingaggio."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

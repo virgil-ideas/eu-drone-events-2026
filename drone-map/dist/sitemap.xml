@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://droneincidents.eu/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://droneincidents.eu/events/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://droneincidents.eu/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-01-18-possible-aerial-fragments-tanasoaia-romania/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-01-24-purvenai-geismantai-smuggling-drone-lithuania/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-01-27-smuggling-drone-purvenai-salcininkai-lithuania/</loc></url>
@@ -62,7 +62,7 @@
   <url><loc>https://droneincidents.eu/events/2026-07-15-drone-espionage-arrest-munich-germany/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-17-smuggling-drone-siulgiai-sumskas-lithuania/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-07-18-reported-brief-drone-incursion-estonia/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://droneincidents.eu/events/2026-07-21-suspected-drone-attack-ship-sfantu-gheorghe-romania/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-07-21-suspected-drone-attack-ship-sfantu-gheorghe-romania/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-07-24-christina-b-mine-or-naval-drone-romania/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-24-drone-shot-down-padina-pogoanele-romania/</loc></url>
   <url><loc>https://droneincidents.eu/events/2026-07-25-drone-shot-down-tulcea-coast-romania/</loc><lastmod>2026-12-21</lastmod></url>
@@ -318,11 +318,14 @@
   <url><loc>https://droneincidents.eu/events/2026-12-15-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-16-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-17-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://droneincidents.eu/events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-18-tulcea-ro-alerts-airspace-entries-romania/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-18-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-19-drone-shot-down-black-sea-romania/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://droneincidents.eu/events/2026-12-19-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://droneincidents.eu/events/2026-12-20-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-12-20-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-12-21-reported-aegean-uav-activity-greece/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://droneincidents.eu/events/2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania/</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

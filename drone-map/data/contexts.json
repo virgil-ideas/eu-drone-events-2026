@@ -46,16 +46,16 @@
   },
   {
     "id": "A003",
-    "dateLabel": "2026 year to date; dashboard updated 2026-12-02",
-    "dateBasis": "Romanian MApN dashboard dated 2 December, read 4 December.",
+    "dateLabel": "2026 year to date; dashboard updated 2026-12-20",
+    "dateBasis": "Romanian MApN dashboard dated 20 December, read 24 December.",
     "countries": "Romania",
     "location": "MApN official national dashboard; categories defined by the ministry",
     "status": "Official overlapping counters — NOT additive",
     "categories": "Near-border attacks; scrambles; unauthorized access; shoot-downs; fragments; separate mine counter",
-    "vehicle": "2026 dashboard: 124 near-border attacks; 101 situations involving aircraft scrambles; 39 unauthorized entries; 6 downed drones; 44 drone/fragment cases; 2 naval mines",
+    "vehicle": "2026 dashboard: 131 near-border attacks; 117 situations involving aircraft scrambles; 43 unauthorized national air/maritime entries; 7 shoot-down situations; 44 drone/fragment cases; 2 naval mines.",
     "attribution": "Different populations: nearby attacks, responses, airspace incidents and recoveries",
     "route": "Not an event-by-event route dataset",
-    "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase.",
+    "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase. The 20 December dashboard lists the updated 2026 values above; categories overlap and the dashboard does not independently establish any new dated event.",
     "payload": "Not reported",
     "impact": "Not reported",
     "response": "MApN operational/recovery categories.",
@@ -80,9 +80,10 @@
       "U377",
       "U451",
       "U489",
-      "U541"
+      "U541",
+      "U641"
     ],
-    "reviewedOn": "2026-12-04"
+    "reviewedOn": "2026-12-24"
   },
   {
     "id": "A004",
@@ -177,15 +178,16 @@
     "vehicle": "Cyprus alleged 626 mixed airspace/FIR violations, including 203 involving Turkish military UAVs; another 33 maritime violations were reported separately.",
     "status": "Cypriot aggregate allegations — NOT additive or independently UN verified",
     "attribution": "Turkish military involvement as alleged by Cyprus's permanent representative; circulation by the UN is not UN verification. In a 2 November letter transmitted by Türkiye, Turkish Cypriot representative Murat Soysal rejected Cyprus’s airspace and jurisdiction allegations.",
-    "uncertainty": "A Greek reproduction gives UAV subtotals of 100 in annex I and 103 in annex II. The reproduction repeats June in the second heading and the English annex was not obtained; no definitive monthly split or individual dates and tracks are established. The 203 mixed airspace/FIR allegations are not unique UAVs or independently verified sovereign-airspace incursions. The rebuttal does not provide an incident-by-incident tally.",
+    "uncertainty": "The original English annex also repeats June in Annex II; UAV subtotals are 100 in Annex I and 103 in Annex II. No definitive July split or independently verified individual tracks. The 203 mixed airspace/FIR allegations are not unique UAVs or independently verified sovereign-airspace incursions. The rebuttal does not provide an incident-by-incident tally.",
     "deduplication": "Different period from NA002; may overlap NA003. These mixed-category totals are not additional drone events. October publication does not date the flights to October.",
     "sources": [
       "U090",
       "U399",
-      "U510"
+      "U510",
+      "U638"
     ],
-    "provenance": "Added from the CNA report published 12 October and read 19 October 2026.",
-    "reviewedOn": "2026-11-28"
+    "provenance": "Original English UN-circulated letter and annexes directly read 23 December 2026; earlier CNA reporting and reproduction retained.",
+    "reviewedOn": "2026-12-24"
   },
   {
     "id": "NA006",
@@ -194,13 +196,14 @@
     "vehicle": "Cyprus alleged 520 mixed aerial violations, including 103 UAV-related; 23 naval violations reported separately.",
     "status": "Cypriot aggregate allegations — NOT additive or independently UN verified",
     "attribution": "Turkish military involvement as alleged by Cyprus; reporting the complaint is not independent verification.",
-    "uncertainty": "Original letter and individual annex entries not obtained. Mixed sovereign-airspace/FIR figures do not establish 103 distinct UAVs or 103 independently verified sovereign-airspace entries.",
+    "uncertainty": "Original English letter and annexes directly reviewed; March 14, April 35 and May 54 UAV-related allegations sum to 103. Mixed sovereign-airspace/FIR figures do not establish 103 distinct UAVs or independently verified sovereign-airspace entries.",
     "deduplication": "Fills the period between NA002 and NA005 as non-additive attributed context, not new mapped events. May overlap NA003. Publication date is not occurrence date.",
     "sources": [
       "U326",
-      "U327"
+      "U327",
+      "U637"
     ],
-    "reviewedOn": "2026-11-16"
+    "reviewedOn": "2026-12-24"
   },
   {
     "id": "NA007",
@@ -301,5 +304,20 @@
       "U540"
     ],
     "reviewedOn": "2026-12-04"
+  },
+  {
+    "id": "NA013",
+    "dateLabel": "21 December 2026; reported 23 December",
+    "countries": "Cyprus (offshore; jurisdiction unspecified)",
+    "status": "Non-additive technical accident context — not a verified incursion",
+    "vehicle": "Unarmed RAF uncrewed aircraft.",
+    "attribution": "RAF spokesperson confirmed a technical fault and controlled descent into the sea off Cyprus.",
+    "uncertainty": "Exact location and jurisdiction not disclosed; no unauthorized EU entry or hostile activity established. Recovery operation underway, not completed in the reviewed statement.",
+    "deduplication": "One offshore technical accident, outside qualifying map counts. No new foreign-drone incursion, crash due to attack or recovery inferred.",
+    "sources": [
+      "U639",
+      "U640"
+    ],
+    "reviewedOn": "2026-12-24"
   }
 ]

@@ -356,9 +356,10 @@
       "The Liberia-flagged LPG tanker GAS LISBON suffered an explosion and fire off Sfântu Gheorghe in Romania’s EEZ, outside its territorial waters. The Naval Authority logged the distress alert at 00:05 local time on 21 July, not the verified explosion time.",
       "Two crew members described a night-time attack by three drones. Their account is treated as an allegation, not a final identification of the weapon: the drone type, the devices and charges used, the launch point and the operator or nationality have not been identified, and a drone cause has not been confirmed.",
       "This is separate from the 24 July bulk carrier emergency and the August PROGRESS IV casualty.",
-      "All 17 crew were evacuated. Three were injured; one of those three died on 23 July in Tulcea hospital, Romania’s Health Ministry told AGERPRES. Philippine government reporting corroborated the death and the return home of the other two injured seafarers. The casualty outcome does not establish a drone cause."
+      "All 17 crew were evacuated. Three were injured; one of those three died on 23 July in Tulcea hospital, Romania’s Health Ministry told AGERPRES. Philippine government reporting corroborated the death and the return home of the other two injured seafarers. The casualty outcome does not establish a drone cause.",
+      "The Tulcea emergency inspectorate identified SAR APOLLO as the vessel that evacuated all 17 crew members."
     ],
-    "basis": "e59313f11133ac4a"
+    "basis": "edb57ce2b1ac4e48"
   },
   "E034": {
     "slug": "2026-07-24-christina-b-mine-or-naval-drone-romania",
@@ -3229,15 +3230,16 @@
   "N267": {
     "slug": "2026-12-18-oris-sofi-reported-drone-strike-sulina-romania",
     "headline": "Romanian official reports drone strike on ORIS SOFI near Sulina",
-    "description": "A Romanian official reported a drone strike on ORIS SOFI near Sulina on 18 December. The impact location is disputed; the captain was reported missing.",
+    "description": "A drone strike on ORIS SOFI near Sulina was reported on 18 December. The Turkish Shipowners Association later reported the captain’s death.",
     "summary": [
       "Romania’s deputy transport minister said a drone hit ORIS SOFI near Sulina on 18 December 2026. Reports differ on where it struck.",
       "The Romanian Naval Authority said the tanker caught fire. Thirteen crew members were safe and the captain was missing at its 18 December update.",
       "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed.",
       "Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
-      "The Lower Danube River Administration said its tug SULINA 2 took aboard all 13 survivors. One was transferred to SAR APOLLO for medical care; the other 12 returned on the tug."
+      "The Lower Danube River Administration said its tug SULINA 2 took aboard all 13 survivors. One was transferred to SAR APOLLO for medical care; the other 12 returned on the tug.",
+      "The Turkish Shipowners Association subsequently reported Captain Koray Öztürk’s death. The date, location and circumstances of recovery remain unverified."
     ],
-    "basis": "d7c606823c8e6d85"
+    "basis": "a25fe62b54896557"
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
@@ -3315,6 +3317,35 @@
     "summary": [
       "HNDGS reports 3 UAVs, 3 national-airspace violations and 3 separate Athens FIR infringements."
     ],
-    "basis": "6936f964f88c5d86"
+    "basis": "663909a71f880459"
+  },
+  "N276": {
+    "slug": "2026-12-21-reported-aegean-uav-activity-greece",
+    "headline": "Aegean UAV activity · 21 December 2026",
+    "description": "HNDGS reports 2 UAVs, 1 national-airspace violation and 3 separate Athens FIR infringements.",
+    "summary": [
+      "HNDGS reports 2 UAVs, 1 national-airspace violation and 3 separate Athens FIR infringements."
+    ],
+    "basis": "940f0a79ef16d66b"
+  },
+  "N277": {
+    "slug": "2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland",
+    "headline": "Finland shoots down unidentified aerial object near Pyhäjärvi",
+    "description": "Finnish authorities confirmed an airspace entry and shoot-down on 23 December. The object may have been a drone or missile.",
+    "summary": [
+      "Finnish authorities confirmed an airspace entry from Russia and shoot-down near Pyhäjärvi, North Ostrobothnia, on 23 December. The object may have been a drone or missile; its operator is unknown.",
+      "On 24 December, police told Yle they had located the object. The Interior Ministry said it considered but did not issue a public danger bulletin."
+    ],
+    "basis": "dcf929e69f8882c3"
+  },
+  "N278": {
+    "slug": "2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania",
+    "headline": "Tulcea receives RO-Alert after unidentified aerial target",
+    "description": "Romania reported an aerial target near Snake Island on 23 December and issued a Tulcea warning. Drone identity and entry remain unconfirmed.",
+    "summary": [
+      "Romania’s Defence Ministry reported an aerial target near Snake Island on 23 December. A RO-Alert was issued for Tulcea County and ended the same afternoon.",
+      "The ministry did not confirm drone identity, Romanian airspace entry or engagement."
+    ],
+    "basis": "1c4db666fd6f176a"
   }
 }

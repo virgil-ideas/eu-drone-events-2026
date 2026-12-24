@@ -323,9 +323,10 @@
       "Na tankerju za prevoz LPG GAS LISBON pod liberijsko zastavo je prišlo do eksplozije in požara ob kraju Sfântu Gheorghe v romunski izključni ekonomski coni, zunaj njenih teritorialnih voda. Pomorska uprava je opozorilo v sili zabeležila ob 00:05 po lokalnem času 21. julija; to ni preverjen čas eksplozije.",
       "Dva člana posadke sta opisala nočni napad treh dronov. Njuna navedba se obravnava kot trditev, ne kot dokončna opredelitev orožja: tip drona, uporabljene naprave in naboji, točka izstrelitve ter upravljavec ali narodnost niso bili ugotovljeni, vzrok z droni pa ni bil potrjen.",
       "To je ločeno od nujnega primera ladje za prevoz razsutega tovora 24. julija in od avgustovske nesreče ladje PROGRESS IV.",
-      "Vseh 17 članov posadke so evakuirali. Trije so bili poškodovani; eden od teh treh je 23. julija umrl v bolnišnici v kraju Tulcea, je romunsko ministrstvo za zdravje sporočilo agenciji AGERPRES. Poročanje filipinske vlade je podkrepilo smrt in vrnitev domov drugih dveh poškodovanih pomorščakov. Izid glede žrtev ne ugotavlja vzroka z dronom."
+      "Vseh 17 članov posadke so evakuirali. Trije so bili poškodovani; eden od teh treh je 23. julija umrl v bolnišnici v kraju Tulcea, je romunsko ministrstvo za zdravje sporočilo agenciji AGERPRES. Poročanje filipinske vlade je podkrepilo smrt in vrnitev domov drugih dveh poškodovanih pomorščakov. Izid glede žrtev ne ugotavlja vzroka z dronom.",
+      "Inšpektorat za izredne razmere v Tulcei je navedel SAR APOLLO kot plovilo, ki je evakuiralo vseh 17 članov posadke."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Ladja za prevoz razsutega tovora Christina B poškodovana ob romunski obali; mina ali dron nerazrešeno",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Romunski predstavnik poroča, da je dron zadel ORIS SOFI pri Sulini",
-    "description": "Romunski uradnik je poročal, da je dron 18. decembra pri Sulini zadel ORIS SOFI. Kraj zadetka je sporen; kapitan je bil prijavljen kot pogrešan.",
+    "description": "18. decembra so poročali o napadu z dronom na ORIS SOFI pri Sulini. Turško združenje ladjarjev je pozneje sporočilo smrt kapitana.",
     "summary": [
       "Namestnik romunskega ministra za promet je dejal, da je dron 18. decembra 2026 pri Sulini zadel ORIS SOFI. Poročila o kraju zadetka se razlikujejo.",
       "Romunska pomorska uprava je sporočila, da je tanker zagorel. Po njenem obvestilu z 18. decembra je bilo 13 članov posadke na varnem, kapitan pa je bil pogrešan.",
       "Romunski predsednik je 19. decembra napade pripisal Rusiji in se skliceval na poti leta, ki v pregledanih virih niso bile objavljene.",
       "Vodja romunskih služb za izredne razmere je povedal, da je reševalna ladja SAR APOLLO poročala, da je med reševanjem ladje ORIS SOFI dron padel v morje in eksplodiral v bližini. Ni bilo poročil, da bi bila ladja SAR APOLLO zadeta. Natančna lokacija ni znana.",
-      "Uprava za spodnjo Donavo je sporočila, da je njena vlačilka SULINA 2 sprejela na krov vseh 13 preživelih. Enega so premestili na SAR APOLLO zaradi zdravstvene oskrbe, preostalih 12 pa se je vrnilo z vlačilko."
+      "Uprava za spodnjo Donavo je sporočila, da je njena vlačilka SULINA 2 sprejela na krov vseh 13 preživelih. Enega so premestili na SAR APOLLO zaradi zdravstvene oskrbe, preostalih 12 pa se je vrnilo z vlačilko.",
+      "Turško združenje ladjarjev je nato sporočilo smrt kapitana Koraya Öztürka. Datum, kraj in okoliščine najdbe trupla še niso preverjeni."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Romunski uradnik poroča, da so droni zadeli še dve ladji pri Sulini",
@@ -3010,5 +3012,31 @@
       "Grški generalštab poroča o 3 dronih, 3 kršitvah nacionalnega zračnega prostora in 3 ločenih kršitvah pravil v FIR Atene."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Dejavnost dronov v Egejskem morju · 21. december 2026",
+    "description": "Grški generalštab poroča o 2 dronih, 1 kršitvi nacionalnega zračnega prostora in 3 ločenih kršitvah pravil v FIR Atene.",
+    "summary": [
+      "Grški generalštab poroča o 2 dronih, 1 kršitvi nacionalnega zračnega prostora in 3 ločenih kršitvah pravil v FIR Atene."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finska sestrelila neidentificiran zračni objekt blizu Pyhäjärvija",
+    "description": "Finske oblasti so potrdile vstop v zračni prostor in sestrelitev objekta 23. decembra. Morda je šlo za dron ali raketo.",
+    "summary": [
+      "Finske oblasti so potrdile, da je objekt 23. decembra vstopil v zračni prostor iz Rusije in bil sestreljen blizu Pyhäjärvija na Severnem Ostrobotnijskem. Morda je šlo za dron ali raketo; njegov upravljavec ni znan.",
+      "Policija je 24. decembra za Yle povedala, da je našla objekt. Ministrstvo za notranje zadeve je navedlo, da je razmišljalo o izdaji javnega opozorila pred nevarnostjo, vendar ga ni izdalo."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea prejela opozorilo RO-Alert po zaznavi neidentificiranega zračnega cilja",
+    "description": "Romunija je 23. decembra poročala o zračnem cilju blizu Kačjega otoka in izdala opozorilo za Tulceo. Ni potrjeno, da je šlo za dron ali da je objekt vstopil v romunski zračni prostor.",
+    "summary": [
+      "Romunsko obrambno ministrstvo je 23. decembra poročalo o zračnem cilju blizu Kačjega otoka. Za okrožje Tulcea je bilo izdano opozorilo RO-Alert, ki se je končalo istega popoldneva.",
+      "Ministrstvo ni potrdilo, da je šlo za dron, da je objekt vstopil v romunski zračni prostor ali da je bilo proti njemu oboroženo ukrepano."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

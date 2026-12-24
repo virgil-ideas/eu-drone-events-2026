@@ -323,9 +323,10 @@
       "It-tanker tal-LPG GAS LISBON, bil-bandiera tal-Liberja, ġarrab splużjoni u nar quddiem Sfântu Gheorghe fiż-żona ekonomika esklużiva tar-Rumanija, barra l-ilmijiet territorjali tagħha. L-Awtorità Navali rreġistrat l-allarm ta’ periklu fis-00:05 ħin lokali fil-21 ta’ Lulju, li mhuwiex il-ħin ivverifikat tal-isplużjoni.",
       "Żewġ membri tal-ekwipaġġ iddeskrivew attakk bil-lejl minn tliet drones. Ir-rakkont tagħhom huwa ttrattat bħala allegazzjoni, mhux identifikazzjoni finali tal-arma: it-tip ta’ drone, l-inġenji u t-tagħbijiet użati, il-punt tat-tnedija u l-operatur jew in-nazzjonalità ma ġewx identifikati, u kawża minn drone ma ġietx ikkonfermata.",
       "Dan huwa separat mill-emerġenza tal-vapur tal-merkanzija bil-massa tal-24 ta’ Lulju u mill-inċident ta’ PROGRESS IV f’Awwissu.",
-      "Is-17-il membru tal-ekwipaġġ kollha ġew evakwati. Tlieta weġġgħu; wieħed minn dawk it-tlieta miet fit-23 ta’ Lulju fl-isptar ta’ Tulcea, qal il-Ministeru tas-Saħħa tar-Rumanija lil AGERPRES. Rapportar tal-gvern Filippin ikkorrobora l-mewt u r-ritorn lejn pajjiżhom taż-żewġ baħrin l-oħra li weġġgħu. Ir-riżultat f’termini ta’ vittmi ma jistabbilixxix kawża minn drone."
+      "Is-17-il membru tal-ekwipaġġ kollha ġew evakwati. Tlieta weġġgħu; wieħed minn dawk it-tlieta miet fit-23 ta’ Lulju fl-isptar ta’ Tulcea, qal il-Ministeru tas-Saħħa tar-Rumanija lil AGERPRES. Rapportar tal-gvern Filippin ikkorrobora l-mewt u r-ritorn lejn pajjiżhom taż-żewġ baħrin l-oħra li weġġgħu. Ir-riżultat f’termini ta’ vittmi ma jistabbilixxix kawża minn drone.",
+      "L-ispettorat tal-emerġenzi ta’ Tulcea identifika lil SAR APOLLO bħala l-bastiment li evakwa lis-17-il membru tal-ekwipaġġ kollha."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Vapur tal-merkanzija bil-massa Christina B jbati ħsara quddiem ir-Rumanija; mina jew drone mhux riżolt",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Uffiċjal Rumen jirrapporta li drone laqat lill-ORIS SOFI qrib Sulina",
-    "description": "Uffiċjal Rumen irrapporta li drone laqat lil ORIS SOFI qrib Sulina fit-18 ta’ Diċembru. Il-post tal-impatt huwa kkontestat; il-kaptan ġie rrappurtat nieqes.",
+    "description": "Fit-18 ta’ Diċembru ġie rrappurtat attakk b’drone fuq ORIS SOFI qrib Sulina. L-assoċjazzjoni Torka tas-sidien tal-bastimenti aktar tard irrappurtat il-mewt tal-kaptan.",
     "summary": [
       "Id-deputat ministru tat-trasport tar-Rumanija qal li drone laqat lil ORIS SOFI qrib Sulina fit-18 ta’ Diċembru 2026. Ir-rapporti jvarjaw dwar il-post tal-impatt.",
       "L-Awtorità Navali Rumena qalet li t-tanker ħa n-nar. Skont l-aġġornament tagħha tat-18 ta’ Diċembru, 13-il membru tal-ekwipaġġ kienu fis-sigurtà u l-kaptan kien nieqes.",
       "Fid-19 ta’ Diċembru, il-president tar-Rumanija attribwixxa l-attakki lir-Russja, billi semma rotot tat-titjir li ma kinux ippubblikati fis-sorsi eżaminati.",
       "Il-kap tas-servizzi ta’ emerġenza tar-Rumanija qal li l-vapur tas-salvataġġ SAR APOLLO irrapporta li drone waqa’ fil-baħar u sploda fil-qrib waqt is-salvataġġ tal-ORIS SOFI. Ma ġiex irrapportat li s-SAR APOLLO ntlaqat. Il-post eżatt mhuwiex magħruf.",
-      "L-Amministrazzjoni tax-Xmara tad-Danubju t’Isfel qalet li r-rimorkjatur tagħha SULINA 2 tella’ abbord lit-13-il superstiti kollha. Wieħed ġie ttrasferit fuq is-SAR APOLLO għall-kura medika; it-12 l-oħra rritornaw bir-rimorkjatur."
+      "L-Amministrazzjoni tax-Xmara tad-Danubju t’Isfel qalet li r-rimorkjatur tagħha SULINA 2 tella’ abbord lit-13-il superstiti kollha. Wieħed ġie ttrasferit fuq is-SAR APOLLO għall-kura medika; it-12 l-oħra rritornaw bir-rimorkjatur.",
+      "L-assoċjazzjoni Torka tas-sidien tal-bastimenti sussegwentement irrappurtat il-mewt tal-Kaptan Koray Öztürk. Id-data, il-post u ċ-ċirkostanzi tal-irkupru tal-ġisem għadhom mhux ivverifikati."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Uffiċjal Rumen jirrapporta li drones laqtu żewġ vapuri oħra qrib Sulina",
@@ -3010,5 +3012,31 @@
       "L-Istaff Ġenerali Grieg jirrapporta 3 droni, 3 ksur tal-ispazju tal-ajru nazzjonali u 3 ksur separat tar-regoli fil-FIR ta’ Ateni."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Attività ta’ droni fl-Eġew · 21 ta’ Diċembru 2026",
+    "description": "L-Istaff Ġenerali Grieg jirrapporta 2 droni, ksur wieħed tal-ispazju tal-ajru nazzjonali u 3 każijiet separati ta’ ksur tar-regoli fil-FIR ta’ Ateni.",
+    "summary": [
+      "L-Istaff Ġenerali Grieg jirrapporta 2 droni, ksur wieħed tal-ispazju tal-ajru nazzjonali u 3 każijiet separati ta’ ksur tar-regoli fil-FIR ta’ Ateni."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Il-Finlandja twaqqa’ oġġett tal-ajru mhux identifikat qrib Pyhäjärvi",
+    "description": "L-awtoritajiet Finlandiżi kkonfermaw dħul fl-ispazju tal-ajru u twaqqigħ fit-23 ta’ Diċembru. L-oġġett seta’ kien drone jew missila.",
+    "summary": [
+      "L-awtoritajiet Finlandiżi kkonfermaw dħul fl-ispazju tal-ajru mir-Russja u twaqqigħ qrib Pyhäjärvi, fl-Ostrobothnia tat-Tramuntana, fit-23 ta’ Diċembru. L-oġġett seta’ kien drone jew missila; l-operatur tiegħu mhux magħruf.",
+      "Fl-24 ta’ Diċembru, il-pulizija qalet lil Yle li kienet sabet l-oġġett. Il-Ministeru tal-Intern qal li kkunsidra li joħroġ twissija pubblika ta’ periklu iżda ma ħariġhiex."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea tirċievi RO-Alert wara li nstabet mira tal-ajru mhux identifikata",
+    "description": "Ir-Rumanija rrappurtat mira tal-ajru qrib il-Gżira tas-Sriep fit-23 ta’ Diċembru u ħarġet twissija għal Tulcea. L-identità bħala drone u d-dħul ma ġewx ikkonfermati.",
+    "summary": [
+      "Il-Ministeru tad-Difiża tar-Rumanija rrappurta mira tal-ajru qrib il-Gżira tas-Sriep fit-23 ta’ Diċembru. Inħareġ RO-Alert għad-distrett ta’ Tulcea, li ntemm dakinhar stess wara nofsinhar.",
+      "Il-ministeru ma kkonfermax li kien drone, li daħal fl-ispazju tal-ajru Rumen jew li kien hemm ingaġġ."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

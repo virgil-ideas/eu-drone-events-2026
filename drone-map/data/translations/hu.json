@@ -323,9 +323,10 @@
       "A libériai lobogó alatt közlekedő GAS LISBON LPG-szállító tartályhajón robbanás és tűz történt Sfântu Gheorghe előtt, Románia KGÖ-jében, a felségvizein kívül. A Tengerészeti Hatóság július 21-én helyi idő szerint 00:05-kor rögzítette a vészjelzést; ez nem a robbanás ellenőrzött időpontja.",
       "Két legénységi tag három drón éjszakai támadását írta le. Beszámolójukat állításnak tekintik, nem a fegyver végleges azonosításának: a drón típusát, a használt eszközöket és töltetet, az indítási pontot, valamint az üzemeltetőt vagy nemzetiséget nem azonosították, és a drón mint ok nem megerősített.",
       "Az eset különbözik egy ömlesztettáru-szállító hajó július 24-i vészhelyzetétől és a PROGRESS IV augusztusi balesetétől.",
-      "Mind a 17 legénységi tagot kimenekítették. Hárman megsérültek; Románia egészségügyi minisztériuma az AGERPRES-nek azt közölte, hogy közülük egy július 23-án meghalt a tulceai kórházban. A Fülöp-szigeteki kormány beszámolói alátámasztották a halálesetet, valamint azt, hogy a másik két sérült tengerész hazatért. Az áldozatokkal járó kimenetel nem állapítja meg, hogy drón okozta az esetet."
+      "Mind a 17 legénységi tagot kimenekítették. Hárman megsérültek; Románia egészségügyi minisztériuma az AGERPRES-nek azt közölte, hogy közülük egy július 23-án meghalt a tulceai kórházban. A Fülöp-szigeteki kormány beszámolói alátámasztották a halálesetet, valamint azt, hogy a másik két sérült tengerész hazatért. Az áldozatokkal járó kimenetel nem állapítja meg, hogy drón okozta az esetet.",
+      "A tulceai katasztrófavédelmi felügyelőség szerint a SAR APOLLO evakuálta a személyzet mind a 17 tagját."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "A Christina B ömlesztettáru-szállító megrongálódott Románia előtt; akna vagy drón okozta, tisztázatlan",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Román tisztviselő dróntalálatról számolt be az ORIS SOFI tankerén Sulina közelében",
-    "description": "Egy román tisztviselő szerint december 18-án drón találta el az ORIS SOFI hajót Sulina közelében. A becsapódás helye vitatott; a kapitányt eltűntként jelentették.",
+    "description": "December 18-án dróncsapást jelentettek az ORIS SOFI ellen Sulina közelében. A török hajótulajdonosok szövetsége később a kapitány haláláról számolt be.",
     "summary": [
       "A román közlekedési miniszterhelyettes szerint 2026. december 18-án drón találta el az ORIS SOFI hajót Sulina közelében. A találat helyéről eltérnek a jelentések.",
       "A román hajózási hatóság közölte, hogy a tanker kigyulladt. December 18-i tájékoztatása szerint a személyzet 13 tagja biztonságban volt, a kapitány pedig eltűnt.",
       "December 19-én Románia elnöke Oroszországnak tulajdonította a támadásokat, olyan repülési pályákra hivatkozva, amelyeket az áttekintett forrásokban nem hoztak nyilvánosságra.",
       "A román katasztrófavédelem vezetője szerint a SAR APOLLO mentőhajó arról számolt be, hogy az ORIS SOFI mentése közben egy drón a tengerbe zuhant és a közelben felrobbant. Nem érkezett jelentés arról, hogy a SAR APOLLO találatot kapott volna. A pontos helyszín nem ismert.",
-      "Az Alsó-Duna Hajózási Igazgatósága közölte, hogy SULINA 2 nevű vontatója mind a 13 túlélőt a fedélzetére vette. Egyiküket orvosi ellátásra a SAR APOLLO fedélzetére vitték, a másik 12 a vontatóval tért vissza."
+      "Az Alsó-Duna Hajózási Igazgatósága közölte, hogy SULINA 2 nevű vontatója mind a 13 túlélőt a fedélzetére vette. Egyiküket orvosi ellátásra a SAR APOLLO fedélzetére vitték, a másik 12 a vontatóval tért vissza.",
+      "A török hajótulajdonosok szövetsége később Koray Öztürk kapitány haláláról számolt be. A holttest megtalálásának ideje, helye és körülményei továbbra sem igazoltak."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Román tisztviselő szerint újabb két hajót ért dróntalálat Sulina közelében",
@@ -3010,5 +3012,31 @@
       "A görög vezérkar 3 drónról, a nemzeti légtér 3 megsértéséről és az athéni FIR szabályainak 3 külön megsértéséről számolt be."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Dróntevékenység az Égei-tengeren · 2026. december 21.",
+    "description": "A görög vezérkar 2 drónról, a nemzeti légtér 1 megsértéséről és az athéni FIR szabályainak 3 külön megsértéséről számolt be.",
+    "summary": [
+      "A görög vezérkar 2 drónról, a nemzeti légtér 1 megsértéséről és az athéni FIR szabályainak 3 külön megsértéséről számolt be."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finnország azonosítatlan légi objektumot lőtt le Pyhäjärvi közelében",
+    "description": "A finn hatóságok megerősítették, hogy december 23-án egy objektum belépett a légtérbe, majd lelőtték. Az objektum drón vagy rakéta lehetett.",
+    "summary": [
+      "A finn hatóságok megerősítették, hogy december 23-án egy objektum Oroszország felől belépett a légtérbe, majd az Észak-Pohjanmaa régióban található Pyhäjärvi közelében lelőtték. Drón vagy rakéta lehetett; üzemeltetője ismeretlen.",
+      "December 24-én a rendőrség közölte a Yle-lel, hogy megtalálták az objektumot. A belügyminisztérium közölte, hogy fontolóra vette a lakossági veszélyjelzés kiadását, de nem adott ki ilyet."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea RO-Alert figyelmeztetést kapott egy azonosítatlan légi cél észlelése után",
+    "description": "Románia december 23-án légi cél észlelését jelentette a Kígyó-sziget közelében, és figyelmeztetést adott ki Tulcea számára. Nem erősítették meg, hogy drónról van szó vagy hogy az objektum belépett a román légtérbe.",
+    "summary": [
+      "A román védelmi minisztérium december 23-án légi cél észlelését jelentette a Kígyó-sziget közelében. Tulcea megyére RO-Alert figyelmeztetést adtak ki, amely még aznap délután véget ért.",
+      "A minisztérium nem erősítette meg, hogy drónról volt szó, hogy az objektum belépett a román légtérbe, vagy hogy fegyveresen felléptek ellene."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

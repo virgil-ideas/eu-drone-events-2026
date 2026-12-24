@@ -323,9 +323,10 @@
       "Der unter liberianischer Flagge fahrende LPG-Tanker GAS LISBON erlitt vor Sfântu Gheorghe in Rumäniens AWZ, außerhalb der rumänischen Hoheitsgewässer, eine Explosion und einen Brand. Die Seebehörde verzeichnete den Notalarm um 00:05 Uhr Ortszeit am 21. Juli; dies ist nicht der verifizierte Zeitpunkt der Explosion.",
       "Zwei Besatzungsmitglieder beschrieben einen nächtlichen Angriff mit drei Drohnen. Ihre Schilderung wird als Behauptung behandelt, nicht als endgültige Identifizierung der Waffe: Drohnentyp, eingesetzte Geräte und Ladungen, Startpunkt sowie Betreiber oder Nationalität wurden nicht identifiziert, und eine Drohnenursache wurde nicht bestätigt.",
       "Der Vorfall ist getrennt von der Notlage eines Massengutfrachters am 24. Juli und vom Seeunfall der PROGRESS IV im August zu sehen.",
-      "Alle 17 Besatzungsmitglieder wurden evakuiert. Drei wurden verletzt; einer dieser drei starb am 23. Juli im Krankenhaus in Tulcea, wie Rumäniens Gesundheitsministerium AGERPRES mitteilte. Berichte der philippinischen Regierung bestätigten den Tod sowie die Heimkehr der beiden anderen verletzten Seeleute. Die Opferbilanz stellt keine Drohnenursache fest."
+      "Alle 17 Besatzungsmitglieder wurden evakuiert. Drei wurden verletzt; einer dieser drei starb am 23. Juli im Krankenhaus in Tulcea, wie Rumäniens Gesundheitsministerium AGERPRES mitteilte. Berichte der philippinischen Regierung bestätigten den Tod sowie die Heimkehr der beiden anderen verletzten Seeleute. Die Opferbilanz stellt keine Drohnenursache fest.",
+      "Die Katastrophenschutzinspektion in Tulcea benannte SAR APOLLO als das Schiff, das alle 17 Besatzungsmitglieder evakuierte."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Massengutfrachter Christina B vor Rumänien beschädigt; Mine oder Drohne ungeklärt",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumänischer Regierungsvertreter meldet Drohnentreffer auf ORIS SOFI bei Sulina",
-    "description": "Ein rumänischer Regierungsvertreter meldete am 18. Dezember einen Drohnentreffer auf ORIS SOFI vor Sulina. Der Einschlagsort ist strittig; der Kapitän wurde als vermisst gemeldet.",
+    "description": "Am 18. Dezember wurde ein Drohnenangriff auf ORIS SOFI nahe Sulina gemeldet. Der türkische Reederverband meldete später den Tod des Kapitäns.",
     "summary": [
       "Rumäniens stellvertretender Verkehrsminister sagte, eine Drohne habe ORIS SOFI am 18. Dezember 2026 vor Sulina getroffen. Die Angaben zum Ort des Treffers gehen auseinander.",
       "Die rumänische Schifffahrtsbehörde teilte mit, dass der Tanker in Brand geraten sei. Laut ihrer Meldung vom 18. Dezember waren 13 Besatzungsmitglieder in Sicherheit; der Kapitän wurde vermisst.",
       "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den geprüften Quellen nicht veröffentlicht wurden.",
       "Der Leiter des rumänischen Katastrophenschutzes erklärte, das Rettungsschiff SAR APOLLO habe während des Rettungseinsatzes für die ORIS SOFI gemeldet, dass eine Drohne ins Meer gestürzt und in der Nähe explodiert sei. Ein Treffer auf der SAR APOLLO wurde nicht gemeldet. Der genaue Ort ist unbekannt.",
-      "Die Verwaltung der Unteren Donau teilte mit, dass ihr Schlepper SULINA 2 alle 13 Überlebenden an Bord nahm. Einer wurde zur medizinischen Versorgung auf die SAR APOLLO gebracht; die anderen 12 kehrten mit dem Schlepper zurück."
+      "Die Verwaltung der Unteren Donau teilte mit, dass ihr Schlepper SULINA 2 alle 13 Überlebenden an Bord nahm. Einer wurde zur medizinischen Versorgung auf die SAR APOLLO gebracht; die anderen 12 kehrten mit dem Schlepper zurück.",
+      "Der türkische Reederverband meldete später den Tod von Kapitän Koray Öztürk. Datum, Ort und Umstände der Bergung sind weiterhin nicht verifiziert."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumänischer Behördenvertreter meldet Drohnentreffer auf zwei weitere Schiffe vor Sulina",
@@ -3010,5 +3012,31 @@
       "Griechenlands Generalstab meldet 3 Drohnen, 3 Verletzungen des nationalen Luftraums und 3 separate Regelverstöße im FIR Athen."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Drohnenaktivität in der Ägäis · 21. Dezember 2026",
+    "description": "Griechenlands Generalstab meldet 2 Drohnen, 1 Verletzung des nationalen Luftraums und 3 separate Regelverstöße im FIR Athen.",
+    "summary": [
+      "Griechenlands Generalstab meldet 2 Drohnen, 1 Verletzung des nationalen Luftraums und 3 separate Regelverstöße im FIR Athen."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finnland schießt unidentifiziertes Flugobjekt nahe Pyhäjärvi ab",
+    "description": "Finnische Behörden bestätigten einen Luftraumeintritt und Abschuss am 23. Dezember. Das Objekt könnte eine Drohne oder ein Flugkörper gewesen sein.",
+    "summary": [
+      "Finnische Behörden bestätigten am 23. Dezember einen Eintritt in den Luftraum aus Russland und einen Abschuss nahe Pyhäjärvi in Nordösterbotten. Das Objekt könnte eine Drohne oder ein Flugkörper gewesen sein; der Betreiber ist unbekannt.",
+      "Am 24. Dezember teilte die Polizei Yle mit, dass sie das Objekt gefunden hatte. Das Innenministerium erklärte, es habe eine öffentliche Gefahrenwarnung erwogen, aber nicht herausgegeben."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "RO-Alert für Tulcea nach Erfassung eines unidentifizierten Luftziels",
+    "description": "Rumänien meldete am 23. Dezember ein Luftziel nahe der Schlangeninsel und warnte Tulcea. Drohnenidentität und Luftraumeintritt bleiben unbestätigt.",
+    "summary": [
+      "Rumäniens Verteidigungsministerium meldete am 23. Dezember ein Luftziel nahe der Schlangeninsel. Für den Kreis Tulcea wurde ein RO-Alert herausgegeben, der am selben Nachmittag endete.",
+      "Das Ministerium bestätigte weder die Identifizierung als Drohne noch einen Eintritt in den rumänischen Luftraum oder eine Bekämpfung."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

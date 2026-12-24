@@ -317,14 +317,15 @@
     "basis": "a2522d4f06337eee"
   },
   "E033": {
-    "basis": "5b25f8a67d378d86",
+    "basis": "517b7107440c5881",
     "headline": "Gaisras laive GAS LISBON prie Rumunijos: mirė vienas jūreivis, dronų kaip priežastis nepatvirtinta",
     "description": "Liepos 21 d. prie Rumunijos iš GAS LISBON evakuoti visi 17 žmonių. Vienas iš trijų sužeistųjų po dviejų dienų mirė. Dronų kaip priežastis lieka nepatvirtinta.",
     "summary": [
       "Liberijos vėliava plaukiojančiame LPG tanklaivyje GAS LISBON prie Sfântu Gheorghe Rumunijos IEZ, už jos teritorinių vandenų ribų, įvyko sprogimas ir kilo gaisras. Jūrų administracija pagalbos signalą užregistravo liepos 21 d. 00:05 vietos laiku; tai nėra patikrintas sprogimo laikas.",
       "Du įgulos nariai aprašė naktinę trijų dronų ataką. Jų pasakojimas laikomas teiginiu, o ne galutiniu ginklo nustatymu: drono tipas, naudoti prietaisai ir užtaisai, paleidimo vieta bei operatorius ar tautybė nenustatyti, o dronų kaip priežastis nepatvirtinta.",
       "Šis atvejis atskiras nuo liepos 24 d. birių krovinių laivo avarinės situacijos ir rugpjūčio mėn. PROGRESS IV avarijos.",
-      "Visi 17 įgulos narių evakuoti. Trys buvo sužeisti; vienas iš jų liepos 23 d. mirė Tulčėjos ligoninėje, AGERPRES nurodė Rumunijos sveikatos apsaugos ministerija. Filipinų vyriausybės pranešimai patvirtino mirtį ir kitų dviejų sužeistų jūrininkų grįžimą namo. Nukentėjusiųjų duomenys nenustato dronų kaip priežasties."
+      "Visi 17 įgulos narių evakuoti. Trys buvo sužeisti; vienas iš jų liepos 23 d. mirė Tulčėjos ligoninėje, AGERPRES nurodė Rumunijos sveikatos apsaugos ministerija. Filipinų vyriausybės pranešimai patvirtino mirtį ir kitų dviejų sužeistų jūrininkų grįžimą namo. Nukentėjusiųjų duomenys nenustato dronų kaip priežasties.",
+      "Tulčos ekstremaliųjų situacijų inspekcija nurodė, kad visus 17 įgulos narių evakavo laivas SAR APOLLO."
     ]
   },
   "E034": {
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumunijos pareigūnas praneša apie drono smūgį tanklaiviui ORIS SOFI prie Sulinos",
-    "description": "Rumunijos pareigūnas pranešė, kad gruodžio 18 d. dronas smogė ORIS SOFI prie Sulinos. Dėl smūgio vietos nesutariama; pranešta, kad kapitonas dingo.",
+    "description": "Gruodžio 18 d. pranešta apie drono smūgį į ORIS SOFI netoli Sulinos. Turkijos laivų savininkų asociacija vėliau pranešė apie kapitono mirtį.",
     "summary": [
       "Rumunijos transporto viceministras sakė, kad 2026 m. gruodžio 18 d. dronas pataikė į ORIS SOFI prie Sulinos. Pranešimai apie smūgio vietą skiriasi.",
       "Rumunijos jūrų administracija pranešė, kad tanklaivis užsidegė. Jos gruodžio 18 d. duomenimis, 13 įgulos narių buvo saugūs, o kapitonas buvo dingęs.",
       "Gruodžio 19 d. Rumunijos prezidentas smūgius priskyrė Rusijai, remdamasis skrydžio trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paskelbtos.",
       "Rumunijos ekstremaliųjų situacijų tarnybos vadovas sakė, kad gelbėjimo laivas „SAR APOLLO“ pranešė, jog per „ORIS SOFI“ gelbėjimo operaciją dronas nukrito į jūrą ir sprogo netoliese. Nebuvo pranešta, kad į „SAR APOLLO“ būtų pataikyta. Tiksli vieta nežinoma.",
-      "Dunojaus žemupio administracija pranešė, kad jos vilkikas „SULINA 2“ priėmė į denį visus 13 išgyvenusiųjų. Vienas buvo perkeltas į „SAR APOLLO“ suteikti medicinos pagalbos, o kiti 12 grįžo vilkiku."
+      "Dunojaus žemupio administracija pranešė, kad jos vilkikas „SULINA 2“ priėmė į denį visus 13 išgyvenusiųjų. Vienas buvo perkeltas į „SAR APOLLO“ suteikti medicinos pagalbos, o kiti 12 grįžo vilkiku.",
+      "Turkijos laivų savininkų asociacija vėliau pranešė apie kapitono Koray Öztürk mirtį. Kūno radimo data, vieta ir aplinkybės lieka nepatvirtintos."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumunijos pareigūnas pranešė apie dronų smūgius dar dviem laivams prie Sulinos",
@@ -3010,5 +3012,31 @@
       "Graikijos gynybos štabas praneša apie 3 dronus, 3 nacionalinės oro erdvės pažeidimus ir 3 atskirų skrydžių taisyklių pažeidimų Atėnų FIR."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Dronų veikla Egėjo jūroje · 2026 m. gruodžio 21 d.",
+    "description": "Graikijos gynybos štabas praneša apie 2 dronus, 1 nacionalinės oro erdvės pažeidimą ir 3 atskirus skrydžių taisyklių pažeidimus Atėnų FIR.",
+    "summary": [
+      "Graikijos gynybos štabas praneša apie 2 dronus, 1 nacionalinės oro erdvės pažeidimą ir 3 atskirus skrydžių taisyklių pažeidimus Atėnų FIR."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Suomija numušė neatpažintą skraidantį objektą netoli Pyhäjärvi",
+    "description": "Suomijos institucijos patvirtino įskridimą į oro erdvę ir numušimą gruodžio 23 d. Objektas galėjo būti dronas arba raketa.",
+    "summary": [
+      "Suomijos institucijos patvirtino, kad gruodžio 23 d. objektas įskrido į Suomijos oro erdvę iš Rusijos ir buvo numuštas netoli Pyhäjärvi, Šiaurės Ostrobotnijoje. Objektas galėjo būti dronas arba raketa; jo operatorius nežinomas.",
+      "Gruodžio 24 d. policija pranešė Yle, kad objektas rastas. Vidaus reikalų ministerija nurodė svarsčiusi galimybę skelbti viešą pavojaus pranešimą, tačiau jo nepaskelbė."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulčos apskrityje paskelbtas RO-Alert aptikus neatpažintą oro taikinį",
+    "description": "Rumunija gruodžio 23 d. pranešė apie oro taikinį netoli Gyvačių salos ir perspėjo Tulčą. Nepatvirtinta, kad tai buvo dronas ar kad jis įskrido į oro erdvę.",
+    "summary": [
+      "Rumunijos gynybos ministerija gruodžio 23 d. pranešė apie oro taikinį netoli Gyvačių salos. Tulčos apskrityje paskelbtas RO-Alert baigėsi tą pačią popietę.",
+      "Ministerija nepatvirtino, kad tai buvo dronas, kad jis įskrido į Rumunijos oro erdvę ar kad prieš jį panaudotas ginklas."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

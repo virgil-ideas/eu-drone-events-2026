@@ -323,9 +323,10 @@
       "De onder Liberiaanse vlag varende LPG-tanker GAS LISBON werd getroffen door een explosie en brand voor Sfântu Gheorghe in de Roemeense EEZ, buiten de territoriale wateren. De Roemeense scheepvaartautoriteit registreerde het noodsignaal om 00:05 plaatselijke tijd op 21 juli; dat is niet het geverifieerde tijdstip van de explosie.",
       "Twee bemanningsleden beschreven een aanval met drie drones in de nacht. Hun relaas wordt behandeld als een bewering en niet als een definitieve identificatie van het wapen: het type drone, de gebruikte toestellen en ladingen, het lanceerpunt en de operator of nationaliteit zijn niet geïdentificeerd, en een drone als oorzaak is niet bevestigd.",
       "Dit staat los van de noodsituatie van de bulkcarrier op 24 juli en van het scheepsongeval met de PROGRESS IV in augustus.",
-      "Alle 17 bemanningsleden werden geëvacueerd. Drie raakten gewond; een van hen overleed op 23 juli in het ziekenhuis van Tulcea, zo meldde het Roemeense ministerie van Volksgezondheid aan AGERPRES. Berichtgeving van de Filipijnse overheid staafde het overlijden en de terugkeer naar huis van de andere twee gewonde zeevarenden. De afloop voor de slachtoffers stelt niet vast dat een drone de oorzaak was."
+      "Alle 17 bemanningsleden werden geëvacueerd. Drie raakten gewond; een van hen overleed op 23 juli in het ziekenhuis van Tulcea, zo meldde het Roemeense ministerie van Volksgezondheid aan AGERPRES. Berichtgeving van de Filipijnse overheid staafde het overlijden en de terugkeer naar huis van de andere twee gewonde zeevarenden. De afloop voor de slachtoffers stelt niet vast dat een drone de oorzaak was.",
+      "De hulpdiensteninspectie van Tulcea noemde SAR APOLLO als het schip dat alle 17 bemanningsleden evacueerde."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Bulkcarrier Christina B beschadigd voor Roemenië; mijn of drone onopgehelderd",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Roemeense functionaris meldt drone-inslag op ORIS SOFI bij Sulina",
-    "description": "Een Roemeense functionaris meldde dat een drone op 18 december de ORIS SOFI bij Sulina raakte. De inslaglocatie is betwist; de kapitein werd als vermist opgegeven.",
+    "description": "Op 18 december werd een droneaanval op ORIS SOFI bij Sulina gemeld. De Turkse redersvereniging meldde later het overlijden van de kapitein.",
     "summary": [
       "De Roemeense onderminister van Transport zei dat een drone op 18 december 2026 de ORIS SOFI bij Sulina trof. De berichten over de inslaglocatie lopen uiteen.",
       "De Roemeense scheepvaartautoriteit meldde dat de tanker in brand vloog. Volgens haar update van 18 december waren 13 bemanningsleden veilig en werd de kapitein vermist.",
       "Op 19 december schreef de Roemeense president de aanvallen toe aan Rusland, met verwijzing naar vluchttrajecten die in de geraadpleegde bronnen niet openbaar zijn gemaakt.",
       "De Roemeense chef van de hulpdiensten zei dat het reddingsschip SAR APOLLO had gemeld dat tijdens de reddingsoperatie voor de ORIS SOFI een drone in zee was gevallen en in de buurt was ontploft. Er is niet gemeld dat de SAR APOLLO werd geraakt. De exacte locatie is onbekend.",
-      "De Dienst voor de Beneden-Donau meldde dat zijn sleepboot SULINA 2 alle 13 overlevenden aan boord nam. Eén werd voor medische zorg overgebracht naar de SAR APOLLO; de andere 12 keerden terug met de sleepboot."
+      "De Dienst voor de Beneden-Donau meldde dat zijn sleepboot SULINA 2 alle 13 overlevenden aan boord nam. Eén werd voor medische zorg overgebracht naar de SAR APOLLO; de andere 12 keerden terug met de sleepboot.",
+      "De Turkse redersvereniging meldde vervolgens het overlijden van kapitein Koray Öztürk. De datum, plaats en omstandigheden van de berging zijn nog niet geverifieerd."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Roemeense functionaris meldt drone-inslagen op nog twee schepen bij Sulina",
@@ -3010,5 +3012,31 @@
       "De Griekse generale staf meldt 3 drones, 3 schendingen van het nationale luchtruim en 3 afzonderlijke regelovertredingen in de FIR Athene."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Droneactiviteit in de Egeïsche Zee · 21 december 2026",
+    "description": "De Griekse generale staf meldt 2 drones, 1 schending van het nationale luchtruim en 3 afzonderlijke regelovertredingen in de FIR Athene.",
+    "summary": [
+      "De Griekse generale staf meldt 2 drones, 1 schending van het nationale luchtruim en 3 afzonderlijke regelovertredingen in de FIR Athene."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finland schiet ongeïdentificeerd luchtobject neer bij Pyhäjärvi",
+    "description": "De Finse autoriteiten bevestigden op 23 december een binnenkomst in het luchtruim en een neerschieten. Het object kan een drone of raket zijn geweest.",
+    "summary": [
+      "De Finse autoriteiten bevestigden op 23 december een binnenkomst in het luchtruim vanuit Rusland en een neerschieten bij Pyhäjärvi, in Noord-Österbotten. Het object kan een drone of raket zijn geweest; de operator is onbekend.",
+      "Op 24 december vertelde de politie aan Yle dat het object was gelokaliseerd. Het ministerie van Binnenlandse Zaken zei een openbare gevarenwaarschuwing te hebben overwogen, maar die niet te hebben uitgegeven."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea ontvangt RO-Alert na detectie van ongeïdentificeerd luchtdoel",
+    "description": "Roemenië meldde op 23 december een luchtdoel nabij Slangeneiland en waarschuwde Tulcea. Het is niet bevestigd dat het om een drone of een binnenkomst ging.",
+    "summary": [
+      "Het Roemeense ministerie van Defensie meldde op 23 december een luchtdoel nabij Slangeneiland. Voor het district Tulcea werd een RO-Alert uitgegeven, dat diezelfde middag eindigde.",
+      "Het ministerie bevestigde niet dat het een drone was, dat het het Roemeense luchtruim binnendrong of dat het onder vuur werd genomen."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

@@ -323,9 +323,10 @@
       "Le pétrolier GPL GAS LISBON, battant pavillon libérien, a subi une explosion et un incendie au large de Sfântu Gheorghe, dans la ZEE de la Roumanie, en dehors de ses eaux territoriales. L’Autorité navale a enregistré l’alerte de détresse à 00:05, heure locale, le 21 juillet, ce qui n’est pas l’heure vérifiée de l’explosion.",
       "Deux membres de l’équipage ont décrit une attaque nocturne par trois drones. Leur récit est traité comme une allégation, et non comme une identification définitive de l’arme : le type de drone, les engins et charges utilisés, le point de lancement et l’opérateur ou la nationalité n’ont pas été identifiés, et une cause liée à des drones n’a pas été confirmée.",
       "Cet incident est distinct de l’urgence du vraquier du 24 juillet et du sinistre du PROGRESS IV en août.",
-      "Les 17 membres d’équipage ont été évacués. Trois ont été blessés ; l’un de ces trois blessés est mort le 23 juillet à l’hôpital de Tulcea, a déclaré le ministère roumain de la Santé à AGERPRES. Des informations du gouvernement philippin ont corroboré le décès et le retour au pays des deux autres marins blessés. Le bilan des victimes n’établit pas une cause liée à des drones."
+      "Les 17 membres d’équipage ont été évacués. Trois ont été blessés ; l’un de ces trois blessés est mort le 23 juillet à l’hôpital de Tulcea, a déclaré le ministère roumain de la Santé à AGERPRES. Des informations du gouvernement philippin ont corroboré le décès et le retour au pays des deux autres marins blessés. Le bilan des victimes n’établit pas une cause liée à des drones.",
+      "L'inspection des secours de Tulcea a identifié le SAR APOLLO comme le navire ayant évacué les 17 membres d'équipage."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Le vraquier Christina B endommagé au large de la Roumanie ; mine ou drone, la question reste non résolue",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Un responsable roumain signale une frappe de drone contre l’ORIS SOFI près de Sulina",
-    "description": "Un responsable roumain a signalé un impact de drone sur l’ORIS SOFI près de Sulina le 18 décembre. Le lieu de l’impact est contesté ; le capitaine a été porté disparu.",
+    "description": "Une frappe de drone contre ORIS SOFI près de Sulina a été signalée le 18 décembre. L'association turque des armateurs a ensuite annoncé le décès du capitaine.",
     "summary": [
       "Le vice-ministre roumain des Transports a déclaré qu’un drone avait touché l’ORIS SOFI près de Sulina le 18 décembre 2026. Les sources divergent sur le lieu de l’impact.",
       "L’Autorité navale roumaine a indiqué que le pétrolier avait pris feu. Selon son point de situation du 18 décembre, 13 membres de l’équipage étaient en sécurité et le capitaine était porté disparu.",
       "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des trajectoires de vol non rendues publiques dans les sources consultées.",
       "Selon le responsable roumain des situations d’urgence, le navire de sauvetage SAR APOLLO a signalé qu’un drone était tombé en mer et avait explosé à proximité pendant l’opération de sauvetage de l’ORIS SOFI. Aucun impact sur le SAR APOLLO n’a été signalé. Le lieu exact est inconnu.",
-      "L’Administration fluviale du Bas-Danube a indiqué que son remorqueur SULINA 2 avait recueilli les 13 survivants. L’un a été transféré sur le SAR APOLLO pour recevoir des soins ; les 12 autres sont revenus à bord du remorqueur."
+      "L’Administration fluviale du Bas-Danube a indiqué que son remorqueur SULINA 2 avait recueilli les 13 survivants. L’un a été transféré sur le SAR APOLLO pour recevoir des soins ; les 12 autres sont revenus à bord du remorqueur.",
+      "L'association turque des armateurs a ensuite annoncé le décès du capitaine Koray Öztürk. La date, le lieu et les circonstances de la récupération du corps restent non vérifiés."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Un responsable roumain signale que deux autres navires ont été touchés par des drones près de Sulina",
@@ -3010,5 +3012,31 @@
       "L’état-major grec signale 3 drones, 3 violations de l’espace aérien national et 3 infractions distinctes dans la FIR d’Athènes."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Activité de drones en mer Égée · 21 décembre 2026",
+    "description": "L’état-major grec signale 2 drones, 1 violation de l’espace aérien national et 3 infractions distinctes dans la FIR d’Athènes.",
+    "summary": [
+      "L’état-major grec signale 2 drones, 1 violation de l’espace aérien national et 3 infractions distinctes dans la FIR d’Athènes."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "La Finlande abat un objet aérien non identifié près de Pyhäjärvi",
+    "description": "Les autorités finlandaises ont confirmé une entrée dans l’espace aérien et un abattage le 23 décembre. L’objet pouvait être un drone ou un missile.",
+    "summary": [
+      "Les autorités finlandaises ont confirmé une entrée dans l’espace aérien depuis la Russie et un abattage près de Pyhäjärvi, en Ostrobotnie du Nord, le 23 décembre. L’objet pouvait être un drone ou un missile ; son opérateur est inconnu.",
+      "Le 24 décembre, la police a indiqué à Yle avoir localisé l’objet. Le ministère de l’Intérieur a indiqué avoir envisagé, sans la diffuser, une alerte publique de danger."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea reçoit une alerte RO-Alert après la détection d’une cible aérienne non identifiée",
+    "description": "La Roumanie a signalé une cible aérienne près de l’île des Serpents le 23 décembre et alerté Tulcea. L’identité du drone et l’entrée restent non confirmées.",
+    "summary": [
+      "Le ministère roumain de la Défense a signalé une cible aérienne près de l’île des Serpents le 23 décembre. Une alerte RO-Alert a été envoyée dans le département de Tulcea et a pris fin le même après-midi.",
+      "Le ministère n’a confirmé ni qu’il s’agissait d’un drone, ni une entrée dans l’espace aérien roumain, ni un engagement."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

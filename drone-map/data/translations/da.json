@@ -323,9 +323,10 @@
       "Det liberiaflagede LPG-tankskib GAS LISBON blev ramt af en eksplosion og en brand ud for Sfântu Gheorghe i Rumæniens EØZ, uden for landets territorialfarvand. Søfartsmyndigheden registrerede nødalarmen kl. 00:05 lokal tid den 21. juli, hvilket ikke er det verificerede tidspunkt for eksplosionen.",
       "To besætningsmedlemmer beskrev et natligt angreb med tre droner. Deres beretning behandles som en påstand og ikke som en endelig identifikation af våbnet: dronetypen, de anvendte anordninger og ladninger, opsendelsesstedet og operatøren eller nationaliteten er ikke identificeret, og en droneårsag er ikke bekræftet.",
       "Hændelsen er adskilt fra bulkcarrierens nødsituation den 24. juli og fra skibsulykken med PROGRESS IV i august.",
-      "Alle 17 besætningsmedlemmer blev evakueret. Tre kom til skade; en af de tre døde den 23. juli på hospitalet i Tulcea, oplyste Rumæniens sundhedsministerium til AGERPRES. Rapportering fra den filippinske regering underbyggede dødsfaldet og oplyste, at de to andre tilskadekomne søfolk var vendt hjem. Udfaldet med hensyn til ofre fastslår ikke en droneårsag."
+      "Alle 17 besætningsmedlemmer blev evakueret. Tre kom til skade; en af de tre døde den 23. juli på hospitalet i Tulcea, oplyste Rumæniens sundhedsministerium til AGERPRES. Rapportering fra den filippinske regering underbyggede dødsfaldet og oplyste, at de to andre tilskadekomne søfolk var vendt hjem. Udfaldet med hensyn til ofre fastslår ikke en droneårsag.",
+      "Beredskabsinspektoratet i Tulcea identificerede SAR APOLLO som det fartøj, der evakuerede alle 17 besætningsmedlemmer."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Bulkcarrieren Christina B beskadiget ud for Rumænien; mine eller drone uafklaret",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumænsk embedsmand melder om droneangreb på ORIS SOFI nær Sulina",
-    "description": "En rumænsk embedsmand meldte, at en drone ramte ORIS SOFI nær Sulina den 18. december. Træfstedet er omstridt; kaptajnen blev meldt savnet.",
+    "description": "Et droneangreb på ORIS SOFI nær Sulina blev meldt 18. december. Den tyrkiske rederiforening meldte senere om kaptajnens død.",
     "summary": [
       "Rumæniens vicetransportminister sagde, at en drone ramte ORIS SOFI nær Sulina den 18. december 2026. Meldingerne om træfstedet er forskellige.",
       "Den rumænske søfartsmyndighed oplyste, at tankskibet brød i brand. Ifølge dens opdatering den 18. december var 13 besætningsmedlemmer i sikkerhed, og kaptajnen var savnet.",
       "Den 19. december tilskrev Rumæniens præsident angrebene Rusland med henvisning til flyvespor, som ikke var offentliggjort i de gennemgåede kilder.",
       "Chefen for det rumænske beredskab oplyste, at redningsskibet SAR APOLLO meldte, at en drone faldt i havet og eksploderede i nærheden under redningsaktionen ved ORIS SOFI. Der blev ikke meldt om nogen træffer på SAR APOLLO. Det nøjagtige sted er ukendt.",
-      "Nedre Donaus flodadministration oplyste, at dens slæbebåd SULINA 2 tog alle 13 overlevende om bord. Én blev overført til SAR APOLLO for at få lægehjælp; de øvrige 12 vendte tilbage med slæbebåden."
+      "Nedre Donaus flodadministration oplyste, at dens slæbebåd SULINA 2 tog alle 13 overlevende om bord. Én blev overført til SAR APOLLO for at få lægehjælp; de øvrige 12 vendte tilbage med slæbebåden.",
+      "Den tyrkiske rederiforening meldte efterfølgende om kaptajn Koray Öztürks død. Datoen, stedet og omstændighederne for bjærgningen er fortsat ubekræftede."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumænsk embedsmand melder om droneangreb på yderligere to skibe nær Sulina",
@@ -3010,5 +3012,31 @@
       "Grækenlands forsvarsstab rapporterer 3 droner, 3 krænkelser af det nationale luftrum og 3 særskilte overtrædelser i Athens FIR."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Droneaktivitet i Det Ægæiske Hav · 21. december 2026",
+    "description": "Grækenlands forsvarsstab rapporterer 2 droner, 1 krænkelse af det nationale luftrum og 3 særskilte overtrædelser i Athens FIR.",
+    "summary": [
+      "Grækenlands forsvarsstab rapporterer 2 droner, 1 krænkelse af det nationale luftrum og 3 særskilte overtrædelser i Athens FIR."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finland skyder uidentificeret luftobjekt ned nær Pyhäjärvi",
+    "description": "Finske myndigheder bekræftede en indtrængen i luftrummet og nedskydning den 23. december. Objektet kan have været en drone eller et missil.",
+    "summary": [
+      "Finske myndigheder bekræftede den 23. december en indtrængen i finsk luftrum fra Rusland og nedskydning nær Pyhäjärvi i Nordösterbotten. Objektet kan have været en drone eller et missil; operatøren er ukendt.",
+      "Den 24. december fortalte politiet Yle, at objektet var lokaliseret. Indenrigsministeriet oplyste, at det overvejede, men ikke udsendte, en offentlig faremeddelelse."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea modtager RO-Alert efter detektion af uidentificeret luftmål",
+    "description": "Rumænien meldte om et luftmål nær Slangeøen den 23. december og udsendte en advarsel for Tulcea. Droneidentitet og indtrængen er ubekræftet.",
+    "summary": [
+      "Rumæniens forsvarsministerium meldte om et luftmål nær Slangeøen den 23. december. En RO-Alert blev udsendt for Tulcea amt og ophørte samme eftermiddag.",
+      "Ministeriet bekræftede hverken, at det var en drone, at den var trængt ind i rumænsk luftrum, eller at målet var blevet bekæmpet."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

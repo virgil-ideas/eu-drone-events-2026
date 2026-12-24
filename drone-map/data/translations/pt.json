@@ -323,9 +323,10 @@
       "O navio-tanque de GPL GAS LISBON, com bandeira da Libéria, sofreu uma explosão e um incêndio ao largo de Sfântu Gheorghe, na ZEE da Roménia, fora das suas águas territoriais. A Autoridade Naval registou o alerta de socorro às 00:05, hora local, de 21 de julho, que não é a hora verificada da explosão.",
       "Dois membros da tripulação descreveram um ataque noturno com três drones. O seu relato é tratado como uma alegação, e não como uma identificação final da arma: o tipo de drone, os engenhos e as cargas utilizados, o ponto de lançamento e o operador ou a nacionalidade não foram identificados, e a causa por drones não foi confirmada.",
       "Este caso é distinto da emergência do graneleiro de 24 de julho e do sinistro do PROGRESS IV em agosto.",
-      "Os 17 tripulantes foram evacuados. Três ficaram feridos; um desses três morreu em 23 de julho no hospital de Tulcea, na Roménia, disse o ministério da Saúde romeno à AGERPRES. Informações do governo filipino corroboraram a morte e o regresso a casa dos outros dois marítimos feridos. O desfecho em termos de vítimas não estabelece uma causa por drone."
+      "Os 17 tripulantes foram evacuados. Três ficaram feridos; um desses três morreu em 23 de julho no hospital de Tulcea, na Roménia, disse o ministério da Saúde romeno à AGERPRES. Informações do governo filipino corroboraram a morte e o regresso a casa dos outros dois marítimos feridos. O desfecho em termos de vítimas não estabelece uma causa por drone.",
+      "A inspeção de emergência de Tulcea identificou o SAR APOLLO como a embarcação que evacuou os 17 tripulantes."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Graneleiro Christina B danificado ao largo da Roménia; mina ou drone por esclarecer",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Responsável romeno relata impacto de drone no ORIS SOFI perto de Sulina",
-    "description": "Um responsável romeno relatou que um drone atingiu o ORIS SOFI perto de Sulina a 18 de dezembro. O local do impacto é controverso; o capitão foi dado como desaparecido.",
+    "description": "Foi reportado um ataque com drone contra o ORIS SOFI perto de Sulina em 18 de dezembro. A associação turca de armadores comunicou depois a morte do capitão.",
     "summary": [
       "O vice-ministro dos Transportes da Roménia afirmou que um drone atingiu o ORIS SOFI perto de Sulina a 18 de dezembro de 2026. Os relatos divergem sobre o local do impacto.",
       "A Autoridade Naval Romena informou que o petroleiro se incendiou. Segundo o seu comunicado de 18 de dezembro, 13 tripulantes estavam em segurança e o comandante estava desaparecido.",
       "A 19 de dezembro, o presidente romeno atribuiu os ataques à Rússia, citando trajetórias de voo que não foram divulgadas nas fontes consultadas.",
       "O responsável romeno pelos serviços de emergência disse que o navio de salvamento SAR APOLLO comunicou que um drone caiu no mar e explodiu nas proximidades durante a operação de salvamento do ORIS SOFI. Não houve relatos de que o SAR APOLLO tenha sido atingido. O local exato é desconhecido.",
-      "A Administração Fluvial do Baixo Danúbio informou que o seu rebocador SULINA 2 recolheu os 13 sobreviventes. Um foi transferido para o SAR APOLLO para receber assistência médica; os outros 12 regressaram no rebocador."
+      "A Administração Fluvial do Baixo Danúbio informou que o seu rebocador SULINA 2 recolheu os 13 sobreviventes. Um foi transferido para o SAR APOLLO para receber assistência médica; os outros 12 regressaram no rebocador.",
+      "A associação turca de armadores comunicou posteriormente a morte do capitão Koray Öztürk. A data, o local e as circunstâncias da recuperação do corpo continuam por verificar."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Responsável romeno relata que drones atingiram mais dois navios perto de Sulina",
@@ -3010,5 +3012,31 @@
       "O Estado-Maior grego refere 3 drones, 3 violações do espaço aéreo nacional e 3 infrações distintas na FIR de Atenas."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Atividade de drones no Egeu · 21 de dezembro de 2026",
+    "description": "O Estado-Maior grego refere 2 drones, 1 violação do espaço aéreo nacional e 3 infrações distintas na FIR de Atenas.",
+    "summary": [
+      "O Estado-Maior grego refere 2 drones, 1 violação do espaço aéreo nacional e 3 infrações distintas na FIR de Atenas."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finlândia abate objeto aéreo não identificado perto de Pyhäjärvi",
+    "description": "As autoridades finlandesas confirmaram uma entrada no espaço aéreo e um abate a 23 de dezembro. O objeto poderá ter sido um drone ou um míssil.",
+    "summary": [
+      "As autoridades finlandesas confirmaram uma entrada no espaço aéreo proveniente da Rússia e um abate perto de Pyhäjärvi, na Ostrobótnia do Norte, a 23 de dezembro. O objeto poderá ter sido um drone ou um míssil; o operador é desconhecido.",
+      "Em 24 de dezembro, a polícia disse à Yle que tinha localizado o objeto. O Ministério do Interior declarou que ponderou emitir um aviso público de perigo, mas não o fez."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea recebe alerta RO-Alert após deteção de alvo aéreo não identificado",
+    "description": "A Roménia comunicou um alvo aéreo perto da Ilha das Serpentes a 23 de dezembro e alertou Tulcea. Não se confirmou que fosse um drone nem que tivesse entrado no país.",
+    "summary": [
+      "O Ministério da Defesa da Roménia comunicou um alvo aéreo perto da Ilha das Serpentes a 23 de dezembro. Foi emitido um alerta RO-Alert para o distrito de Tulcea, que terminou na mesma tarde.",
+      "O ministério não confirmou que se tratasse de um drone, que tivesse entrado no espaço aéreo romeno ou que tivesse ocorrido uma intervenção armada."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

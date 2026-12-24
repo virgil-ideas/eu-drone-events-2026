@@ -323,9 +323,10 @@
       "Libeeria lipu all sõitval LPG-tankeril GAS LISBON toimus Sfântu Gheorghe lähedal Rumeenia majandusvööndis, väljaspool selle territoriaalvetesid, plahvatus ja puhkes tulekahju. Mereamet registreeris hädasignaali 21. juulil kell 00:05 kohaliku aja järgi; see ei ole kontrollitud plahvatuse aeg.",
       "Kaks meeskonnaliiget kirjeldasid kolme drooni öist rünnakut. Nende kirjeldust käsitletakse väitena, mitte relva lõpliku tuvastamisena: drooni tüüpi, kasutatud seadmeid ja laenguid, stardikohta ning käitajat või rahvust ei ole tuvastatud ning droonipõhjust ei ole kinnitatud.",
       "Juhtum on eraldi 24. juuli puistlastilaeva hädaolukorrast ja augustikuisest PROGRESS IV õnnetusest.",
-      "Kõik 17 meeskonnaliiget evakueeriti. Kolm said vigastada; üks neist kolmest suri 23. juulil Tulcea haiglas, ütles Rumeenia tervishoiuministeerium AGERPRES-ile. Filipiinide valitsuse teated kinnitasid surma ja kahe ülejäänud vigastatud meremehe kojujõudmist. Kannatanute saatus ei tee droonipõhjust kindlaks."
+      "Kõik 17 meeskonnaliiget evakueeriti. Kolm said vigastada; üks neist kolmest suri 23. juulil Tulcea haiglas, ütles Rumeenia tervishoiuministeerium AGERPRES-ile. Filipiinide valitsuse teated kinnitasid surma ja kahe ülejäänud vigastatud meremehe kojujõudmist. Kannatanute saatus ei tee droonipõhjust kindlaks.",
+      "Tulcea päästeinspektsioon nimetas SAR APOLLO laevaks, mis evakueeris kõik 17 meeskonnaliiget."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Puistlastilaev Christina B sai Rumeenia lähedal kahjustada; mina või droon lahendamata",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumeenia ametnik teatas droonitabamusest tankerile ORIS SOFI Sulina lähistel",
-    "description": "Rumeenia ametnik teatas, et 18. detsembril tabas droon ORIS SOFI-t Sulina lähistel. Tabamiskoht on vaieldav; kapten teatati kadunuks.",
+    "description": "18. detsembril teatati ORIS SOFI tabamisest drooniga Sulina lähedal. Türgi laevaomanike ühendus teatas hiljem kapteni surmast.",
     "summary": [
       "Rumeenia transpordiministri asetäitja ütles, et droon tabas ORIS SOFI-t Sulina lähistel 18. detsembril 2026. Andmed tabamiskoha kohta erinevad.",
       "Rumeenia merendusamet teatas, et tanker süttis. Ameti 18. detsembri teate järgi oli 13 meeskonnaliiget turvaliselt ja kapten kadunud.",
       "19. detsembril omistas Rumeenia president tabamused Venemaale, viidates lennutrajektooridele, mida vaadatud allikates ei avaldatud.",
       "Rumeenia hädaolukordade ameti juht ütles, et päästelaev SAR APOLLO teatas ORIS SOFI päästeoperatsiooni ajal drooni merre kukkumisest ja plahvatusest laeva lähedal. SAR APOLLO tabamusest ei teatatud. Täpne asukoht pole teada.",
-      "Alam-Doonau jõeameti teatel võttis selle puksiir SULINA 2 pardale kõik 13 ellujäänut. Üks viidi arstiabi saamiseks üle laevale SAR APOLLO; ülejäänud 12 naasid puksiiriga."
+      "Alam-Doonau jõeameti teatel võttis selle puksiir SULINA 2 pardale kõik 13 ellujäänut. Üks viidi arstiabi saamiseks üle laevale SAR APOLLO; ülejäänud 12 naasid puksiiriga.",
+      "Türgi laevaomanike ühendus teatas hiljem kapten Koray Öztürki surmast. Surnukeha leidmise kuupäev, koht ja asjaolud on endiselt kinnitamata."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumeenia ametnik teatas droonitabamustest veel kahel laeval Sulina lähistel",
@@ -3010,5 +3012,31 @@
       "Kreeka kaitseväe peastaap teatas 3 droonist, 3 riigi õhuruumi rikkumisest ja 3 eraldi lennureeglite rikkumisest Ateena FIR-is."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Droonitegevus Egeuse merel · 21. detsember 2026",
+    "description": "Kreeka kaitseväe peastaap teatas 2 droonist, 1 riigi õhuruumi rikkumisest ja 3 eraldi lennureeglite rikkumisest Ateena FIR-is.",
+    "summary": [
+      "Kreeka kaitseväe peastaap teatas 2 droonist, 1 riigi õhuruumi rikkumisest ja 3 eraldi lennureeglite rikkumisest Ateena FIR-is."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Soome tulistas Pyhäjärvi lähedal alla tuvastamata lennuobjekti",
+    "description": "Soome ametivõimud kinnitasid 23. detsembril õhuruumi sisenemist ja allatulistamist. Objekt võis olla droon või rakett.",
+    "summary": [
+      "Soome ametivõimud kinnitasid 23. detsembril Venemaalt Soome õhuruumi sisenemist ja objekti allatulistamist Pyhäjärvi lähedal Põhja-Pohjanmaal. Objekt võis olla droon või rakett; selle käitaja ei ole teada.",
+      "24. detsembril ütles politsei Ylele, et objekt on leitud. Siseministeerium teatas, et kaalus avaliku ohuteate väljastamist, kuid ei teinud seda."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea sai RO-Alerti pärast tuvastamata õhusihtmärgi avastamist",
+    "description": "Rumeenia teatas 23. detsembril õhusihtmärgist Maosaare lähedal ja hoiatas Tulcead. Drooni tuvastamine ja õhuruumi sisenemine on kinnitamata.",
+    "summary": [
+      "Rumeenia kaitseministeerium teatas 23. detsembril õhusihtmärgist Maosaare lähedal. Tulcea maakonnale väljastati RO-Alert, mis lõppes samal pärastlõunal.",
+      "Ministeerium ei kinnitanud, et tegu oli drooniga, et see sisenes Rumeenia õhuruumi või et sihtmärgi vastu kasutati relvi."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

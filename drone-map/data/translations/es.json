@@ -323,9 +323,10 @@
       "El buque cisterna de GLP GAS LISBON, con pabellón de Liberia, sufrió una explosión y un incendio frente a Sfântu Gheorghe, en la ZEE de Rumanía, fuera de sus aguas territoriales. La Autoridad Naval registró la alerta de socorro a las 00:05, hora local, del 21 de julio, que no es la hora verificada de la explosión.",
       "Dos tripulantes describieron un ataque nocturno con tres drones. Su relato se trata como una alegación, no como una identificación definitiva del arma: no se han identificado el tipo de dron, los dispositivos y cargas empleados, el punto de lanzamiento ni el operador o la nacionalidad, y no se ha confirmado una causa por drones.",
       "Es un hecho distinto de la emergencia del granelero del 24 de julio y del siniestro del PROGRESS IV en agosto.",
-      "Los 17 tripulantes fueron evacuados. Tres resultaron heridos; uno de ellos murió el 23 de julio en el hospital de Tulcea, según dijo el Ministerio de Sanidad de Rumanía a AGERPRES. Información del Gobierno filipino corroboró la muerte y el regreso a casa de los otros dos marinos heridos. El balance de víctimas no establece una causa por drones."
+      "Los 17 tripulantes fueron evacuados. Tres resultaron heridos; uno de ellos murió el 23 de julio en el hospital de Tulcea, según dijo el Ministerio de Sanidad de Rumanía a AGERPRES. Información del Gobierno filipino corroboró la muerte y el regreso a casa de los otros dos marinos heridos. El balance de víctimas no establece una causa por drones.",
+      "La inspección de emergencias de Tulcea identificó al SAR APOLLO como el buque que evacuó a los 17 tripulantes."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "El granelero Christina B resulta dañado frente a Rumanía; mina o dron sin resolver",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Un funcionario rumano informa de un impacto de dron en el ORIS SOFI cerca de Sulina",
-    "description": "Un funcionario rumano informó de un impacto de dron en el ORIS SOFI cerca de Sulina el 18 de diciembre. El lugar del impacto es incierto; se informó de que el capitán estaba desaparecido.",
+    "description": "El 18 de diciembre se informó de un ataque con dron contra ORIS SOFI cerca de Sulina. La asociación turca de armadores informó después de la muerte del capitán.",
     "summary": [
       "El viceministro de Transporte de Rumanía dijo que un dron alcanzó al ORIS SOFI cerca de Sulina el 18 de diciembre de 2026. Las versiones difieren sobre el lugar del impacto.",
       "La Autoridad Naval Rumana informó de que el petrolero se incendió. Según su actualización del 18 de diciembre, 13 tripulantes estaban a salvo y el capitán seguía desaparecido.",
       "El 19 de diciembre, el presidente de Rumanía atribuyó los ataques a Rusia y citó trayectorias de vuelo que no se hicieron públicas en las fuentes consultadas.",
       "El responsable rumano de emergencias afirmó que el buque de rescate SAR APOLLO informó de que un dron cayó al mar y explotó cerca del buque durante la operación de rescate del ORIS SOFI. No se informó de ningún impacto en el SAR APOLLO. Se desconoce el lugar exacto.",
-      "La Administración Fluvial del Bajo Danubio informó de que su remolcador SULINA 2 recogió a los 13 supervivientes. Uno fue trasladado al SAR APOLLO para recibir atención médica; los otros 12 regresaron en el remolcador."
+      "La Administración Fluvial del Bajo Danubio informó de que su remolcador SULINA 2 recogió a los 13 supervivientes. Uno fue trasladado al SAR APOLLO para recibir atención médica; los otros 12 regresaron en el remolcador.",
+      "La asociación turca de armadores informó posteriormente de la muerte del capitán Koray Öztürk. La fecha, el lugar y las circunstancias de la recuperación siguen sin verificarse."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Un funcionario rumano informa de impactos de drones en otros dos buques cerca de Sulina",
@@ -3010,5 +3012,31 @@
       "El Estado Mayor griego informa de 3 drones, 3 violaciones del espacio aéreo nacional y 3 infracciones distintas en la FIR de Atenas."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Actividad de drones en el Egeo · 21 de diciembre de 2026",
+    "description": "El Estado Mayor griego informa de 2 drones, 1 violación del espacio aéreo nacional y 3 infracciones distintas en la FIR de Atenas.",
+    "summary": [
+      "El Estado Mayor griego informa de 2 drones, 1 violación del espacio aéreo nacional y 3 infracciones distintas en la FIR de Atenas."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finlandia derriba un objeto aéreo no identificado cerca de Pyhäjärvi",
+    "description": "Las autoridades finlandesas confirmaron una entrada en el espacio aéreo y un derribo el 23 de diciembre. El objeto podría ser un dron o un misil.",
+    "summary": [
+      "Las autoridades finlandesas confirmaron una entrada en su espacio aéreo desde Rusia y un derribo cerca de Pyhäjärvi, en Ostrobotnia del Norte, el 23 de diciembre. El objeto podría ser un dron o un misil; se desconoce su operador.",
+      "El 24 de diciembre, la policía comunicó a Yle que había localizado el objeto. El Ministerio del Interior afirmó que estudió emitir una alerta pública de peligro, pero no lo hizo."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea recibe una alerta RO-Alert tras detectarse un objetivo aéreo no identificado",
+    "description": "Rumanía informó de un objetivo aéreo cerca de la isla de las Serpientes el 23 de diciembre y alertó a Tulcea. No se ha confirmado que fuera un dron ni que entrara en el país.",
+    "summary": [
+      "El Ministerio de Defensa de Rumanía informó de un objetivo aéreo cerca de la isla de las Serpientes el 23 de diciembre. Se emitió una alerta RO-Alert para el distrito de Tulcea, que finalizó esa misma tarde.",
+      "El ministerio no confirmó que se tratara de un dron, que entrara en el espacio aéreo rumano ni que hubiera sido objeto de una intervención armada."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

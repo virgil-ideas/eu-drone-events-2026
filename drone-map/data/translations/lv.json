@@ -323,9 +323,10 @@
       "Zem Libērijas karoga kuģojošajā LPG tankkuģī GAS LISBON notika sprādziens un izcēlās ugunsgrēks pie Sfântu Gheorghe Rumānijas EEZ, ārpus tās teritoriālajiem ūdeņiem. Jūras administrācija avārijas signālu reģistrēja 21. jūlijā plkst. 00:05 pēc vietējā laika; tas nav pārbaudīts sprādziena laiks.",
       "Divi apkalpes locekļi aprakstīja nakts uzbrukumu, ko veica trīs droni. Viņu stāstījums tiek uzskatīts par apgalvojumu, nevis par galīgu ieroča identifikāciju: drona veids, izmantotās ierīces un lādiņi, palaišanas vieta un operators vai valstiskā piederība nav identificēti, un drona cēlonis nav apstiprināts.",
       "Tas ir atsevišķs no beramkravu kuģa ārkārtas situācijas 24. jūlijā un PROGRESS IV negadījuma augustā.",
-      "Visi 17 apkalpes locekļi tika evakuēti. Trīs tika ievainoti; viens no šiem trim nomira 23. jūlijā Tulcea slimnīcā, kā AGERPRES pavēstīja Rumānijas Veselības ministrija. Filipīnu valdības ziņojumi apstiprināja nāvi un abu pārējo ievainoto jūrnieku atgriešanos mājās. Cietušo iznākums nenosaka drona cēloni."
+      "Visi 17 apkalpes locekļi tika evakuēti. Trīs tika ievainoti; viens no šiem trim nomira 23. jūlijā Tulcea slimnīcā, kā AGERPRES pavēstīja Rumānijas Veselības ministrija. Filipīnu valdības ziņojumi apstiprināja nāvi un abu pārējo ievainoto jūrnieku atgriešanos mājās. Cietušo iznākums nenosaka drona cēloni.",
+      "Tulčas ārkārtas situāciju inspekcija norādīja, ka SAR APOLLO evakuēja visus 17 apkalpes locekļus."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Beramkravu kuģis Christina B sabojāts pie Rumānijas; mīna vai drons nav noskaidrots",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumānijas amatpersona ziņo par drona triecienu tankkuģim ORIS SOFI pie Sulinas",
-    "description": "Rumānijas amatpersona ziņoja par drona trāpījumu ORIS SOFI pie Sulinas 18. decembrī. Trāpījuma vieta ir strīdīga; kapteinis tika ziņots kā pazudis.",
+    "description": "18. decembrī ziņots par drona triecienu ORIS SOFI pie Sulinas. Turcijas kuģu īpašnieku asociācija vēlāk paziņoja par kapteiņa nāvi.",
     "summary": [
       "Rumānijas transporta ministra vietnieks sacīja, ka 2026. gada 18. decembrī pie Sulinas drons trāpīja ORIS SOFI. Ziņas par trāpījuma vietu atšķiras.",
       "Rumānijas jūrniecības iestāde paziņoja, ka tankkuģis aizdedzies. Saskaņā ar tās 18. decembra ziņojumu 13 apkalpes locekļi bija drošībā, bet kapteinis bija pazudis.",
       "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojuma trajektorijām, kas pārbaudītajos avotos netika publiskotas.",
       "Rumānijas ārkārtas situāciju dienesta vadītājs sacīja, ka glābšanas kuģis “SAR APOLLO” ziņojis: kuģa “ORIS SOFI” glābšanas operācijas laikā drons iekritis jūrā un netālu eksplodējis. Nav ziņots par trāpījumu kuģim “SAR APOLLO”. Precīza vieta nav zināma.",
-      "Donavas lejteces pārvalde paziņoja, ka tās velkonis “SULINA 2” uzņēma uz klāja visus 13 izglābtos. Vienu pārveda uz “SAR APOLLO”, lai sniegtu medicīnisko palīdzību; pārējie 12 atgriezās ar velkoni."
+      "Donavas lejteces pārvalde paziņoja, ka tās velkonis “SULINA 2” uzņēma uz klāja visus 13 izglābtos. Vienu pārveda uz “SAR APOLLO”, lai sniegtu medicīnisko palīdzību; pārējie 12 atgriezās ar velkoni.",
+      "Turcijas kuģu īpašnieku asociācija vēlāk paziņoja par kapteiņa Koray Öztürk nāvi. Mirstīgo atlieku atrašanas datums, vieta un apstākļi joprojām nav pārbaudīti."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumānijas amatpersona ziņo, ka pie Sulinas droni trāpījuši vēl diviem kuģiem",
@@ -3010,5 +3012,31 @@
       "Grieķijas ģenerālštābs ziņo par 3 droniem, 3 valsts gaisa telpas pārkāpumiem un 3 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Dronu aktivitāte Egejas jūrā · 2026. gada 21. decembris",
+    "description": "Grieķijas ģenerālštābs ziņo par 2 droniem, 1 valsts gaisa telpas pārkāpumu un 3 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR.",
+    "summary": [
+      "Grieķijas ģenerālštābs ziņo par 2 droniem, 1 valsts gaisa telpas pārkāpumu un 3 atsevišķiem lidojumu noteikumu pārkāpumiem Atēnu FIR."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Somija notriec neidentificētu lidojošu objektu pie Pyhäjärvi",
+    "description": "Somijas iestādes apstiprināja ielidošanu gaisa telpā un notriekšanu 23. decembrī. Objekts varēja būt drons vai raķete.",
+    "summary": [
+      "Somijas iestādes apstiprināja, ka 23. decembrī objekts no Krievijas ielidoja Somijas gaisa telpā un tika notriekts pie Pyhäjärvi Ziemeļpohjanmā. Objekts varēja būt drons vai raķete; tā operators nav zināms.",
+      "24. decembrī policija pavēstīja Yle, ka objekts ir atrasts. Iekšlietu ministrija pavēstīja, ka apsvēra iespēju izplatīt publisku brīdinājumu par apdraudējumu, tomēr to neizplatīja."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulčā izsludina RO-Alert pēc neidentificēta gaisa mērķa konstatēšanas",
+    "description": "Rumānija 23. decembrī ziņoja par gaisa mērķi Čūsku salas tuvumā un izplatīja brīdinājumu Tulčā. Nav apstiprināts, ka tas bija drons vai ka tas ielidoja gaisa telpā.",
+    "summary": [
+      "Rumānijas Aizsardzības ministrija 23. decembrī ziņoja par gaisa mērķi Čūsku salas tuvumā. Tulčas apriņķī tika izsludināts RO-Alert, kas beidzās tajā pašā pēcpusdienā.",
+      "Ministrija neapstiprināja, ka mērķis bija drons, ka tas ielidoja Rumānijas gaisa telpā vai ka pret to tika lietoti ieroči."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

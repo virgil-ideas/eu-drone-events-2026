@@ -323,9 +323,10 @@
       "Det Liberiaflaggade LPG-tankfartyget GAS LISBON drabbades av en explosion och brand utanför Sfântu Gheorghe i Rumäniens EEZ, utanför landets territorialvatten. Sjöfartsmyndigheten loggade nödlarmet klockan 00:05 lokal tid den 21 juli, vilket inte är den verifierade tidpunkten för explosionen.",
       "Två besättningsmedlemmar beskrev ett nattligt angrepp av tre drönare. Deras redogörelse behandlas som en anklagelse, inte som en slutgiltig identifiering av vapnet: drönartypen, de anordningar och laddningar som användes, startplatsen och operatören eller nationaliteten har inte identifierats, och en drönarorsak har inte bekräftats.",
       "Detta är skilt från nödläget för bulkfartyget den 24 juli och från PROGRESS IV-haveriet i augusti.",
-      "Alla 17 i besättningen evakuerades. Tre skadades; en av dessa tre dog den 23 juli på sjukhuset i Tulcea, sade Rumäniens hälsoministerium till AGERPRES. Rapportering från den filippinska regeringen styrkte dödsfallet och att de två andra skadade sjömännen hade återvänt hem. Utfallet i fråga om offer fastställer inte någon drönarorsak."
+      "Alla 17 i besättningen evakuerades. Tre skadades; en av dessa tre dog den 23 juli på sjukhuset i Tulcea, sade Rumäniens hälsoministerium till AGERPRES. Rapportering från den filippinska regeringen styrkte dödsfallet och att de två andra skadade sjömännen hade återvänt hem. Utfallet i fråga om offer fastställer inte någon drönarorsak.",
+      "Räddningsinspektoratet i Tulcea identifierade SAR APOLLO som fartyget som evakuerade alla 17 besättningsmedlemmar."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Bulkfartyget Christina B skadat utanför Rumänien; mina eller drönare olöst",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumänsk företrädare uppger att en drönare träffade ORIS SOFI nära Sulina",
-    "description": "En rumänsk tjänsteman uppgav att en drönare träffade ORIS SOFI nära Sulina den 18 december. Platsen för träffen är omtvistad och kaptenen rapporterades saknad.",
+    "description": "En drönarattack mot ORIS SOFI nära Sulina rapporterades den 18 december. Turkiska redarföreningen rapporterade senare att kaptenen avlidit.",
     "summary": [
       "Rumäniens biträdande transportminister uppgav att en drönare träffade ORIS SOFI nära Sulina den 18 december 2026. Uppgifterna om träffplatsen går isär.",
       "Den rumänska sjöfartsmyndigheten uppgav att tankfartyget började brinna. Enligt uppdateringen den 18 december var 13 besättningsmedlemmar i säkerhet och kaptenen saknades.",
       "Den 19 december tillskrev Rumäniens president Ryssland attackerna och hänvisade till flygspår som inte offentliggjorts i de granskade källorna.",
       "Chefen för Rumäniens räddningstjänst sade att räddningsfartyget SAR APOLLO rapporterade att en drönare föll i havet och exploderade i närheten under räddningsinsatsen för ORIS SOFI. Det finns inga uppgifter om att SAR APOLLO träffades. Den exakta platsen är okänd.",
-      "Nedre Donaus flodförvaltning uppgav att dess bogserbåt SULINA 2 tog ombord alla 13 överlevande. En fördes över till SAR APOLLO för vård; de övriga 12 återvände med bogserbåten."
+      "Nedre Donaus flodförvaltning uppgav att dess bogserbåt SULINA 2 tog ombord alla 13 överlevande. En fördes över till SAR APOLLO för vård; de övriga 12 återvände med bogserbåten.",
+      "Turkiska redarföreningen rapporterade därefter att kapten Koray Öztürk avlidit. Datum, plats och omständigheter för bärgningen är fortfarande obekräftade."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumänsk tjänsteman uppger att drönare träffat ytterligare två fartyg nära Sulina",
@@ -3010,5 +3012,31 @@
       "Greklands försvarsstab rapporterar 3 drönare, 3 kränkningar av det nationella luftrummet och 3 separata regelöverträdelser i Atens FIR."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Drönaraktivitet i Egeiska havet · 21 december 2026",
+    "description": "Greklands försvarsstab rapporterar 2 drönare, 1 kränkning av det nationella luftrummet och 3 separata regelöverträdelser i Atens FIR.",
+    "summary": [
+      "Greklands försvarsstab rapporterar 2 drönare, 1 kränkning av det nationella luftrummet och 3 separata regelöverträdelser i Atens FIR."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finland skjuter ned oidentifierat flygande föremål nära Pyhäjärvi",
+    "description": "Finländska myndigheter bekräftade ett intrång i luftrummet och en nedskjutning den 23 december. Föremålet kan ha varit en drönare eller robot.",
+    "summary": [
+      "Finländska myndigheter bekräftade den 23 december ett intrång i luftrummet från Ryssland och en nedskjutning nära Pyhäjärvi i Norra Österbotten. Föremålet kan ha varit en drönare eller robot; operatören är okänd.",
+      "Den 24 december berättade polisen för Yle att föremålet hade lokaliserats. Inrikesministeriet uppgav att det övervägde att utfärda ett offentligt varningsmeddelande men avstod."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcea får RO-Alert efter att ett oidentifierat luftmål upptäckts",
+    "description": "Rumänien rapporterade ett luftmål nära Ormön den 23 december och utfärdade en varning för Tulcea. Det är obekräftat om det var en drönare eller om den gjorde intrång.",
+    "summary": [
+      "Rumäniens försvarsministerium rapporterade ett luftmål nära Ormön den 23 december. Ett RO-Alert utfärdades för länet Tulcea och upphörde samma eftermiddag.",
+      "Ministeriet bekräftade varken att målet var en drönare, att det hade trängt in i rumänskt luftrum eller att det hade bekämpats."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

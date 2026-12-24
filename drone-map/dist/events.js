@@ -2654,17 +2654,18 @@ window.DRONE_DATA = {
       "payload": "Explosions reported; device type and charges unidentified",
       "impact": "Vessel badly damaged. All 17 crew were evacuated. Three were injured; one of those three died on 23 July in Tulcea hospital, Romania’s Health Ministry told AGERPRES. Philippine government reporting corroborated the death and the return home of the other two injured seafarers. The casualty outcome does not establish a drone cause.",
       "casualties": true,
-      "response": "Romania’s Naval Authority confirmed all 17 crew evacuated from life rafts, including three taken for treatment.",
+      "response": "Romania’s Naval Authority confirmed all 17 crew evacuated from life rafts, including three taken for treatment. The Tulcea emergency inspectorate later reported that SAR APOLLO evacuated all 17 and a separate ISU boat supported the medical transfer.",
       "uncertainty": "Eyewitness drone account retained as an allegation, not a final weapon identification.",
       "deduplication": "Distinct from 24 July bulk-carrier emergency E034 and August Progress IV E053. Not three separate incidents merely because crew reported three drones.",
       "provenance": "Prior research; relevant event source rechecked during export",
-      "sourceReferences": "[S57][S57]; [U471][U471]; [U472][U472]; [U473][U473]; [U474][U474]",
+      "sourceReferences": "[S57][S57]; [U471][U471]; [U472][U472]; [U473][U473]; [U474][U474]; [U630][U630]",
       "sources": [
         "S57",
         "U471",
         "U472",
         "U473",
-        "U474"
+        "U474",
+        "U630"
       ],
       "startDate": "2026-07-21",
       "title": "Off Sfântu Gheorghe · GAS LISBON",
@@ -14108,13 +14109,13 @@ window.DRONE_DATA = {
       "route": "No verified drone route.",
       "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred. Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
       "payload": "Unknown; the reported fire does not establish an explosive payload.",
-      "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update. Tulcea’s hospital director identified the person transferred for care as the chief engineer; the exam found no bodily injury.",
+      "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update. Tulcea’s hospital director identified the person transferred for care as the chief engineer; the exam found no bodily injury. The Turkish Shipowners Association subsequently reported the death of Captain Koray Öztürk in a statement public by 21 December.",
       "response": "The Lower Danube River Administration said its SULINA 2 tug took aboard the 13 rescued sailors in a joint operation with ARSVOM. One transferred to SAR APOLLO for urgent medical assistance, and the other 12 returned to Sulina on the tug. Romanian authorities also searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep clear of the anchored tanker.",
-      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources. Panama relayed a preliminary Romanian location report, not independent impact evidence. The shipowner, quoted on 21 December without a date for its statement, also reported the captain missing; no later confirmed outcome was found.",
+      "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources. Panama relayed a preliminary Romanian location report, not independent impact evidence. The ship manager reported the captain missing on 19 December, as quoted by Shipping Telegraph on 21 December. The later Turkish Shipowners Association statement reports his death; the recovery date, location and circumstances remain unverified in named rescue, flag-state or operator statements.",
       "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows. The separate reported detonation at sea is recorded with this rescue, without an additional event row.",
       "provenance": "Reviewed updated Reuters report and ANR statements reproduced by News.ro on 18 December.",
       "classificationNote": "Strike reflects the named official’s reported drone impact; fire is not coded as an explosion. Romania is the reporting and rescue association, not a confirmed territorial-water impact. A separate reported explosion nearby during rescue is response context, not a fourth ship hit or an additional strike location.",
-      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]; [U622][U622]; [U624][U624]; [U625][U625]; [U626][U626]",
+      "sourceReferences": "[U602][U602]; [U603][U603]; [U604][U604]; [U606][U606]; [U612][U612]; [U613][U613]; [U622][U622]; [U624][U624]; [U625][U625]; [U626][U626]; [U627][U627]; [U628][U628]; [U629][U629]",
       "sources": [
         "U602",
         "U603",
@@ -14125,7 +14126,10 @@ window.DRONE_DATA = {
         "U622",
         "U624",
         "U625",
-        "U626"
+        "U626",
+        "U627",
+        "U628",
+        "U629"
       ],
       "casualties": true,
       "page": "events/2026-12-18-oris-sofi-reported-drone-strike-sulina-romania/"
@@ -14399,18 +14403,153 @@ window.DRONE_DATA = {
       "payload": "Not established.",
       "impact": "No harm reported in the reviewed coverage.",
       "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
-      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks. Earlier press figures were 2 UAVs, 1 national-airspace violation and 2 FIR infringements; the directly reviewed HNDGS table supersedes those figures.",
       "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
       "provenance": "HNDGS December 2026 Greek edition, 20 December row directly reviewed on 22 December.",
       "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
       "reported_UAVs": 3,
       "reported_airspace_violations": 3,
       "reported_FIR_infractions": 3,
+      "sourceReferences": "[U573][U573]; [U631][U631]",
+      "sources": [
+        "U573",
+        "U631"
+      ],
+      "page": "events/2026-12-20-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N276",
+      "title": "Aegean · 21 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-21",
+      "dateLabel": "21 December 2026",
+      "dateBasis": "Greek local date in the HNDGS monthly table, directly read on 23 December.",
+      "countries": "Greece",
+      "location": "Central and southeastern Aegean, per the HNDGS archive.",
+      "status": "Greek military daily figures in the HNDGS archive",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "2 UAVs; all aircraft listed that day were UAVs.",
+      "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+      "route": "Not established.",
+      "circumstances": "HNDGS reports 2 UAVs, 1 national-airspace violation and 3 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "HNDGS December 2026 Greek edition, 21 December row directly reviewed on 23 December.",
+      "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+      "reported_UAVs": 2,
+      "reported_airspace_violations": 1,
+      "reported_FIR_infractions": 3,
       "sourceReferences": "[U573][U573]",
       "sources": [
         "U573"
       ],
-      "page": "events/2026-12-20-reported-aegean-uav-activity-greece/"
+      "page": "events/2026-12-21-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N277",
+      "title": "Pyhäjärvi · unidentified aerial object shot down",
+      "recordClass": "candidate",
+      "recordType": "unidentified_aerial_object_shootdown",
+      "startDate": "2026-12-23",
+      "dateLabel": "23 December 2026",
+      "dateBasis": "Finnish local date of the confirmed crossing and shoot-down; police search continued on 24 December.",
+      "countries": "Finland",
+      "location": "Pyhäjärvi municipality, North Ostrobothnia; approximate regional reference.",
+      "status": "Confirmed airspace entry and shoot-down; drone identification pending",
+      "categories": "Airspace entry; shoot-down; investigation",
+      "category": "shotdown",
+      "stages": [
+        "shotdown",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 63.68,
+          "lng": 25.98,
+          "precision": "region",
+          "label": "Pyhäjärvi municipality — approximate regional reference"
+        }
+      ],
+      "positionNote": "Municipality reference, not an exact interception point, debris location or route.",
+      "vehicle": "One unidentified aerial object; Finnish authorities said it could be a drone or missile.",
+      "attribution": "Entered from Russian airspace according to the Finnish Defence Forces; operator, launch origin, intent and intended target not established.",
+      "route": "Cross-border entry reported; exact route not independently established.",
+      "circumstances": "Finnish Defence Forces reported that one object crossed into Finnish airspace from Russia and was shot down.",
+      "payload": "Unknown.",
+      "impact": "No injuries or damage established in the reviewed statements.",
+      "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment.",
+      "uncertainty": "Object identity and operator remain unknown; a crossing from Russian airspace does not establish Russian operation. Police reported locating the object on 24 December, not its removal or technical identification.",
+      "deduplication": "One episode, distinct from E010 in Parikkala; not a confirmed drone incursion or attack.",
+      "provenance": "Finnish Defence Forces public briefing reported by Yle, police bulletin and 24 December police discovery update.",
+      "classificationNote": "Purple marks confirmed shoot-down of unidentified aerial object. Candidate pending drone identification.",
+      "sourceReferences": "[U632][U632]; [U633][U633]; [U634][U634]; [U642][U642]",
+      "sources": [
+        "U632",
+        "U633",
+        "U634",
+        "U642"
+      ],
+      "page": "events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/"
+    },
+    {
+      "id": "N278",
+      "title": "Tulcea · RO-Alert after unidentified aerial target",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-23",
+      "dateLabel": "23 December 2026",
+      "dateBasis": "Romanian local date of the ministry-reported warning.",
+      "countries": "Romania",
+      "location": "Tulcea County warning area; aerial target reported near Snake Island, jurisdiction not established.",
+      "status": "Confirmed civil-protection warning; drone identity and Romanian entry unconfirmed",
+      "categories": "Civil-protection alert; aerial target detected",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.15,
+          "lng": 29.35,
+          "precision": "region",
+          "label": "Tulcea warning area — broad reference"
+        }
+      ],
+      "positionNote": "Broad warning-area reference, not radar target position or entry point.",
+      "vehicle": "One unidentified aerial target reported.",
+      "attribution": "Unknown operator, origin, intent and target.",
+      "route": "No crossing or route established.",
+      "circumstances": "MApN reported detection of an aerial target near Snake Island and issuance of a RO-Alert in Tulcea County.",
+      "payload": "Unknown.",
+      "impact": "Civil-protection warning; no damage, injuries or debris reported in reviewed statements.",
+      "response": "Aircraft dispatched to monitor; warning issued and ended the same afternoon.",
+      "uncertainty": "No confirmed drone identification, Romanian entry or engagement in the ministry account. All-clear does not establish whether a crossing occurred.",
+      "deduplication": "One dated warning, separate from the earlier Tulcea episodes; not a drone incursion or strike count.",
+      "provenance": "MApN statement and update relayed by AGERPRES and Digi24, not separate independent sightings.",
+      "classificationNote": "Alert only; no confirmed drone or national-airspace entry.",
+      "sourceReferences": "[U635][U635]; [U636][U636]",
+      "sources": [
+        "U635",
+        "U636"
+      ],
+      "page": "events/2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania/"
     }
   ],
   "contexts": [
@@ -14463,23 +14602,23 @@ window.DRONE_DATA = {
     },
     {
       "id": "A003",
-      "dateLabel": "2026 year to date; dashboard updated 2026-12-02",
-      "dateBasis": "Romanian MApN dashboard dated 2 December, read 4 December.",
+      "dateLabel": "2026 year to date; dashboard updated 2026-12-20",
+      "dateBasis": "Romanian MApN dashboard dated 20 December, read 24 December.",
       "countries": "Romania",
       "location": "MApN official national dashboard; categories defined by the ministry",
       "status": "Official overlapping counters — NOT additive",
       "categories": "Near-border attacks; scrambles; unauthorized access; shoot-downs; fragments; separate mine counter",
-      "vehicle": "2026 dashboard: 124 near-border attacks; 101 situations involving aircraft scrambles; 39 unauthorized entries; 6 downed drones; 44 drone/fragment cases; 2 naval mines",
+      "vehicle": "2026 dashboard: 131 near-border attacks; 117 situations involving aircraft scrambles; 43 unauthorized national air/maritime entries; 7 shoot-down situations; 44 drone/fragment cases; 2 naval mines.",
       "attribution": "Different populations: nearby attacks, responses, airspace incidents and recoveries",
       "route": "Not an event-by-event route dataset",
-      "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase.",
+      "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase. The 20 December dashboard lists the updated 2026 values above; categories overlap and the dashboard does not independently establish any new dated event.",
       "payload": "Not reported",
       "impact": "Not reported",
       "response": "MApN operational/recovery categories.",
       "uncertainty": "Overlapping ministry-specific populations, not additive incident totals. Historical display discrepancy remains unresolved. Counter changes alone do not identify individual occurrences or operators.",
       "deduplication": "All categories overlap. Mine counter is not a drone count. Do not total counters or use them to replace the incident register.",
       "provenance": "A003 refreshed on 2026-10-19 against the MApN dashboard updated 17 October (U074). Earlier snapshots remain documented in the original research and Git history (S62, U016, U020 and U027). Current dashboard and bulletin 339 reviewed 21 October (U100–U101), retaining earlier snapshots as dated history. Current dashboard rechecked 24 October (U154); prior snapshots preserved. The 23 November Romanian and English dashboards were checked on 24 November; the 17 November snapshot remains in the source register. English dashboard dated 24 November read on 26 November; previous dated source entries retained. Romanian dashboard dated 2 December reviewed on 4 December.",
-      "sourceReferences": "[S62][S62]; [U016][U016]; [U020][U020]; [U026][U026]; [U027][U027]; [U074][U074]; [U100][U100]; [U101][U101]; [U154][U154]; [U270][U270]; [U280][U280]; [U290][U290]; [U307][U307]; [U322][U322]; [U377][U377]; [U451][U451]; [U489][U489]; [U541][U541]",
+      "sourceReferences": "[S62][S62]; [U016][U016]; [U020][U020]; [U026][U026]; [U027][U027]; [U074][U074]; [U100][U100]; [U101][U101]; [U154][U154]; [U270][U270]; [U280][U280]; [U290][U290]; [U307][U307]; [U322][U322]; [U377][U377]; [U451][U451]; [U489][U489]; [U541][U541]; [U641][U641]",
       "sources": [
         "S62",
         "U016",
@@ -14498,7 +14637,8 @@ window.DRONE_DATA = {
         "U377",
         "U451",
         "U489",
-        "U541"
+        "U541",
+        "U641"
       ]
     },
     {
@@ -14598,15 +14738,16 @@ window.DRONE_DATA = {
       "vehicle": "Cyprus alleged 626 mixed airspace/FIR violations, including 203 involving Turkish military UAVs; another 33 maritime violations were reported separately.",
       "status": "Cypriot aggregate allegations — NOT additive or independently UN verified",
       "attribution": "Turkish military involvement as alleged by Cyprus's permanent representative; circulation by the UN is not UN verification. In a 2 November letter transmitted by Türkiye, Turkish Cypriot representative Murat Soysal rejected Cyprus’s airspace and jurisdiction allegations.",
-      "uncertainty": "A Greek reproduction gives UAV subtotals of 100 in annex I and 103 in annex II. The reproduction repeats June in the second heading and the English annex was not obtained; no definitive monthly split or individual dates and tracks are established. The 203 mixed airspace/FIR allegations are not unique UAVs or independently verified sovereign-airspace incursions. The rebuttal does not provide an incident-by-incident tally.",
+      "uncertainty": "The original English annex also repeats June in Annex II; UAV subtotals are 100 in Annex I and 103 in Annex II. No definitive July split or independently verified individual tracks. The 203 mixed airspace/FIR allegations are not unique UAVs or independently verified sovereign-airspace incursions. The rebuttal does not provide an incident-by-incident tally.",
       "deduplication": "Different period from NA002; may overlap NA003. These mixed-category totals are not additional drone events. October publication does not date the flights to October.",
-      "sourceReferences": "[U090][U090]; [U399][U399]; [U510][U510]",
+      "sourceReferences": "[U090][U090]; [U399][U399]; [U510][U510]; [U638][U638]",
       "sources": [
         "U090",
         "U399",
-        "U510"
+        "U510",
+        "U638"
       ],
-      "provenance": "Added from the CNA report published 12 October and read 19 October 2026."
+      "provenance": "Original English UN-circulated letter and annexes directly read 23 December 2026; earlier CNA reporting and reproduction retained."
     },
     {
       "id": "NA006",
@@ -14615,12 +14756,13 @@ window.DRONE_DATA = {
       "vehicle": "Cyprus alleged 520 mixed aerial violations, including 103 UAV-related; 23 naval violations reported separately.",
       "status": "Cypriot aggregate allegations — NOT additive or independently UN verified",
       "attribution": "Turkish military involvement as alleged by Cyprus; reporting the complaint is not independent verification.",
-      "uncertainty": "Original letter and individual annex entries not obtained. Mixed sovereign-airspace/FIR figures do not establish 103 distinct UAVs or 103 independently verified sovereign-airspace entries.",
+      "uncertainty": "Original English letter and annexes directly reviewed; March 14, April 35 and May 54 UAV-related allegations sum to 103. Mixed sovereign-airspace/FIR figures do not establish 103 distinct UAVs or independently verified sovereign-airspace entries.",
       "deduplication": "Fills the period between NA002 and NA005 as non-additive attributed context, not new mapped events. May overlap NA003. Publication date is not occurrence date.",
-      "sourceReferences": "[U326][U326]; [U327][U327]",
+      "sourceReferences": "[U326][U326]; [U327][U327]; [U637][U637]",
       "sources": [
         "U326",
-        "U327"
+        "U327",
+        "U637"
       ]
     },
     {
@@ -14721,6 +14863,21 @@ window.DRONE_DATA = {
       "sources": [
         "U535",
         "U540"
+      ]
+    },
+    {
+      "id": "NA013",
+      "dateLabel": "21 December 2026; reported 23 December",
+      "countries": "Cyprus (offshore; jurisdiction unspecified)",
+      "status": "Non-additive technical accident context — not a verified incursion",
+      "vehicle": "Unarmed RAF uncrewed aircraft.",
+      "attribution": "RAF spokesperson confirmed a technical fault and controlled descent into the sea off Cyprus.",
+      "uncertainty": "Exact location and jurisdiction not disclosed; no unauthorized EU entry or hostile activity established. Recovery operation underway, not completed in the reviewed statement.",
+      "deduplication": "One offshore technical accident, outside qualifying map counts. No new foreign-drone incursion, crash due to attack or recovery inferred.",
+      "sourceReferences": "[U639][U639]; [U640][U640]",
+      "sources": [
+        "U639",
+        "U640"
       ]
     }
   ],
@@ -19656,7 +19813,7 @@ window.DRONE_DATA = {
       "title": "Cyprus letter A/81/406–S/2026/772, annexes I and II",
       "url": "https://www.militaire.gr/i-epistoli-tis-kyproy-ston-gg-toy-oie-gia-tis-tourkikes-paraviaseis-oso-emeis-vlepoyme-aeraki-sto-aigaio/",
       "dateLabel": "October 2026; UN circulation 2 October",
-      "audit": "Reproduced annex I lists 44 TB-2, 45 ANKA, 2 AKINCI, 5 AKSUNGUR and 4 unknown (100); annex II lists 37, 54, 2, 3 and 7 (103). Second heading repeats June in the reproduction; the English original was not obtained, so no definitive month split."
+      "audit": "Greek reproduction of the original Cypriot letter. Annex I and II UAV subtotals are 100 and 103 respectively; the original English annex now reviewed (U638) also repeats June in the second heading. No definitive month split."
     },
     "U511": {
       "id": "U511",
@@ -20577,9 +20734,137 @@ window.DRONE_DATA = {
       "url": "https://www.rivieramm.com/news-content-hub/chemical-tanker-captain-missing-after-black-sea-drone-strike-as-romania-accuses-russia-of-attacks-90932",
       "dateLabel": "21 December 2026",
       "audit": "Riviera quotes the shipowner confirming the drone strike and stating the captain remained missing at the time of its statement. The date of the underlying owner statement is not supplied."
+    },
+    "U627": {
+      "id": "U627",
+      "publisher": "Türk Armatörler Birliği (Turkish Shipowners Association)",
+      "title": "Association reports the death of ORIS SOFI captain Koray Öztürk",
+      "url": "https://tr.linkedin.com/posts/turkarmatorlerbirligi_karadeni%CC%87zde-3-ti%CC%87caret-gemi%CC%87si%CC%87ne-y%C3%B6neli%CC%87k-yapilan-activity-7540825872832819200-aw80",
+      "dateLabel": "Public by 21 December 2026",
+      "audit": "Original association statement directly read on 22 and 23 December; reports death and offers condolences. It is not a rescue or flag-state statement and supplies no recovery date, location or circumstances."
+    },
+    "U628": {
+      "id": "U628",
+      "publisher": "Deniz Bülten",
+      "title": "Turkish Shipowners Association condemns Black Sea attacks and reports captain’s death",
+      "url": "https://www.denizbulten.com/turk-armatorler-birliginden-karadenizdeki-saldirilara-kinama-63322h.htm",
+      "dateLabel": "21 December 2026",
+      "audit": "Dated trade-press reproduction of the association’s statement; same evidence, not independent confirmation."
+    },
+    "U629": {
+      "id": "U629",
+      "publisher": "Shipping Telegraph",
+      "title": "Oris Maritime statement reported on 21 December",
+      "url": "https://shippingtelegraph.com/shipping-reports/master-missing-from-burning-tanker-that-was-hit-by-drone-in-black-sea/",
+      "dateLabel": "21 December 2026",
+      "audit": "Dates the commercial ship manager’s missing-captain statement to Saturday 19 December, rather than the article publication date."
+    },
+    "U630": {
+      "id": "U630",
+      "publisher": "Inspectoratul pentru Situații de Urgență Delta Tulcea",
+      "title": "Rescue of GAS LISBON crew in the Black Sea on 21 July",
+      "url": "https://isutl.igsu.ro/stiri-locale/interventie-pentru-salvarea-echipajului-unei-nave-comerciale-aflate-in-dificultate-in-marea-neagra-21.07.2026-469",
+      "dateLabel": "10 August 2026",
+      "audit": "Original emergency-services account confirms that SAR APOLLO evacuated all 17 sailors and ISU supported medical transfer. Does not establish a drone cause. The account was published retrospectively."
+    },
+    "U631": {
+      "id": "U631",
+      "publisher": "Veteranos",
+      "title": "Earlier Greek military daily figures for 20 December",
+      "url": "https://veteranos.gr/dyo-tourkika-uav-sto-aigaio-paravaseis-kai-paraviasi-tou-ellinikou-enaeriou-chorou/",
+      "dateLabel": "20 December 2026",
+      "audit": "Earlier press account of 2 UAVs, 1 national-airspace violation and 2 separate Athens FIR infringements; same date and northeastern/central Aegean region. Later directly reviewed HNDGS archive is used; no duplicate."
+    },
+    "U632": {
+      "id": "U632",
+      "publisher": "Yle",
+      "title": "What is known about the object shot down at Pyhäjärvi",
+      "url": "https://yle.fi/a/74-20263933",
+      "dateLabel": "23 December 2026",
+      "audit": "Defence Forces briefing confirms one crossing from Russian airspace and shoot-down; identity remains drone or missile. Interior Ministry official confirms decision not to issue public danger bulletin."
+    },
+    "U633": {
+      "id": "U633",
+      "publisher": "Oulu Police Department",
+      "title": "Police search for the object shot down by the Defence Forces at Pyhäjärvi",
+      "url": "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+      "dateLabel": "23 December 2026; updated 24 December",
+      "audit": "Official police bulletin confirms ongoing search in cooperation with Defence Forces; no confirmed recovery or identification in updated notice."
+    },
+    "U634": {
+      "id": "U634",
+      "publisher": "Yle",
+      "title": "Police overnight search update",
+      "url": "https://yle.fi/a/74-20263911/64-3-316444",
+      "dateLabel": "24 December 2026",
+      "audit": "Quotes Oulu police on overnight search without a confirmed find at that earlier stage. Later update on the same live page confirms police located the object on 24 December; see U642."
+    },
+    "U635": {
+      "id": "U635",
+      "publisher": "AGERPRES, relaying MApN",
+      "title": "Tulcea warning after aerial target near Snake Island",
+      "url": "https://agerpres.ro/social/2026/12/23/update-mapn-drona-aeriana---detectata-in-vecinatatea-insulei-erpilor-alerta-a-incetat-la-ora-15-03--1625113",
+      "dateLabel": "23 December 2026",
+      "audit": "Article body relays ministry statement on unidentified aerial target; headline uses drone but body does not establish identification or Romanian entry. Warning and all-clear reported."
+    },
+    "U636": {
+      "id": "U636",
+      "publisher": "Digi24, quoting MApN",
+      "title": "Air alert after aerial target near Snake Island",
+      "url": "https://www.digi24.ro/stiri/actualitate/evenimente/alerta-in-apropiere-de-insula-serpilor-tinta-aeriana-detectata-avioane-f-16-turce-mobilizate-de-urgenta-de-la-fetesti-4092485",
+      "dateLabel": "23 December 2026",
+      "audit": "Quotes same ministry report; warning and all-clear confirmed, no independent identity or entry evidence."
+    },
+    "U637": {
+      "id": "U637",
+      "publisher": "Permanent Representative of Cyprus to the United Nations",
+      "title": "A/80/772–S/2026/510, original English letter and annexes",
+      "url": "https://digitallibrary.un.org/record/4120082/files/A_80_772--S_2026_510-EN.pdf",
+      "dateLabel": "June 2026",
+      "audit": "Original PDF directly read 23 December. Cover: 520 mixed airspace/FIR allegations including 103 UAV-related, 23 separate naval allegations. Annex UAV subtotals March 14, April 35, May 54. Not independent UN verification."
+    },
+    "U638": {
+      "id": "U638",
+      "publisher": "Permanent Representative of Cyprus to the United Nations",
+      "title": "A/81/406–S/2026/772, original English letter and annexes",
+      "url": "https://digitallibrary.un.org/record/4129914/files/A_81_406--S_2026_772-EN.pdf",
+      "dateLabel": "29 September 2026; circulated 2 October",
+      "audit": "Original PDF directly read 23 December. Cover: 626 mixed airspace/FIR allegations including 203 UAV-related, 33 separate maritime allegations. Annex totals 100 and 103; Annex II repeats June heading in original English text. No definitive July split."
+    },
+    "U639": {
+      "id": "U639",
+      "publisher": "Cyprus Mail, quoting RAF spokesperson",
+      "title": "Uncrewed RAF aircraft makes controlled descent off Cyprus",
+      "url": "https://www.cyprus-mail.com/2026/12/23/raf-protector-drone-ditches-into-sea-off-cyprus-following-technical-fault",
+      "dateLabel": "23 December 2026",
+      "audit": "RAF spokesperson confirms technical fault, controlled descent and recovery operation underway. Jurisdiction not disclosed; no indication of hostile activity. Occurrence date in separate report."
+    },
+    "U640": {
+      "id": "U640",
+      "publisher": "UK Defence Journal",
+      "title": "RAF drone ditches at sea off Cyprus",
+      "url": "https://ukdefencejournal.org.uk/raf-protector-drone-ditches-in-sea-off-cyprus/",
+      "dateLabel": "23 December 2026",
+      "audit": "Reports 21 December occurrence. No unauthorized entry or precise jurisdiction established."
+    },
+    "U641": {
+      "id": "U641",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Drone and naval mine situation dashboard — 20 December snapshot",
+      "url": "https://www.mapn.ro/",
+      "dateLabel": "Updated 20 December 2026; read 24 December",
+      "audit": "Official 2026 table: 131 near-border attacks, 117 aircraft-response situations, 43 unauthorized national air/maritime entries, 7 shoot-down situations, 44 drone/fragment cases and 2 naval mines. Overlapping categories, not dated events."
+    },
+    "U642": {
+      "id": "U642",
+      "publisher": "Yle, citing Oulu police",
+      "title": "Police: object shot down near Pyhäjärvi found",
+      "url": "https://yle.fi/a/74-20263956",
+      "dateLabel": "24 December 2026",
+      "audit": "Police confirmed finding the object and securing the area. No confirmation of removal, identity or operator; same incident as 23 December shoot-down. Corroborated by later update in U634 live article."
     }
   },
-  "cutoff": "2026-12-20",
+  "cutoff": "2026-12-23",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

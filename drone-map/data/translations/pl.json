@@ -323,9 +323,10 @@
       "Na gazowcu LPG GAS LISBON pod banderą Liberii doszło do eksplozji i pożaru koło Sfântu Gheorghe w wyłącznej strefie ekonomicznej Rumunii, poza jej wodami terytorialnymi. Urząd Morski zarejestrował alarm o niebezpieczeństwie o 00:05 czasu lokalnego 21 lipca; nie jest to zweryfikowany czas eksplozji.",
       "Dwóch członków załogi opisało nocny atak trzech dronów. Ich relację traktuje się jako zarzut, a nie ostateczną identyfikację broni: typu drona, użytych urządzeń i ładunków, miejsca startu oraz operatora lub narodowości nie zidentyfikowano, a przyczyny w postaci drona nie potwierdzono.",
       "Jest to odrębne od sytuacji awaryjnej masowca 24 lipca i od sierpniowego wypadku PROGRESS IV.",
-      "Wszystkich 17 członków załogi ewakuowano. Trzy osoby zostały ranne; jedna z nich zmarła 23 lipca w szpitalu w Tulcea, jak rumuńskie Ministerstwo Zdrowia przekazało AGERPRES. Doniesienia rządu Filipin potwierdziły zgon oraz powrót do domu dwóch pozostałych rannych marynarzy. Bilans ofiar nie ustala przyczyny w postaci drona."
+      "Wszystkich 17 członków załogi ewakuowano. Trzy osoby zostały ranne; jedna z nich zmarła 23 lipca w szpitalu w Tulcea, jak rumuńskie Ministerstwo Zdrowia przekazało AGERPRES. Doniesienia rządu Filipin potwierdziły zgon oraz powrót do domu dwóch pozostałych rannych marynarzy. Bilans ofiar nie ustala przyczyny w postaci drona.",
+      "Inspektorat ds. sytuacji nadzwyczajnych w Tulczy wskazał SAR APOLLO jako jednostkę, która ewakuowała wszystkich 17 członków załogi."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Masowiec Christina B uszkodzony koło Rumunii; mina czy dron – nierozstrzygnięte",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Rumuński urzędnik informuje o trafieniu ORIS SOFI przez drona w pobliżu Suliny",
-    "description": "Rumuński urzędnik poinformował, że 18 grudnia dron trafił w ORIS SOFI koło Suliny. Miejsce trafienia jest sporne; kapitana uznano za zaginionego.",
+    "description": "18 grudnia zgłoszono uderzenie drona w ORIS SOFI koło Suliny. Tureckie stowarzyszenie armatorów poinformowało później o śmierci kapitana.",
     "summary": [
       "Rumuński wiceminister transportu powiedział, że 18 grudnia 2026 r. dron trafił w ORIS SOFI koło Suliny. Doniesienia o miejscu trafienia są rozbieżne.",
       "Rumuński urząd morski poinformował, że tankowiec stanął w ogniu. Według jego komunikatu z 18 grudnia 13 członków załogi było bezpiecznych, a kapitan pozostawał zaginiony.",
       "19 grudnia prezydent Rumunii przypisał ataki Rosji, powołując się na trajektorie lotu, których nie ujawniono w sprawdzonych źródłach.",
       "Szef rumuńskich służb ratunkowych powiedział, że statek ratowniczy SAR APOLLO zgłosił, iż podczas akcji ratunkowej ORIS SOFI dron wpadł do morza i eksplodował w pobliżu. Nie zgłoszono trafienia SAR APOLLO. Dokładne miejsce nie jest znane.",
-      "Zarząd Dolnego Dunaju poinformował, że jego holownik SULINA 2 podjął na pokład wszystkich 13 ocalałych. Jednego przeniesiono na SAR APOLLO w celu udzielenia pomocy medycznej; pozostałych 12 wróciło holownikiem."
+      "Zarząd Dolnego Dunaju poinformował, że jego holownik SULINA 2 podjął na pokład wszystkich 13 ocalałych. Jednego przeniesiono na SAR APOLLO w celu udzielenia pomocy medycznej; pozostałych 12 wróciło holownikiem.",
+      "Tureckie stowarzyszenie armatorów poinformowało następnie o śmierci kapitana Koraya Öztürka. Data, miejsce i okoliczności odnalezienia ciała pozostają niezweryfikowane."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Rumuński urzędnik poinformował o trafieniu przez drony dwóch kolejnych statków koło Suliny",
@@ -3010,5 +3012,31 @@
       "Grecki sztab generalny podaje 3 drony, 3 naruszenia krajowej przestrzeni powietrznej i 3 odrębne naruszenia przepisów w FIR Ateny."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Aktywność dronów nad Morzem Egejskim · 21 grudnia 2026 r.",
+    "description": "Grecki sztab generalny podaje 2 drony, 1 naruszenie krajowej przestrzeni powietrznej i 3 odrębne naruszenia przepisów w FIR Ateny.",
+    "summary": [
+      "Grecki sztab generalny podaje 2 drony, 1 naruszenie krajowej przestrzeni powietrznej i 3 odrębne naruszenia przepisów w FIR Ateny."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Finlandia zestrzeliła niezidentyfikowany obiekt powietrzny w pobliżu Pyhäjärvi",
+    "description": "Fińskie władze potwierdziły naruszenie przestrzeni powietrznej i zestrzelenie 23 grudnia. Obiekt mógł być dronem lub pociskiem rakietowym.",
+    "summary": [
+      "Fińskie władze potwierdziły, że 23 grudnia obiekt wleciał z Rosji do fińskiej przestrzeni powietrznej i został zestrzelony w pobliżu Pyhäjärvi w Ostrobotni Północnej. Obiekt mógł być dronem lub pociskiem rakietowym; jego operator pozostaje nieznany.",
+      "24 grudnia policja poinformowała Yle, że zlokalizowała obiekt. Ministerstwo Spraw Wewnętrznych poinformowało, że rozważało wydanie publicznego ostrzeżenia o zagrożeniu, lecz go nie wydało."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Tulcza otrzymuje RO-Alert po wykryciu niezidentyfikowanego celu powietrznego",
+    "description": "Rumunia zgłosiła cel powietrzny w pobliżu Wyspy Węży 23 grudnia i ostrzegła Tulczę. Nie potwierdzono, że był to dron ani że doszło do wtargnięcia.",
+    "summary": [
+      "Rumuńskie Ministerstwo Obrony poinformowało o celu powietrznym w pobliżu Wyspy Węży 23 grudnia. Alert RO-Alert wydano dla okręgu Tulcza i odwołano tego samego popołudnia.",
+      "Ministerstwo nie potwierdziło, że obiekt był dronem, że naruszył rumuńską przestrzeń powietrzną ani że użyto wobec niego uzbrojenia."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

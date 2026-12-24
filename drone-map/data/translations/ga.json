@@ -323,9 +323,10 @@
       "Bhain pléasc agus tine don tancaer LPG GAS LISBON, faoi bhratach na Libéire, amach ó Sfântu Gheorghe i gCEE na Rómáine, lasmuigh dá huiscí críochacha. Logáil an tÚdarás Cabhlaigh an foláireamh anacair ag 00:05 am áitiúil an 21 Iúil; ní hé sin am fíoraithe an phléasctha.",
       "Chuir beirt den chriú síos ar ionsaí san oíche ag trí dhrón. Déileáiltear lena gcuntas mar líomhain, ní mar shainaithint chríochnaitheach ar an arm: níor sainaithníodh cineál an dróin, na gléasanna ná na muirir a úsáideadh, an pointe seolta ná an t-oibreoir nó an náisiúntacht, agus níor deimhníodh gur drón ba chúis leis.",
       "Tá sé seo scartha ó éigeandáil an iompróra mórlasta an 24 Iúil agus ó thionóisc PROGRESS IV i Lúnasa.",
-      "Aslonnaíodh an criú ar fad, 17 duine. Gortaíodh triúr; fuair duine den triúr sin bás an 23 Iúil in ospidéal Tulcea, a dúirt Aireacht Sláinte na Rómáine le AGERPRES. Thacaigh tuairisciú ó rialtas na nOileán Filipíneach leis an mbás agus le filleadh abhaile an bheirt mhairnéalach eile a gortaíodh. Ní bhunaíonn toradh na dtaismeach gur drón ba chúis leis."
+      "Aslonnaíodh an criú ar fad, 17 duine. Gortaíodh triúr; fuair duine den triúr sin bás an 23 Iúil in ospidéal Tulcea, a dúirt Aireacht Sláinte na Rómáine le AGERPRES. Thacaigh tuairisciú ó rialtas na nOileán Filipíneach leis an mbás agus le filleadh abhaile an bheirt mhairnéalach eile a gortaíodh. Ní bhunaíonn toradh na dtaismeach gur drón ba chúis leis.",
+      "D'aithin cigireacht éigeandála Tulcea SAR APOLLO mar an soitheach a d'aslonnaigh an 17 mball foirne ar fad."
     ],
-    "basis": "5b25f8a67d378d86"
+    "basis": "517b7107440c5881"
   },
   "E034": {
     "headline": "Déantar damáiste don iompróir mórlasta Christina B amach ón Rómáin; mianach nó drón gan réiteach",
@@ -2931,15 +2932,16 @@
   },
   "N267": {
     "headline": "Tuairiscíonn oifigeach Rómánach gur bhuail drón an ORIS SOFI gar do Sulina",
-    "description": "Thuairiscigh oifigeach Rómánach gur bhuail drón ORIS SOFI gar do Sulina an 18 Nollaig. Tá áit an bhuailte faoi dhíospóid; tuairiscíodh go raibh an captaen ar iarraidh.",
+    "description": "Tuairiscíodh ionsaí dróin ar ORIS SOFI in aice le Sulina ar 18 Nollaig. Thuairiscigh cumann úinéirí long na Tuirce bás an chaptaein ina dhiaidh sin.",
     "summary": [
       "Dúirt leas-aire iompair na Rómáine gur bhuail drón ORIS SOFI gar do Sulina an 18 Nollaig 2026. Tá tuairiscí éagsúla ann faoi áit an bhuailte.",
       "Dúirt Údarás Cabhlaigh na Rómáine go ndeachaigh an tancaer trí thine. De réir an eolais a thug sé an 18 Nollaig, bhí 13 bhall den chriú slán agus bhí an captaen ar iarraidh.",
       "Ar an 19 Nollaig, dúirt uachtarán na Rómáine gurbh í an Rúis a rinne na hionsaithe, agus luaigh sé conairí eitilte nár foilsíodh sna foinsí a scrúdaíodh.",
       "Dúirt ceannasaí seirbhísí éigeandála na Rómáine gur thuairiscigh an soitheach tarrthála SAR APOLLO gur thit drón san fharraige agus gur phléasc sé in aice leis le linn oibríocht tarrthála an ORIS SOFI. Níor tuairiscíodh gur buaileadh an SAR APOLLO. Ní fios cén áit go díreach ar tharla sé.",
-      "Dúirt Riarachán Abhann na Danóibe Íochtaraí gur thóg a thuga SULINA 2 an 13 mharthanóir ar bord. Aistríodh duine amháin chuig SAR APOLLO le haghaidh cúram leighis; d’fhill an 12 eile ar an tuga."
+      "Dúirt Riarachán Abhann na Danóibe Íochtaraí gur thóg a thuga SULINA 2 an 13 mharthanóir ar bord. Aistríodh duine amháin chuig SAR APOLLO le haghaidh cúram leighis; d’fhill an 12 eile ar an tuga.",
+      "Thuairiscigh cumann úinéirí long na Tuirce bás an Chaptaein Koray Öztürk ina dhiaidh sin. Níl dáta, áit ná imthosca aimsiú an choirp fíoraithe fós."
     ],
-    "basis": "c2caef9a9d70a0e7"
+    "basis": "7047042caa03f48e"
   },
   "N268": {
     "headline": "Tuairiscíonn oifigeach Rómánach gur bhuail ladrainn dhá long eile gar do Sulina",
@@ -3010,5 +3012,31 @@
       "Thuairiscigh foireann ghinearálta chosanta na Gréige 3 dhrón, 3 sárú ar an aerspás náisiúnta agus 3 sárú ar leith ar rialacha eitilte in FIR na hAithne."
     ],
     "basis": "21e78fe63509ee57"
+  },
+  "N276": {
+    "headline": "Gníomhaíocht drón sa Mhuir Aeigéach · 21 Nollaig 2026",
+    "description": "Thuairiscigh foireann ghinearálta chosanta na Gréige 2 dhrón, 1 sárú ar an aerspás náisiúnta agus 3 sárú ar leith ar rialacha eitilte in FIR na hAithne.",
+    "summary": [
+      "Thuairiscigh foireann ghinearálta chosanta na Gréige 2 dhrón, 1 sárú ar an aerspás náisiúnta agus 3 sárú ar leith ar rialacha eitilte in FIR na hAithne."
+    ],
+    "basis": "b30194209d9802a0"
+  },
+  "N277": {
+    "headline": "Scaoileann an Fhionlainn réad aeir neamhaitheanta anuas gar do Pyhäjärvi",
+    "description": "Dheimhnigh údaráis na Fionlainne iontráil san aerspás agus gur scaoileadh réad anuas an 23 Nollaig. D’fhéadfadh gur drón nó diúracán a bhí ann.",
+    "summary": [
+      "Dheimhnigh údaráis na Fionlainne iontráil san aerspás ón Rúis agus gur scaoileadh réad anuas gar do Pyhäjärvi, in Ostrobothnia Thuaidh, an 23 Nollaig. D’fhéadfadh gur drón nó diúracán a bhí ann; ní fios cé a bhí á oibriú.",
+      "An 24 Nollaig, dúirt na póilíní le Yle go raibh an réad aimsithe acu. Dúirt Aireacht an Taobh Istigh gur bhreithnigh sí rabhadh poiblí contúirte a eisiúint ach nár eisigh sí é."
+    ],
+    "basis": "663ffd33cfe42c9d"
+  },
+  "N278": {
+    "headline": "Faigheann Tulcea foláireamh RO-Alert tar éis sprioc aeir neamhaitheanta a bhrath",
+    "description": "Thuairiscigh an Rómáin sprioc aeir gar d’Oileán na Nathracha an 23 Nollaig agus thug sí rabhadh do Tulcea. Níor deimhníodh gur drón a bhí ann ná gur tháinig sé isteach.",
+    "summary": [
+      "Thuairiscigh Aireacht Cosanta na Rómáine sprioc aeir gar d’Oileán na Nathracha an 23 Nollaig. Eisíodh foláireamh RO-Alert do Chontae Tulcea, agus cuireadh deireadh leis an tráthnóna céanna.",
+      "Níor dheimhnigh an aireacht gur drón a bhí ann, gur tháinig sé isteach in aerspás na Rómáine ná go ndearnadh idirghabháil armtha."
+    ],
+    "basis": "ae460686b11f0566"
   }
 }

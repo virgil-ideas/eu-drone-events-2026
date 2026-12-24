@@ -4930,7 +4930,7 @@
     "title": "Cyprus letter A/81/406–S/2026/772, annexes I and II",
     "url": "https://www.militaire.gr/i-epistoli-tis-kyproy-ston-gg-toy-oie-gia-tis-tourkikes-paraviaseis-oso-emeis-vlepoyme-aeraki-sto-aigaio/",
     "dateLabel": "October 2026; UN circulation 2 October",
-    "audit": "Reproduced annex I lists 44 TB-2, 45 ANKA, 2 AKINCI, 5 AKSUNGUR and 4 unknown (100); annex II lists 37, 54, 2, 3 and 7 (103). Second heading repeats June in the reproduction; the English original was not obtained, so no definitive month split."
+    "audit": "Greek reproduction of the original Cypriot letter. Annex I and II UAV subtotals are 100 and 103 respectively; the original English annex now reviewed (U638) also repeats June in the second heading. No definitive month split."
   },
   "U511": {
     "id": "U511",
@@ -5851,5 +5851,133 @@
     "url": "https://www.rivieramm.com/news-content-hub/chemical-tanker-captain-missing-after-black-sea-drone-strike-as-romania-accuses-russia-of-attacks-90932",
     "dateLabel": "21 December 2026",
     "audit": "Riviera quotes the shipowner confirming the drone strike and stating the captain remained missing at the time of its statement. The date of the underlying owner statement is not supplied."
+  },
+  "U627": {
+    "id": "U627",
+    "publisher": "Türk Armatörler Birliği (Turkish Shipowners Association)",
+    "title": "Association reports the death of ORIS SOFI captain Koray Öztürk",
+    "url": "https://tr.linkedin.com/posts/turkarmatorlerbirligi_karadeni%CC%87zde-3-ti%CC%87caret-gemi%CC%87si%CC%87ne-y%C3%B6neli%CC%87k-yapilan-activity-7540825872832819200-aw80",
+    "dateLabel": "Public by 21 December 2026",
+    "audit": "Original association statement directly read on 22 and 23 December; reports death and offers condolences. It is not a rescue or flag-state statement and supplies no recovery date, location or circumstances."
+  },
+  "U628": {
+    "id": "U628",
+    "publisher": "Deniz Bülten",
+    "title": "Turkish Shipowners Association condemns Black Sea attacks and reports captain’s death",
+    "url": "https://www.denizbulten.com/turk-armatorler-birliginden-karadenizdeki-saldirilara-kinama-63322h.htm",
+    "dateLabel": "21 December 2026",
+    "audit": "Dated trade-press reproduction of the association’s statement; same evidence, not independent confirmation."
+  },
+  "U629": {
+    "id": "U629",
+    "publisher": "Shipping Telegraph",
+    "title": "Oris Maritime statement reported on 21 December",
+    "url": "https://shippingtelegraph.com/shipping-reports/master-missing-from-burning-tanker-that-was-hit-by-drone-in-black-sea/",
+    "dateLabel": "21 December 2026",
+    "audit": "Dates the commercial ship manager’s missing-captain statement to Saturday 19 December, rather than the article publication date."
+  },
+  "U630": {
+    "id": "U630",
+    "publisher": "Inspectoratul pentru Situații de Urgență Delta Tulcea",
+    "title": "Rescue of GAS LISBON crew in the Black Sea on 21 July",
+    "url": "https://isutl.igsu.ro/stiri-locale/interventie-pentru-salvarea-echipajului-unei-nave-comerciale-aflate-in-dificultate-in-marea-neagra-21.07.2026-469",
+    "dateLabel": "10 August 2026",
+    "audit": "Original emergency-services account confirms that SAR APOLLO evacuated all 17 sailors and ISU supported medical transfer. Does not establish a drone cause. The account was published retrospectively."
+  },
+  "U631": {
+    "id": "U631",
+    "publisher": "Veteranos",
+    "title": "Earlier Greek military daily figures for 20 December",
+    "url": "https://veteranos.gr/dyo-tourkika-uav-sto-aigaio-paravaseis-kai-paraviasi-tou-ellinikou-enaeriou-chorou/",
+    "dateLabel": "20 December 2026",
+    "audit": "Earlier press account of 2 UAVs, 1 national-airspace violation and 2 separate Athens FIR infringements; same date and northeastern/central Aegean region. Later directly reviewed HNDGS archive is used; no duplicate."
+  },
+  "U632": {
+    "id": "U632",
+    "publisher": "Yle",
+    "title": "What is known about the object shot down at Pyhäjärvi",
+    "url": "https://yle.fi/a/74-20263933",
+    "dateLabel": "23 December 2026",
+    "audit": "Defence Forces briefing confirms one crossing from Russian airspace and shoot-down; identity remains drone or missile. Interior Ministry official confirms decision not to issue public danger bulletin."
+  },
+  "U633": {
+    "id": "U633",
+    "publisher": "Oulu Police Department",
+    "title": "Police search for the object shot down by the Defence Forces at Pyhäjärvi",
+    "url": "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+    "dateLabel": "23 December 2026; updated 24 December",
+    "audit": "Official police bulletin confirms ongoing search in cooperation with Defence Forces; no confirmed recovery or identification in updated notice."
+  },
+  "U634": {
+    "id": "U634",
+    "publisher": "Yle",
+    "title": "Police overnight search update",
+    "url": "https://yle.fi/a/74-20263911/64-3-316444",
+    "dateLabel": "24 December 2026",
+    "audit": "Quotes Oulu police on overnight search without a confirmed find at that earlier stage. Later update on the same live page confirms police located the object on 24 December; see U642."
+  },
+  "U635": {
+    "id": "U635",
+    "publisher": "AGERPRES, relaying MApN",
+    "title": "Tulcea warning after aerial target near Snake Island",
+    "url": "https://agerpres.ro/social/2026/12/23/update-mapn-drona-aeriana---detectata-in-vecinatatea-insulei-erpilor-alerta-a-incetat-la-ora-15-03--1625113",
+    "dateLabel": "23 December 2026",
+    "audit": "Article body relays ministry statement on unidentified aerial target; headline uses drone but body does not establish identification or Romanian entry. Warning and all-clear reported."
+  },
+  "U636": {
+    "id": "U636",
+    "publisher": "Digi24, quoting MApN",
+    "title": "Air alert after aerial target near Snake Island",
+    "url": "https://www.digi24.ro/stiri/actualitate/evenimente/alerta-in-apropiere-de-insula-serpilor-tinta-aeriana-detectata-avioane-f-16-turce-mobilizate-de-urgenta-de-la-fetesti-4092485",
+    "dateLabel": "23 December 2026",
+    "audit": "Quotes same ministry report; warning and all-clear confirmed, no independent identity or entry evidence."
+  },
+  "U637": {
+    "id": "U637",
+    "publisher": "Permanent Representative of Cyprus to the United Nations",
+    "title": "A/80/772–S/2026/510, original English letter and annexes",
+    "url": "https://digitallibrary.un.org/record/4120082/files/A_80_772--S_2026_510-EN.pdf",
+    "dateLabel": "June 2026",
+    "audit": "Original PDF directly read 23 December. Cover: 520 mixed airspace/FIR allegations including 103 UAV-related, 23 separate naval allegations. Annex UAV subtotals March 14, April 35, May 54. Not independent UN verification."
+  },
+  "U638": {
+    "id": "U638",
+    "publisher": "Permanent Representative of Cyprus to the United Nations",
+    "title": "A/81/406–S/2026/772, original English letter and annexes",
+    "url": "https://digitallibrary.un.org/record/4129914/files/A_81_406--S_2026_772-EN.pdf",
+    "dateLabel": "29 September 2026; circulated 2 October",
+    "audit": "Original PDF directly read 23 December. Cover: 626 mixed airspace/FIR allegations including 203 UAV-related, 33 separate maritime allegations. Annex totals 100 and 103; Annex II repeats June heading in original English text. No definitive July split."
+  },
+  "U639": {
+    "id": "U639",
+    "publisher": "Cyprus Mail, quoting RAF spokesperson",
+    "title": "Uncrewed RAF aircraft makes controlled descent off Cyprus",
+    "url": "https://www.cyprus-mail.com/2026/12/23/raf-protector-drone-ditches-into-sea-off-cyprus-following-technical-fault",
+    "dateLabel": "23 December 2026",
+    "audit": "RAF spokesperson confirms technical fault, controlled descent and recovery operation underway. Jurisdiction not disclosed; no indication of hostile activity. Occurrence date in separate report."
+  },
+  "U640": {
+    "id": "U640",
+    "publisher": "UK Defence Journal",
+    "title": "RAF drone ditches at sea off Cyprus",
+    "url": "https://ukdefencejournal.org.uk/raf-protector-drone-ditches-in-sea-off-cyprus/",
+    "dateLabel": "23 December 2026",
+    "audit": "Reports 21 December occurrence. No unauthorized entry or precise jurisdiction established."
+  },
+  "U641": {
+    "id": "U641",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Drone and naval mine situation dashboard — 20 December snapshot",
+    "url": "https://www.mapn.ro/",
+    "dateLabel": "Updated 20 December 2026; read 24 December",
+    "audit": "Official 2026 table: 131 near-border attacks, 117 aircraft-response situations, 43 unauthorized national air/maritime entries, 7 shoot-down situations, 44 drone/fragment cases and 2 naval mines. Overlapping categories, not dated events."
+  },
+  "U642": {
+    "id": "U642",
+    "publisher": "Yle, citing Oulu police",
+    "title": "Police: object shot down near Pyhäjärvi found",
+    "url": "https://yle.fi/a/74-20263956",
+    "dateLabel": "24 December 2026",
+    "audit": "Police confirmed finding the object and securing the area. No confirmation of removal, identity or operator; same incident as 23 December shoot-down. Corroborated by later update in U634 live article."
   }
 }
