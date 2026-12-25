@@ -38,11 +38,14 @@
     'suspected_maritime_drone_attack', 'unconfirmed_offshore_drone_strike',
     'drone_damaged_vessel_grounding'
   ]);
+  // The first country listed, without its jurisdiction note: "Romania; Bulgaria"
+  // and "Romania (territorial waters)" both start with Romania.
+  const primaryCountry = event => event.countries.replace(/\([^()]*\)/g, '').split(';')[0].trim();
   function maritimeEscalation(events, cutoff) {
     const startDate = '2026-10-05';
     const ships = events.filter(event => event.recordClass !== 'excluded'
       && event.startDate <= cutoff
-      && /^(Romania|Bulgaria)(?:\s*\(|$)/.test(event.countries)
+      && ['Romania', 'Bulgaria'].includes(primaryCountry(event))
       && (LEGACY_SHIP_IDS.has(event.id) || SHIP_RECORD_TYPES.has(event.recordType)))
       .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.id.localeCompare(b.id));
     const records = ships.filter(event => event.startDate >= startDate);

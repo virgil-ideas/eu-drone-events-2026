@@ -42,7 +42,27 @@ manifests or HTML asset URLs. Commit these generated changes with the data updat
 - **Date range.** In the timeline studio, drag either handle on the running-total
   chart to change the range, or drag the shaded window to move it. Arrow keys,
   Page Up/Down, Home and End work on a focused handle. The month presets follow
-  the coverage cutoff (the current month so far and the previous month).
+  the coverage cutoff (the current month so far and the previous month). A preset
+  is lit while its dates (and, for ship incidents, its type) are the ones on
+  screen, whichever control set them (`view.js`).
+- **Search** ignores case and accents and also covers source IDs, publishers and
+  the country and type names of the current language.
+- **Links to a view.** The address follows the filters, dates and search, so any
+  selection can be sent, cited or reopened: `?country=RO,BG`, `?type=crash`,
+  `?from=2026-10-01&to=2026-12-24`, `?q=galati`, `?tab=news` and `?only=`. The last
+  one holds the narrower questions behind the figures (`casualties`, `unconfirmed`,
+  `daily`, `no-daily`, `alerts`, `rest`, `with-shotdown` and the other stages; see
+  `FACETS` in `app.js`). `view.js` reads and writes them and ignores what it does not
+  know. A link with a search also names its language, since “Rumänien” finds nothing in
+  English. Every figure, chart row and part of the 90-day change opens the records it
+  counts through such a view, and a test compares the two numbers.
+- **Several records on one point.** Dots that cover each other form one group. The
+  top dot shows how many records it holds, and a click lists them.
+- **Near me.** Records within 25, 50 or 100 km of the reader or of a point picked on
+  the map. The position is not stored, sent or put in the address. The panel says
+  that this is not a warning service and how many records are placed only by region.
+- **Back button.** Opening a record or the charts adds one history entry, so Back
+  closes it. On a phone it returns to the list where the record was opened.
 - **Press.** The *Press* button explains that everything is CC BY 4.0 and gives a
   copyable credit line. It also offers a clean screenshot mode (controls hidden,
   credit badge shown, Esc to leave), the PNG snapshot, the summary card, the
@@ -64,6 +84,18 @@ same records as the map, so it updates with every data commit.
 - **By the numbers.** Headline figures, each with a sentence to quote that
   already names the source. The month figure compares the current month so far
   with the same days of the previous month. Four of them also appear in Press.
+  The rules that keep the sentences true:
+  - They count *records*, not incidents, attacks or drones, and say in how many no
+    foreign drone has been confirmed: the `candidate` records, where the object or
+    its foreign origin is unresolved, and the civil-protection warnings.
+  - A country's records are “linked to this country”: some happened offshore or
+    only passed through.
+  - No percentage on fewer than ten earlier records (`MIN_BASE`); both counts are
+    given instead.
+  - The 90-day trend also states the change without the Greek military's daily
+    reports, which start on 30 July and count one record a day.
+  - The shoot-down figure and the *What happened* chart use the same count. The
+    map's type filter can differ, because each record has one colour there.
 - **Charts.** Records per month (by outcome), records by country, what happened
   (stages), Black Sea ship incidents, a calendar of every day, sources per record
   and the most cited publishers. Each chart has a one-line takeaway, a table, a
@@ -73,10 +105,45 @@ same records as the map, so it updates with every data commit.
 - **Share cards.** Square (1080×1080) or story (1080×1920) images for any month
   or the year so far, drawn in the visitor's language.
 
+**Ask the register**, in the charts dialog, counts any type of record in any country
+and period, and gives the sentence, the records, a link and a CSV. **Share** in a
+record draws a square or vertical card with its reviewed headline and full TL;DR.
+Outside English the card leaves out the status line, which exists only in English.
+
+Exported images and videos carry the active filters, the period and, when
+something is filtered out, “8 of 324 records”. Video is MP4 where the browser can
+record it and WebM elsewhere.
+
 The code is split three ways: `stats.js` computes the figures (pure functions,
 tested in `tests/test_stats.cjs`), `charts.js` lays charts out as scenes that it
 draws as SVG on the page and onto a canvas for downloads, and `app.js` builds the
 view and its sentences. Strings are the `charts.*` keys in `i18n/<lang>.js`.
+
+## What changed, and feeds
+
+`updates/` lists every record added, changed or withdrawn, by day and country, with
+the withdrawn records and the reason. The map shows “Since your last visit: 8 new · 7
+updated” above the list, and each record says when it was added and updated.
+
+Nothing about this is maintained by hand. `node drone-map/scripts/history.js` compares
+the successive versions of `drone-map/data/events.json` in git and writes
+`changes.json` and one Atom feed per language and country, plus one for all records
+and one for the ships: `feeds/ro/romania.xml`, `feeds/en/ships.xml`. The deploy job
+runs it, so the files are not committed. Run it once to see them in a local copy;
+without them the notes stay hidden. Fields that only serve the research, such as
+review dates, are not announced (`ASPECTS` in the script). An entry always carries the
+record's current text; when that changed after the entry's date, it begins with
+“Updated: 19 December 2026”. `changes.js` reads the list.
+
+## The Black Sea, ship by ship
+
+`black-sea/` tells the escalation one record at a time while the reader scrolls. It
+takes its steps from `maritimeEscalation()`, like the banner, so a new ship record
+joins by itself. The map is drawn from `geo-outline.js`, without tiles. Every step has
+an address: `black-sea/#N267`.
+
+Both pages use `site.js` for the data, the language and the menu, and `locale.js`,
+shared with the map, for texts, dates and plurals.
 
 ## Social preview image
 
@@ -117,6 +184,17 @@ python3 -m unittest discover -s drone-map-revamp/tests -v
 node drone-map/scripts/check-i18n.js --dir drone-map-revamp/i18n
 ```
 
+## Map outline for exports
+
+Browsers cannot export the interactive map's tiles, so the PNG and video exports,
+the share cards and the social preview draw their own land and borders from
+`geo-outline.js`. `drone-map/scripts/build-geo-outline.js` bakes that file from
+Natural Earth (public domain); its header has the commands. The result is
+committed, so neither the site nor CI needs the packages. Natural Earth draws who
+controls a territory, so the script corrects two places to the EU and UN
+position: Crimea belongs to Ukraine, and Cyprus is one country. The labels in the
+file are edited by hand.
+
 ## Key Changes in This Revamp
 
 1. **Latest Incidents Visible Immediately Above the Fold**
@@ -138,4 +216,4 @@ node drone-map/scripts/check-i18n.js --dir drone-map-revamp/i18n
    - Moved the timeline scrubber out of the permanent 158px bottom row so the map and feed get 100% of the viewport height.
    - Placed a compact floating **Replay History & Studio** pill on the map (and a `History & Record` button in the header) that expands into the **Timeline & Recording Studio**.
    - **Custom Time Intervals**: Pick any `From` and `To` date or use quick presets (`Full Year`, `Last 30d`, `Last 90d`, `Aug–Oct Surge`, `October`, `⚓ Ship Strikes`) to filter the map, feed, and replay bounds.
-   - **Download Your Own Recording**: Click **Record & Download Video** to render and download a self-contained 1280×720 `.webm`/`.mp4` video recording of the selected interval replay (complete with animated markers, ripples, date counter, live latest-headline ticker, and pentatonic + metallic bell audio), or export a **PNG snapshot** or **CSV dataset** of the selected interval.
+   - **Download Your Own Recording**: Click **Record & Download Video** to render and download a self-contained `.mp4`/`.webm` video (landscape, square or vertical) recording of the selected interval replay (complete with animated markers, ripples, date counter, live latest-headline ticker, and pentatonic + metallic bell audio), or export a **PNG snapshot** or **CSV dataset** of the selected interval.
