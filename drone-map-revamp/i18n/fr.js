@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Rejouer l’escalade {range}",
   "revamp.darkTurnModalBtn": "Chronologie et navires →",
   "revamp.darkTurnDismissAria": "Réduire l’encadré sur l’escalade",
-  "revamp.darkTurnVesselsTitle": "Incidents maritimes en mer Noire par date (cliquer pour voir sur la carte)",
+  "revamp.darkTurnVesselsTitle": "Incidents maritimes en mer Noire, du plus récent au plus ancien (cliquer pour voir sur la carte)",
   "revamp.darkTurnEyebrow": "Tournant · oct. 2026 · mer Noire et eaux roumaines",
   "revamp.darkTurnTitle": "Quand la situation a basculé : des frappes meurtrières contre la navigation en mer Noire",
   "revamp.darkTurnBody": "{count}. Des navires marchands ont été touchés ou auraient été visés au large de la Roumanie et de la Bulgarie, avec des morts, des blessés et des membres d’équipage disparus. Chaque fiche distingue les eaux territoriales des zones situées au-delà et conserve les incertitudes sur l’auteur de l’attaque.",

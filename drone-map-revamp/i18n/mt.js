@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Irreproduċi l-eskalazzjoni {range}",
   "revamp.darkTurnModalBtn": "Kronoloġija u bastimenti →",
   "revamp.darkTurnDismissAria": "Agħlaq l-istrixxa tal-punt ta’ bidla",
-  "revamp.darkTurnVesselsTitle": "Rekords tal-bastimenti fil-Baħar l-Iswed f’ordni kronoloġika (ikklikkja biex tara fuq il-mappa)",
+  "revamp.darkTurnVesselsTitle": "Rekords tal-bastimenti fil-Baħar l-Iswed, l-aktar riċenti l-ewwel (ikklikkja biex tara fuq il-mappa)",
   "revamp.darkTurnEyebrow": "Punt ta’ bidla · Ott. 2026 · Baħar l-Iswed u ilmijiet Rumeni",
   "revamp.darkTurnTitle": "Meta l-Affarijiet Ħadu Dawra Mudlama: Attakki Letali fuq it-Tbaħħir fil-Baħar l-Iswed",
   "revamp.darkTurnBody": "{count}. Vapuri merkantili ntlaqtu jew ġew irrappurtati bħala miri barra mill-kosti tar-Rumanija u l-Bulgarija, b’imwiet, korrimenti u membri tal-ekwipaġġ neqsin. Kull rekord jiddistingwi l-ilmijiet territorjali miż-żoni lil hinn minnhom u jżomm l-inċertezza dwar l-attakkant.",

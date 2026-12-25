@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Spela upp upptrappningen {range}",
   "revamp.darkTurnModalBtn": "Tidslinje och fartyg →",
   "revamp.darkTurnDismissAria": "Fäll ihop vändpunktsbanderollen",
-  "revamp.darkTurnVesselsTitle": "Kronologiska fartygsposter i Svarta havet (klicka för att visa på kartan)",
+  "revamp.darkTurnVesselsTitle": "Fartygsposter i Svarta havet, nyaste först (klicka för att visa på kartan)",
   "revamp.darkTurnEyebrow": "Vändpunkt · okt. 2026 · Svarta havet och rumänska vatten",
   "revamp.darkTurnTitle": "När utvecklingen tog en mörk vändning: dödliga angrepp mot sjöfarten i Svarta havet",
   "revamp.darkTurnBody": "{count}. Handelsfartyg har träffats eller enligt uppgifter varit måltavlor utanför Rumänien och Bulgarien, med döda, skadade och saknade besättningsmedlemmar. Varje post skiljer territorialvatten från områden utanför och bevarar osäkerheten om angriparen.",

@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Az eszkaláció lejátszása: {range}",
   "revamp.darkTurnModalBtn": "Idővonal és hajók →",
   "revamp.darkTurnDismissAria": "Fordulópontjelző összecsukása",
-  "revamp.darkTurnVesselsTitle": "Fekete-tengeri hajóbejegyzések időrendben (kattintson a térképes megtekintéshez)",
+  "revamp.darkTurnVesselsTitle": "Fekete-tengeri hajóbejegyzések, a legújabbak elöl (kattintson a térképes megtekintéshez)",
   "revamp.darkTurnEyebrow": "Fordulópont · 2026. okt. · Fekete-tenger és román vizek",
   "revamp.darkTurnTitle": "Amikor a dolgok sötét fordulatot vettek: halálos csapások a fekete-tengeri hajózás ellen",
   "revamp.darkTurnBody": "{count}. Románia és Bulgária partjainál kereskedelmi hajókat találtak el vagy jelentések szerint célba vettek; a legénység tagjai közül többen meghaltak, megsérültek vagy eltűntek. Minden bejegyzés megkülönbözteti a felségvizeket az azokon kívüli tengeri területektől, és megőrzi a támadó kilétével kapcsolatos bizonytalanságot.",

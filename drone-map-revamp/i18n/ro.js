@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Redă escaladarea {range}",
   "revamp.darkTurnModalBtn": "Cronologie & Nave →",
   "revamp.darkTurnDismissAria": "Restrânge panoul",
-  "revamp.darkTurnVesselsTitle": "Cronologia navelor din Marea Neagră (Apasă pentru localizare pe hartă)",
+  "revamp.darkTurnVesselsTitle": "Cronologia navelor din Marea Neagră, cele mai recente primele (Apasă pentru localizare pe hartă)",
   "revamp.darkTurnEyebrow": "Punct de cotitură · Oct 2026 · Marea Neagră și apele românești",
   "revamp.darkTurnTitle": "Când situația a luat o întorsătură întunecată: lovituri letale asupra transportului maritim din Marea Neagră",
   "revamp.darkTurnBody": "{count}. Nave comerciale au fost lovite sau raportate ca ținte în largul României și Bulgariei, cu decese, răniți și membri ai echipajelor dispăruți. Fiecare înregistrare distinge apele teritoriale de zonele din larg și păstrează incertitudinea privind atacatorul.",

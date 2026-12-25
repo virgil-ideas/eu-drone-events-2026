@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Přehrát eskalaci {range}",
   "revamp.darkTurnModalBtn": "Časová osa a plavidla →",
   "revamp.darkTurnDismissAria": "Sbalit banner bodu obratu",
-  "revamp.darkTurnVesselsTitle": "Chronologické záznamy plavidel v Černém moři (kliknutím zobrazíte na mapě)",
+  "revamp.darkTurnVesselsTitle": "Záznamy plavidel v Černém moři od nejnovějších (kliknutím zobrazíte na mapě)",
   "revamp.darkTurnEyebrow": "Bod obratu · říjen 2026 · Černé moře a rumunské vody",
   "revamp.darkTurnTitle": "Když se věci obrátily k horšímu: smrtící údery na lodní dopravu v Černém moři",
   "revamp.darkTurnBody": "{count}. Obchodní lodě byly zasaženy nebo se podle zpráv staly cílem útoků u Rumunska a Bulharska, s mrtvými, zraněnými a pohřešovanými členy posádek. Každý záznam rozlišuje teritoriální vody od oblastí mimo ně a zachovává nejistotu ohledně útočníka.",

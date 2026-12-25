@@ -151,3 +151,23 @@ test('January compares with December and the calendar retains 2026', () => {
   assert.equal(stats.daily(sample, cutoff)[0].date, '2026-01-01');
   assert.equal(stats.daily(sample, cutoff).at(-1).date, cutoff);
 });
+
+test('month labels and totals on the share cards never touch, in any language or across years', t => {
+  t.after(() => { delete globalThis.Path2D; });
+  globalThis.Path2D = class {};
+  const languages = fs.readdirSync(path.join(__dirname, '../i18n')).map(file => file.replace(/\.js$/, ''));
+  for (const language of languages) for (const count of [1, 12, 13, 24, 36]) {
+    const names = style => i => new Intl.DateTimeFormat(language, {month: style, timeZone: 'UTC'}).format(Date.UTC(2026, i, 1));
+    const months = Array.from({length: count}, (_, i) => ({label: names('short')(i), initial: names('narrow')(i),
+      year: i % 12 ? '' : String(2026 + i / 12), value: 200 + i, valueText: String(200 + i), highlight: true}));
+    const written = [];
+    const ctx = {fill() {}, fillText(value, x, y) { written.push({value, x, y, width: charts.measure(value, parseFloat(this.font.split(' ')[1]))}); }};
+    charts.drawCardColumns(ctx, months, {x: 80, y: 660, w: 920, h: 200});
+    const rows = Map.groupBy(written, item => item.y === 834 ? 'month' : item.y === 860 ? 'year' : 'total');
+    assert.deepEqual([...rows.keys()].sort(), ['month', 'total', 'year']);
+    for (const row of rows.values()) row.slice(1).forEach((item, i) => {
+      assert.ok(row[i].x + row[i].width / 2 < item.x - item.width / 2, `${language}, ${count} months: ${row[i].value} touches ${item.value}`);
+    });
+    assert.deepEqual(rows.get('year').map(item => item.value), months.map(month => month.year).filter(Boolean));
+  }
+});

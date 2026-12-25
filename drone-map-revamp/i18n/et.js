@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Esita eskalatsioon {range}",
   "revamp.darkTurnModalBtn": "Ajajoon ja laevad →",
   "revamp.darkTurnDismissAria": "Ahenda pöördepunkti teateriba",
-  "revamp.darkTurnVesselsTitle": "Musta mere laevade kirjed ajajärjekorras (kaardil vaatamiseks klõpsa)",
+  "revamp.darkTurnVesselsTitle": "Musta mere laevade kirjed, uuemad eespool (kaardil vaatamiseks klõpsa)",
   "revamp.darkTurnEyebrow": "Pöördepunkt · okt 2026 · Must meri ja Rumeenia vetes",
   "revamp.darkTurnTitle": "Kui olukord võttis süngema pöörde: surmavad rünnakud Musta mere laevandusele",
   "revamp.darkTurnBody": "{count}. Rumeenia ja Bulgaaria ranniku lähedal on kaubalaevu tabatud või teadete kohaselt sihikule võetud; meeskonnaliikmeid on hukkunud, saanud vigastada ja jäänud kadunuks. Igas kirjes eristatakse territoriaalvett sellest väljapoole jäävatest merealadest ning säilitatakse ebakindlus ründaja suhtes.",

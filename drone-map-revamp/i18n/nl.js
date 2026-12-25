@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Escalatie {range} afspelen",
   "revamp.darkTurnModalBtn": "Tijdlijn en schepen →",
   "revamp.darkTurnDismissAria": "Escalatiebanner inklappen",
-  "revamp.darkTurnVesselsTitle": "Scheepsincidenten in de Zwarte Zee op datum (klik voor kaartweergave)",
+  "revamp.darkTurnVesselsTitle": "Scheepsincidenten in de Zwarte Zee, nieuwste eerst (klik voor kaartweergave)",
   "revamp.darkTurnEyebrow": "Keerpunt · okt. 2026 · Zwarte Zee en Roemeense wateren",
   "revamp.darkTurnTitle": "Toen het een duistere wending nam: dodelijke aanvallen op de scheepvaart in de Zwarte Zee",
   "revamp.darkTurnBody": "{count}. Koopvaardijschepen zijn voor de kust van Roemenië en Bulgarije getroffen of volgens berichten aangevallen, met doden, gewonden en vermiste bemanningsleden. Elk record onderscheidt territoriale wateren van gebieden daarbuiten en behoudt de onzekerheid over de aanvaller.",

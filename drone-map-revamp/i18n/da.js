@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Afspil eskalationen {range}",
   "revamp.darkTurnModalBtn": "Tidslinje og skibe →",
   "revamp.darkTurnDismissAria": "Fold vendepunktsbanneret sammen",
-  "revamp.darkTurnVesselsTitle": "Kronologiske skibsposter fra Sortehavet (klik for at se på kortet)",
+  "revamp.darkTurnVesselsTitle": "Skibsposter fra Sortehavet, nyeste først (klik for at se på kortet)",
   "revamp.darkTurnEyebrow": "Vendepunkt · okt. 2026 · Sortehavet og rumænsk farvand",
   "revamp.darkTurnTitle": "Da det tog en mørk drejning: dødelige angreb på skibsfarten i Sortehavet",
   "revamp.darkTurnBody": "{count}. Handelsskibe er blevet ramt eller angiveligt udsat for angreb ud for Rumænien og Bulgarien, med døde, sårede og savnede besætningsmedlemmer. Hver registrering skelner mellem territorialfarvand og områder udenfor og fastholder usikkerheden om angriberen.",

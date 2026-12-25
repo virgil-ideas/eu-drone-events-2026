@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Reproduzir a escalada {range}",
   "revamp.darkTurnModalBtn": "Cronologia e navios →",
   "revamp.darkTurnDismissAria": "Recolher o aviso de escalada",
-  "revamp.darkTurnVesselsTitle": "Registos de navios no Mar Negro por data (clique para ver no mapa)",
+  "revamp.darkTurnVesselsTitle": "Registos de navios no Mar Negro, mais recentes primeiro (clique para ver no mapa)",
   "revamp.darkTurnEyebrow": "Ponto de viragem · out. 2026 · Mar Negro e águas romenas",
   "revamp.darkTurnTitle": "Quando tudo tomou um rumo sombrio: ataques mortais contra a navegação no Mar Negro",
   "revamp.darkTurnBody": "{count}. Navios mercantes foram atingidos ou alegadamente visados ao largo da Roménia e da Bulgária, com mortos, feridos e tripulantes desaparecidos. Cada registo distingue as águas territoriais das zonas fora delas e mantém a incerteza quanto ao atacante.",

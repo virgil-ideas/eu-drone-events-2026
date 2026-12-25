@@ -86,7 +86,8 @@
       offsetX + (lng - minLng) * Math.PI / 180 * scale,
       offsetY + (mercY(maxLat) - mercY(lat)) * scale
     ];
-    const parts = [];
+    const {land, borders} = window.DRONE_GEO.paths(project);
+    const parts = [`<path class="land" d="${land}"/>`, `<path class="border" d="${borders}"/>`];
     for (let lng = Math.ceil(minLng / 5) * 5 - 20; lng <= maxLng + 20; lng += 5) {
       const [x] = project(0, lng);
       parts.push(`<line class="grid" x1="${x.toFixed(1)}" y1="0" x2="${x.toFixed(1)}" y2="${H}"/>`);
@@ -94,10 +95,6 @@
     for (let lat = 30; lat <= 70; lat += 5) {
       const [, y] = project(lat, 0);
       parts.push(`<line class="grid" x1="0" y1="${y.toFixed(1)}" x2="${W}" y2="${y.toFixed(1)}"/>`);
-    }
-    for (const line of window.DRONE_GEO.lines) {
-      const points = line.map(([lat, lng]) => project(lat, lng).map(v => v.toFixed(1)).join(',')).join(' ');
-      parts.push(`<polyline class="coast" points="${points}"/>`);
     }
     for (const label of window.DRONE_GEO.labels) {
       const [x, y] = project(label.lat, label.lng);

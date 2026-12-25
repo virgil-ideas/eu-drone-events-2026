@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Prehrať eskaláciu {range}",
   "revamp.darkTurnModalBtn": "Časová os a plavidlá →",
   "revamp.darkTurnDismissAria": "Zbaliť banner bodu obratu",
-  "revamp.darkTurnVesselsTitle": "Chronologické záznamy plavidiel v Čiernom mori (kliknutím zobrazíte na mape)",
+  "revamp.darkTurnVesselsTitle": "Záznamy plavidiel v Čiernom mori od najnovších (kliknutím zobrazíte na mape)",
   "revamp.darkTurnEyebrow": "Bod obratu · október 2026 · Čierne more a rumunské vody",
   "revamp.darkTurnTitle": "Keď sa situácia zvrtla: smrtiace útoky na lodnú dopravu v Čiernom mori",
   "revamp.darkTurnBody": "{count}. Obchodné lode boli zasiahnuté alebo sa podľa správ stali cieľom útokov pri Rumunsku a Bulharsku, s mŕtvymi, zranenými a nezvestnými členmi posádok. Každý záznam rozlišuje teritoriálne vody od oblastí mimo nich a zachováva neistotu o útočníkovi.",

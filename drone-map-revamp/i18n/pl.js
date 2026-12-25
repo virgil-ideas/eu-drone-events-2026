@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Odtwórz eskalację {range}",
   "revamp.darkTurnModalBtn": "Oś czasu i statki →",
   "revamp.darkTurnDismissAria": "Zwiń baner punktu zwrotnego",
-  "revamp.darkTurnVesselsTitle": "Chronologiczne wpisy o statkach na Morzu Czarnym (kliknij, aby zobaczyć na mapie)",
+  "revamp.darkTurnVesselsTitle": "Wpisy o statkach na Morzu Czarnym, od najnowszych (kliknij, aby zobaczyć na mapie)",
   "revamp.darkTurnEyebrow": "Punkt zwrotny · paźdz. 2026 · Morze Czarne i wody rumuńskie",
   "revamp.darkTurnTitle": "Gdy sytuacja przybrała mroczny obrót: śmiertelne uderzenia w żeglugę na Morzu Czarnym",
   "revamp.darkTurnBody": "{count}. Statki handlowe zostały trafione lub według doniesień obrane za cel u wybrzeży Rumunii i Bułgarii; byli zabici, ranni i zaginieni członkowie załóg. Każdy wpis odróżnia wody terytorialne od obszarów poza nimi i zachowuje niepewność co do sprawcy ataku.",

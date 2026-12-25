@@ -117,6 +117,17 @@ python3 -m unittest discover -s drone-map-revamp/tests -v
 node drone-map/scripts/check-i18n.js --dir drone-map-revamp/i18n
 ```
 
+## Map outline for exports
+
+Browsers cannot export the interactive map's tiles, so the PNG and video exports,
+the share cards and the social preview draw their own land and borders from
+`geo-outline.js`. `drone-map/scripts/build-geo-outline.js` bakes that file from
+Natural Earth (public domain); its header has the commands. The result is
+committed, so neither the site nor CI needs the packages. Natural Earth draws who
+controls a territory, so the script corrects two places to the EU and UN
+position: Crimea belongs to Ukraine, and Cyprus is one country. The labels in the
+file are edited by hand.
+
 ## Key Changes in This Revamp
 
 1. **Latest Incidents Visible Immediately Above the Fold**

@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Atkurti eskalaciją {range}",
   "revamp.darkTurnModalBtn": "Laiko juosta ir laivai →",
   "revamp.darkTurnDismissAria": "Suskleisti lūžio taško juostą",
-  "revamp.darkTurnVesselsTitle": "Chronologiniai Juodosios jūros laivų įrašai (spauskite, kad peržiūrėtumėte žemėlapyje)",
+  "revamp.darkTurnVesselsTitle": "Juodosios jūros laivų įrašai, naujausi viršuje (spauskite, kad peržiūrėtumėte žemėlapyje)",
   "revamp.darkTurnEyebrow": "Lūžio taškas · 2026 m. spalis · Juodoji jūra ir Rumunijos vandenys",
   "revamp.darkTurnTitle": "Kai viskas pasuko niūria linkme: mirtini smūgiai Juodosios jūros laivybai",
   "revamp.darkTurnBody": "{count}. Prie Rumunijos ir Bulgarijos krantų prekybiniai laivai buvo apgadinti per smūgius arba, kaip pranešta, tapo atakų taikiniais; įgulų nariai žuvo, buvo sužeisti ar dingo. Kiekviename įraše teritoriniai vandenys atskiriami nuo už jų esančių jūros rajonų ir išsaugomas neapibrėžtumas dėl užpuoliko.",

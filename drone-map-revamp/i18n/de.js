@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Eskalation {range} wiedergeben",
   "revamp.darkTurnModalBtn": "Zeitleiste und Schiffe →",
   "revamp.darkTurnDismissAria": "Eskalationshinweis einklappen",
-  "revamp.darkTurnVesselsTitle": "Schiffsvorfälle im Schwarzen Meer nach Datum (für Kartenansicht anklicken)",
+  "revamp.darkTurnVesselsTitle": "Schiffsvorfälle im Schwarzen Meer, neueste zuerst (für Kartenansicht anklicken)",
   "revamp.darkTurnEyebrow": "Wendepunkt · Okt. 2026 · Schwarzes Meer und rumänische Gewässer",
   "revamp.darkTurnTitle": "Als die Lage eine dunkle Wendung nahm: Tödliche Angriffe auf die Schifffahrt im Schwarzen Meer",
   "revamp.darkTurnBody": "{count}. Handelsschiffe wurden vor Rumänien und Bulgarien getroffen oder Berichten zufolge angegriffen; es gab Tote, Verletzte und vermisste Besatzungsmitglieder. Jeder Eintrag unterscheidet Hoheitsgewässer von Gebieten außerhalb und wahrt die Ungewissheit über den Angreifer.",
