@@ -14651,6 +14651,44 @@ window.DRONE_DATA = {
       "page": "events/2026-12-24-tulcea-ro-alert-two-unidentified-radar-contacts-romania/"
     }
   ],
+  "excluded": [
+    {
+      "id": "E041",
+      "title": "Mechernich · reported drones likely passenger aircraft",
+      "startDate": "2026-08-06",
+      "countries": "Germany",
+      "reviewedOn": "2026-12-12",
+      "exclusionReason": "Cologne prosecutors said flight data pointed to ordinary passenger aircraft and found no concrete basis to suspect a drone flight.",
+      "page": "events/2026-08-07-drones-sighted-military-base-western-germany/"
+    },
+    {
+      "id": "N187",
+      "title": "Rudnik nad Sanem · preliminarily identified cruise-missile debris",
+      "startDate": "2026-11-20",
+      "countries": "Poland",
+      "reviewedOn": "2026-11-27",
+      "exclusionReason": "Lublin prosecutors’ preliminary 22 November examination identified Kh-101 cruise-missile fragments at Rudnik nad Sanem, superseding the earlier drone suspicion. Expert examination is pending; current evidence does not support counting this as a drone event.",
+      "page": "events/2026-11-20-rudnik-nad-sanem-disputed-object-poland/"
+    },
+    {
+      "id": "N185",
+      "title": "Mołodycz · preliminarily identified cruise-missile debris",
+      "startDate": "2026-11-20",
+      "countries": "Poland",
+      "reviewedOn": "2026-11-27",
+      "exclusionReason": "Lublin prosecutors’ preliminary 22 November examination identified Kh-101 cruise-missile fragments at Mołodycz, superseding the earlier drone suspicion. Expert examination is pending; current evidence does not support counting this as a drone event.",
+      "page": "events/2026-11-20-molodycz-likely-drone-debris-poland/"
+    },
+    {
+      "id": "N081",
+      "title": "Karwia beach · Polish test-drone wreckage",
+      "startDate": "2026-10-13",
+      "countries": "Poland",
+      "reviewedOn": "2026-10-15",
+      "exclusionReason": "Poland’s defence minister identified the wreckage as a domestic Polish test drone from exercises near Ustka. It does not qualify as a foreign-drone event.",
+      "page": "events/2026-10-13-possible-drone-wreckage-karwia-beach-poland/"
+    }
+  ],
   "contexts": [
     {
       "id": "A001",

@@ -50,14 +50,53 @@ test('stages count records that include them, so a record can count in several',
   for (const row of stats.stages(events)) assert.ok(row.count <= events.length);
 });
 
-test('a confirmed shoot-down in a civil alert has a purple outcome without inflating the drone headline count', () => {
-  const civil = record('civil', '2026-01-02', {recordType: 'civil_protection_air_alert',
+test('the shoot-down figure and the chart count the same records, and say how many were no confirmed foreign drones', () => {
+  const alert = record('alert', '2026-01-02', {recordType: 'civil_protection_air_alert',
     category: 'shotdown', stages: ['shotdown', 'flight', 'alert']});
-  const drone = record('drone', '2026-01-03', {category: 'shotdown', stages: ['shotdown']});
-  const sample = [civil, drone];
-  assert.equal(stats.outcomeOf(civil), 'impact');
-  assert.equal(stats.stages(sample).find(stage => stage.key === 'shotdown').count, 2);
-  assert.equal(stats.keyFigures(sample, '2026-01-03').shotdown, 1);
+  const object = record('object', '2026-01-02', {recordClass: 'candidate', category: 'shotdown', stages: ['shotdown']});
+  // Flew over the EU and was destroyed later: coloured as a flight, still a shoot-down.
+  const later = record('later', '2026-01-03', {category: 'flight', stages: ['flight', 'shotdown']});
+  const sample = [alert, object, later];
+  const figures = stats.keyFigures(sample, '2026-01-03');
+  assert.equal(figures.shotdown, 3);
+  assert.equal(figures.shotdownUnconfirmed, 2);
+  for (const list of [sample, events, stats.inScope(events, 'Romania')]) {
+    assert.equal(stats.keyFigures(list, cutoff).shotdown, stats.stages(list).find(stage => stage.key === 'shotdown').count);
+  }
+});
+
+test('the note on unconfirmed drones counts candidates and warnings, whatever became of them', () => {
+  const sample = [record('drone', '2026-01-02'), record('candidate', '2026-01-02', {recordClass: 'candidate'}),
+    record('warning', '2026-01-03', {recordType: 'civil_protection_air_alert', category: 'alert', stages: ['alert']}),
+    record('selected', '2026-01-03', {recordType: 'selected_civil_protection_alert', category: 'alert', stages: ['alert']})];
+  const figures = stats.keyFigures(sample, '2026-01-03');
+  assert.equal(figures.unconfirmed, 3);
+  assert.equal(figures.monthUnconfirmed, 3);
+  // The register's own case: a drone shot down on a day of warnings, never identified.
+  assert.ok(stats.droneUnconfirmed(events.find(event => event.id === 'N254')));
+});
+
+test('no percentage is quoted on fewer than ten earlier records', () => {
+  assert.equal(stats.percentChange(3, 1), null);
+  assert.equal(stats.percentChange(6, 0), null);
+  assert.equal(stats.percentChange(12, 10), 12 / 10 - 1);
+  assert.equal(stats.percentChange(10, 10), 0);
+});
+
+test('a country\u2019s figures cover the whole register, not the months since its first record', () => {
+  for (const country of ['Sweden', 'Greece', 'Bulgaria']) {
+    assert.equal(stats.keyFigures(stats.inScope(events, country), cutoff).firstDate, '2026-01-01');
+  }
+});
+
+test('only dates that say more than the day itself carry a note', () => {
+  const note = (startDate, dateLabel) => stats.hasDateNote({startDate, dateLabel});
+  assert.equal(note('2026-12-24', '2026-12-24'), false);
+  assert.equal(note('2026-12-24', '24 December 2026'), false);
+  assert.equal(note('2026-08-01', '1 August 2026'), false);
+  assert.equal(note('2026-12-24', '24 December 2026 (evening)'), true);
+  assert.equal(note('2026-12-24', '24–25 December 2026'), true);
+  assert.equal(note('2026-12-24', '23 December 2026'), true);
 });
 
 test('the calendar has every day to the cutoff and every record on its first date', () => {
@@ -83,6 +122,9 @@ test('vessel names follow the register titles', () => {
   assert.equal(name('HS Dignity off Krapets · Drone strike and sinking'), 'HS Dignity');
   assert.equal(name('Royad Mammadov · reported drone attack'), 'Royad Mammadov');
   assert.equal(name('Sea Destiny near Sulina · Suspected attempted drone attack'), 'Sea Destiny');
+  // Every ship in the title, however many.
+  assert.equal(name('GMA SULTAN and QUEEN B II · reported drone strikes near Sulina'), 'GMA SULTAN, QUEEN B II');
+  assert.equal(name('ALPHA, BRAVO 2 and CHARLIE off Sulina · Reported drone strikes'), 'ALPHA, BRAVO 2, CHARLIE');
 });
 
 test('ship rows list the escalation records in date order and mark unconfirmed claims', () => {
@@ -102,7 +144,7 @@ test('the month figure compares the same days of the previous month', () => {
   const figures = stats.keyFigures(sample, '2026-03-10');
   assert.equal(figures.monthTotal, 2);
   assert.equal(figures.previousSameDays, 1);
-  assert.equal(figures.monthChange, 1);
+  assert.equal(figures.monthChange, null, 'one earlier record gives no percentage');
   assert.equal(figures.monthComplete, false);
   assert.equal(figures.monthIsRecord, false, 'February had as many records');
   const ahead = stats.keyFigures([...sample, record('E', '2026-03-10')], '2026-03-10');
@@ -169,5 +211,42 @@ test('month labels and totals on the share cards never touch, in any language or
       assert.ok(row[i].x + row[i].width / 2 < item.x - item.width / 2, `${language}, ${count} months: ${row[i].value} touches ${item.value}`);
     });
     assert.deepEqual(rows.get('year').map(item => item.value), months.map(month => month.year).filter(Boolean));
+  }
+});
+
+test('drawn maps always keep every record inside the frame', () => {
+  const inside = (positions, bounds) => positions.every(({lat, lng}) => lat > bounds.minLat && lat < bounds.maxLat && lng > bounds.minLng && lng < bounds.maxLng);
+  const registered = events.flatMap(event => event.positions);
+  assert.ok(inside(registered, charts.mapBounds(registered, 2.2, 3.5)));
+  for (const outlier of [{lat: 48.85, lng: 2.35}, {lat: 38.7, lng: -9.1}, {lat: 69.6, lng: 18.9}, {lat: 28.1, lng: -15.4}]) {
+    for (const positions of [[outlier], [...registered, outlier]]) {
+      const bounds = charts.mapBounds(positions, 2.2, 3.5);
+      assert.ok(inside(positions, bounds), JSON.stringify(outlier));
+      assert.ok(bounds.minLng < bounds.maxLng && bounds.minLat < bounds.maxLat);
+    }
+  }
+});
+
+test('the headline sentence names both years once the register crosses New Year, in every language', () => {
+  const strings = {window: {}};
+  vm.createContext(strings);
+  const folder = path.join(__dirname, '../i18n');
+  for (const file of fs.readdirSync(folder).filter(name => name.endsWith('.js'))) vm.runInContext(fs.readFileSync(path.join(folder, file), 'utf8'), strings);
+  const app = fs.readFileSync(path.join(__dirname, '../app.js'), 'utf8');
+  for (const [language, dictionary] of Object.entries(strings.window.DRONE_I18N)) {
+    const long = new Intl.DateTimeFormat(language, {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+    const helper = app.match(/const periodStart = [^\n]+/)[0];
+    const context = {longDate: date => long.format(new Date(date)), utcDate: date => new Date(date),
+      format: {dayMonth: new Intl.DateTimeFormat(language, {day: 'numeric', month: 'long', timeZone: 'UTC'})}};
+    vm.createContext(context);
+    const start = to => vm.runInContext(`{ ${helper} periodStart('2026-01-01', '${to}'); }`, context);
+    for (const key of ['charts.sentence.period', 'charts.sentence.periodCountry']) {
+      const form = new Intl.PluralRules(language).select(334);
+      const text = dictionary[key][form].replace('{n}', '334').replace('{country}', 'X').replace('{start}', start('2027-01-10')).replace('{date}', context.longDate('2027-01-10'));
+      assert.match(text, /2026/, `${language}: ${text}`);
+      assert.match(text, /2027/, `${language}: ${text}`);
+    }
+    assert.ok(!/\{year\}/.test(JSON.stringify(dictionary['charts.sentence.period'])));
+    assert.ok(!start('2026-12-24').includes('2026'), 'within one year the start needs no year of its own');
   }
 });

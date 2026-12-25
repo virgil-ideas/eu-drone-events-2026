@@ -20,7 +20,7 @@
 
   window.goatcounter = {
     path: isMap ? '/' : '/' + location.pathname.slice(siteRoot.length).replace(/index\.html$/, ''),
-    title: isMap ? 'Europe Drone Events · 2026' : document.title,
+    title: isMap ? 'Europe Drone Events' : document.title,
     referrer: '',
     no_events: true,
   };

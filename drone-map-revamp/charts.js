@@ -223,7 +223,9 @@
       shapes.push(item.confirmed
         ? {type: 'circle', cx, cy: mid, r: 6, fill: C.impact}
         : {type: 'circle', cx, cy: mid, r: 5, fill: C.surface, stroke: C.impact, width: 2});
-      shapes.push(text(cx + 15, mid + 4, item.dateText, {size: 11, fill: C.muted}));
+      // Near the right edge the date moves to the other side of its dot.
+      const flip = cx + 15 + measure(item.dateText, 11) > width;
+      shapes.push(text(flip ? cx - 15 : cx + 15, mid + 4, item.dateText, {size: 11, fill: C.muted, anchor: flip ? 'end' : 'start'}));
       shapes.push(hit(0, mid - rowH / 2, width, rowH, item.tip, {event: item.id}));
     });
     return {width, height: bottom + 4, shapes};
@@ -296,13 +298,25 @@
   }
 
   // A chart as a stand-alone image: title, takeaway, legend, chart, notes and credit.
-  async function chartImage(scene, {title, subtitle = '', legend = [], notes = [], credit = ''}, scale = 2) {
+  async function chartImage(scene, {title, subtitle = '', legend = [], legendTitle = '', notes = [], credit = ''}, scale = 2) {
     await fontsReady();
     const pad = 48, inner = scene.width;
     const titleLines = wrap(title, 30, 700, inner);
     const subtitleLines = subtitle ? wrap(subtitle, 17, 400, inner) : [];
     const noteLines = notes.flatMap(note => wrap(note, 13, 400, inner));
-    const header = 6 + titleLines.length * 36 + (subtitleLines.length ? 8 + subtitleLines.length * 24 : 0) + (legend.length ? 36 : 0) + 22;
+    // Legend entries flow onto more rows when a language needs the room.
+    const legendRows = [];
+    if (legend.length) {
+      let x = legendTitle ? measure(legendTitle, 14) + 18 : 0;
+      legendRows.push([]);
+      for (const item of legend) {
+        const width = 18 + measure(item.label, 14);
+        if (legendRows.at(-1).length && x + width > inner) { legendRows.push([]); x = 0; }
+        legendRows.at(-1).push({item, x});
+        x += width + 22;
+      }
+    }
+    const header = 6 + titleLines.length * 36 + (subtitleLines.length ? 8 + subtitleLines.length * 24 : 0) + (legendRows.length ? 12 + legendRows.length * 24 : 0) + 22;
     const footer = 22 + noteLines.length * 19 + 34;
     const width = inner + pad * 2, height = pad + header + scene.height + footer + pad - 28;
     const canvas = document.createElement('canvas');
@@ -320,13 +334,14 @@
     }
     if (legend.length) {
       y += 14;
-      let x = pad;
-      for (const item of legend) {
-        drawLegendKey(ctx, item, x, y - 5);
-        drawShape(ctx, text(x + 18, y, item.label, {size: 14, fill: C.ink}));
-        x += 18 + measure(item.label, 14) + 22;
+      if (legendTitle) drawShape(ctx, text(pad, y, legendTitle, {size: 14, fill: C.muted}));
+      for (const row of legendRows) {
+        for (const {item, x} of row) {
+          drawLegendKey(ctx, item, pad + x, y - 5);
+          drawShape(ctx, text(pad + x + 18, y, item.label, {size: 14, fill: C.ink}));
+        }
+        y += 24;
       }
-      y += 8;
     }
     y = pad + header;
     drawShape(ctx, {type: 'group', x: pad, y, shapes: scene.shapes});
@@ -345,6 +360,17 @@
       drawShape(ctx, {type: 'circle', cx: x + 6, cy, r: 4, fill: item.color});
     } else if (item.kind === 'dot') drawShape(ctx, {type: 'circle', cx: x + 6, cy, r: 5.5, fill: item.color});
     else drawShape(ctx, {type: 'path', d: rectPath(x, cy - 6, 12, 12, 3), fill: item.color});
+  }
+
+  // The area a drawn map covers: the records with some room around them. The room
+  // stops at the edge of the region the register covers, but a record never does.
+  function mapBounds(positions, padLat, padLng) {
+    const lats = positions.map(position => position.lat), lngs = positions.map(position => position.lng);
+    const south = Math.min(...lats), north = Math.max(...lats), west = Math.min(...lngs), east = Math.max(...lngs);
+    return {
+      minLat: Math.min(south - 0.6, Math.max(34, south - padLat)), maxLat: Math.max(north + 0.6, Math.min(66, north + padLat)),
+      minLng: Math.min(west - 1, Math.max(8, west - padLng)), maxLng: Math.max(east + 1, Math.min(38, east + padLng))
+    };
   }
 
   // ---- Share cards --------------------------------------------------------
@@ -532,7 +558,7 @@
   }
 
   const api = {C, CARD, CARD_SIZES, measure, fit, wrap, columns, smallMultiples, rankedBars, calendar, shipRows,
-    toSVG, drawShape, chartImage, drawCardColumns, drawShareCard, fontsReady, columnPath, barPath, rectPath};
+    mapBounds, toSVG, drawShape, chartImage, drawCardColumns, drawShareCard, fontsReady, columnPath, barPath, rectPath};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_CHARTS = api;
 })();

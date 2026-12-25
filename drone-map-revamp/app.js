@@ -9,12 +9,12 @@
     message.className = 'data-load-error';
     message.lang = 'en';
     message.setAttribute('role', 'alert');
-    message.innerHTML = '<h1>Could not load the latest records</h1><p>Please check your connection and try again.</p><button type="button">Try again</button>';
+    message.innerHTML = '<h1>Could not load the latest records</h1><p>Please check your connection and try again.</p><button type="button">Try again</button> <p><a href="events/">Browse all records</a> without the map.</p>';
     message.querySelector('button').addEventListener('click', () => location.reload());
     document.body.replaceChildren(message);
     return;
   }
-  const {events, contexts, sources, cutoff} = window.DRONE_DATA;
+  const {events, contexts, sources, cutoff, excluded = []} = window.DRONE_DATA;
   const pagesData = window.DRONE_PAGES || {};
   const media = window.DRONE_MEDIA || {};
   const sourceMedia = media.sources || {};
@@ -61,15 +61,23 @@
     lang = code;
     const requested = code === 'en' ? 'en-GB' : code;
     locale = Intl.DateTimeFormat.supportedLocalesOf([requested]).length ? requested : 'en-GB';
-    const date = options => new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
+    const date = options => {
+      const formatter = new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
+      if (code !== 'fr' || !options.day) return formatter;
+      // French writes the first of the month "1er".
+      const ordinal = text => text.replace(/\b1(?=[\s–-])/g, '1er');
+      return {format: value => ordinal(formatter.format(value)), formatRange: (from, to) => ordinal(formatter.formatRange(from, to))};
+    };
     let regions = null;
-    try { regions = new Intl.DisplayNames([locale], {type:'region'}); } catch { /* Keep English names. */ }
+    // The Portuguese here is European; plain "pt" names countries as in Brazil.
+    try { regions = new Intl.DisplayNames([code === 'pt' ? 'pt-PT' : locale], {type:'region'}); } catch { /* Keep English names. */ }
     format = {
       plural: new Intl.PluralRules(code),
       number: new Intl.NumberFormat(locale),
       dailyAverage: new Intl.NumberFormat(locale, {minimumFractionDigits:2, maximumFractionDigits:2}),
       days: new Intl.NumberFormat(locale, {style:'unit', unit:'day', unitDisplay:'long'}),
       percent: new Intl.NumberFormat(locale, {style:'percent', maximumFractionDigits:0}),
+      percentFine: new Intl.NumberFormat(locale, {style:'percent', maximumSignificantDigits:1}),
       delta: new Intl.NumberFormat(locale, {style:'percent', maximumFractionDigits:0, signDisplay:'exceptZero'}),
       list: new Intl.ListFormat(locale, {style:'narrow', type:'unit'}),
       and: new Intl.ListFormat(locale, {style:'long', type:'conjunction'}),
@@ -88,11 +96,13 @@
   function t(key, vars = {}) {
     let text = translations[lang]?.[key] ?? translations.en[key] ?? key;
     if (typeof text === 'object') text = text[format.plural.select(vars.n ?? vars.total ?? 0)] ?? text.other;
-    vars = {years: coverageYears, ...vars};
-    return text.replace(/\{(\w+)\}/g, (match, name) => {
+    vars = {years: coverageYears, coverageStart: format.long.format(new Date(firstTime)), ...vars};
+    text = text.replace(/\{(\w+)\}/g, (match, name) => {
       if (!Object.hasOwn(vars, name)) return match;
       return typeof vars[name] === 'number' ? format.number.format(vars[name]) : vars[name];
     });
+    // Italian joins the article to 8 and 11: "dall’8 dicembre", "all’11 dicembre".
+    return lang === 'it' ? text.replace(/\b([ad]al|[dn]el|sul|al) (?=(?:8|11)\b)/gi, '$1l’') : text;
   }
 
   const countryName = name => (COUNTRY_CODES[name] && format.regions?.of(COUNTRY_CODES[name])) || name;
@@ -128,6 +138,10 @@
   const totalDays = Math.round((lastTime - firstTime) / DAY);
   const shortDate = date => format.short.format(utcDate(date));
   const shortDateYear = date => format.shortYear.format(utcDate(date));
+  // A period as the reader would write it: the year appears once when both ends
+  // share it and twice when they do not, so no range is ambiguous after New Year.
+  const dateRange = (from, to) => from === to ? shortDateYear(from)
+    : format.shortYear.formatRange ? format.shortYear.formatRange(utcDate(from), utcDate(to)) : `${shortDateYear(from)} – ${shortDateYear(to)}`;
   const longDate = date => format.long.format(utcDate(date));
   const dayToDate = day => new Date(firstTime + Math.max(0, Math.min(totalDays, Math.round(day))) * DAY).toISOString().slice(0, 10);
   const dayOf = date => Math.max(0, Math.min(totalDays, Math.round((dateValue(date) - firstTime) / DAY)));
@@ -170,15 +184,15 @@
   const RECORDING_VOLUME = 0.35;
   const activeVoices = new Set();
 
-  function prepareAudio() {
-    if (!soundEnabled) return;
+  function prepareAudio(evenMuted = false) {
+    if (!soundEnabled && !evenMuted) return;
     try {
       const Audio = window.AudioContext || window.webkitAudioContext;
       if (!Audio) return;
       if (!audioContext) {
         audioContext = new Audio();
         audioOutput = audioContext.createGain();
-        audioOutput.gain.value = REPLAY_VOLUME;
+        audioOutput.gain.value = soundEnabled ? REPLAY_VOLUME : 0;
         audioOutput.connect(audioContext.destination);
         if (audioContext.createMediaStreamDestination) {
           recordingGain = audioContext.createGain();
@@ -345,7 +359,9 @@
         alt: `${event.id}, ${individualShipMarkers.has(event.id) ? position.label : event.title}`,
         recordId: event.id,
         recordDate: event.startDate,
-        keyboard: true,
+        // Every record opens from the feed, which keyboards and screen readers use;
+        // hundreds of extra tab stops here would only stand in the way.
+        keyboard: false,
         riseOnHover: true
       });
       marker.bindTooltip('', {direction:'top', offset:[0, -10]});
@@ -371,6 +387,11 @@
       })
     }).addTo(map);
     marker.on('click', () => openArea(area));
+    marker.on('keydown', event => {
+      if (!['Enter', ' '].includes(event.originalEvent.key)) return;
+      event.originalEvent.preventDefault();
+      openArea(area);
+    });
     let model = null;
     const entry = {
       area,
@@ -549,30 +570,25 @@
     return category === group;
   }
 
+  // Everything a search can find in a record, in the reader's language and in the
+  // register's English, with accents and case removed. Built once per language.
+  const searchTexts = new Map();
+  function searchText(event) {
+    const key = `${lang}|${event.id}`;
+    if (!searchTexts.has(key)) {
+      const copy = pageCopyFor(event);
+      searchTexts.set(key, window.DRONE_VIEW.fold([
+        event.id, event.title, event.countries, event.location, event.status, event.circumstances,
+        event.attribution, event.vehicle, copy.headline, copy.description,
+        ...allCountriesOf(event).map(countryName), ...event.stages.map(categoryLabel),
+        ...event.sources.flatMap(id => sources[id] ? [id, sources[id].publisher, sources[id].title, sources[id].audit] : [])
+      ].filter(Boolean).join('\n')));
+    }
+    return searchTexts.get(key);
+  }
+
   function matchesSearch(event, query) {
-    if (!query) return true;
-    const q = query.toLowerCase();
-    const copy = pageCopyFor(event);
-    if (
-      event.id.toLowerCase().includes(q) ||
-      event.title.toLowerCase().includes(q) ||
-      event.countries.toLowerCase().includes(q) ||
-      event.location.toLowerCase().includes(q) ||
-      event.status.toLowerCase().includes(q) ||
-      event.circumstances.toLowerCase().includes(q) ||
-      (event.attribution || '').toLowerCase().includes(q) ||
-      (event.vehicle || '').toLowerCase().includes(q) ||
-      copy.headline.toLowerCase().includes(q) ||
-      copy.description.toLowerCase().includes(q)
-    ) return true;
-    return event.sources.some(srcId => {
-      const s = sources[srcId];
-      return s && (
-        s.publisher.toLowerCase().includes(q) ||
-        s.title.toLowerCase().includes(q) ||
-        (s.audit || '').toLowerCase().includes(q)
-      );
-    });
+    return !query || window.DRONE_VIEW.matcher(query)(searchText(event));
   }
 
   const matchesCountries = event => !selectedCountries.size || allCountriesOf(event).some(country => selectedCountries.has(country));
@@ -641,6 +657,7 @@
     $('country-chips').innerHTML = chip('data-country=""', '', t('revamp.allCountriesChip')) +
       countryOrder.map(country => chip(`data-country="${escape(country)}"`, `<span class="chip-flag" aria-hidden="true">${flagOf(country)}</span>`, countryName(country))).join('');
     $('outcome-presets').title = t('revamp.outcomeImpactHint');
+    if (isRecordingVideo) setIntervalControlsDisabled(true);
     updateFilterChips();
   }
 
@@ -696,7 +713,7 @@
             heading = `<h2 class="event-month">${escape((`${format.monthLong.format(utcDate(event.startDate))} '${month.slice(2, 4)}`).toLocaleUpperCase(locale))}</h2>`;
           }
           const copy = pageCopyFor(event);
-          const dayLabel = shortDate(event.startDate) + (event.dateLabel !== event.startDate ? ` · ${t('card.dateNotes')}` : '');
+          const dayLabel = shortDate(event.startDate) + (window.DRONE_STATS.hasDateNote(event) ? ` · ${t('card.dateNotes')}` : '');
           const countryLabel = allCountriesOf(event).map(countryName).join(', ');
           const items = mediaFor(event);
           const hasVideo = items.some(item => playableVideo(item.video) || externalVideo(item.video));
@@ -719,7 +736,7 @@
             const shortPub = s.publisher.split('/')[0].replace(/\s+via\s+.+/i, '').trim();
             return `<a class="source-chip" href="${escape(s.url)}" target="_blank" rel="noopener noreferrer" title="${escape(s.publisher + ': ' + s.title)}">📰 ${escape(shortPub)} ↗</a>`;
           }).filter(Boolean).join('');
-          const extraSourcesCount = event.sources.length > 2 ? `<span class="source-more-chip">+${event.sources.length - 2}</span>` : '';
+          const extraSourcesCount = event.sources.length > 2 ? `<button type="button" class="source-more-chip" tabindex="-1" data-select-id="${event.id}" data-section="sources" title="${escape(t('detail.sources', {n: event.sources.length}))}">+${event.sources.length - 2}</button>` : '';
           const locality = event.normalizedLocality || event.title.split(/[·;,(]/)[0].trim();
           // Labels such as "Costinești beach" are English register text; a translated
           // headline already names the place, so only plain place names stay.
@@ -746,7 +763,7 @@
             <div class="card-sources-row">
               <span class="card-sources-label">${escape(t('revamp.newsLabel', {n: event.sources.length}))}</span>
               ${sourceChips}${extraSourcesCount}
-              <button type="button" class="card-open-briefing" data-select-id="${event.id}">${escape(t('revamp.briefingCta'))}</button>
+              <button type="button" class="card-open-briefing" tabindex="-1" data-select-id="${event.id}">${escape(t('revamp.briefingCta'))}</button>
             </div>
           </article>`;
         }).join('');
@@ -801,17 +818,17 @@
         const copy = pageCopyFor(ev);
         return `<button type="button" class="news-event-btn" data-jump-event="${ev.id}" style="--category:${colors[ev.category]}" title="${escape(copy.headline)}">
           <i aria-hidden="true"></i>
-          <span>${escape(ev.id)} · ${escape(shortDate(ev.startDate))} · ${escape(ev.title)}</span>
+          <span>${escape(ev.id)} · ${escape(shortDate(ev.startDate))} · <span lang="en">${escape(ev.title)}</span></span>
         </button>`;
       }).join('');
 
-      return `<article class="news-card${deferredClass}" lang="en">
+      return `<article class="news-card${deferredClass}">
         <div class="news-card-head">
-          <span class="news-publisher">📰 ${escape(source.publisher)}</span>
+          <span class="news-publisher" lang="en">📰 ${escape(source.publisher)}</span>
           <span class="news-date">${[source.dateLabel, source.id].filter(Boolean).map(escape).join(' · ')}</span>
         </div>
-        <a class="news-title-link" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(source.title)} ↗</a>
-        ${auditText ? `<p class="news-audit-tldr"><span class="card-tldr-label">${escape(t('revamp.auditBadge'))}</span>${escape(auditText)}</p>` : ''}
+        <a class="news-title-link" lang="en" href="${escape(source.url)}" target="_blank" rel="noopener noreferrer">${escape(source.title)} ↗</a>
+        ${auditText ? `<p class="news-audit-tldr"><span class="card-tldr-label">${escape(t('revamp.auditBadge'))}</span><span lang="en">${escape(auditText)}</span></p>` : ''}
         <div class="news-linked-events">
           <span class="card-sources-label">${escape(t('revamp.mappedIncident'))}</span>
           ${eventPills}
@@ -859,10 +876,10 @@
       const s = sources[id];
       if (!s || !/^https?:\/\//.test(s.url)) return '';
       const cleanAudit = (s.audit || '').replace(/\[([^\]]+)\]\[[^\]]+\]/g, '$1');
-      return `<a class="source-link" href="${escape(s.url)}" target="_blank" rel="noopener noreferrer" lang="en">
-        <strong><span>📰 ${escape(s.publisher)} (${escape(id)})</span><span>${escape(t('revamp.openArticle'))}</span></strong>
-        <span>${escape(s.title)}</span>
-        <small><strong>${escape(t('revamp.sourceAuditLabel'))}</strong> ${s.dateLabel ? escape(s.dateLabel) + ' — ' : ''}${escape(cleanAudit)}</small>
+      return `<a class="source-link" href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">
+        <strong><span lang="en">📰 ${escape(s.publisher)} (${escape(id)})</span><span>${escape(t('revamp.openArticle'))}</span></strong>
+        <span lang="en">${escape(s.title)}</span>
+        <small><strong>${escape(t('revamp.sourceAuditLabel'))}</strong> <span lang="en">${s.dateLabel ? escape(s.dateLabel) + ' — ' : ''}${escape(cleanAudit)}</span></small>
       </a>`;
     }).join('');
   }
@@ -875,6 +892,9 @@
   function outcomeTags(event) {
     return `<div class="outcome-tags" aria-label="${escape(t('detail.stagesAria'))}">${event.stages.map((stage, index) => `<span style="--category:${colors[stage]}"${index === 0 ? ` title="${escape(t('detail.mapColorTitle'))}"` : ''}><i aria-hidden="true"></i>${escape(categoryLabel(stage))}${index === 0 ? ` · ${escape(t('detail.mapColor'))}` : ''}</span>`).join('')}</div>${event.classificationNote ? `<p class="classification-note" lang="en">${escape(event.classificationNote)}</p>` : ''}`;
   }
+
+  // Payload wording that only says nothing is known, which needs no line of its own.
+  const EMPTY_PAYLOAD = /^(not (reported|established|specified|stated)|unknown|unspecified|none reported)\.?$/i;
 
   // Redesigned Incident Briefing Panel: TL;DR Executive Summary & News Brought Forth!
   function renderDetail(event) {
@@ -903,6 +923,7 @@
         <h2 lang="${copy.lang}">${escape(copy.headline)}</h2>
         <div class="detail-head-actions">
           <div class="detail-status" lang="en">${escape(event.status)}</div>
+          <button class="detail-jump" type="button" data-section="sources">${escape(t('detail.sources', {n: event.sources.length}))} ↓</button>
           ${event.page ? `<a class="detail-page" href="${escape(event.page)}">${escape(t('detail.page'))} →</a>` : ''}
         </div>
       </div>
@@ -926,7 +947,8 @@
           </div>
           <div class="key-fact-card">
             <strong>${escape(t('field.vehicle'))}</strong>
-            <span lang="en">${escape(event.vehicle)}${event.payload && event.payload !== 'Not reported' ? ` · ${escape(event.payload)}` : ''}</span>
+            <span lang="en">${escape(event.vehicle)}</span>
+            ${event.payload && !EMPTY_PAYLOAD.test(event.payload.trim()) ? `<small>${escape(t('field.payload'))}: <span lang="en">${escape(event.payload)}</span></small>` : ''}
           </div>
           <div class="key-fact-card">
             <strong>${escape(t('field.impact'))}</strong>
@@ -940,15 +962,14 @@
 
         <!-- 3. Attribution & Uncertainty Shown Up Front (Never Footnoted) -->
         <section class="uncertainty-callout" aria-label="${escape(t('field.uncertainty'))}">
-          <strong>${escape(t('field.uncertainty'))}</strong>
-          <div lang="en"><strong>${escape(t('field.attribution'))}</strong> ${escape(event.attribution || t('revamp.unresolved'))}</div>
-          ${event.uncertainty ? `<div style="margin-top:4px" lang="en"><strong>${escape(t('field.uncertainty'))}</strong> ${escape(event.uncertainty)}</div>` : ''}
+          <div><strong>${escape(t('field.attribution'))}</strong> ${event.attribution ? `<span lang="en">${escape(event.attribution)}</span>` : escape(t('revamp.unresolved'))}</div>
+          ${event.uncertainty ? `<div><strong>${escape(t('field.uncertainty'))}</strong> <span lang="en">${escape(event.uncertainty)}</span></div>` : ''}
         </section>
 
         <!-- 4. Media & Cited News Articles -->
         <div class="detail-media"></div>
         <section class="detail-sources">
-          <h3>📰 ${escape(t('detail.sources', {n: event.sources.length}))}</h3>
+          <h3 tabindex="-1">📰 ${escape(t('detail.sources', {n: event.sources.length}))}</h3>
           ${sourceLinks(event.sources)}
         </section>
 
@@ -963,16 +984,33 @@
         </section>
       </div>`;
 
-    $('detail').querySelector('.close-detail').addEventListener('click', () => closeDetail(true));
+    $('detail').querySelector('.close-detail').addEventListener('click', dismissDetail);
+    $('detail').querySelector('.detail-jump').addEventListener('click', showDetailSources);
     renderMedia(event);
+  }
+
+  function showDetailSources() {
+    const heading = $('detail').querySelector('.detail-sources h3');
+    heading?.scrollIntoView({block: 'start', behavior: reducedMotion ? 'auto' : 'smooth'});
+    heading?.focus({preventScroll: true});
   }
 
   const slugOf = event => event.page?.split('/')[1] || '';
   function setRecordHash(event) { setHash(event ? slugOf(event) : ''); }
+  // Opening a record or the charts adds one step to the browser's history, so Back
+  // closes it instead of leaving the site. Moving from one record to the next reuses
+  // that step; closing without Back clears it.
   function setHash(slug) {
     const hash = slug ? `#${slug}` : '';
-    if (location.hash !== hash) history.replaceState(history.state, '', `${location.pathname}${location.search}${hash}`);
+    if (location.hash === hash) return;
+    const url = `${location.pathname}${location.search}${hash}`;
+    if (!hash) history.replaceState(null, '', url);
+    else if (history.state?.panel || !startupDone) history.replaceState(history.state, '', url);
+    else history.pushState({panel: true}, '', url);
   }
+  let startupDone = false;
+  // A record that was later excluded keeps its page, with the reason and sources.
+  const excludedFromHash = () => excluded.find(record => record.page.split('/')[1] === location.hash.slice(1));
   const areaFromHash = () => AREAS.find(area => area.id === location.hash.slice(1));
   function eventFromHash() {
     let slug = '';
@@ -1023,17 +1061,34 @@
     }
   }
 
-  function selectEvent(id, focusMap = true) {
+  // On phones the map and the feed share the screen. Opening a record shows the map
+  // and moves the studio out of its way; closing it returns to where it was opened.
+  let panelReturn = null;
+  function makeRoomForPanel() {
+    if (window.innerWidth > 860) {
+      // The briefing sits above the open studio; on a short screen nothing would be left of it.
+      if (studioOpen && $('map').clientHeight - $('timeline-drawer').offsetHeight < 360) setStudioOpen(false);
+      return;
+    }
+    const workspace = document.querySelector('.workspace');
+    if ($('detail').hidden) panelReturn = workspace.dataset.mobileView === 'feed' ? feedMode : null;
+    if (studioOpen) setStudioOpen(false);
+    setMobileView('map');
+  }
+
+  function selectEvent(id, focusMap = true, section = '') {
     const event = events.find(e => e.id === id);
     if (!event) return;
     pause();
     // Ensure event is within visible interval/filters if user explicitly selected it
     if (!visibleEvents.some(e => e.id === id)) {
+      // A record hidden only by the dates or the playhead keeps the reader's filters.
+      if (!matchingEvents().some(e => e.id === id)) clearFilters();
       const evDay = dayOf(event.startDate);
       if (evDay < intervalStartDay) intervalStartDay = evDay;
       if (evDay > intervalEndDay) intervalEndDay = evDay;
-      if (!allMode && currentDay < evDay) currentDay = playbackDay = evDay;
-      clearFilters();
+      if (allMode) currentDay = playbackDay = intervalEndDay;
+      else if (currentDay < evDay) currentDay = playbackDay = evDay;
       syncIntervalInputs();
       render();
     }
@@ -1041,8 +1096,8 @@
     openAreaId = null;
     setRecordHash(event);
     returnFocus = document.activeElement;
-    if (window.innerWidth <= 860) setMobileView('map');
-    $('detail').hidden = false;
+    makeRoomForPanel();
+    showDetailPanel();
     renderDetail(event);
     refreshSelection();
     const card = $(`card-${id}`);
@@ -1051,14 +1106,21 @@
       const position = event.positions[0];
       focusBesidePanel([position.lat, position.lng], position.precision === 'region' ? 6.5 : 9);
     }
-    $('detail').querySelector('.close-detail').focus({preventScroll:true});
+    if (section === 'sources') showDetailSources();
+    else $('detail').querySelector('.close-detail').focus({preventScroll:true});
     const openedCopy = pageCopyFor(event);
     $('announcer').textContent = t('detail.opened', {id:event.id, title:openedCopy.headline, status:openedCopy.lang === 'en' ? event.status : openedCopy.description});
   }
 
   function focusBesidePanel(point, zoom) {
-    const offset = window.innerWidth > 860 ? 215 : 0;
+    // Centre the place in the part of the map the briefing leaves free.
+    const offset = window.innerWidth > 860 ? $('detail').offsetWidth / 2 : 0;
     map.setView(map.unproject(map.project(point, zoom).add([offset, 0]), zoom), zoom, {animate: !reducedMotion});
+  }
+
+  function showDetailPanel() {
+    $('detail').hidden = false;
+    document.querySelector('.map-stage').classList.add('detail-open');
   }
 
   function openArea(area, focusMap = true) {
@@ -1066,8 +1128,8 @@
     selectedId = null;
     refreshSelection();
     returnFocus = document.activeElement;
-    if (window.innerWidth <= 860) setMobileView('map');
-    $('detail').hidden = false;
+    makeRoomForPanel();
+    showDetailPanel();
     renderArea(area);
     setHash(area.id);
     if (focusMap) focusBesidePanel([area.lat, area.lng], 7);
@@ -1080,22 +1142,40 @@
     const records = events.filter(event => area.match.test(event.location));
     const where = location => { const [first, ...rest] = location.split(';'); return `<strong>${escape(first)}</strong>${rest.length ? escape(';' + rest.join(';')) : ''}`; };
     $('detail').innerHTML = `<div class="detail-head area-head"><p class="eyebrow">${escape(t('area.eyebrow'))}</p><button class="close-detail" type="button" aria-label="${escape(t('detail.close'))}">×</button><h2>${escape(area.name)}</h2><p class="area-intro" style="margin-top:6px">${escape(t(area.text))}</p></div><div class="detail-scroll"><h3 class="area-records-title">${escape(t('area.records',{n:records.length}))}</h3>${records.map(event => `<button class="area-record" type="button" data-id="${event.id}" style="--category:${colors[event.category]}"><div class="card-top-row"><span class="card-date-place">${escape(shortDateYear(event.startDate))} · ${escape(categoryLabel(event.category))}</span><span class="card-id-group">${event.id}</span></div><div class="event-headline" lang="${pageCopyFor(event).lang}" style="margin:4px 0">${escape(pageCopyFor(event).headline)}</div><span class="area-where" lang="en">${where(event.location)}</span></button>`).join('')}<p class="position-note">${escape(t('area.note'))}</p></div>`;
-    $('detail').querySelector('.close-detail').addEventListener('click', () => closeDetail(true));
+    $('detail').querySelector('.close-detail').addEventListener('click', dismissDetail);
     $('detail').querySelectorAll('.area-record').forEach(button => button.addEventListener('click', () => selectEvent(button.dataset.id)));
   }
 
   function closeDetail(restoreFocus = false) {
+    const closedId = selectedId;
     $('detail').hidden = true;
+    document.querySelector('.map-stage').classList.remove('detail-open');
     $('detail').replaceChildren();
     selectedId = null;
     openAreaId = null;
     setRecordHash(null);
     refreshSelection();
-    if (restoreFocus && returnFocus?.isConnected) returnFocus.focus({preventScroll:true});
+    if (!restoreFocus) { panelReturn = null; return; }
+    if (panelReturn) {
+      setMobileView('feed', panelReturn);
+      panelReturn = null;
+      if ($(`card-${closedId}`)) scrollListTo($(`card-${closedId}`), 'auto');
+    }
+    if (returnFocus?.isConnected) returnFocus.focus({preventScroll:true});
+  }
+
+  // The reader closed the panel: take back the history step that opening it added,
+  // so the next Back leaves the page as expected.
+  function dismissDetail() {
+    const added = history.state?.panel;
+    const url = `${location.pathname}${location.search}`;
+    if (added) history.replaceState({panel: true}, '', url);
+    closeDetail(true);
+    if (added) history.back();
   }
 
   function scrollListTo(card, behavior) {
-    const scroller = $('event-list');
+    const scroller = $('feed-scroll');
     const top = card.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop - 36;
     scroller.scrollTo({top, behavior});
   }
@@ -1202,7 +1282,7 @@
     const point = (day, count) => `left:${chartX(day) / CHART_WIDTH * 100}%;bottom:${(CHART_HEIGHT - chartY(count)) / CHART_HEIGHT * 100}%`;
     const intervalLabel = (winStart === 0 && winEnd === totalDays)
       ? t('timeline.allDates')
-      : `${shortDate(dayToDate(winStart))} – ${shortDate(dayToDate(winEnd))}`;
+      : dateRange(dayToDate(winStart), dayToDate(winEnd));
     const turnX = chartX(darkTurnDay);
     const turnPct = (turnX / CHART_WIDTH) * 100;
     const winStartPct = chartX(winStart) / CHART_WIDTH * 100;
@@ -1225,7 +1305,7 @@
     const vars = {
       range: `${shortDate(DARK_TURN_DATE)} – ${shortDate(maritimeEscalation.endDate)}`,
       rangeYear: DARK_TURN_DATE.slice(0, 4) === maritimeEscalation.endDate.slice(0, 4) ? `${shortDate(DARK_TURN_DATE)} – ${shortDateYear(maritimeEscalation.endDate)}` : `${shortDateYear(DARK_TURN_DATE)} – ${shortDateYear(maritimeEscalation.endDate)}`,
-      count: t('revamp.recordsInInterval', {n: focusedCount})
+      count: t('records.count', {n: focusedCount})
     };
     document.querySelectorAll('[data-maritime-i18n]').forEach(element => {
       element.textContent = t(element.dataset.maritimeI18n, vars);
@@ -1267,8 +1347,8 @@
     allMode = true;
     clearFilters();
     selectedCategories = new Set(['maritime']);
+    lastPreset = 'maritime';
     syncIntervalInputs();
-    updatePresetChips('maritime');
     renderCumulative();
     render();
     if (window.innerWidth <= 860 && startReplay) setMobileView('map');
@@ -1280,29 +1360,35 @@
     }
   }
 
+  // The filters in force, in words: the banner, the map's status pill and every
+  // exported image and video name them the same way.
+  function filterLabels() {
+    const parts = [];
+    const preset = Object.keys(OUTCOME_PRESETS).find(name => sameSet(selectedCategories, OUTCOME_PRESETS[name]));
+    if (selectedCountries.size) parts.push([...selectedCountries].map(countryLabel).join(', '));
+    if (preset) parts.push(t(preset === 'impact' ? 'revamp.outcomeImpact' : 'revamp.outcomeQuiet'));
+    else if (selectedCategories.size) parts.push([...selectedCategories].map(groupLabel).join(', '));
+    if (searchQuery) parts.push(`“${searchQuery}”`);
+    return parts;
+  }
+  const isFullInterval = () => intervalStartDay === 0 && intervalEndDay === totalDays;
+  const shownRange = () => dateRange(dayToDate(intervalStartDay), dayToDate(allMode ? intervalEndDay : Math.max(intervalStartDay, Math.min(intervalEndDay, currentDay))));
+  // The same filters as a file name: "romania-strike-explosion".
+  const filterSlug = () => [...selectedCountries, ...selectedCategories, searchQuery].filter(Boolean)
+    .map(part => window.DRONE_VIEW.fold(part).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')).filter(Boolean).join('-').slice(0, 60);
+
   function updateFilterBanner() {
-    const isCustomInterval = intervalStartDay > 0 || intervalEndDay < totalDays || !allMode;
-    const hasDropdownFilter = selectedCountries.size > 0 || selectedCategories.size > 0;
-    const hasFilter = isCustomInterval || hasDropdownFilter || Boolean(searchQuery);
-    $('active-filter-banner').hidden = !hasFilter;
-    $('mobile-filter-dot').hidden = !hasDropdownFilter;
-    if (hasFilter) {
-      const parts = [];
-      if (isCustomInterval) {
-        const endD = allMode ? intervalEndDay : Math.min(intervalEndDay, currentDay);
-        parts.push(`${shortDate(dayToDate(intervalStartDay))} – ${shortDateYear(dayToDate(endD))}`);
-      }
-      const preset = Object.keys(OUTCOME_PRESETS).find(name => sameSet(selectedCategories, OUTCOME_PRESETS[name]));
-      if (preset) parts.push(t(preset === 'impact' ? 'revamp.outcomeImpact' : 'revamp.outcomeQuiet'));
-      else if (selectedCategories.size) parts.push([...selectedCategories].map(groupLabel).join(', '));
-      if (selectedCountries.size) parts.push([...selectedCountries].map(countryName).join(', '));
-      if (searchQuery) parts.push(`"${searchQuery}"`);
-      $('active-filter-text').textContent = t('revamp.showingFiltered', {
-        visible: visibleEvents.length,
-        total: events.length,
-        filters: parts.join(' · ')
-      });
-    }
+    const labels = filterLabels();
+    const customInterval = !isFullInterval() || !allMode;
+    $('active-filter-banner').hidden = !customInterval && !labels.length;
+    $('mobile-filter-dot').hidden = !selectedCountries.size && !selectedCategories.size;
+    $('map-filters').hidden = !labels.length;
+    $('map-filters').textContent = labels.join(' · ');
+    $('active-filter-text').textContent = t('revamp.showingFiltered', {
+      visible: visibleEvents.length,
+      total: events.length,
+      filters: [...(customInterval ? [shownRange()] : []), ...labels].join(' · ')
+    });
   }
 
   function render() {
@@ -1317,31 +1403,28 @@
     updateFilterBanner();
     updateFilterChips();
 
-    const startStr = dayToDate(intervalStartDay).slice(0, 4) === dayToDate(intervalEndDay).slice(0, 4) ? shortDate(dayToDate(intervalStartDay)) : shortDateYear(dayToDate(intervalStartDay));
-    const endStr = shortDateYear(dayToDate(intervalEndDay));
-    const isFullYear = intervalStartDay === 0 && intervalEndDay === totalDays;
+    updatePresetChips();
 
+    const isFullYear = isFullInterval();
+    const periodText = shownRange();
     $('timeline-range').setAttribute('aria-valuetext', t('timeline.valueText', {date: longDate(date), n: visibleEvents.length}));
     $('current-date').textContent = allMode
-      ? (isFullYear ? t('timeline.allDates') : `${startStr} – ${endStr}`)
+      ? (isFullYear ? t('timeline.allDates') : periodText)
       : longDate(date);
     $('timeline-status').textContent = allMode
       ? t('revamp.recordsInInterval', {n: visibleEvents.length})
       : `${t('timeline.visible', {n: visibleEvents.length})} · ${t('timeline.onDate', {n: visibleEvents.filter(event => event.startDate === date).length})}`;
 
-    const periodText = allMode
-      ? `${startStr} — ${endStr}`
-      : `${startStr} — ${shortDateYear(date)}`;
     $('map-period').textContent = periodText;
     $('map-visible-summary').textContent = t('timeline.visible', {n: visibleEvents.length});
     $('launcher-date-label').textContent = periodText;
-    const badge = isFullYear && allMode ? t('revamp.presetAll') : `${startStr} – ${shortDate(dayToDate(allMode ? intervalEndDay : currentDay))}`;
+    const badge = isFullYear && allMode ? t('revamp.presetAll') : periodText;
     if ($('header-interval-badge').textContent !== badge) {
       $('header-interval-badge').textContent = badge;
       scheduleTopbarFit();
     }
 
-    $('show-all').setAttribute('aria-pressed', String(allMode && isFullYear));
+    $('show-all').setAttribute('aria-pressed', String(allMode && isFullYear && !filterLabels().length));
     const stepDays = filteredEventDays();
     $('previous').disabled = !stepDays.some(day => day < currentDay);
     $('next').disabled = !stepDays.some(day => day > currentDay);
@@ -1370,6 +1453,10 @@
       ? `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg><span>${escape(t('play.pauseLabel'))}</span>`
       : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg><span>${escape(t('play.replayLabel'))}</span>`;
     $('play').innerHTML = iconHTML;
+    $('quick-play-btn').setAttribute('aria-label', t(playing ? 'play.pause' : 'play.play'));
+    // The date and count change many times a second during replay; screen readers
+    // hear the start and the end instead.
+    for (const id of ['current-date', 'map-status']) $(id).setAttribute('aria-live', playing ? 'off' : 'polite');
     $('quick-play-btn').innerHTML = playing
       ? `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg><span>${escape(t('play.pauseLabel'))}</span>`
       : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg><span>${escape(t('play.replayLabel'))}</span>`;
@@ -1465,17 +1552,18 @@
     pause();
     document.querySelectorAll('.marker-ripple').forEach(ripple => ripple.remove());
     closeDetail();
+    clearFilters();
     intervalStartDay = 0;
     intervalEndDay = totalDays;
     allMode = true;
     currentDay = totalDays;
     playbackDay = totalDays;
+    lastPreset = 'all';
     syncIntervalInputs();
-    updatePresetChips('all');
     renderCumulative();
     render();
     fitEvents();
-    $('event-list').scrollTop = 0;
+    $('feed-scroll').scrollTop = 0;
   }
 
   // Studio Open / Close with focus management
@@ -1484,6 +1572,7 @@
     studioOpen = open;
     $('timeline-drawer').hidden = !open;
     $('replay-launcher').hidden = open;
+    document.querySelector('.map-stage').classList.toggle('studio-open', open);
     $('toggle-studio-btn').setAttribute('aria-expanded', String(open));
     $('open-studio-pill').setAttribute('aria-expanded', String(open));
     if (open) {
@@ -1505,7 +1594,7 @@
       handle.style.left = pct(day);
       handle.setAttribute('aria-valuenow', String(day));
       handle.setAttribute('aria-valuetext', longDate(dayToDate(day)));
-      handle.dataset.date = shortDate(dayToDate(day));
+      handle.dataset.date = coverageYears.length > 4 ? shortDateYear(dayToDate(day)) : shortDate(dayToDate(day));
     }
     $('brush-start').setAttribute('aria-valuemax', String(intervalEndDay));
     $('brush-end').setAttribute('aria-valuemin', String(intervalStartDay));
@@ -1522,7 +1611,6 @@
     currentDay = playbackDay = end;
     allMode = true;
     syncIntervalInputs();
-    updatePresetChips('');
     positionBrush();
     if (!brushFrame) brushFrame = requestAnimationFrame(() => { brushFrame = null; render(); });
   }
@@ -1605,15 +1693,41 @@
 
   // Time Interval Controls (`From` — `To` + Presets)
   function syncIntervalInputs() {
-    $('interval-start').value = dayToDate(intervalStartDay);
-    $('interval-end').value = dayToDate(intervalEndDay);
-    $('interval-start').max = dayToDate(intervalEndDay);
-    $('interval-end').min = dayToDate(intervalStartDay);
+    // Writing the value a reader is still typing would move their cursor.
+    for (const [id, day] of [['interval-start', intervalStartDay], ['interval-end', intervalEndDay]]) {
+      if ($(id).value !== dayToDate(day)) $(id).value = dayToDate(day);
+    }
   }
 
-  function updatePresetChips(activePreset) {
+  function readIntervalInput(edge, finished) {
+    const input = $(`interval-${edge}`);
+    const interval = {start: dayToDate(intervalStartDay), end: dayToDate(intervalEndDay)};
+    const next = window.DRONE_VIEW.typedInterval(edge, input.value, interval, {start: firstDateStr, end: cutoff}, finished);
+    if (next && (next.start !== interval.start || next.end !== interval.end)) applyInterval(dayOf(next.start), dayOf(next.end), '');
+    else if (finished) syncIntervalInputs();
+  }
+
+  // The days each preset stands for. A preset is lit while its days (and, for ship
+  // incidents, its type) are what the reader sees, whichever control set them.
+  let lastPreset = 'all';
+  function presetIntervals() {
+    const range = (name, [start, end], only) => ({name, start, end, only});
+    return [
+      range('all', [0, totalDays]),
+      range('90d', [Math.max(0, totalDays - 89), totalDays]),
+      range('30d', [Math.max(0, totalDays - 29), totalDays]),
+      range('prevmonth', presetMonth('prevmonth')),
+      range('month', presetMonth('month')),
+      range('maritime', [dayOf(DARK_TURN_DATE), dayOf(maritimeEscalation.endDate)], 'maritime')
+    ];
+  }
+  const currentPreset = () => window.DRONE_VIEW.activePreset(
+    {start: intervalStartDay, end: intervalEndDay, categories: [...selectedCategories]}, presetIntervals(), lastPreset);
+
+  function updatePresetChips() {
+    const current = currentPreset();
     document.querySelectorAll('.preset-chip').forEach(chip => {
-      const active = chip.dataset.preset === activePreset;
+      const active = chip.dataset.preset === current;
       chip.classList.toggle('active', active);
       chip.setAttribute('aria-pressed', String(active));
     });
@@ -1626,8 +1740,8 @@
     currentDay = intervalEndDay;
     playbackDay = intervalEndDay;
     allMode = true;
+    lastPreset = presetName;
     syncIntervalInputs();
-    updatePresetChips(presetName);
     renderCumulative();
     render();
     fitEvents();
@@ -1706,12 +1820,7 @@
     // Compute bounding box from events in the active interval (or all events)
     const intervalPool = intervalEvents();
     const boundsPool = intervalPool.length ? intervalPool : events;
-    const lats = boundsPool.flatMap(e => e.positions.map(p => p.lat));
-    const lngs = boundsPool.flatMap(e => e.positions.map(p => p.lng));
-    const minLat = Math.max(34, Math.min(...lats) - 2.2);
-    const maxLat = Math.min(66, Math.max(...lats) + 2.2);
-    const minLng = Math.max(8, Math.min(...lngs) - 3.5);
-    const maxLng = Math.min(38, Math.max(...lngs) + 3.5);
+    const {minLat, maxLat, minLng, maxLng} = CHARTS.mapBounds(boundsPool.flatMap(e => e.positions), 2.2, 3.5);
 
     const mapLeft = 40;
     const mapTop = 84;
@@ -1827,19 +1936,33 @@
     ctx.textAlign = 'left';
     ctx.fillText(`${t('brand.primary')} ${t('brand.secondary')} · ${t('edition')}`.toLocaleUpperCase(locale), 32, 26);
 
-    ctx.fillStyle = '#ffffff';
-    ctx.font = '700 20px Manrope, system-ui, sans-serif';
-    const intervalHeader = `${shortDateYear(dayToDate(intervalStartDay))} → ${shortDateYear(dayToDate(intervalEndDay))}`;
-    ctx.fillText(`${t('revamp.intervalLabel')} ${intervalHeader}`, 32, 52);
-
-    // Top-right current replay date & visible counter
+    // Top-right: the replay date (or how fresh the data is) and the counter. The
+    // counter names the total whenever filters leave some records out.
+    const labels = filterLabels();
     ctx.textAlign = 'right';
     ctx.fillStyle = '#a9e5df';
     ctx.font = '700 13px "DM Sans", system-ui, sans-serif';
-    ctx.fillText((allMode ? t('timeline.allDates') : longDate(activeDate)).toLocaleUpperCase(locale), W - 32, 27);
+    ctx.fillText((allMode ? t('charts.dataTo', {date: longDate(cutoff)}) : longDate(activeDate)).toLocaleUpperCase(locale), W - 32, 27);
     ctx.fillStyle = '#ffffff';
     ctx.font = '800 22px Manrope, system-ui, sans-serif';
-    ctx.fillText(t('revamp.recordsInInterval', {n: visibleEvents.length}), W - 32, 53);
+    const counter = labels.length || !isFullInterval()
+      ? t('list.visible', {visible: visibleEvents.length, total: events.length})
+      : t('records.count', {n: visibleEvents.length});
+    ctx.fillText(counter, W - 32, 53);
+    const counterWidth = ctx.measureText(counter).width;
+
+    // What the picture shows: active filters, then the period. An image is seen
+    // without the page around it, so a country's count must never pass for the EU's.
+    ctx.textAlign = 'left';
+    const caption = [...labels, dateRange(dayToDate(intervalStartDay), dayToDate(intervalEndDay))].join(' · ');
+    let captionSize = 20;
+    const captionFont = () => { ctx.font = `700 ${captionSize}px Manrope, system-ui, sans-serif`; };
+    const captionRoom = W - 32 - counterWidth - 28 - 32;
+    captionFont();
+    while (captionSize > 13 && ctx.measureText(caption).width > captionRoom) { captionSize -= 0.5; captionFont(); }
+    let captionText = caption;
+    while (captionText.length > 20 && ctx.measureText(captionText).width > captionRoom) captionText = `${captionText.replace(/…$/, '').slice(0, -1).trimEnd()}…`;
+    ctx.fillText(captionText, 32, 52);
 
     // 7. Bottom HUD: Latest Incident Ticker + Progress Bar + Legend
     ctx.fillStyle = 'rgba(13, 27, 33, 0.94)';
@@ -1888,9 +2011,15 @@
       [categoryLabel('recovery'), colors.recovery],
       [categoryLabel('alert'), colors.alert]
     ];
+    // The legend and the source line each get a row, so neither runs into the other
+    // in the longer languages.
     let lx = 32;
-    const ly = H - 22;
-    ctx.font = '500 11.5px "DM Sans", system-ui, sans-serif';
+    const ly = H - 29;
+    let legendSize = 12;
+    const legendFont = () => { ctx.font = `500 ${legendSize}px "DM Sans", system-ui, sans-serif`; };
+    const legendWidth = () => legendItems.reduce((sum, [label]) => sum + ctx.measureText(label).width + 28, -15);
+    legendFont();
+    while (legendSize > 8 && legendWidth() > W - 64) { legendSize -= 0.5; legendFont(); }
     legendItems.forEach(([label, color]) => {
       ctx.fillStyle = color;
       ctx.beginPath();
@@ -1901,27 +2030,20 @@
       ctx.fillText(label, lx + 13, ly);
       lx += ctx.measureText(label).width + 28;
     });
-
-    ctx.textAlign = 'right';
     ctx.fillStyle = '#89a3aa';
     ctx.font = '500 11px "DM Sans", system-ui, sans-serif';
-    // The honesty line shrinks rather than run into the legend in longer languages.
-    const honesty = `droneincidents.eu · CC BY 4.0 · ${t('sidebar.foot')}`;
-    let honestySize = 11;
-    while (honestySize > 8 && ctx.measureText(honesty).width > W - 32 - lx - 16) {
-      honestySize -= 0.5;
-      ctx.font = `500 ${honestySize}px "DM Sans", system-ui, sans-serif`;
-    }
-    ctx.fillText(honesty, W - 32, ly);
+    ctx.fillText(`droneincidents.eu · CC BY 4.0 · ${t('sidebar.foot')}`, 32, H - 10);
   }
 
-  function pickSupportedMimeType() {
+  // MP4 first: most editing software and phones open it, and few open WebM.
+  function pickSupportedMimeType(hasAudio = true) {
     if (typeof MediaRecorder === 'undefined') return '';
     const candidates = [
-      'video/webm;codecs=vp9,opus',
-      'video/webm;codecs=vp8,opus',
-      'video/webm',
-      'video/mp4'
+      hasAudio ? 'video/mp4;codecs=avc1.64001F,mp4a.40.2' : 'video/mp4;codecs=avc1.64001F',
+      'video/mp4',
+      hasAudio ? 'video/webm;codecs=vp9,opus' : 'video/webm;codecs=vp9',
+      hasAudio ? 'video/webm;codecs=vp8,opus' : 'video/webm;codecs=vp8',
+      'video/webm'
     ];
     return candidates.find(type => MediaRecorder.isTypeSupported(type)) || '';
   }
@@ -1929,7 +2051,8 @@
   function setIntervalControlsDisabled(disabled) {
     $('interval-start').disabled = disabled;
     $('interval-end').disabled = disabled;
-    ['feed-search', 'clear-search'].forEach(id => { $(id).disabled = disabled; });
+    // The language too: the picture's text would switch halfway through the video.
+    ['feed-search', 'clear-search', 'language'].forEach(id => { $(id).disabled = disabled; });
     document.querySelectorAll('.preset-chip, .filter-chip, .outcome-option, .brush-handle').forEach(chip => { chip.disabled = disabled; });
   }
 
@@ -1940,15 +2063,18 @@
     }
     const {canvas} = createRecordingCanvas();
     if (!canvas.captureStream || typeof MediaRecorder === 'undefined') {
-      downloadSnapshotPNG();
+      showRecordingStatus(t('revamp.recordingUnsupported'));
       return;
     }
 
     pause();
-    prepareAudio();
+    // The sound track is always part of the file, silent while muted, so turning the
+    // sound on during the replay also reaches the video.
+    prepareAudio(true);
     recentRipples.length = 0;
     isRecordingVideo = true;
     const localChunks = [];
+    const exportName = exportFileName();
     const recStartDate = dayToDate(intervalStartDay);
     const recEndDate = dayToDate(intervalEndDay);
     setIntervalControlsDisabled(true);
@@ -1956,8 +2082,8 @@
     $('record-video-label').textContent = t('revamp.stopSaveVideo');
     $('recording-status-bar').hidden = false;
     $('recording-status-text').textContent = t('revamp.recordingActive', {
-      start: shortDate(recStartDate),
-      end: shortDate(recEndDate)
+      start: shortDateYear(recStartDate),
+      end: shortDateYear(recEndDate)
     });
 
     // Start replay from the beginning of the selected interval
@@ -1967,37 +2093,67 @@
     drawRecordingFrame();
 
     const stream = canvas.captureStream(30);
-    if (soundEnabled && recordingAudioDest?.stream) {
-      recordingAudioDest.stream.getAudioTracks().forEach(track => stream.addTrack(track));
-    }
+    recordingAudioDest?.stream.getAudioTracks().forEach(track => stream.addTrack(track));
+    const failed = error => {
+      if (error) console.error('Video recording failed', error);
+      stream.getVideoTracks().forEach(track => track.stop());
+      mediaRecorder = null;
+      pause();
+      showRecordingStatus(t('revamp.recordingFailed'));
+    };
 
-    const mimeType = pickSupportedMimeType();
-    const localRecorder = mimeType ? new MediaRecorder(stream, {mimeType, videoBitsPerSecond: 4500000}) : new MediaRecorder(stream);
+    const mimeType = pickSupportedMimeType(stream.getAudioTracks().length > 0);
+    let localRecorder;
+    try {
+      localRecorder = mimeType ? new MediaRecorder(stream, {mimeType, videoBitsPerSecond: 4500000}) : new MediaRecorder(stream);
+    } catch (error) {
+      failed(error);
+      return;
+    }
     mediaRecorder = localRecorder;
+    let recordingBroke = false;
+    localRecorder.onerror = event => { recordingBroke = true; failed(event.error); };
     localRecorder.ondataavailable = e => {
       if (e.data && e.data.size > 0) localChunks.push(e.data);
     };
     localRecorder.onstop = () => {
       stream.getVideoTracks().forEach(track => track.stop());
+      if (recordingBroke) return;
+      if (!localChunks.length) { failed(); return; }
       const ext = (localRecorder.mimeType || '').includes('mp4') ? 'mp4' : 'webm';
       const blob = new Blob(localChunks, {type: localRecorder.mimeType || 'video/webm'});
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `eu-drone-incidents-${recStartDate}-to-${recEndDate}.${ext}`;
+      a.download = `${exportName}-${recStartDate}-to-${recEndDate}.${ext}`;
       document.body.append(a);
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 10000);
-      $('recording-status-text').textContent = t('revamp.recordingSaved', {file: a.download});
-      setTimeout(() => {
-        if (!isRecordingVideo) $('recording-status-bar').hidden = true;
-      }, 4500);
+      showRecordingStatus(t('revamp.recordingSaved', {file: a.download}));
     };
 
-    localRecorder.start(200);
+    try {
+      localRecorder.start(200);
+    } catch (error) {
+      failed(error);
+      return;
+    }
     play();
   }
+
+  let recordingStatusTimer = null;
+  function showRecordingStatus(message) {
+    $('recording-status-bar').hidden = false;
+    $('recording-status-text').textContent = message;
+    clearTimeout(recordingStatusTimer);
+    recordingStatusTimer = setTimeout(() => {
+      if (!isRecordingVideo) $('recording-status-bar').hidden = true;
+    }, 6000);
+  }
+
+  // File names carry the filters too: "eu-drone-incidents-romania-alert-…".
+  const exportFileName = () => ['eu-drone-incidents', filterSlug()].filter(Boolean).join('-');
 
   function scheduleRecordingTail(duration) {
     recordingTailRemaining = duration;
@@ -2078,21 +2234,24 @@
     const {canvas} = createRecordingCanvas();
     const a = document.createElement('a');
     a.href = canvas.toDataURL('image/png');
-    a.download = `eu-drone-incidents-snapshot-${dayToDate(intervalStartDay)}-to-${dayToDate(allMode ? intervalEndDay : currentDay)}.png`;
+    a.download = `${exportFileName()}-snapshot-${dayToDate(intervalStartDay)}-to-${dayToDate(allMode ? intervalEndDay : currentDay)}.png`;
     document.body.append(a);
     a.click();
     a.remove();
   }
 
-  function downloadIntervalCSV() {
-    const headers = ['id','startDate','endDate','dateLabel','dateBasis','countries','title','category','status','headline','tldr_description','attribution','uncertainty','impact','response','sources'];
+  // The studio exports the whole selected interval, as its button says; Press exports
+  // what is on screen, which during a paused replay stops at the playhead.
+  function downloadIntervalCSV(pool = visibleEvents, endDay = allMode ? intervalEndDay : currentDay) {
+    const headers = ['id','startDate','endDate','dateLabel','dateBasis','countries','title','category','status','headline','tldr_description','attribution','uncertainty','impact','response','sources',
+      'location','recordClass','recordType','stages','casualties','positions','page'];
     const csvEscape = val => {
       const str = String(val ?? '');
       const safe = /^[=+\-@\t\r]/.test(str) ? `'${str}` : str;
       return `"${safe.replace(/"/g, '""')}"`;
     };
     const rows = [headers.join(',')];
-    visibleEvents.forEach(ev => {
+    pool.forEach(ev => {
       const copy = pageCopyFor(ev);
       const srcUrls = ev.sources.map(id => sources[id]?.url || id).join(' | ');
       rows.push([
@@ -2111,14 +2270,22 @@
         ev.uncertainty,
         ev.impact,
         ev.response,
-        srcUrls
+        srcUrls,
+        ev.location,
+        ev.recordClass,
+        ev.recordType,
+        ev.stages.join(' | '),
+        ev.casualties === true ? 'yes' : '',
+        // Approximate anchors, never measured coordinates: the precision comes along.
+        ev.positions.map(position => `${position.lat} ${position.lng} (${position.precision}: ${position.label})`).join(' | '),
+        ev.page ? `https://droneincidents.eu/${ev.page}` : ''
       ].map(csvEscape).join(','));
     });
     const blob = new Blob(['\uFEFF', rows.join('\n')], {type: 'text/csv;charset=utf-8'});
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `eu-drone-incidents-${dayToDate(intervalStartDay)}-to-${dayToDate(allMode ? intervalEndDay : currentDay)}.csv`;
+    a.download = `${exportFileName()}-${dayToDate(intervalStartDay)}-to-${dayToDate(endDay)}.csv`;
     document.body.append(a);
     a.click();
     a.remove();
@@ -2176,6 +2343,8 @@
   let chartsWidths = new Map();
   let chartsHashBefore = '';
   let shareFormat = 'square';
+  let sharePeriod = 'year';
+  let chartsScroll = 0;
   const monthDate = month => utcDate(`${month}-01`);
   const monthName = month => format.monthYear.format(monthDate(month));
   const capitalize = value => value.charAt(0).toLocaleUpperCase(locale) + value.slice(1);
@@ -2183,42 +2352,57 @@
   // capitalise them where they start a label or sentence.
   const countryLabel = name => capitalize(countryName(name));
   const leading = (text, country) => country && text.startsWith(country) ? capitalize(text) : text;
-  const dateRange = (from, to) => from === to ? shortDateYear(from)
-    : format.shortYear.formatRange ? format.shortYear.formatRange(utcDate(from), utcDate(to)) : `${shortDateYear(from)} – ${shortDateYear(to)}`;
   const shortRange = (from, to) => from === to ? shortDateYear(from) : formatRange(utcDate(from), utcDate(to));
   const monthEndDate = month => { const end = `${month}-${String(STATS.lastDayOf(month)).padStart(2, '0')}`; return end > cutoff ? cutoff : end; };
-  const share = (n, total) => format.percent.format(total ? n / total : 0);
+  // One record in 324 is 0.3%, not 0%.
+  const share = (n, total) => (n && n / total < 0.01 ? format.percentFine : format.percent).format(total ? n / total : 0);
   const scopeSlug = () => (chartsScope || 'eu').toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const scopedEvents = () => STATS.inScope(events, chartsScope);
   const shipsInScope = () => maritimeEscalation.records.filter(event => !chartsScope || STATS.countriesOf(event).includes(chartsScope));
   const shortMonth = (month, narrow = false) => `${(narrow ? format.monthNarrow : format.month).format(monthDate(month)).replace(/\.$/, '')} '${month.slice(2, 4)}`;
 
+  // Counts in "By the numbers", the share cards and their sentences are register
+  // records. When some of them have no confirmed foreign drone, the text says how many.
+  const unconfirmedNote = n => n ? t('charts.tile.unconfirmed', {n}).replace(' ', '\u00a0') : '';
+  const sentences = parts => parts.filter(Boolean).join(' ');
+
+  // "from 1 January to 24 December 2026", or with both years across New Year.
+  const periodStart = (from, to) => from.slice(0, 4) === to.slice(0, 4) ? format.dayMonth.format(utcDate(from)) : longDate(from);
+
   // The figures behind "By the numbers", each with a sentence that names the source.
   function figureTiles(records, scope, compact = false) {
-    const k = STATS.keyFigures(records, cutoff);
-    const year = dataYear;
+    const k = STATS.keyFigures(records, cutoff, firstDateStr);
+    const date = longDate(cutoff);
     const country = scope ? countryName(scope) : '';
     const scoped = (key, vars) => leading(t(scope ? `${key}Country` : key, {...vars, country}), country);
+    const period = (from, n, unconfirmed, record = '') => sentences([
+      scoped('charts.sentence.period', {n, start: periodStart(from, cutoff), date}), record,
+      n === 1 && unconfirmed ? t('charts.sentence.unconfirmedOne') : unconfirmed ? t('charts.sentence.unconfirmed', {n: unconfirmed}) : ''
+    ]);
     const tiles = [];
-    tiles.push({id: 'total', label: t('charts.tile.total', {year}), value: format.number.format(k.total),
-      meta: shortRange(k.firstDate, cutoff), sentence: scoped('charts.sentence.total', {n: k.total, year, date: longDate(cutoff)})});
+    tiles.push({id: 'total', label: t('charts.tile.total', {year: coverageYears}), value: format.number.format(k.total),
+      meta: [shortRange(k.firstDate, cutoff), unconfirmedNote(k.unconfirmed)].filter(Boolean).join(' · '),
+      sentence: period(k.firstDate, k.total, k.unconfirmed)});
 
     const previousEnd = `${k.previousMonth}-${String(Math.min(Number(cutoff.slice(8)), STATS.lastDayOf(k.previousMonth))).padStart(2, '0')}`;
     const previousRange = shortRange(`${k.previousMonth}-01`, previousEnd);
-    let monthSentence = scoped('charts.sentence.month', {n: k.monthTotal, start: format.dayMonth.format(monthDate(k.month)), end: longDate(cutoff)});
-    if (k.previousSameDays) monthSentence += ` ${t('charts.sentence.monthCompare', {delta: format.delta.format(k.monthChange), month: monthName(k.previousMonth), previous: k.previousSameDays})}`;
-    if (k.monthIsRecord) monthSentence += ` ${t('charts.sentence.monthRecord')}`;
+    const compared = k.monthChange !== null
+      ? t('charts.sentence.monthCompare', {delta: format.delta.format(k.monthChange), month: monthName(k.previousMonth), previous: k.previousSameDays})
+      : k.previousSameDays ? t('charts.sentence.monthCounts', {month: monthName(k.previousMonth), previous: k.previousSameDays}) : '';
     tiles.push({id: 'month', label: k.monthComplete ? capitalize(monthName(k.month)) : t('charts.tile.month', {month: monthName(k.month)}),
       value: format.number.format(k.monthTotal),
-      meta: [k.monthChange === null ? '' : format.delta.format(k.monthChange), t('charts.tile.monthVs', {n: k.previousSameDays, range: previousRange})].filter(Boolean).join(' · '),
-      sentence: monthSentence});
+      meta: [k.monthChange === null ? '' : format.delta.format(k.monthChange), t('charts.tile.monthVs', {n: k.previousSameDays, range: previousRange}), unconfirmedNote(k.monthUnconfirmed)].filter(Boolean).join(' · '),
+      // "It is the highest total" follows its own number, never the previous month's.
+      sentence: sentences([period(`${k.month}-01`, k.monthTotal, k.monthUnconfirmed,
+        k.monthIsRecord ? t(scope ? 'charts.sentence.monthRecordCountry' : 'charts.sentence.monthRecord') : ''), compared])});
 
-    const comparison = window.DRONE_TREND.rollingComparison(records, cutoff);
-    if (comparison.change) {
-      tiles.push({id: 'trend', label: t('charts.tile.trend'), value: format.delta.format(comparison.change),
-        meta: t('charts.tile.trendMeta', {recent: comparison.recentTotal, previous: comparison.previousTotal}),
-        sentence: scoped(comparison.change > 0 ? 'charts.sentence.trendUp' : 'charts.sentence.trendDown',
-          {pct: format.percent.format(Math.abs(comparison.change)), date: longDate(cutoff), recent: comparison.recentTotal, previous: comparison.previousTotal})});
+    const {recentTotal: recent, previousTotal: previous, hasComparison} = window.DRONE_TREND.rollingComparison(records, cutoff);
+    if (hasComparison && recent + previous) {
+      const pct = STATS.percentChange(recent, previous);
+      const trendKey = pct ? (pct > 0 ? 'charts.sentence.trendUp' : 'charts.sentence.trendDown') : 'charts.sentence.trendCounts';
+      tiles.push({id: 'trend', label: t('charts.tile.trend'), value: pct === null ? format.number.format(recent) : format.delta.format(pct),
+        meta: t('charts.tile.trendMeta', {recent, previous}),
+        sentence: sentences([scoped(trendKey, {pct: format.percent.format(Math.abs(pct || 0)), date, recent, previous}), dailyReportsNote(records, scope)])});
     }
 
     const ships = maritimeEscalation.records.filter(event => !scope || STATS.countriesOf(event).includes(scope));
@@ -2230,25 +2414,41 @@
     }
     if (compact) return tiles;
 
-    tiles.push({id: 'shotdown', label: t('charts.tile.shotdown'), value: format.number.format(k.shotdown),
-      meta: t('charts.tile.ofTotal', {total: k.total, n: k.total}), sentence: scoped('charts.sentence.shotdown', {n: k.shotdown, total: k.total, year})});
-    tiles.push({id: 'casualties', label: t('charts.tile.casualties'), value: format.number.format(k.casualties),
-      meta: t('charts.tile.casualtiesMeta'), sentence: scoped('charts.sentence.casualties', {n: k.casualties, total: k.total, year})});
+    // "0 of the 1 records" is no figure to quote.
+    if (!scope || k.shotdown || k.total >= STATS.MIN_BASE) tiles.push({id: 'shotdown', label: t('charts.tile.shotdown'), value: format.number.format(k.shotdown),
+      meta: [t('charts.tile.ofTotal', {total: k.total, n: k.total}), unconfirmedNote(k.shotdownUnconfirmed)].filter(Boolean).join(' · '),
+      sentence: sentences([scoped('charts.sentence.shotdown', {n: k.shotdown, total: k.total, date}),
+        k.shotdown === 1 && k.shotdownUnconfirmed ? t('charts.sentence.unconfirmedOne')
+          : k.shotdownUnconfirmed ? t('charts.sentence.unconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
+    if (!scope || k.casualties || k.total >= STATS.MIN_BASE) tiles.push({id: 'casualties', label: t('charts.tile.casualties'), value: format.number.format(k.casualties),
+      meta: t('charts.tile.casualtiesMeta'), sentence: scoped('charts.sentence.casualties', {n: k.casualties, total: k.total, date})});
     if (scope) {
       tiles.push({id: 'share', label: t('charts.tile.share'), value: share(k.total, events.length),
         meta: t('charts.tile.shareMeta', {n: k.total, total: events.length}),
-        sentence: leading(t('charts.sentence.share', {country, n: k.total, total: events.length, year, share: share(k.total, events.length)}), country)});
+        sentence: leading(t('charts.sentence.share', {country, n: k.total, total: events.length, date, share: share(k.total, events.length)}), country)});
     } else {
       tiles.push({id: 'countries', label: t('charts.tile.countries'), value: format.number.format(k.countries.length),
         meta: k.countries.slice(0, 3).map(countryLabel).join(', ') + (k.countries.length > 3 ? ', …' : ''),
-        sentence: t('charts.sentence.countries', {n: k.countries.length, year, list: format.and.format(k.countries.map(countryName))})});
+        sentence: t('charts.sentence.countries', {n: k.countries.length, date, list: format.and.format(k.countries.map(countryName))})});
     }
     if (k.latest) {
       const copy = pageCopyFor(k.latest);
       tiles.push({id: 'latest', label: t('charts.tile.latest'), value: shortDate(k.latest.startDate), meta: copy.headline, metaLang: copy.lang,
-        sentence: t('charts.sentence.latest', {date: longDate(k.latest.startDate), headline: copy.headline})});
+        sentence: scoped('charts.sentence.latest', {date: longDate(k.latest.startDate), headline: copy.headline})});
     }
     return tiles;
+  }
+
+  // The Greek military's daily reports start on 30 July, partway through the
+  // comparison, and each day is a record. The trend's sentence gives the change
+  // without them, or says how many of the records they are.
+  function dailyReportsNote(records, scope) {
+    const {recentTotal, previousTotal} = window.DRONE_TREND.rollingComparison(records, cutoff);
+    const rest = window.DRONE_TREND.rollingComparison(records.filter(event => !STATS.isDailyReport(event)), cutoff);
+    if (rest.recentTotal === recentTotal && rest.previousTotal === previousTotal) return '';
+    const change = STATS.percentChange(rest.recentTotal, rest.previousTotal);
+    if (change === null || scope) return t('charts.sentence.dailyShare', {n: recentTotal - rest.recentTotal, recent: recentTotal});
+    return t('charts.sentence.withoutDaily', {delta: format.delta.format(change), recent: rest.recentTotal, previous: rest.previousTotal});
   }
 
   const tileHTML = tile => `<div class="figure-tile" data-tile="${tile.id}">
@@ -2278,7 +2478,7 @@
     const series = STATS.monthly(records, statsMonths);
     const busiest = series.reduce((best, item) => item.total > best.total ? item : best, series[0]);
     const current = series.at(-1);
-    const k = STATS.keyFigures(records, cutoff);
+    const k = STATS.keyFigures(records, cutoff, firstDateStr);
     registry.monthly = {
       title: t('charts.monthly.title'),
       take: k.monthIsRecord
@@ -2296,7 +2496,8 @@
         }))});
       },
       table: () => ({headers: [t('charts.table.month'), t('charts.table.records'), t('charts.table.impact'), t('charts.table.quiet')],
-        rows: series.map(item => [format.monthYear.format(monthDate(item.month)), item.total, item.impact, item.quiet])})
+        rows: series.map(item => [format.monthYear.format(monthDate(item.month)), item.total, item.impact, item.quiet]),
+        links: series.map(item => item.total ? {month: item.month} : null)})
     };
 
     // What happened: records that include each stage.
@@ -2327,7 +2528,7 @@
       take: scopedRow
         ? leading(t('charts.countries.takeScope', {country: place, n: scopedRow.total, total: events.length, share: share(scopedRow.total, events.length)}), place)
         : leading(t('charts.countries.take', {country: countryName(leader.country), n: leader.total, total: events.length, share: share(leader.total, events.length)}), countryName(leader.country)),
-      note: t('charts.countries.note', {month: monthName(statsMonths.at(-1))}),
+      note: t('charts.countries.note', {start: monthName(statsMonths[0]), month: monthName(statsMonths.at(-1))}),
       legend: [],
       scene: width => CHARTS.smallMultiples({width, firstLabel: shortMonth(statsMonths[0]), lastLabel: shortMonth(statsMonths.at(-1)),
         rows: countryRows.map(row => ({label: `${flagEmoji(row.country)} ${countryLabel(row.country)}`, total: row.total, totalText: format.number.format(row.total),
@@ -2335,7 +2536,8 @@
           data: i => row.months[i] ? {month: statsMonths[i], country: row.country} : {}})),
         tipFor: (row, i) => leading(t('charts.countries.tip', {country: countryName(row.country), month: format.monthYear.format(monthDate(statsMonths[i])), n: row.values[i]}), countryName(row.country))}),
       table: () => ({headers: [t('charts.table.country'), t('charts.table.records'), ...statsMonths.map(month => shortMonth(month))],
-        rows: countryRows.map(row => [countryLabel(row.country), row.total, ...row.months])})
+        rows: countryRows.map(row => [countryLabel(row.country), row.total, ...row.months]),
+        links: countryRows.map(row => ({country: row.country}))})
     };
 
     // Every day of the year.
@@ -2351,7 +2553,8 @@
       scene: width => CHARTS.calendar({width, days, monthLabel: month => capitalize(monthName(month)),
         tipFor: day => day.n ? t('charts.calendar.tip', {date: longDate(day.date), n: day.n}) : t('charts.calendar.tipNone', {date: longDate(day.date)})}),
       table: () => ({headers: [t('charts.table.date'), t('charts.table.records'), t('charts.table.ids')],
-        rows: days.filter(day => day.n).map(day => [day.date, day.n, day.ids.join(' ')])})
+        rows: days.filter(day => day.n).map(day => [day.date, day.n, day.ids.join(' ')]),
+        links: days.filter(day => day.n).map(day => ({day: day.date}))})
     };
 
     // Black Sea ship incidents.
@@ -2364,6 +2567,7 @@
         const date = new Date(time).toISOString().slice(0, 10);
         ticks.push({date, text: shortDate(date)});
       }
+      const acrossYears = end.slice(0, 4) !== DARK_TURN_DATE.slice(0, 4);
       const status = item => [t(item.confirmed ? 'charts.ships.confirmed' : 'charts.ships.unconfirmed'), item.casualties ? t('charts.ships.casualties') : ''].filter(Boolean).join(' · ');
       registry.ships = {
         title: t('charts.ships.title'),
@@ -2371,11 +2575,12 @@
         note: t('charts.ships.note', {date: longDate(DARK_TURN_DATE)}),
         legend: [{label: t('charts.ships.confirmed'), color: CHARTS.C.impact, kind: 'dot'}, {label: t('charts.ships.unconfirmed'), color: CHARTS.C.impact, kind: 'ring'}, {label: t('charts.ships.casualties'), color: CHARTS.C.impact, kind: 'halo'}],
         scene: width => CHARTS.shipRows({width, start: DARK_TURN_DATE, end, ticks, items: shipItems.map(item => ({
-          ...item, code: COUNTRY_CODES[item.country] || '', dateText: shortDate(item.date),
+          ...item, code: COUNTRY_CODES[item.country] || '', dateText: acrossYears ? shortDateYear(item.date) : shortDate(item.date),
           tip: `${item.name} · ${longDate(item.date)} · ${status(item)}`
         }))}),
         table: () => ({headers: [t('charts.table.date'), t('charts.table.vessel'), t('charts.table.country'), t('charts.table.status'), t('charts.table.ids')],
-          rows: shipItems.map(item => [item.date, item.name, countryLabel(item.country), status(item), item.id])})
+          rows: shipItems.map(item => [item.date, item.name, countryLabel(item.country), status(item), item.id]),
+          links: shipItems.map(item => ({event: item.id}))})
       };
     }
 
@@ -2452,7 +2657,7 @@
       + countries.map(row => `<option value="${escape(row.country)}">${escape(countryLabel(row.country))} (${format.number.format(row.total)})</option>`).join('');
     $('stats-scope').value = chartsScope;
     const records = scopedEvents();
-    $('stats-sub').textContent = t('charts.sub', {n: records.length, range: dateRange(STATS.keyFigures(records, cutoff).firstDate, cutoff)});
+    $('stats-sub').textContent = t('charts.sub', {n: records.length, range: dateRange(firstDateStr, cutoff)});
     chartsRegistry = buildChartsRegistry();
     chartsWidths = new Map();
     $('stats-body').innerHTML = `
@@ -2490,9 +2695,12 @@
   }
 
   function chartTableHTML(id) {
-    const {headers, rows} = chartsRegistry[id].table();
+    const {headers, rows, links = []} = chartsRegistry[id].table();
     const cell = value => typeof value === 'number' ? format.number.format(value) : escape(value);
-    return `<table><thead><tr>${headers.map(header => `<th scope="col">${escape(header)}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map((value, i) => i ? `<td>${cell(value)}</td>` : `<th scope="row">${cell(value)}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
+    const first = (value, link) => link
+      ? `<button type="button" class="table-link hit" ${Object.entries(link).map(([key, target]) => `data-${key}="${escape(target)}"`).join(' ')}>${cell(value)}</button>`
+      : cell(value);
+    return `<table><thead><tr>${headers.map(header => `<th scope="col">${escape(header)}</th>`).join('')}</tr></thead><tbody>${rows.map((row, r) => `<tr>${row.map((value, i) => i ? `<td>${cell(value)}</td>` : `<th scope="row">${first(value, links[r])}</th>`).join('')}</tr>`).join('')}</tbody></table>`;
   }
 
   function downloadBlob(blob, filename) {
@@ -2529,7 +2737,7 @@
       try {
         const title = chartsScope ? `${entry.title} · ${countryLabel(chartsScope)}` : entry.title;
         const canvas = await CHARTS.chartImage(entry.scene(1100), {
-          title, subtitle: entry.take, legend: entry.legend || [],
+          title, subtitle: entry.take, legend: entry.legend || [], legendTitle: entry.legendTitle,
           notes: [entry.note, t('sidebar.foot')].filter(Boolean),
           credit: `${t('press.creditLine')} · ${t('charts.dataTo', {date: longDate(cutoff)})}`
         });
@@ -2554,7 +2762,7 @@
           <label class="share-field"><span>${escape(t('charts.share.period'))}</span>
             <select id="share-period">
               <option value="year">${escape(t('charts.share.year', {year: dataYear}))}</option>
-              ${months.map(month => `<option value="${month}">${escape(capitalize(format.monthYear.format(monthDate(month))))}</option>`).join('')}
+              ${months.map(month => `<option value="${month}"${month === sharePeriod ? ' selected' : ''}>${escape(capitalize(format.monthYear.format(monthDate(month))))}</option>`).join('')}
             </select>
           </label>
           <div class="share-field" role="group" aria-labelledby="share-format-label">
@@ -2581,13 +2789,25 @@
       const previous = STATS.previousMonth(period);
       const partial = monthEndDate(period) === cutoff && Number(cutoff.slice(8)) < STATS.lastDayOf(period);
       const before = records.filter(event => event.startDate.startsWith(previous) && (!partial || Number(event.startDate.slice(8)) <= Number(cutoff.slice(8)))).length;
-      if (before && statsMonths.includes(previous)) {
-        detail += ` · ${t(partial ? 'charts.share.vsSameDays' : 'charts.share.vsMonth', {delta: format.delta.format(n / before - 1), month: monthName(previous)})}`;
+      const change = STATS.percentChange(n, before);
+      if (change !== null) {
+        detail += ` · ${t(partial ? 'charts.share.vsSameDays' : 'charts.share.vsMonth', {delta: format.delta.format(change), month: monthName(previous)})}`;
+      } else if (before) {
+        const lastDay = String(Math.min(partial ? Number(cutoff.slice(8)) : 31, STATS.lastDayOf(previous))).padStart(2, '0');
+        detail += ` · ${t('charts.tile.monthVs', {n: before, range: partial ? shortRange(`${previous}-01`, `${previous}-${lastDay}`) : monthName(previous)})}`;
       }
     }
+    const unconfirmed = counted.filter(STATS.droneUnconfirmed).length;
+    if (unconfirmed) detail += ` · ${unconfirmedNote(unconfirmed)}`;
     const impact = counted.filter(event => STATS.outcomeOf(event) === 'impact').length;
-    const positions = events.flatMap(event => event.positions);
-    const lats = positions.map(p => p.lat), lngs = positions.map(p => p.lng);
+    // A handful of records gets its real outcomes: "Shot down 1" says what happened,
+    // where "Strikes & crashes 1" would suggest something it was not.
+    const outcomes = new Map();
+    counted.forEach(event => outcomes.set(event.category, (outcomes.get(event.category) || 0) + 1));
+    const breakdown = outcomes.size && outcomes.size <= 2
+      ? [...outcomes].map(([category, count]) => ({label: categoryLabel(category), valueText: format.number.format(count)}))
+      : [{label: t('revamp.outcomeImpact'), valueText: format.number.format(impact)},
+        {label: t('revamp.outcomeQuiet'), valueText: format.number.format(n - impact)}];
     const periodLabel = period === 'year' ? dataYear : format.monthYear.format(monthDate(period));
     return {
       format: shareFormat,
@@ -2603,13 +2823,9 @@
         value: item.total, valueText: format.number.format(item.total),
         highlight: period === 'year' || item.month === period
       })),
-      breakdown: [
-        {label: t('revamp.outcomeImpact'), valueText: format.number.format(impact), color: null},
-        {label: t('revamp.outcomeQuiet'), valueText: format.number.format(n - impact), color: null}
-      ],
+      breakdown,
       map: {
-        bounds: {minLat: Math.max(34, Math.min(...lats) - 1.2), maxLat: Math.min(66, Math.max(...lats) + 1.2),
-          minLng: Math.max(8, Math.min(...lngs) - 2), maxLng: Math.min(38, Math.max(...lngs) + 2)},
+        bounds: CHARTS.mapBounds(events.flatMap(event => event.positions), 1.2, 2),
         outline: window.DRONE_GEO,
         labels: COUNTRY_LABELS.map(label => ({...label, text: mapLabel(label)})),
         points: events.flatMap(event => event.positions.map(position => ({lat: position.lat, lng: position.lng, hot: countedIds.has(event.id)})))
@@ -2645,6 +2861,9 @@
   }
 
   function showChartRecordsOnMap({day, month, country, event}) {
+    // Leave the charts as a step in the history: Back returns to the same place.
+    chartsScroll = $('stats-body').scrollTop;
+    if (location.hash === '#stats') history.pushState(null, '', `${location.pathname}${location.search}`);
     $('stats-dialog').close();
     if (event) { selectEvent(event); return; }
     closeDetail();
@@ -2653,7 +2872,7 @@
     if (place) selectedCountries = new Set([place]);
     if (day) applyInterval(dayOf(day), dayOf(day), '');
     else if (month) applyInterval(dayOf(`${month}-01`), dayOf(monthEndDate(month)), '');
-    else render();
+    else applyInterval(0, totalDays, 'all');
     if (window.innerWidth <= 860) setMobileView('map');
   }
 
@@ -2665,12 +2884,14 @@
     }
     setHash('stats');
     renderChartsView();
-    $('stats-body').scrollTop = 0;
+    $('stats-body').scrollTop = chartsScroll;
+    chartsScroll = 0;
   }
 
   function renderLegend() {
     const sharedLegendLabels = {shotdown: 'legend.shotdownEngaged', explosion: 'legend.strikeExplosion'};
-    $('map-legend').innerHTML = Object.keys(colors)
+    // The open studio covers the map's own legend, so it carries a copy.
+    $('map-legend').innerHTML = $('studio-legend').innerHTML = Object.keys(colors)
       .filter(key => key !== 'engaged' && key !== 'strike')
       .map(key => `<span><i style="background:${colors[key]}"></i>${escape(sharedLegendLabels[key] ? t(sharedLegendLabels[key]) : categoryLabel(key))}</span>`).join('');
   }
@@ -2693,6 +2914,8 @@
   function applyStaticText() {
     document.documentElement.lang = lang;
     $('language-code').textContent = lang.toUpperCase();
+    // Phones stack the two halves of the name, without the slash between them.
+    $('brand-secondary').innerHTML = escape(t('brand.secondary')).replace(/^\/\s*/, '<span class="brand-slash">/ </span>');
     document.title = t('meta.title');
     document.querySelector('meta[name="description"]').content = t('meta.description');
     document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = t(element.dataset.i18n); });
@@ -2710,6 +2933,9 @@
     setFeedMode(feedMode);
     $('record-video-label').textContent = t(isRecordingVideo ? 'revamp.stopSaveVideo' : 'revamp.recordVideo');
     $('cutoff-label').textContent = shortDate(cutoff);
+    $('country-total').textContent = format.number.format(countryCount);
+    $('record-total').textContent = format.number.format(events.length);
+    renderContexts();
     populateFilterDropdowns();
     labelMonthPresets();
     renderLegend();
@@ -2730,9 +2956,15 @@
     document.documentElement.removeAttribute('data-i18n-pending');
   }
 
+  // Only the last language picked applies, however slowly an earlier one loads.
+  let languageRequest = 0;
   async function changeLanguage(code) {
-    if (!Object.hasOwn(LANGUAGES, code) || code === lang) return;
-    if (!(await loadLanguage(code))) { $('language').value = lang; return; }
+    if (!Object.hasOwn(LANGUAGES, code)) return;
+    const request = ++languageRequest;
+    if (code === lang) return;
+    const loaded = await loadLanguage(code);
+    if (request !== languageRequest) return;
+    if (!loaded) { $('language').value = lang; return; }
     try { localStorage.setItem(LANGUAGE_KEY, code); } catch { /* Ignore */ }
     const url = new URL(location.href);
     if (code === 'en') url.searchParams.delete('lang');
@@ -2747,8 +2979,6 @@
   $('language').innerHTML = Object.entries(LANGUAGES).map(([code, name]) => `<option value="${code}" lang="${code}">${escape(name)}</option>`).join('');
   $('language').value = lang;
   $('language').addEventListener('change', event => changeLanguage(event.target.value));
-  $('country-total').textContent = countryCount;
-  $('record-total').textContent = events.length;
   $('timeline-range').max = totalDays;
   $('timeline-range').value = totalDays;
   $('interval-start').min = firstDateStr;
@@ -2758,10 +2988,13 @@
   $('interval-end').max = cutoff;
   $('interval-end').value = cutoff;
 
-  $('context-records').innerHTML = contexts.map(c => `<details><summary><strong>${c.id}</strong> · ${escape(c.countries)}</summary><p class="context-meta">${escape(c.dateLabel)} · ${escape(c.status)}</p><p>${escape(c.vehicle)}</p>${c.attribution ? `<p>${escape(c.attribution)}</p>` : ''}<p>${escape(c.deduplication)}</p>${c.uncertainty ? `<p>${escape(c.uncertainty)}</p>` : ''}${sourceLinks(c.sources)}</details>`).join('');
+  function renderContexts() {
+    $('context-records').innerHTML = contexts.map(c => `<details><summary lang="en"><strong>${c.id}</strong> · ${escape(c.countries)}</summary><div lang="en"><p class="context-meta">${escape(c.dateLabel)} · ${escape(c.status)}</p><p>${escape(c.vehicle)}</p>${c.attribution ? `<p>${escape(c.attribution)}</p>` : ''}<p>${escape(c.deduplication)}</p>${c.uncertainty ? `<p>${escape(c.uncertainty)}</p>` : ''}</div>${sourceLinks(c.sources)}</details>`).join('');
+  }
 
   // Feed Mode Switching: Latest Incidents vs News Articles
   function setFeedMode(mode) {
+    const changed = mode !== feedMode;
     feedMode = mode;
     $('tab-incidents').classList.toggle('active', mode === 'incidents');
     $('tab-incidents').setAttribute('aria-pressed', String(mode === 'incidents'));
@@ -2769,6 +3002,8 @@
     $('tab-news').setAttribute('aria-pressed', String(mode === 'news'));
     $('event-list').hidden = mode !== 'incidents';
     $('news-list').hidden = mode !== 'news';
+    $('maritime-turn-banner').hidden = mode !== 'incidents';
+    if (changed) $('feed-scroll').scrollTop = 0;
     $('list-title').textContent = mode === 'incidents'
       ? t('revamp.listTitleIncidents')
       : t('revamp.listTitleNews');
@@ -2779,10 +3014,21 @@
   $('tab-news').addEventListener('click', () => setFeedMode('news'));
 
   // Search & Filter Listeners
+  let searchFitTimer = null;
+  function fitSearchResults() {
+    clearTimeout(searchFitTimer);
+    searchFitTimer = setTimeout(() => {
+      if (!searchQuery || !visibleEvents.length || playing) return;
+      if (!$('map').clientHeight) { pendingMapFit = true; return; }
+      const view = map.getBounds();
+      if (!visibleEvents.some(event => event.positions.some(position => view.contains([position.lat, position.lng])))) fitEvents(visibleEvents);
+    }, 500);
+  }
   $('feed-search').addEventListener('input', e => {
     searchQuery = e.target.value.trim();
     $('clear-search').hidden = !searchQuery;
     render();
+    fitSearchResults();
   });
   $('clear-search').addEventListener('click', () => {
     searchQuery = '';
@@ -2824,18 +3070,24 @@
     e.preventDefault();
   }, {passive: false}));
   $('reset-all-filters').addEventListener('click', () => {
-    clearFilters();
     $('filter-selects').classList.remove('mobile-open');
     $('mobile-filter-toggle').setAttribute('aria-expanded', 'false');
     showAll();
   });
 
   // Black Sea Maritime Escalation ("When Things Took a Dark Turn") Listeners
+  const BANNER_KEY = 'drone-events-banner-collapsed';
+  function setBannerCollapsed(collapsed, remember = true) {
+    $('maritime-turn-banner').classList.toggle('collapsed', collapsed);
+    const toggle = $('toggle-maritime-banner');
+    toggle.setAttribute('aria-expanded', String(!collapsed));
+    toggle.textContent = collapsed ? '+' : '▾';
+    if (!remember) return;
+    try { localStorage.setItem(BANNER_KEY, collapsed ? '1' : ''); } catch { /* It opens again next time. */ }
+  }
+  try { if (localStorage.getItem(BANNER_KEY)) setBannerCollapsed(true, false); } catch { /* Start open. */ }
   $('toggle-maritime-banner').addEventListener('click', () => {
-    const banner = $('maritime-turn-banner');
-    const collapsed = banner.classList.toggle('collapsed');
-    $('toggle-maritime-banner').setAttribute('aria-expanded', String(!collapsed));
-    $('toggle-maritime-banner').textContent = collapsed ? '+' : '▾';
+    setBannerCollapsed(!$('maritime-turn-banner').classList.contains('collapsed'));
   });
   $('focus-maritime-btn').addEventListener('click', () => focusMaritimeEscalation(false));
   $('replay-maritime-btn').addEventListener('click', () => focusMaritimeEscalation(true));
@@ -2909,40 +3161,35 @@
   $('previous').addEventListener('click', () => stepEvent(-1));
   $('next').addEventListener('click', () => stepEvent(1));
   $('show-all').addEventListener('click', showAll);
-  $('fit-map').addEventListener('click', () => { closeDetail(); fitEvents(); });
+  $('fit-map').addEventListener('click', () => { closeDetail(); fitEvents(visibleEvents.length ? visibleEvents : intervalEvents()); });
 
   // Time Interval Date Pickers & Presets
-  $('interval-start').addEventListener('change', e => {
-    if (!e.target.value) return;
-    applyInterval(dayOf(e.target.value), intervalEndDay, '');
-  });
-  $('interval-end').addEventListener('change', e => {
-    if (!e.target.value) return;
-    applyInterval(intervalStartDay, dayOf(e.target.value), '');
-  });
+  for (const edge of ['start', 'end']) {
+    const input = $(`interval-${edge}`);
+    input.addEventListener('change', () => readIntervalInput(edge, false));
+    input.addEventListener('blur', () => readIntervalInput(edge, true));
+    input.addEventListener('keydown', event => { if (event.key === 'Enter') readIntervalInput(edge, true); });
+  }
   document.querySelectorAll('.preset-chip').forEach(chip => {
     chip.addEventListener('click', () => {
       const p = chip.dataset.preset;
-      if (p === 'all') {
-        if (selectedCategories.has('maritime')) selectedCategories = toggleIn(selectedCategories, 'maritime');
-        applyInterval(0, totalDays, 'all');
-      }
-      else if (p === '30d') applyInterval(Math.max(0, totalDays - 29), totalDays, '30d');
-      else if (p === '90d') applyInterval(Math.max(0, totalDays - 89), totalDays, '90d');
-      else if (p === 'month' || p === 'prevmonth') applyInterval(...presetMonth(p), p);
-      else if (p === 'maritime') focusMaritimeEscalation(false);
+      if (p === 'maritime') { focusMaritimeEscalation(false); return; }
+      // Leaving the ship preset also leaves the ship filter it switched on.
+      if (currentPreset() === 'maritime') selectedCategories = new Set();
+      const {start, end} = presetIntervals().find(preset => preset.name === p);
+      applyInterval(start, end, p);
     });
   });
 
   // Video Recording & Export Listeners
   $('record-video-btn').addEventListener('click', startVideoRecording);
   $('export-snapshot-btn').addEventListener('click', downloadSnapshotPNG);
-  $('export-data-btn').addEventListener('click', downloadIntervalCSV);
+  $('export-data-btn').addEventListener('click', () => downloadIntervalCSV(intervalEvents(), intervalEndDay));
 
   // Feed Card Button Click Listener
   $('event-list').addEventListener('click', event => {
     const selectBtn = event.target.closest('[data-select-id]');
-    if (selectBtn) selectEvent(selectBtn.dataset.selectId);
+    if (selectBtn) selectEvent(selectBtn.dataset.selectId, true, selectBtn.dataset.section);
   });
 
   // News Stream Incident Jump Listener
@@ -2952,14 +3199,14 @@
   });
 
   // Dialogs (with light-dismiss fallback per modern-web-guidance `light-dismiss-a-dialog`)
-  $('trend-pill-button').addEventListener('click', () => {
+  function openTrend() {
     pause();
     $('trend-dialog').showModal();
-  });
-  $('mobile-trend-btn').addEventListener('click', () => {
-    pause();
-    $('trend-dialog').showModal();
-  });
+    // On a phone the months run off the right edge, and the latest are the point.
+    $('trend-chart').scrollLeft = $('trend-chart').scrollWidth;
+  }
+  $('trend-pill-button').addEventListener('click', openTrend);
+  $('mobile-trend-btn').addEventListener('click', openTrend);
   $('close-trend').addEventListener('click', () => $('trend-dialog').close());
 
   $('about-button').addEventListener('click', () => { pause(); $('about-dialog').showModal(); });
@@ -2980,7 +3227,7 @@
     setTimeout(() => { button.textContent = t('press.copy'); }, 2000);
   });
   $('press-snapshot').addEventListener('click', downloadSnapshotPNG);
-  $('press-data').addEventListener('click', downloadIntervalCSV);
+  $('press-data').addEventListener('click', () => downloadIntervalCSV());
   $('press-video').addEventListener('click', () => {
     $('press-dialog').close();
     if (window.innerWidth <= 860) setMobileView('map');
@@ -3011,10 +3258,23 @@
   $('press-charts').addEventListener('click', () => { $('press-dialog').close(); openCharts(); });
   $('press-charts-link').addEventListener('click', () => { $('press-dialog').close(); openCharts(); });
   $('trend-charts-link').addEventListener('click', () => { $('trend-dialog').close(); openCharts(); });
+  $('feed-charts-link').addEventListener('click', openCharts);
+  $('about-charts-link').addEventListener('click', () => { $('about-dialog').close(); openCharts(); });
+  $('skip-to-map').addEventListener('click', () => {
+    if (window.innerWidth <= 860) setMobileView('map');
+    $('map').focus();
+  });
+  document.querySelector('.brand').addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    showAll();
+  });
   $('close-stats').addEventListener('click', () => $('stats-dialog').close());
   $('stats-dialog').addEventListener('close', () => {
     $('stats-tip').hidden = true;
-    if (location.hash === '#stats') setHash(chartsHashBefore);
+    if (location.hash !== '#stats') return;
+    if (!chartsHashBefore && history.state?.panel) history.back();
+    else setHash(chartsHashBefore);
   });
   $('stats-scope').addEventListener('change', event => {
     chartsScope = event.target.value;
@@ -3060,14 +3320,27 @@
       return;
     }
     const target = event.target.closest('.hit');
-    if (target && (target.dataset.day || target.dataset.month || target.dataset.event)) {
+    if (target && (target.dataset.day || target.dataset.month || target.dataset.event || target.dataset.country)) {
+      // Without a hover to read the value first, a finger's first tap shows it and the
+      // second one goes to the map.
+      if (event.pointerType === 'touch' && target.dataset.tip && tappedMark !== target) {
+        tappedMark = target;
+        statsTip.textContent = `${target.dataset.tip}. ${t('charts.tapAgain')}`;
+        statsTip.hidden = false;
+        moveStatsTip(event);
+        return;
+      }
+      tappedMark = null;
       showChartRecordsOnMap({day: target.dataset.day, month: target.dataset.month, country: target.dataset.country, event: target.dataset.event});
     }
   });
   $('stats-body').addEventListener('change', event => {
-    if (event.target.id === 'share-period') renderShareCard();
+    if (event.target.id !== 'share-period') return;
+    sharePeriod = event.target.value;
+    renderShareCard();
   });
   // One tooltip for every chart mark; tables carry the same values.
+  let tappedMark = null;
   const statsTip = $('stats-tip');
   function moveStatsTip(event) {
     const box = statsTip.getBoundingClientRect();
@@ -3077,14 +3350,14 @@
   }
   $('stats-body').addEventListener('pointerover', event => {
     const target = event.target.closest('[data-tip]');
-    if (!target) return;
+    if (!target || event.pointerType === 'touch') return;
     statsTip.textContent = target.dataset.tip;
     statsTip.hidden = false;
     moveStatsTip(event);
   });
   $('stats-body').addEventListener('pointermove', event => { if (!statsTip.hidden) moveStatsTip(event); });
   $('stats-body').addEventListener('pointerout', event => {
-    if (event.target.closest('[data-tip]') && !event.relatedTarget?.closest?.('[data-tip]')) statsTip.hidden = true;
+    if (event.pointerType !== 'touch' && event.target.closest('[data-tip]') && !event.relatedTarget?.closest?.('[data-tip]')) statsTip.hidden = true;
   });
   $('stats-body').addEventListener('scroll', () => { statsTip.hidden = true; }, {passive: true});
   $('exit-clean-mode').addEventListener('click', () => setCleanMode(false));
@@ -3109,8 +3382,10 @@
   }
 
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && document.body.classList.contains('press-mode')) setCleanMode(false);
-    else if (event.key === 'Escape' && !$('detail').hidden) closeDetail(true);
+    // An open dialog closes itself; the briefing under it stays for the next Escape.
+    if (event.key !== 'Escape' || document.querySelector('dialog[open]')) return;
+    if (document.body.classList.contains('press-mode')) setCleanMode(false);
+    else if (!$('detail').hidden) dismissDetail();
   });
   document.addEventListener('visibilitychange', () => {
     if (isRecordingVideo) {
@@ -3154,6 +3429,7 @@
   window.addEventListener('resize', scheduleTopbarFit);
   document.fonts?.ready.then(scheduleTopbarFit);
   const mapLayoutObserver = new ResizeObserver(() => {
+    document.documentElement.style.setProperty('--studio-height', `${$('timeline-drawer').offsetHeight}px`);
     map.invalidateSize({animate: false});
     if ((studioOpen || pendingMapFit) && $('map').clientHeight && !selectedId && !openAreaId) fitEvents(intervalEvents(), false);
   });
@@ -3164,21 +3440,25 @@
   $('brush-end').setAttribute('aria-valuemax', String(totalDays));
   initRangeBrush();
 
+  // The address bar names what is open. Links, Back and Forward all come through here.
+  function openFromHash() {
+    const event = eventFromHash(), area = areaFromHash(), correction = excludedFromHash();
+    if (correction) { location.replace(correction.page); return; }
+    if (location.hash !== '#stats' && $('stats-dialog').open) $('stats-dialog').close();
+    if (event) { if (event.id !== selectedId) selectEvent(event.id); }
+    else if (area) { if (area.id !== openAreaId) openArea(area); }
+    else if (location.hash === '#stats') openCharts();
+    else {
+      if (location.hash) setRecordHash(null);
+      if (!$('detail').hidden) closeDetail(true);
+    }
+  }
+
   localize();
   fitEvents();
-  const linkedEvent = eventFromHash(), linkedArea = areaFromHash();
-  if (linkedEvent) selectEvent(linkedEvent.id);
-  else if (linkedArea) openArea(linkedArea);
-  else if (location.hash === '#stats') openCharts();
-  else setRecordHash(null);
-
-  window.addEventListener('hashchange', () => {
-    const event = eventFromHash(), area = areaFromHash();
-    if (event && event.id !== selectedId) selectEvent(event.id);
-    else if (area) openArea(area);
-    else if (location.hash === '#stats') openCharts();
-    else if (!event && !$('detail').hidden) closeDetail();
-  });
+  openFromHash();
+  startupDone = true;
+  window.addEventListener('hashchange', openFromHash);
 
   // WebMCP API progressive enhancement
   const context = document.modelContext;

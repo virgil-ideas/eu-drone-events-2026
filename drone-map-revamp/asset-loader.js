@@ -20,14 +20,20 @@
     if (manifest.schemaVersion !== 1 || !manifest.assets) throw new Error('Invalid asset manifest');
     assets = manifest.assets;
     const urls = dataFiles.map(url);
+    // Preview images are extras: the records still open without them.
+    window.DRONE_MEDIA = undefined;
     await Promise.all(urls.map(src => new Promise((resolve, reject) => {
       const script = document.createElement('script');
       script.src = src;
       script.onload = resolve;
-      script.onerror = () => { script.remove(); reject(new Error(`Could not load ${src}`)); };
+      script.onerror = () => {
+        script.remove();
+        if (src.startsWith('media.js')) resolve();
+        else reject(new Error(`Could not load ${src}`));
+      };
       document.head.append(script);
     })));
-    if (!Array.isArray(window.DRONE_DATA?.events) || !window.DRONE_PAGES || !window.DRONE_MEDIA) {
+    if (!Array.isArray(window.DRONE_DATA?.events) || !window.DRONE_PAGES) {
       throw new Error('Incomplete register data');
     }
   }

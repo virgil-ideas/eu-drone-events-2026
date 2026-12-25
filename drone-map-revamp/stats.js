@@ -25,6 +25,28 @@
   const isoDay = time => new Date(time).toISOString().slice(0, 10);
   const DAY = 86400000;
 
+  // Selected civil-protection warnings. Each one is a record of the warning.
+  const isCivilAlert = event => ['civil_protection_air_alert', 'selected_civil_protection_alert'].includes(event.recordType);
+
+  // Records in which no source confirms a foreign drone: the candidates, where the
+  // object or its foreign origin is unresolved, and the warnings.
+  const droneUnconfirmed = event => event.recordClass === 'candidate' || isCivilAlert(event);
+
+  // The Greek ministry's daily reports on UAV activity. Each day is one record, and
+  // they start partway through the register, so they move its totals a lot.
+  const isDailyReport = event => event.recordType === 'reported_foreign_uav_activity';
+
+  // A percentage needs something to be a percentage of: 3 records after 1 is not
+  // "+200%". Below this many earlier records the figures give both counts instead.
+  const MIN_BASE = 10;
+  const percentChange = (now, before) => before >= MIN_BASE ? now / before - 1 : null;
+
+  // "24 December 2026" and "2026-12-24" say no more than the date itself; anything
+  // longer (a range, a time, "discovery") is a note about the date.
+  const plainDate = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'});
+  const hasDateNote = event => event.dateLabel !== event.startDate
+    && event.dateLabel !== plainDate.format(new Date(`${event.startDate}T00:00:00Z`));
+
   function previousMonth(month) {
     const [year, number] = month.split('-').map(Number);
     return number === 1 ? `${year - 1}-12` : `${year}-${String(number - 1).padStart(2, '0')}`;
@@ -74,10 +96,15 @@
     return [...rows.values()].sort((a, b) => b.total - a.total || a.country.localeCompare(b.country));
   }
 
+  function includesStage(event, key) {
+    const names = STAGES.find(([stage]) => stage === key)[1];
+    return (event.stages || [event.category]).some(stage => names.includes(stage));
+  }
+
   function stages(events) {
-    return STAGES.map(([key, names]) => ({
+    return STAGES.map(([key]) => ({
       key,
-      count: events.filter(event => (event.stages || [event.category]).some(stage => names.includes(stage))).length
+      count: events.filter(event => includesStage(event, key)).length
     })).sort((a, b) => b.count - a.count || STAGES.findIndex(([key]) => key === a.key) - STAGES.findIndex(([key]) => key === b.key));
   }
 
@@ -120,8 +147,13 @@
   }
 
   // Vessel names as the register writes them: an upper-case name where there is
-  // one (CHELSEA 3), otherwise the part of the title before " · ".
+  // one (CHELSEA 3), otherwise the part of the title before " · ". One record can
+  // name several ships ("GMA SULTAN and QUEEN B II"); none may drop out.
+  const CAPS_NAME = '[A-Z][A-Z0-9]+(?:[ /.-]+[A-Z0-9]+)*';
+  const NAME_LIST = new RegExp(`\\b${CAPS_NAME}(?:(?:, and |, | and | & )${CAPS_NAME})+\\b`);
   function vesselName(event) {
+    const several = event.title.match(NAME_LIST)?.[0].split(/, and |, | and | & /);
+    if (several?.every(name => /[A-Z]{3,}/.test(name))) return several.join(', ');
     const caps = event.title.match(/\b[A-Z][A-Z0-9]+(?:[ /.-]+[A-Z0-9]+)*\b/g)?.filter(name => /[A-Z]{3,}/.test(name) && !/^(EEZ|UAV|EOD|USV)$/.test(name));
     if (caps?.length) return caps.sort((a, b) => b.length - a.length)[0];
     return event.title.split(' · ')[0].replace(/^(off|near)\s+/i, '').replace(/\s+(off|near)\s+.*$/i, '').trim();
@@ -141,7 +173,9 @@
 
   // The figures in the numbers panel. The month compares like with like: the
   // days of the current month so far against the same days of the month before.
-  function keyFigures(events, cutoff) {
+  // A country's figures cover the whole register, not just the months since its
+  // first record, so `firstDate` is the same for every selection.
+  function keyFigures(events, cutoff, firstDate = '2026-01-01') {
     const months = monthsBetween(events, cutoff);
     const series = monthly(events, months);
     const month = monthOf(cutoff);
@@ -152,20 +186,24 @@
     const others = series.slice(0, -1).map(item => item.total);
     const busiest = series.reduce((best, item) => item.total > best.total ? item : best, series[0] || {month, total: 0});
     const latest = events.reduce((last, event) => !last || event.startDate >= last.startDate ? event : last, null);
+    const shotdown = events.filter(event => includesStage(event, 'shotdown'));
     return {
       total: events.length,
-      firstDate: `${months[0] || month}-01`,
+      unconfirmed: events.filter(droneUnconfirmed).length,
+      firstDate,
       month,
       monthTotal: current,
       monthComplete: lastDay === lastDayOf(month),
       monthIsRecord: current > 0 && others.every(total => current > total),
       previousMonth: previous,
       previousSameDays,
-      monthChange: previousSameDays ? (current - previousSameDays) / previousSameDays : null,
+      monthChange: percentChange(current, previousSameDays),
+      monthUnconfirmed: events.filter(event => monthOf(event.startDate) === month && droneUnconfirmed(event)).length,
       busiest,
-      // This copyable figure describes drone engagements, not all purple outcomes.
-      shotdown: events.filter(event => event.recordType !== 'civil_protection_air_alert' &&
-        (event.stages || [event.category]).some(stage => stage === 'shotdown' || stage === 'engaged')).length,
+      // The same count as the "What happened" chart. Its sentence says in how many
+      // of these no foreign drone was confirmed.
+      shotdown: shotdown.length,
+      shotdownUnconfirmed: shotdown.filter(droneUnconfirmed).length,
       impact: events.filter(event => outcomeOf(event) === 'impact').length,
       casualties: events.filter(event => event.casualties === true).length,
       countries: byCountry(events, months).map(row => row.country),
@@ -173,8 +211,8 @@
     };
   }
 
-  const api = {IMPACT, STAGES, outcomeOf, countriesOf, inScope, monthsBetween, previousMonth, lastDayOf,
-    monthly, byCountry, stages, daily, sourcing, vesselName, ships, keyFigures};
+  const api = {IMPACT, STAGES, MIN_BASE, outcomeOf, countriesOf, inScope, monthsBetween, previousMonth, lastDayOf,
+    percentChange, droneUnconfirmed, isCivilAlert, isDailyReport, hasDateNote, includesStage, monthly, byCountry, stages, daily, sourcing, vesselName, ships, keyFigures};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_STATS = api;
 })();
