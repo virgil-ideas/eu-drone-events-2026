@@ -89,7 +89,7 @@ def string_list(value, path, allow_empty=False):
 
 def validate_database(database, research_root=ROOT.parent):
     """Validate all files together, including references and archived research."""
-    fields(database, {'dataset', 'events', 'contexts', 'sources'}, set(), 'database')
+    fields(database, {'dataset', 'events', 'contexts', 'sources'}, {'sourceGroups'}, 'database')
     metadata = database['dataset']
     fields(metadata, {'schemaVersion', 'cutoff', 'researchFiles'}, set(), 'dataset.json')
     require(type(metadata['schemaVersion']) is int and metadata['schemaVersion'] == 1,
@@ -222,7 +222,38 @@ def validate_database(database, research_root=ROOT.parent):
 def load_database(data_dir=ROOT / 'data', research_root=ROOT.parent):
     database = {name: read_json(data_dir / f'{name}.json')
                 for name in ('dataset', 'events', 'contexts', 'sources')}
-    return validate_database(database, research_root)
+    groups = data_dir / 'source-groups.json'
+    if groups.is_file():
+        database['sourceGroups'] = read_json(groups)
+    validate_database(database, research_root)
+    validate_source_groups(database)
+    return database
+
+
+def validate_source_groups(database):
+    """Sources of one record that repeat one statement. Optional and curated by hand."""
+    data = database.get('sourceGroups')
+    if data is None:
+        return
+    fields(data, {'schemaVersion', 'groups'}, set(), 'source-groups.json')
+    records = {record['id']: record for record in database['events']}
+    for record_id, groups in data['groups'].items():
+        where = f'source-groups.json.{record_id}'
+        require(record_id in records, where, 'unknown record')
+        require(isinstance(groups, list) and groups, where, 'expected a non-empty array')
+        for index, group in enumerate(groups):
+            place = f'{where}[{index}]'
+            fields(group, {'statement', 'issuer', 'date', 'original', 'sources'}, set(), place)
+            require(bool(group['statement'].strip()), place, 'the statement is empty')
+            if group['date'] is not None:
+                iso_date(group['date'], f'{place}.date')
+            refs = group['sources']
+            require(isinstance(refs, list) and len(set(refs)) == len(refs) > 1, place,
+                    'expected at least two different sources')
+            unknown = [ref for ref in refs if ref not in records[record_id]['sources']]
+            require(not unknown, place, f"not among the record's sources: {', '.join(unknown)}")
+            require(group['original'] is None or group['original'] in refs, place,
+                    'the original must be one of the sources')
 
 
 def browser_record(record, slug=None):
@@ -248,8 +279,17 @@ def browser_data(database, slugs=None):
     return {
         'events': [browser_record(record, slugs.get(record['id'])) for record in sorted(
             mapped_events(database), key=lambda record: (record['startDate'], record['id']))],
+        # Links to a record that was later excluded lead to its correction page.
+        'excluded': [{key: value for key, value in {
+            'id': record['id'], 'title': record['title'], 'startDate': record['startDate'],
+            'countries': record['countries'], 'reviewedOn': record['reviewedOn'],
+            'exclusionReason': record['exclusionReason'],
+            'page': f"events/{slugs[record['id']]}/" if record['id'] in slugs else ''}.items()}
+            for record in sorted((record for record in database['events'] if record['recordClass'] == 'excluded'),
+                                 key=lambda record: (record['reviewedOn'], record['id']), reverse=True)],
         'contexts': [browser_record(record) for record in database['contexts']],
         'sources': database['sources'],
+        'sourceGroups': database.get('sourceGroups', {}).get('groups', {}),
         'cutoff': database['dataset']['cutoff'],
         'sourceFiles': [item['name'] for item in database['dataset']['researchFiles']],
     }

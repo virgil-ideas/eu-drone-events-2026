@@ -36,6 +36,8 @@ class PageTests(unittest.TestCase):
         self.assertIn('<link rel="canonical" href="https://droneincidents.eu/events/2026-01-02-example-romania/">', page)
         self.assertIn('href="../../#2026-01-02-example-romania"', page)
         self.assertIn('events/2026-01-02-example-romania/', files['sitemap.xml'].decode())
+        for page in ('updates/', 'black-sea/'):
+            self.assertIn(f'<loc>https://droneincidents.eu/{page}</loc>', files['sitemap.xml'].decode())
         self.assertIn('Sitemap: https://droneincidents.eu/sitemap.xml', files['robots.txt'].decode())
         self.assertIn('href="2026-01-02-example-romania/"', files['events/index.html'].decode())
         data = json.loads(files['events.js'].decode()[len('window.DRONE_DATA = '):-2])

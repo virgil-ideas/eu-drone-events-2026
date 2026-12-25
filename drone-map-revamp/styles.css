@@ -78,6 +78,26 @@ a {
   border: 0;
 }
 
+/* Shown only while a keyboard is on it: the way past the feed to the map. */
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: 8px;
+  z-index: 1000;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 6px 24px rgba(17, 34, 40, 0.35);
+}
+
+.skip-link:not(:focus-visible) {
+  transform: translateY(-200%);
+}
+
 /* Interface language: hide the English markup until the chosen strings apply. */
 html[data-i18n-pending] body {
   visibility: hidden;
@@ -778,7 +798,18 @@ html[data-i18n-pending] body {
   margin: 0;
 }
 
+.list-links {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  gap: 14px;
+}
+
 .browse-pages-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  white-space: nowrap;
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--teal);
@@ -919,14 +950,20 @@ html[data-i18n-pending] body {
   color: #fff;
 }
 
-/* Scrollable Feed Containers with Container Query support (size-aware-styling) */
-.event-list,
-.news-list {
+/* One scroller for the banner and the lists, so the records get the whole height. */
+.feed-scroll {
   flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
   scrollbar-color: #c2cfd2 transparent;
+  background: #f5f8f9;
+}
+
+/* Feed lists with Container Query support (size-aware-styling) */
+.event-list,
+.news-list {
   background: #f5f8f9;
   padding: 8px 10px 16px;
   display: flex;
@@ -937,7 +974,7 @@ html[data-i18n-pending] body {
 
 .event-month {
   position: sticky;
-  top: -8px;
+  top: 0;
   background: rgba(245, 248, 249, 0.96);
   backdrop-filter: blur(4px);
   padding: 5px 4px;
@@ -1197,6 +1234,7 @@ html[data-i18n-pending] body {
 }
 
 .source-more-chip {
+  border: 0;
   display: inline-flex;
   align-items: center;
   min-height: 24px;
@@ -1456,14 +1494,47 @@ html[data-i18n-pending] body {
   box-shadow: 0 0 0 3px rgba(30, 130, 123, 0.2);
 }
 
+.map-status-pill {
+  min-width: 0;
+}
+
+.map-status-pill > * {
+  flex-shrink: 0;
+}
+
+/* The active filters lead the pill and give way first when it runs out of room. */
+.map-status-pill > .map-filters {
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
 .map-status-sep {
   color: #9cb0b5;
 }
 
 .map-actions {
   display: flex;
+  flex-shrink: 0;
   gap: 8px;
   pointer-events: auto;
+}
+
+/* With the studio open, the briefing ends above it instead of running underneath. */
+@media (min-width: 861px) {
+  .map-stage.studio-open .detail { bottom: calc(var(--studio-height, 0px) + 24px); }
+}
+
+/* An open briefing covers the right side of the map; its controls move beside it. */
+@media (min-width: 1200px) {
+  .map-stage.detail-open .map-top { right: 493px; }
+  .map-stage.detail-open .leaflet-top.leaflet-right { right: 493px; }
+  .map-stage.detail-open .replay-launcher { right: 493px; }
 }
 
 .map-button {
@@ -1518,6 +1589,29 @@ html[data-i18n-pending] body {
 }
 
 .legend i {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+}
+
+/* The same key inside the studio, which covers the one on the map. */
+.studio-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 13px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.studio-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.studio-legend i {
   height: 7px;
   width: 7px;
   border-radius: 50%;
@@ -2573,6 +2667,25 @@ html[data-i18n-pending] body {
   border-radius: 0 4px 4px 0;
 }
 
+.detail-jump {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--teal);
+  white-space: nowrap;
+}
+
+.detail-jump + .detail-jump {
+  margin-left: 0;
+}
+
+.detail-jump:hover {
+  text-decoration: underline;
+}
+
 .detail-page {
   font-size: 0.75rem;
   font-weight: 700;
@@ -2669,6 +2782,19 @@ html[data-i18n-pending] body {
   color: var(--ink);
 }
 
+.key-fact-card small {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.key-fact-card small span {
+  display: inline;
+  font-size: inherit;
+}
+
 /* Uncertainty & Attribution Callout */
 .uncertainty-callout {
   background: #fffaf0;
@@ -2679,6 +2805,10 @@ html[data-i18n-pending] body {
   font-size: 0.78rem;
   line-height: 1.46;
   color: #4a3b13;
+}
+
+.uncertainty-callout div + div {
+  margin-top: 9px;
 }
 
 .uncertainty-callout strong {
@@ -2916,6 +3046,13 @@ html[data-i18n-pending] body {
   font-size: 0.75rem;
   color: #3f555d;
   line-height: 1.44;
+}
+
+/* The reviewer's note is running text, not another title. */
+.source-link small span {
+  display: inline;
+  font: inherit;
+  color: inherit;
 }
 
 /* Outcome Tags & Collapsible Technical Register Details */
@@ -3266,6 +3403,8 @@ dialog details p {
   background: var(--block-color);
 }
 
+/* Blocks older than the last rule keep the default. */
+.trend [data-age] { --block-color: #eef3f4; }
 .trend [data-age="0"] { --block-color: var(--trend-recent); }
 .trend [data-age="1"] { --block-color: var(--trend-previous); }
 .trend [data-age="2"] { --block-color: var(--trend-earlier); }
@@ -3612,11 +3751,13 @@ dialog details p {
     overflow: hidden;
   }
   .topbar:not([data-compact="0"]) .brand-sub,
-  .topbar:is([data-compact="2"], [data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) :is(.trend-pill-label, .trend-pill-cta),
-  .topbar:is([data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) .pulse-cutoff,
+  /* The ship pill repeats the banner and a filter chip, so it goes early. What the
+     percentage covers and how fresh the data is go last. */
+  .topbar:is([data-compact="2"], [data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) .trend-pill-cta,
+  .topbar:is([data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) .maritime-turn-pill,
   .topbar:is([data-compact="4"], [data-compact="5"], [data-compact="6"]) .studio-trigger-text,
-  .topbar:is([data-compact="5"], [data-compact="6"]) .maritime-turn-pill,
-  .topbar[data-compact="6"] .brand-light {
+  .topbar:is([data-compact="5"], [data-compact="6"]) .brand-light,
+  .topbar[data-compact="6"] :is(.trend-pill-label, .pulse-cutoff) {
     display: none;
   }
   .topbar[data-layout="stacked"] {
@@ -3738,7 +3879,8 @@ dialog details p {
   /* Unified 3-tab mobile navigation bar (Incidents | News | Map & Replay) */
   .mobile-view-switcher {
     display: grid;
-    grid-template-columns: 1fr 1fr 1.1fr;
+    /* Wide labels take the room the short ones leave, and shrink before they overflow. */
+    grid-template-columns: repeat(3, minmax(0, auto));
     background: #162b32;
     padding: 4px 8px 5px;
     gap: 5px;
@@ -3751,13 +3893,19 @@ dialog details p {
     color: #b8cfd4;
     border-radius: 5px;
     padding: 5px 6px;
-    font-size: 0.74rem;
+    font-size: clamp(0.6rem, 3.1vw, 0.74rem);
     font-weight: 700;
+    min-width: 0;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
     white-space: nowrap;
+  }
+
+  .mob-tab > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .mob-tab.active {
@@ -3948,8 +4096,31 @@ dialog details p {
   }
 }
 
-@media (max-width: 440px) {
+/* Long tab names ("Incidentai", "Περιστατικά") get the full width; the count goes below. */
+@media (max-width: 430px) {
+  .mob-tab {
+    flex-direction: column;
+    gap: 1px;
+    padding: 4px 3px 3px;
+    line-height: 1.2;
+  }
+  .mob-tab > span { max-width: 100%; }
+}
+
+/* Narrow phones stack the name, so the page still says what it is about. */
+@media (max-width: 860px) {
+  .brand-title {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
   .brand-light {
+    font-size: 0.56rem;
+    letter-spacing: 0.05em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .brand-slash {
     display: none;
   }
 }
@@ -4583,6 +4754,16 @@ dialog p.stats-take {
   font-weight: 600;
 }
 
+.table-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  color: var(--teal-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .stats-table thead th {
   position: sticky;
   top: 0;
@@ -4806,3 +4987,510 @@ dialog p.stats-foot {
 #trend-chart { overflow-x: auto; padding-bottom: 4px; }
 .trend-month { white-space: nowrap; }
 .month-labels span { white-space: nowrap; }
+
+/* ==========================================================================
+   Shareable views: banner actions, stacks, near a place, custom figures
+   ========================================================================== */
+.banner-actions {
+  display: flex;
+  flex: none;
+  gap: 5px;
+}
+
+.banner-btn {
+  min-height: 24px;
+  padding: 3px 9px;
+  border: 1px solid #8fc7c2;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 0.71rem;
+  font-weight: 600;
+  color: #165954;
+  white-space: nowrap;
+}
+
+.banner-btn:hover {
+  border-color: var(--teal);
+  background: #f2fbfa;
+}
+
+/* The number of records on one map point */
+.marker-point[data-stack]::after {
+  content: attr(data-stack);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 800 0.66rem/1 'DM Sans', system-ui, sans-serif;
+  letter-spacing: -0.02em;
+  color: #0d1c21;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 2px #fff;
+}
+
+.leaflet-tooltip .tooltip-more {
+  display: block;
+  margin-top: 4px;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+.back-to-list {
+  display: block;
+  margin: 0 40px 6px 0;
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: left;
+  color: var(--teal-dark);
+}
+
+.back-to-list:hover {
+  text-decoration: underline;
+}
+
+.outcome-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.outcome-counts i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: var(--category);
+}
+
+.area-list {
+  margin-top: 12px;
+}
+
+.near-notice {
+  margin: 0 0 12px;
+  padding: 9px 12px;
+  border-left: 3px solid var(--surge);
+  border-radius: 0 6px 6px 0;
+  background: #fdf1ef;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #56221b;
+}
+
+.near-notice strong {
+  display: block;
+}
+
+.near-message {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--surge);
+}
+
+.near-choose {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 10px;
+}
+
+.near-btn {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid #c6d3d6;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.near-btn:hover {
+  border-color: var(--teal);
+  background: var(--teal-pale);
+}
+
+.near-btn.primary {
+  border-color: var(--teal-dark);
+  background: var(--teal-dark);
+  color: #fff;
+}
+
+.near-btn.primary:hover {
+  background: #0f514c;
+}
+
+.near-privacy {
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.near-radii {
+  display: flex;
+  gap: 6px;
+}
+
+.near-radii .filter-chip {
+  min-height: 32px;
+  padding: 5px 13px;
+}
+
+.map-stage.picking #map,
+.map-stage.picking .leaflet-interactive {
+  cursor: crosshair;
+}
+
+.pick-hint {
+  position: absolute;
+  z-index: 460;
+  top: 58px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  padding: 9px 10px 9px 16px;
+  border-radius: 999px;
+  background: var(--ink);
+  box-shadow: 0 8px 24px rgba(13, 27, 33, 0.3);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #fff;
+  transform: translateX(-50%);
+}
+
+.pick-hint[hidden] {
+  display: none;
+}
+
+.pick-hint button {
+  padding: 5px 12px;
+  border: 1px solid #5c757d;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.export-format {
+  max-width: 142px;
+  min-height: 34px;
+  padding: 5px 8px;
+  border: 1px solid #c9d6d9;
+  border-radius: 7px;
+  background: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* What makes up the 90-day change */
+.trend .trend-parts {
+  margin: 24px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.trend .trend-parts[hidden] {
+  display: none;
+}
+
+.trend .trend-parts h3 {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.trend .trend-parts p {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--trend-soft);
+}
+
+.trend-parts ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trend-parts button {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(70px, 1fr) 74px 46px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font-size: 0.82rem;
+  text-align: left;
+  color: var(--trend-text);
+}
+
+.trend-parts button:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.part-name {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.35);
+  text-underline-offset: 3px;
+}
+
+.part-bars {
+  display: grid;
+  gap: 3px;
+}
+
+.part-bars i {
+  display: block;
+  width: max(2px, calc(var(--w) * 100%));
+  height: 6px;
+  border-radius: 0 3px 3px 0;
+  background: #6f949c;
+}
+
+.part-bars .recent {
+  background: var(--trend-recent);
+}
+
+.part-counts,
+.part-delta {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.part-counts {
+  color: var(--trend-soft);
+}
+
+/* A figure's own actions, and figures the reader puts together */
+.figure-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.figure-records {
+  padding: 5px 0;
+  border: 0;
+  background: none;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+.figure-records:hover {
+  text-decoration: underline;
+}
+
+.stats-ask {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border: 1px solid #bce0dd;
+  border-radius: 12px;
+  background: var(--teal-pale);
+}
+
+.ask-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.ask-fields :is(select, input) {
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+}
+
+.ask-fields input {
+  padding: 7px 10px;
+  border: 1px solid #c6d3d6;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.ask-answer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 6px 22px;
+  align-items: start;
+  margin-top: 16px;
+}
+
+.ask-value {
+  min-width: 1.6em;
+  font-size: 3.1rem;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+.ask-answer p.figure-sentence {
+  margin: 0 0 10px;
+  padding: 0;
+  border: 0;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.record-dialog {
+  width: min(860px, calc(100% - 24px));
+}
+
+.record-dialog .share-preview canvas {
+  max-width: 420px;
+}
+
+.record-dialog .share-preview[data-format="story"] canvas {
+  max-width: 260px;
+}
+
+/* Beside the phone's own share sheet, the download is the second choice. */
+.share-secondary,
+#record-native:not([hidden]) + .share-download {
+  padding: 9px 16px;
+  border: 1px solid #c6d3d6;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.share-secondary:hover,
+#record-native:not([hidden]) + .share-download:hover {
+  border-color: var(--teal);
+  background: var(--teal-pale);
+}
+
+/* Icons only beside an open briefing: the period and the record count need the room. */
+.map-stage.detail-open .map-actions .map-button span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 860px) {
+  .map-actions .map-button { min-height: 34px; }
+  .map-actions .map-button span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .ask-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .active-filter-banner { flex-wrap: wrap; }
+  .banner-btn, .banner-actions .reset-filters-btn { min-height: 30px; }
+}
+
+@media (max-width: 540px) {
+  .ask-answer { grid-template-columns: minmax(0, 1fr); }
+  .stats-ask { padding: 16px 14px; }
+  .trend-parts button { grid-template-columns: minmax(0, 1fr) auto 42px; gap: 4px 10px; }
+  .part-bars { grid-row: 2; grid-column: 1 / -1; }
+}
+
+/* What changed since the last visit, and in one record */
+.updates-strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 9px 10px 0;
+  padding: 7px 11px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+
+.updates-strip::after {
+  content: '→';
+  color: var(--teal);
+}
+
+.updates-strip:hover {
+  border-color: var(--teal);
+}
+
+.updates-strip.fresh {
+  border-color: #8fc7c2;
+  background: var(--teal-pale);
+  color: #165954;
+}
+
+.updates-strip[hidden] {
+  display: none;
+}
+
+.record-history {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.source-group {
+  margin-bottom: 10px;
+  padding: 10px 10px 3px;
+  border: 1px solid #d5e0e2;
+  border-radius: 7px;
+  background: #f6f9fa;
+}
+
+.source-group > p {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.source-group > p strong {
+  display: block;
+  color: var(--ink);
+}
+
+.source-group-note {
+  margin: 0 0 12px;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.source-group-rest {
+  margin: 14px 0 8px;
+  font-size: 0.84rem;
+}
+
+a.maritime-action-btn,
+a.about-press-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}

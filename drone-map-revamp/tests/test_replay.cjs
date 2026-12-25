@@ -24,13 +24,18 @@ test('interval framing keeps all October locations before the playhead advances'
   assert(pool.some(e => e.id === 'N112'));
   let fitted;
   const context = {intervalEvents:()=>pool, visibleEvents:[pool[0]], events:active,
-    map:{invalidateSize(){},fitBounds(points){fitted=points;}}, pendingMapFit:false,
+    map:{invalidateSize(){},fitBounds(points){fitted=points;}}, pendingMapFit:false, mapPlaced:false,
     $:()=>({clientWidth:390,clientHeight:700}), mapPadding:()=>({}), reducedMotion:true};
   vm.createContext(context);
   vm.runInContext(app.slice(app.indexOf('  function fitEvents'),app.indexOf('  // Media helpers'))+'\nfitEvents();',context);
   assert.equal(fitted.length,pool.reduce((n,event)=>n+event.positions.length,0));
   const khoryv=pool.find(event=>event.id==='N112').positions[0];
   assert(fitted.some(([lat,lng])=>lat===khoryv.lat&&lng===khoryv.lng));
+  // A link to a search without results still opens on a map; later such searches leave it alone.
+  fitted=null; vm.runInContext('fitEvents([]);',context);
+  assert.equal(fitted.length,active.reduce((n,event)=>n+event.positions.length,0));
+  fitted=null; vm.runInContext('mapPlaced=true;fitEvents([]);',context);
+  assert.equal(fitted,null);
 });
 
 test('country, date and empty filtered curves count records once', () => {
@@ -100,13 +105,13 @@ function recordingHarness(withAudio = true) {
     performance:{now:()=>now}, document:{hidden:false,addEventListener(name,fn){this[name]=fn;}},
     requestAnimationFrame(fn){const id=nextId++;frames.set(id,fn);return id;},cancelAnimationFrame(id){frames.delete(id);},
     setTimeout(fn,ms){const id=nextId++;timers.set(id,{fn,ms});return id;},clearTimeout(id){timers.delete(id);},
-    drawRecordingFrame(){trace.push('frame');}, render(){trace.push('render');}, renderPlayhead(){},
+    drawRecordingFrame(){trace.push('frame');}, numberStacks(){}, render(){trace.push('render');}, renderPlayhead(){},
     setIntervalControlsDisabled(){},stopVoices(){trace.push('stopVoices');},updatePlayButton(){},
     audioContext:withAudio ? {suspend(){trace.push('audio.suspend');return Promise.resolve();},resume(){trace.push('audio.resume');return Promise.resolve();}} : null,
     t:()=>'', $:()=>({value:'1',classList:{remove(){}},textContent:''})};
   vm.createContext(context);
   const playback = app.slice(app.indexOf('  function pause('),app.indexOf('  function play()'));
-  const recording = app.slice(app.indexOf('  function scheduleRecordingTail'),app.indexOf('  function downloadSnapshotPNG'));
+  const recording = app.slice(app.indexOf('  function scheduleRecordingTail'),app.indexOf('  async function downloadSnapshotPNG'));
   const visibility = app.slice(app.indexOf("  document.addEventListener('visibilitychange'"),app.indexOf('  // Let translated/wrapped headers'));
   vm.runInContext(`let isRecordingVideo=true,recordingFinishing=false,recordingEndTimer=null,recordingHoldFrame=null,
     recordingPausedForVisibility=false,recordingResumeToken=0,recordingTailRemaining=0,recordingTailDeadline=0,
@@ -225,18 +230,18 @@ test('mobile tabs, feed tabs and interval presets expose their actual pressed st
   const elements=new Map();
   const element=id=>{if(!elements.has(id))elements.set(id,{classList:{toggle(){}},attributes:{},setAttribute(k,v){this.attributes[k]=v;}});return elements.get(id);};
   const workspace={dataset:{mobileView:'map'}};
-  const chips=['all','oct'].map(preset=>Object.assign(element(preset),{dataset:{preset}}));
-  const context={feedMode:'incidents',$:element,t:x=>x,renderNewsList(){},
+  const chips=['all','month'].map(preset=>Object.assign(element(preset),{dataset:{preset}}));
+  const context={feedMode:'incidents',$:element,t:x=>x,renderNewsList(){},syncAddress(){},renderBanner(){},currentPreset:()=>'month',
     document:{querySelector:()=>workspace,querySelectorAll:()=>chips}};
   vm.createContext(context);
   const mobile=app.slice(app.indexOf('  function syncMobileTabs'),app.indexOf('  function setMobileView'));
   const feed=app.slice(app.indexOf('  function setFeedMode'),app.indexOf("  $('tab-incidents').addEventListener"));
   const presets=app.slice(app.indexOf('  function updatePresetChips'),app.indexOf('  function applyInterval'));
-  vm.runInContext(mobile+feed+presets+'syncMobileTabs();updatePresetChips("oct");',context);
+  vm.runInContext(mobile+feed+presets+'syncMobileTabs();updatePresetChips();',context);
   assert.equal(element('mob-tab-feed').attributes['aria-pressed'],'false');
   assert.equal(element('mob-tab-map').attributes['aria-pressed'],'true');
   assert.equal(element('all').attributes['aria-pressed'],'false');
-  assert.equal(element('oct').attributes['aria-pressed'],'true');
+  assert.equal(element('month').attributes['aria-pressed'],'true');
   workspace.dataset.mobileView='feed';
   vm.runInContext('setFeedMode("news");',context);
   assert.equal(element('tab-incidents').attributes['aria-pressed'],'false');
@@ -251,7 +256,7 @@ test('the cumulative chart describes the filtered totals and refreshes on empty 
     intervalEvents:()=>active.filter(e=>e.countries==='Greece'&&e.startDate>='2026-10-01'&&e.startDate<='2026-10-04'),
     dayOf:date=>Math.round((Date.parse(date)-Date.parse('2026-01-01'))/86400000),
     dayToDate:day=>new Date(Date.parse('2026-01-01')+day*86400000).toISOString().slice(0,10),
-    $:()=>chart,t:(key,values)=>values?JSON.stringify(values):key,shortDate:x=>x,escape:x=>x,format:{number:{format:String}}};
+    $:()=>chart,t:(key,values)=>values?JSON.stringify(values):key,shortDate:x=>x,dateRange:(a,b)=>`${a} – ${b}`,escape:x=>x,format:{number:{format:String}}};
   vm.createContext(context);
   vm.runInContext(app.slice(app.indexOf("  let cumulativeKey = ''"),app.indexOf('  // Render the Black Sea Maritime Escalation'))+'renderCumulative();',context);
   assert.deepEqual(JSON.parse(attrs['aria-label']),{first:0,firstDate:'2026-09-30',last:2,lastDate:'2026-10-04'});
