@@ -106,7 +106,7 @@ function recordingHarness(withAudio = true) {
     t:()=>'', $:()=>({value:'1',classList:{remove(){}},textContent:''})};
   vm.createContext(context);
   const playback = app.slice(app.indexOf('  function pause('),app.indexOf('  function play()'));
-  const recording = app.slice(app.indexOf('  function scheduleRecordingTail'),app.indexOf('  function downloadSnapshotPNG'));
+  const recording = app.slice(app.indexOf('  function scheduleRecordingTail'),app.indexOf('  async function downloadSnapshotPNG'));
   const visibility = app.slice(app.indexOf("  document.addEventListener('visibilitychange'"),app.indexOf('  // Let translated/wrapped headers'));
   vm.runInContext(`let isRecordingVideo=true,recordingFinishing=false,recordingEndTimer=null,recordingHoldFrame=null,
     recordingPausedForVisibility=false,recordingResumeToken=0,recordingTailRemaining=0,recordingTailDeadline=0,
@@ -226,7 +226,7 @@ test('mobile tabs, feed tabs and interval presets expose their actual pressed st
   const element=id=>{if(!elements.has(id))elements.set(id,{classList:{toggle(){}},attributes:{},setAttribute(k,v){this.attributes[k]=v;}});return elements.get(id);};
   const workspace={dataset:{mobileView:'map'}};
   const chips=['all','month'].map(preset=>Object.assign(element(preset),{dataset:{preset}}));
-  const context={feedMode:'incidents',$:element,t:x=>x,renderNewsList(){},currentPreset:()=>'month',
+  const context={feedMode:'incidents',$:element,t:x=>x,renderNewsList(){},syncAddress(){},renderBanner(){},currentPreset:()=>'month',
     document:{querySelector:()=>workspace,querySelectorAll:()=>chips}};
   vm.createContext(context);
   const mobile=app.slice(app.indexOf('  function syncMobileTabs'),app.indexOf('  function setMobileView'));

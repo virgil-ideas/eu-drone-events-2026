@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "assets": {
     "analytics.js": "d52e81e97ad5a903",
-    "app.js": "c5ae494bf51b2b12",
+    "app.js": "f0d458c462f91c23",
     "asset-loader.js": "7e48c04e2c398f98",
-    "charts.js": "f0d5dc823f5150cc",
+    "charts.js": "b1d80f2f4705bb12",
     "events.js": "a41f34c6c0a8d3b1",
     "geo-outline.js": "a95bd11f7524a1c1",
     "i18n/bg.js": "5bc79c24f72385d1",
@@ -12,7 +12,7 @@
     "i18n/da.js": "03523b9107731666",
     "i18n/de.js": "48127690e08ffe66",
     "i18n/el.js": "7bd17b558786f845",
-    "i18n/en.js": "5a657d67236cd71e",
+    "i18n/en.js": "8e9fc0679f8fae7e",
     "i18n/es.js": "88e2daf5e3937297",
     "i18n/et.js": "00305dd0321b2233",
     "i18n/fi.js": "3b77fc4c3c3aebb5",
@@ -58,11 +58,11 @@
     "media.js": "807bd07dfddb6fbf",
     "pages-data.js": "9b4b22738139cac3",
     "replay-data.js": "edc29936f39bd6d3",
-    "stats.js": "ae49df8e5df0ef0e",
-    "styles.css": "a78877786dd29ccf",
+    "stats.js": "f9406abc56d53e73",
+    "styles.css": "9e60a55780b41067",
     "trend-data.js": "5c3a99aab47e0f0f",
     "vendor/leaflet.css": "a783710282418482",
     "vendor/leaflet.js": "db49d009c841f5ca",
-    "view.js": "5460baff511a641b"
+    "view.js": "3d1ad36ab4a5dbd9"
   }
 }

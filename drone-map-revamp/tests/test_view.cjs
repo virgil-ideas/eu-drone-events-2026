@@ -63,3 +63,111 @@ test('corrections reach the browser with the page that explains them', () => {
     assert.ok(fs.existsSync(path.join(__dirname, '..', record.page, 'index.html')), record.page);
   }
 });
+
+const app = fs.readFileSync(path.join(__dirname, '../app.js'), 'utf8');
+const section = (from, to) => { const a = app.indexOf(from), b = app.indexOf(to, a); assert.ok(a >= 0 && b > a, `${from} … ${to}`); return app.slice(a, b); };
+const {events, cutoff} = (() => {
+  const context = {window: {}};
+  vm.createContext(context);
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '../events.js'), 'utf8'), context);
+  return context.window.DRONE_DATA;
+})();
+const stats = require('../stats.js');
+const START = '2026-01-01';
+const countriesOf = event => event.countries.replace(/\([^()]*\)/g, '').split(';').map(c => c.trim()).filter(Boolean);
+// The filters themselves, taken from app.js.
+const site = (() => {
+  const ships = new Set(replay.maritimeEscalation(events, cutoff).records.map(event => event.id));
+  const context = {events, searchQuery: '', selectedCountries: new Set(), selectedCategories: new Set(), selectedFacets: new Set(),
+    isMaritimeVessel: event => replay.isMaritimeVessel ? replay.isMaritimeVessel(event) : ships.has(event.id),
+    matchesSearch: () => true, allCountriesOf: countriesOf, t: key => key, hasCasualties: event => event.casualties === true, window: {DRONE_STATS: stats}};
+  vm.createContext(context);
+  vm.runInContext(section('  function matchesCategoryGroup', '  function matchesSearch') + section('  const matchesCountries', '  function intervalEvents')
+    + section('  const CATEGORY_GROUPS', '  const groupColor') + section('  const COUNTRY_CODES', '};') + '};this.FACETS=FACETS;this.CATEGORY_GROUPS=CATEGORY_GROUPS;this.CODES=COUNTRY_CODES;', context);
+  return context;
+})();
+const scope = {codes: {...site.CODES}, countries: [...new Set(events.flatMap(countriesOf))], categories: [...site.CATEGORY_GROUPS], facets: Object.keys(site.FACETS), start: START, end: cutoff};
+const shown = ({countries = [], categories = [], only = [], from = START, to = cutoff}) => {
+  Object.assign(site, {selectedCountries: new Set(countries), selectedCategories: new Set(categories), selectedFacets: new Set(only)});
+  return vm.runInContext('filteredBy()', site).filter(event => event.startDate >= from && event.startDate <= to).length;
+};
+
+test('a link opens the view it was copied from', () => {
+  const views = [
+    {countries: [], categories: [], only: [], from: START, to: cutoff, query: '', tab: 'incidents'},
+    {countries: ['Romania', 'Bulgaria'], categories: ['strike_explosion', 'crash'].filter(group => scope.categories.includes(group)), only: ['casualties'], from: '2026-10-01', to: '2026-11-30', query: 'Galați & co', tab: 'news'},
+    {countries: ['Greece'], categories: [], only: ['no-daily', 'with-shotdown'], from: START, to: '2026-06-30', query: '', tab: 'incidents'}
+  ];
+  for (const wanted of views) {
+    const search = view.mergeParams('?lang=ro', view.toParams(wanted, scope));
+    assert.ok(search.includes('lang=ro'), 'other parameters stay');
+    assert.deepEqual(view.fromParams(search, scope), wanted);
+  }
+  assert.equal(view.mergeParams('', view.toParams(views[0], scope)), '', 'the full register needs no parameters');
+});
+
+test('old, broken or hostile links still open the site', () => {
+  const read = search => view.fromParams(search, scope);
+  const full = read('');
+  for (const search of ['?country=ZZ&type=laser&only=__proto__', '?from=2026-13-45&to=soon', '?from=2026-12-01&to=2026-02-01', '?country=&type=,,,&q=%20', '?only=constructor']) assert.deepEqual(read(search), full, search);
+  assert.deepEqual(read('?country=ro,Romania,bg').countries, ['Romania', 'Bulgaria']);
+  assert.equal(read('?from=2020-01-01').from, START);
+  assert.equal(read('?to=2099-01-01').to, cutoff);
+  assert.equal(read(`?q=${'x'.repeat(5000)}`).query.length, 120);
+});
+
+test('every figure opens exactly the records it counts, for the EU and each country', () => {
+  for (const country of ['', ...scope.countries]) {
+    const list = country ? stats.inScope(events, country) : events;
+    const k = stats.keyFigures(list, cutoff, START), countries = country ? [country] : [];
+    assert.equal(shown({countries}), k.total, country);
+    assert.equal(shown({countries, from: `${k.month}-01`}), k.monthTotal, country);
+    assert.equal(shown({countries, only: ['with-shotdown']}), k.shotdown, country);
+    assert.equal(shown({countries, only: ['casualties']}), k.casualties, country);
+    assert.equal(shown({countries, only: ['unconfirmed']}), k.unconfirmed, country);
+    for (const {key, count} of stats.stages(list)) assert.equal(shown({countries, only: [`with-${key}`]}), count, `${country} ${key}`);
+  }
+});
+
+test('the parts of the 90-day change add up to it, and each opens its own records', () => {
+  const trend = require('../trend-data.js');
+  const comparison = trend.rollingComparison(events, cutoff);
+  const parts = stats.trendParts(events, comparison, site.isMaritimeVessel);
+  const sum = side => parts.reduce((total, part) => total + part[side], 0);
+  assert.equal(sum('recent'), comparison.recentTotal);
+  assert.equal(sum('previous'), comparison.previousTotal);
+  const period = {from: comparison.recentStart, to: comparison.recentEnd};
+  const views = {daily: {only: ['daily']}, ships: {categories: ['maritime']}, alerts: {only: ['alerts']}, rest: {only: ['rest']}};
+  for (const {key, recent} of parts) assert.equal(shown({...views[key], ...period}), recent, key);
+  assert.equal(parts.at(-1).key, 'rest');
+});
+
+test('dots that cover each other become one group and lose no record', () => {
+  const dot = (id, x, y) => ({id, x, y});
+  const groups = view.clusters([dot('a', 0, 0), dot('b', 3, 4), dot('c', 40, 0), dot('d', 0, 6), dot('a', 1, 1)], 11);
+  assert.equal(groups.length, 2);
+  assert.deepEqual(groups.map(group => group.ids.length).sort(), [1, 3], 'two positions of one record count once');
+  assert.equal(groups.find(group => group.ids.length === 3).top.id, 'a', 'the dot drawn last is the one on top');
+  const many = events.flatMap(event => event.positions.map(({lat, lng}) => ({id: event.id, x: lng * 8, y: -lat * 12})));
+  const grouped = view.clusters(many, 11);
+  assert.equal(grouped.reduce((n, group) => n + group.points.length, 0), many.length);
+  for (const {top, points} of grouped) for (const point of points) assert.ok(Math.hypot(point.x - top.x, point.y - top.y) <= 11);
+});
+
+test('near a place: real distances, newest first', () => {
+  const km = (a, b) => view.distance({lat: a[0], lng: a[1]}, {lat: b[0], lng: b[1]});
+  assert.ok(Math.abs(km([44.4268, 26.1025], [45.1787, 28.8050]) - 228) < 4, 'Bucharest–Tulcea');
+  assert.equal(km([45, 28], [45, 28]), 0);
+  const tulcea = {lat: 45.18, lng: 28.8};
+  const sizes = [25, 50, 100].map(radius => view.nearby(events, tulcea, radius).length);
+  assert.ok(sizes[0] < sizes[1] && sizes[1] < sizes[2]);
+  const list = view.nearby(events, tulcea, 100);
+  assert.ok(list.every((event, i) => !i || event.startDate <= list[i - 1].startDate));
+  assert.equal(view.nearby(events, {lat: 0, lng: -150}, 100).length, 0);
+});
+
+test('the reader\u2019s position stays out of the address, storage and requests', () => {
+  const near = section('  // ---- Near a place', '  function closeDetail');
+  assert.ok(near.includes('getCurrentPosition'));
+  assert.ok(!/fetch\(|localStorage|sessionStorage|sendBeacon|location\.(href|search|hash)|toParams|analytics|goatcounter/i.test(near));
+});

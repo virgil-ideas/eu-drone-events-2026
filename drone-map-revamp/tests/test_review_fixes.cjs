@@ -110,13 +110,13 @@ test('CSV preserves original date labels and basis, with an Excel UTF-8 signatur
 });
 
 test('localization preserves News mode and the active recording action', () => {
-  const $=elements(), context={$,feedMode:'news',isRecordingVideo:true,selectedId:null,openAreaId:null,cutoff:'2026-10-23',
+  const $=elements(), context={$,feedMode:'news',isRecordingVideo:true,selectedId:null,openAreaId:null,listPanel:null,cutoff:'2026-10-23',
     document:{documentElement:{removeAttribute(){}}},t:key=>'translated:'+key,shortDate:x=>x,
     format:{number:{format:String}},countryCount:10,events:active,
     applyStaticText(){ $('list-title').textContent='Incidents';$('record-video-label').textContent='Record Video'; }};
   for (const name of ['populateFilterDropdowns','renderLegend','renderMonthLabels','renderAbout','renderMaritimeDialog',
     'renderTrend','renderCumulative','labelMarkers','labelAreas','updatePlayButton','updateSoundButton','render',
-    'renderNewsList','syncMobileTabs','labelMonthPresets','renderContexts','scheduleTopbarFit','renderChartsView']) context[name]=()=>{};
+    'renderNewsList','syncMobileTabs','labelMonthPresets','renderContexts','syncAddress','renderBanner','scheduleTopbarFit','renderChartsView']) context[name]=()=>{};
   vm.createContext(context);
   vm.runInContext(section('  function localize()', '  async function changeLanguage')
     + section('  function setFeedMode', "  $('tab-incidents').addEventListener")+'localize();',context);
@@ -162,7 +162,7 @@ test('maritime replay uses the last ship date and includes CONTSHIP JET through 
   for(const fn of ['pause','closeDetail','syncIntervalInputs','updatePresetChips','renderCumulative',
     'render','setMobileView','fitEvents','setStudioOpen','renderMonthLabels','play']) context[fn]=()=>{};
   vm.createContext(context);
-  vm.runInContext(section('  function focusMaritimeEscalation','  function updateFilterBanner')+'focusMaritimeEscalation(true);',context);
+  vm.runInContext(section('  function focusMaritimeEscalation','  // ---- Links to a view')+'focusMaritimeEscalation(true);',context);
   assert.equal(context.intervalEndDay,Date.parse('2026-10-28')/86400000);
   assert.equal(context.intervalStartDay,Date.parse('2026-10-05')/86400000);
   assert.deepEqual([...context.selectedCategories],['maritime']);
@@ -235,15 +235,17 @@ test('interval counts select locale-specific singular and plural forms', () => {
   for (const lang of Object.keys(strings)) for(const n of [0,1,2,5,21,100]) assert(count(lang,n));
 });
 
+const stats=require('../stats.js');
 test('outcome presets split records into strikes and crashes versus the rest, and chips combine', () => {
   const context={events:active,searchQuery:'',selectedCountries:new Set(),selectedCategories:new Set(),
-    isMaritimeVessel:()=>false,matchesSearch:()=>true,
+    isMaritimeVessel:()=>false,matchesSearch:()=>true,selectedFacets:new Set(),t:key=>key,
+    hasCasualties:event=>event.casualties===true,window:{DRONE_STATS:require('../stats.js')},
     allCountriesOf:event=>event.countries.replace(/\([^()]*\)/g,'').split(';').map(c=>c.trim()).filter(Boolean)};
   vm.createContext(context);
   vm.runInContext(section('  function matchesCategoryGroup','  function matchesSearch')
     +section('  const matchesCountries','  function intervalEvents')
     +section('  const CATEGORY_GROUPS','  const groupColor')
-    +'this.OUTCOME_PRESETS=OUTCOME_PRESETS;this.filteredBy=filteredBy;',context);
+    +'this.OUTCOME_PRESETS=OUTCOME_PRESETS;this.FACETS=FACETS;this.filteredBy=filteredBy;',context);
   const {impact,quiet}=context.OUTCOME_PRESETS;
   context.selectedCategories=new Set(impact);
   const hits=context.filteredBy();
@@ -257,6 +259,8 @@ test('outcome presets split records into strikes and crashes versus the rest, an
   const coast=context.filteredBy();
   assert(coast.length > 0 && coast.every(e=>/Romania|Bulgaria/.test(e.countries)));
   assert(context.filteredBy({countries:false}).length===rest.length,'a row can be left out for its own chip counts');
+  context.selectedCategories=new Set();context.selectedCountries=new Set();context.selectedFacets=new Set(['casualties','with-shotdown']);
+  assert(context.filteredBy().every(e=>e.casualties===true&&stats.includesStage(e,'shotdown')),'narrower questions combine');
 });
 
 test('month presets cover the cutoff month so far and the whole month before it', () => {
