@@ -63,3 +63,11 @@ test('corrections reach the browser with the page that explains them', () => {
     assert.ok(fs.existsSync(path.join(__dirname, '..', record.page, 'index.html')), record.page);
   }
 });
+
+test('scripts avoid syntax that stops older phones from loading the site', () => {
+  const root = path.join(__dirname, '..');
+  const files = fs.readdirSync(root, {recursive: true}).map(String).filter(name => name.endsWith('.js') && !/^(vendor|tests|node_modules)/.test(name));
+  assert.ok(files.length > 10);
+  // Safari understands lookbehind only since 16.4; before that the whole file fails.
+  for (const name of files) assert.ok(!/\(\?<[!=]/.test(fs.readFileSync(path.join(root, name), 'utf8')), name);
+});
