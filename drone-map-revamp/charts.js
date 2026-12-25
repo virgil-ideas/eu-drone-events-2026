@@ -557,8 +557,128 @@
     return canvas;
   }
 
+  // A card for one record: headline, the full TL;DR, what kind of record it is and an
+  // approximate map. Long texts shrink; nothing is cut.
+  async function drawRecordCard(canvas, model) {
+    await fontsReady();
+    const [W, H] = CARD_SIZES[model.format] || CARD_SIZES.square;
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext('2d');
+    const story = model.format === 'story';
+    const pad = 76, room = W - pad * 2;
+    const top = story ? 190 : pad, foot = H - (story ? 200 : 66);
+    ctx.fillStyle = CARD.bg;
+    ctx.fillRect(0, 0, W, H);
+
+    const textTop = top + (story ? 150 : 128);
+    const minMap = story ? 560 : 250;
+    const layout = scale => {
+      const headline = {size: (story ? 66 : 54) * scale, weight: 800, family: DISPLAY};
+      const body = {size: (story ? 36 : 29) * scale, weight: 400};
+      const status = {size: (story ? 30 : 25) * scale, weight: 600};
+      const lines = {
+        headline: wrap(model.headline, headline.size, headline.weight, room, DISPLAY),
+        body: wrap(model.text, body.size, body.weight, room),
+        status: model.status ? wrap(model.status, status.size, status.weight, room - 24) : []
+      };
+      const height = lines.headline.length * headline.size * 1.16 + 34 * scale + 40
+        + lines.body.length * body.size * 1.42 + (lines.status.length ? lines.status.length * status.size * 1.36 + 34 * scale : 0);
+      return {scale, headline, body, status, lines, height};
+    };
+    let fitted = layout(1);
+    const limit = foot - 60 - minMap - textTop;
+    while (fitted.height > limit && fitted.scale > 0.45) fitted = layout(fitted.scale - 0.03);
+
+    // The map takes what the text leaves and runs to the card's edges.
+    const mapTop = Math.round(textTop + fitted.height + 6);
+    const box = {x: 0, y: mapTop, w: W, h: Math.round(foot - 58 - mapTop)};
+    drawRecordMap(ctx, model.map, box, model.category.color, model.place);
+
+    drawBrand(ctx, pad, top + 22, model.brand);
+    const eyebrowFit = Math.min(1, room / (measure(model.eyebrow, 25, 700) + model.eyebrow.length * 2.5));
+    cardText(ctx, model.eyebrow, pad, top + 98, {size: 25 * eyebrowFit, weight: 700, color: CARD.teal, spacing: 2.5 * eyebrowFit});
+    let y = textTop + fitted.headline.size * 0.86;
+    for (const line of fitted.lines.headline) {
+      cardText(ctx, line, pad, y, {...fitted.headline, color: CARD.text, spacing: -0.5});
+      y += fitted.headline.size * 1.16;
+    }
+    y += 10 * fitted.scale;
+    let x = pad;
+    ctx.fillStyle = model.category.color;
+    ctx.beginPath(); ctx.arc(x + 9, y - 8, 9, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.75)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    const tags = [model.category.label, ...model.flags].join('  ·  ');
+    cardText(ctx, tags, x + 30, y, {size: Math.min(25, 25 * (room - 30) / measure(tags, 25, 700)), weight: 700, color: CARD.text});
+    y += 24 * fitted.scale + fitted.body.size * 1.2;
+    for (const line of fitted.lines.body) { cardText(ctx, line, pad, y, {...fitted.body, color: CARD.soft}); y += fitted.body.size * 1.42; }
+    if (fitted.lines.status.length) {
+      const statusTop = y - fitted.body.size * 0.7;
+      y += 4 * fitted.scale + fitted.status.size * 0.45;
+      for (const line of fitted.lines.status) { cardText(ctx, line, pad + 24, y, {...fitted.status, color: CARD.text}); y += fitted.status.size * 1.36; }
+      ctx.fillStyle = model.category.color;
+      ctx.fillRect(pad, statusTop + 6 * fitted.scale, 6, y - statusTop - fitted.status.size * 1.1);
+    }
+
+    ctx.strokeStyle = CARD.line;
+    ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(pad, foot - 44); ctx.lineTo(W - pad, foot - 44); ctx.stroke();
+    cardText(ctx, model.credit, pad, foot, {size: 27, weight: 700, color: CARD.text});
+    cardText(ctx, model.meta, W - pad, foot, {size: 23, weight: 500, color: CARD.muted, align: 'right'});
+    return canvas;
+  }
+
+  function drawRecordMap(ctx, map, box, color, place) {
+    const mercY = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
+    const {bounds} = map;
+    const spanX = (bounds.maxLng - bounds.minLng) * Math.PI / 180, spanY = mercY(bounds.maxLat) - mercY(bounds.minLat);
+    const scale = Math.min(box.w / spanX, box.h / spanY);
+    const ox = box.x + (box.w - spanX * scale) / 2, oy = box.y + (box.h - spanY * scale) / 2;
+    const project = (lat, lng) => [ox + (lng - bounds.minLng) * Math.PI / 180 * scale, oy + (mercY(bounds.maxLat) - mercY(lat)) * scale];
+    drawCardLand(ctx, map.outline.paths(project), box);
+    // The pin's own label goes under it, or above it when the map ends there. Country
+    // and sea names that would touch the pin or its label are left out.
+    const [ax, ay] = project(map.points[0].lat, map.points[0].lng);
+    const reach = (map.points[0].region ? 62 : 30) + 12;
+    const width = measure(place, 21, 600) + 28;
+    const left = Math.max(56, Math.min(box.w - 56 - width, ax - width / 2));
+    const top = ay + reach + 40 < box.y + box.h ? ay + reach : ay - reach - 36;
+    const hits = (x0, y0, x1, y1) => (x1 > left - 8 && x0 < left + width + 8 && y1 > top - 8 && y0 < top + 44)
+      || map.points.some(point => { const [px, py] = project(point.lat, point.lng); return x1 > px - reach && x0 < px + reach && y1 > py - reach && y0 < py + reach; });
+    for (const label of map.labels) {
+      const [x, y] = project(label.lat, label.lng);
+      const half = (measure(label.text, 19, 600) + label.text.length * 2) / 2;
+      if (hits(x - half, y - 18, x + half, y + 6)) continue;
+      if (x - half < 30 || x + half > box.w - 30 || y < box.y + 40 || y > box.y + box.h - 30) continue;
+      cardText(ctx, label.text, x, y, {size: 19, weight: 600, color: label.sea ? '#4f7f92' : '#7d9aa2', align: 'center', spacing: 2});
+    }
+    for (const {lat, lng, region} of map.points) {
+      const [x, y] = project(lat, lng);
+      // A wide dashed ring where only the region is known, a tight halo elsewhere.
+      ctx.beginPath(); ctx.arc(x, y, region ? 62 : 30, 0, Math.PI * 2);
+      ctx.fillStyle = `${color}38`;
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.6)';
+      ctx.lineWidth = 2;
+      ctx.setLineDash(region ? [8, 8] : []);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.beginPath(); ctx.arc(x, y, 13, 0, Math.PI * 2);
+      ctx.fillStyle = color;
+      ctx.fill();
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 3.5;
+      ctx.stroke();
+    }
+    ctx.fillStyle = 'rgba(17, 34, 40, 0.86)';
+    ctx.fill(new Path2D(rectPath(left, top, width, 36, 18)));
+    cardText(ctx, place, left + width / 2, top + 25, {size: 21, weight: 600, color: CARD.soft, align: 'center'});
+  }
+
   const api = {C, CARD, CARD_SIZES, measure, fit, wrap, columns, smallMultiples, rankedBars, calendar, shipRows,
-    mapBounds, toSVG, drawShape, chartImage, drawCardColumns, drawShareCard, fontsReady, columnPath, barPath, rectPath};
+    mapBounds, toSVG, drawShape, chartImage, drawCardColumns, drawShareCard, drawRecordCard, fontsReady, columnPath, barPath, rectPath};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_CHARTS = api;
 })();

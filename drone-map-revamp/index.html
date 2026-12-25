@@ -12,7 +12,7 @@
   <meta property="og:title" content="Europe Foreign Drone Events">
   <meta property="og:description" content="Interactive map and latest incident briefings of drones that reached EU countries from abroad since 2026, with TL;DR summaries, sources, and custom interval video export.">
   <meta property="og:url" content="https://droneincidents.eu/">
-  <meta property="og:image" content="https://droneincidents.eu/og-image.png?v=f93f77a7db90c396">
+  <meta property="og:image" content="https://droneincidents.eu/og-image.png?v=29dd1607723b5a63">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -46,18 +46,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="vendor/leaflet.css?v=a783710282418482">
-  <link rel="stylesheet" href="styles.css?v=a78877786dd29ccf">
+  <link rel="stylesheet" href="styles.css?v=8db47b0e2098c7b9">
   <script defer src="vendor/leaflet.js?v=db49d009c841f5ca"></script>
   <script defer src="landmark.js?v=3b28066123468c28"></script>
   <script defer src="asset-loader.js?v=7e48c04e2c398f98"></script>
   <script defer src="trend-data.js?v=5c3a99aab47e0f0f"></script>
-  <script defer src="i18n/en.js?v=8e7774ac3090d48e"></script>
+  <script defer src="i18n/en.js?v=7a594df34f2b1906"></script>
   <script defer src="geo-outline.js?v=a95bd11f7524a1c1"></script>
-  <script defer src="stats.js?v=b5bc1736b25ba82d"></script>
-  <script defer src="charts.js?v=f0d5dc823f5150cc"></script>
-  <script defer src="view.js?v=5460baff511a641b"></script>
+  <script defer src="stats.js?v=4dc365f768f61f42"></script>
+  <script defer src="charts.js?v=b1d80f2f4705bb12"></script>
+  <script defer src="view.js?v=3d1ad36ab4a5dbd9"></script>
   <script defer src="replay-data.js?v=edc29936f39bd6d3"></script>
-  <script defer src="app.js?v=7c81fc59a4d12f93"></script>
+  <script defer src="app.js?v=2a51bbedb506192d"></script>
   <script defer src="analytics.js?v=d52e81e97ad5a903"></script>
 </head>
 <body>
@@ -178,7 +178,11 @@
           </div>
           <div id="active-filter-banner" class="active-filter-banner" hidden>
             <span id="active-filter-text">Filtered view</span>
-            <button type="button" id="reset-all-filters" class="reset-filters-btn" data-i18n="revamp.resetFilters">Reset</button>
+            <span class="banner-actions">
+              <button type="button" id="copy-view-link" class="banner-btn" data-i18n="view.copyLink">Copy link</button>
+              <button type="button" id="banner-csv" class="banner-btn" title="Download filtered records for this interval as CSV" data-i18n-title="revamp.csvTitle">CSV</button>
+              <button type="button" id="reset-all-filters" class="reset-filters-btn" data-i18n="revamp.resetFilters">Reset</button>
+            </span>
           </div>
         </div>
       </div>
@@ -188,6 +192,7 @@
         <span id="list-title" class="sr-only" data-i18n="revamp.listTitleIncidents">Latest incidents · TL;DR &amp; sources</span>
         <span class="list-links">
           <button type="button" id="feed-charts-link" class="browse-pages-link" data-i18n="charts.open">Charts &amp; figures</button>
+          <button type="button" id="near-feed-btn" class="browse-pages-link" data-i18n="near.button">Near me</button>
           <a class="browse-pages-link" href="events/" data-i18n="sidebar.pages">Browse all records</a>
         </span>
       </div>
@@ -248,6 +253,10 @@
           <span id="map-visible-summary"></span>
         </div>
         <div class="map-actions">
+          <button id="near-btn" class="map-button" type="button" title="What has been recorded near me?" aria-label="Near me" data-i18n-title="near.title" data-i18n-aria="near.button">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 0 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="10" cy="8" r="2.2"/></svg>
+            <span data-i18n="near.button">Near me</span>
+          </button>
           <button id="fit-map" class="map-button" type="button" title="Fit all visible events" data-i18n-title="map.fitTitle">
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg>
             <span data-i18n="map.fit">Fit events</span>
@@ -258,6 +267,10 @@
       <!-- Compact Map Legend -->
       <div id="map-legend" class="legend" aria-label="Map legend" data-i18n-aria="legend.aria"></div>
       <p class="map-note" data-i18n="map.note">Individual records · approximate positions</p>
+      <div id="pick-hint" class="pick-hint" role="status" hidden>
+        <span data-i18n="near.pickHint">Choose a point on the map</span>
+        <button type="button" id="pick-cancel" data-i18n="near.cancel">Cancel</button>
+      </div>
       <p id="map-error" class="map-error" role="status" hidden data-i18n="map.tileError">Map tiles are unavailable. Event markers and the register still work; check your connection.</p>
 
       <!-- Minimized Floating Replay & Interval Pill (Bottom-Right of Map) -->
@@ -361,7 +374,12 @@
               <span class="rec-dot" aria-hidden="true"></span>
               <span id="record-video-label" data-i18n="revamp.recordVideo">Record Video</span>
             </button>
-            <button type="button" id="export-snapshot-btn" class="export-secondary-btn" title="Download a 1280×720 PNG chart snapshot of the current interval" data-i18n-title="revamp.snapshotTitle">
+            <select id="export-format" class="export-format" aria-label="Picture format" data-i18n-aria="export.format">
+              <option value="wide" data-i18n="export.wide">Landscape 16:9</option>
+              <option value="square" data-i18n="export.square">Square 1:1</option>
+              <option value="tall" data-i18n="export.tall">Vertical 9:16</option>
+            </select>
+            <button type="button" id="export-snapshot-btn" class="export-secondary-btn" title="Download the map of the current interval as a PNG picture" data-i18n-title="revamp.snapshotTitle">
               <span aria-hidden="true">📷</span> PNG
             </button>
             <button type="button" id="export-data-btn" class="export-secondary-btn" title="Download filtered records for this interval as CSV" data-i18n-title="revamp.csvTitle">
@@ -425,6 +443,11 @@
       </div>
       <p id="trend-compare" class="trend-compare"></p>
       <div id="trend-chart" class="trend-chart" role="img"></div>
+      <div id="trend-parts" class="trend-parts">
+        <h3 data-i18n="trend.partsTitle">What makes up the change</h3>
+        <p id="trend-parts-sum"></p>
+        <ul id="trend-parts-list"></ul>
+      </div>
       <ul id="trend-blocks" class="trend-blocks"></ul>
       <p id="trend-partial" class="trend-note trend-partial" hidden></p>
     </section>
@@ -498,7 +521,7 @@
         <strong data-i18n="press.snapshotTitle">Map image (PNG)</strong>
         <span data-i18n="press.snapshotBody">The current dates and filters as a 1280×720 image.</span>
       </button>
-      <a id="press-card" class="press-action" href="og-image.png?v=f93f77a7db90c396" download="droneincidents-eu-summary.png">
+      <a id="press-card" class="press-action" href="og-image.png?v=29dd1607723b5a63" download="droneincidents-eu-summary.png">
         <strong data-i18n="press.cardTitle">Summary card (PNG)</strong>
         <span data-i18n="press.cardBody">The 90-day trend, a map and the latest incident, redrawn with each data update.</span>
       </a>
@@ -538,6 +561,31 @@
       <div id="stats-body" class="stats-body"></div>
     </div>
     <div id="stats-tip" class="stats-tip" aria-hidden="true" hidden></div>
+  </dialog>
+
+  <!-- A picture of one record, to share or publish -->
+  <dialog id="record-dialog" class="record-dialog" aria-labelledby="record-dialog-title" closedby="any">
+    <div class="dialog-heading">
+      <p class="eyebrow" data-i18n="record.eyebrow">ONE RECORD</p>
+      <button id="close-record" type="button" aria-label="Close" data-i18n-aria="dialog.close">×</button>
+    </div>
+    <h2 id="record-dialog-title" data-i18n="record.shareTitle">Share this record</h2>
+    <p data-i18n="record.shareIntro">A picture with the summary, the status and the source, in the language of this page.</p>
+    <div class="share-layout">
+      <div class="share-controls">
+        <div class="share-field">
+          <span data-i18n="charts.share.format">Format</span>
+          <div class="share-formats" role="group" aria-label="Format" data-i18n-aria="charts.share.format">
+            <button type="button" data-record-format="square" aria-pressed="true" data-i18n="charts.share.square">Square · 1080×1080</button>
+            <button type="button" data-record-format="story" aria-pressed="false" data-i18n="charts.share.story">Story · 1080×1920</button>
+          </div>
+        </div>
+        <button type="button" id="record-native" class="share-download" data-i18n="record.native" hidden>Share…</button>
+        <button type="button" id="record-download" class="share-download" data-i18n="charts.share.download">Download PNG</button>
+        <button type="button" id="record-link" class="share-secondary" data-i18n="view.copyLink">Copy link</button>
+      </div>
+      <div class="share-preview" data-format="square"><canvas id="record-canvas" role="img"></canvas></div>
+    </div>
   </dialog>
 
   <!-- Shown only in clean screenshot mode -->

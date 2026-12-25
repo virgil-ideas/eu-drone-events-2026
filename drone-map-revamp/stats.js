@@ -171,6 +171,21 @@
     })).sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
   }
 
+
+  // What the 90-day change is made of: the record series that move it, then the rest.
+  // Each record counts in exactly one part, so the parts add up to the totals.
+  function trendParts(events, comparison, isShip) {
+    const partOf = event => isDailyReport(event) ? 'daily' : isShip(event) ? 'ships' : isCivilAlert(event) ? 'alerts' : 'rest';
+    const parts = ['daily', 'ships', 'alerts', 'rest'].map(key => ({key, recent: 0, previous: 0}));
+    for (const event of events) {
+      const recent = event.startDate >= comparison.recentStart && event.startDate <= comparison.recentEnd;
+      if (!recent && !(event.startDate >= comparison.previousStart && event.startDate <= comparison.previousEnd)) continue;
+      parts.find(part => part.key === partOf(event))[recent ? 'recent' : 'previous']++;
+    }
+    return parts.filter(part => part.recent + part.previous)
+      .sort((a, b) => (a.key === 'rest') - (b.key === 'rest') || Math.abs(b.recent - b.previous) - Math.abs(a.recent - a.previous));
+  }
+
   // The figures in the numbers panel. The month compares like with like: the
   // days of the current month so far against the same days of the month before.
   // A country's figures cover the whole register, not just the months since its
@@ -212,7 +227,7 @@
   }
 
   const api = {IMPACT, STAGES, MIN_BASE, outcomeOf, countriesOf, inScope, monthsBetween, previousMonth, lastDayOf,
-    percentChange, droneUnconfirmed, isCivilAlert, isDailyReport, hasDateNote, includesStage, monthly, byCountry, stages, daily, sourcing, vesselName, ships, keyFigures};
+    percentChange, droneUnconfirmed, isCivilAlert, isDailyReport, trendParts, hasDateNote, includesStage, monthly, byCountry, stages, daily, sourcing, vesselName, ships, keyFigures};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_STATS = api;
 })();

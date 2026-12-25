@@ -43,5 +43,85 @@
     return finished ? {start: value, end: value} : null;
   }
 
-  return {fold, matcher, activePreset, typedInterval};
+  // The current view as address parameters, so any selection can be linked, cited and
+  // opened again. Only what differs from the full register is written. Dates are
+  // always both given: a link to "since October" keeps showing the same days after
+  // the next update.
+  function toParams(view, {codes, start, end}) {
+    const params = {};
+    if (view.countries?.length) params.country = view.countries.map(country => codes[country] || country).join(',');
+    if (view.categories?.length) params.type = view.categories.join(',').replaceAll('_', '-');
+    if (view.only?.length) params.only = view.only.join(',');
+    if (view.from !== start || view.to !== end) { params.from = view.from; params.to = view.to; }
+    if (view.query) params.q = view.query;
+    if (view.tab === 'news') params.tab = 'news';
+    return params;
+  }
+
+  // The reverse. A link can be old, mistyped or cut off, so anything unknown is
+  // left out and the rest still applies.
+  function fromParams(search, {codes, countries, categories, facets, start, end}) {
+    const params = new URLSearchParams(search);
+    const list = name => [...new Set((params.get(name) || '').split(',').map(item => item.trim()).filter(Boolean))];
+    const named = new Map(countries.flatMap(country => [[fold(country), country], [fold(codes[country] || country), country]]));
+    const day = name => {
+      const value = params.get(name) || '';
+      return /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) ? value : '';
+    };
+    const clamp = (value, fallback) => !value ? fallback : value < start ? start : value > end ? end : value;
+    const from = clamp(day('from'), start), to = clamp(day('to'), end);
+    return {
+      countries: [...new Set(list('country').map(item => named.get(fold(item))).filter(Boolean))],
+      categories: list('type').map(item => item.replaceAll('-', '_')).filter(item => categories.includes(item)),
+      only: list('only').filter(item => facets.includes(item)),
+      from: from <= to ? from : start,
+      to: from <= to ? to : end,
+      query: (params.get('q') || '').slice(0, 120).trim(),
+      tab: params.get('tab') === 'news' ? 'news' : 'incidents'
+    };
+  }
+
+  // Replace the view's own parameters and keep the others (the language, for one).
+  const VIEW_PARAMS = ['country', 'type', 'only', 'from', 'to', 'q', 'tab'];
+  function mergeParams(search, params) {
+    const merged = new URLSearchParams(search);
+    VIEW_PARAMS.forEach(name => merged.delete(name));
+    Object.entries(params).forEach(([name, value]) => merged.set(name, value));
+    // Commas are legal in a query and easier to read than %2C.
+    const text = merged.toString().replaceAll('%2C', ',');
+    return text ? `?${text}` : '';
+  }
+
+  // Great-circle distance in kilometres.
+  function distance(a, b) {
+    const rad = Math.PI / 180;
+    const h = Math.sin((b.lat - a.lat) * rad / 2) ** 2
+      + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin((b.lng - a.lng) * rad / 2) ** 2;
+    return 12742 * Math.asin(Math.min(1, Math.sqrt(h)));
+  }
+
+  // Records with a map position inside the circle, newest first.
+  const nearby = (events, place, km) => events
+    .filter(event => event.positions.some(position => distance(position, place) <= km))
+    .sort((a, b) => b.startDate.localeCompare(a.startDate) || b.id.localeCompare(a.id));
+
+  // Dots that cover each other on screen, as groups. Points come in drawing order, the
+  // last one on top; every point joins the nearest group whose top dot lies within the
+  // radius, so each record is counted once per place and none is lost under another.
+  function clusters(points, radius) {
+    const groups = [];
+    for (let i = points.length - 1; i >= 0; i--) {
+      const point = points[i];
+      let nearest = null, least = radius;
+      for (const group of groups) {
+        const gap = Math.hypot(group.top.x - point.x, group.top.y - point.y);
+        if (gap <= least) { nearest = group; least = gap; }
+      }
+      if (nearest) nearest.points.push(point);
+      else groups.push({top: point, points: [point]});
+    }
+    return groups.map(({top, points: members}) => ({top, points: members, ids: [...new Set(members.map(point => point.id))]}));
+  }
+
+  return {fold, matcher, activePreset, typedInterval, toParams, fromParams, mergeParams, distance, nearby, clusters};
 });

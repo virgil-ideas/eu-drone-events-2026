@@ -47,6 +47,20 @@ manifests or HTML asset URLs. Commit these generated changes with the data updat
   screen, whichever control set them (`view.js`).
 - **Search** ignores case and accents and also covers source IDs, publishers and
   the country and type names of the current language.
+- **Links to a view.** The address follows the filters, dates and search, so any
+  selection can be sent, cited or reopened: `?country=RO,BG`, `?type=crash`,
+  `?from=2026-10-01&to=2026-12-24`, `?q=galati`, `?tab=news` and `?only=`. The last
+  one holds the narrower questions behind the figures (`casualties`, `unconfirmed`,
+  `daily`, `no-daily`, `alerts`, `rest`, `with-shotdown` and the other stages; see
+  `FACETS` in `app.js`). `view.js` reads and writes them and ignores what it does not
+  know. A link with a search also names its language, since “Rumänien” finds nothing in
+  English. Every figure, chart row and part of the 90-day change opens the records it
+  counts through such a view, and a test compares the two numbers.
+- **Several records on one point.** Dots that cover each other form one group. The
+  top dot shows how many records it holds, and a click lists them.
+- **Near me.** Records within 25, 50 or 100 km of the reader or of a point picked on
+  the map. The position is not stored, sent or put in the address. The panel says
+  that this is not a warning service and how many records are placed only by region.
 - **Back button.** Opening a record or the charts adds one history entry, so Back
   closes it. On a phone it returns to the list where the record was opened.
 - **Press.** The *Press* button explains that everything is CC BY 4.0 and gives a
@@ -90,6 +104,11 @@ same records as the map, so it updates with every data commit.
 - **Country.** The selector at the top scopes every figure, chart and card.
 - **Share cards.** Square (1080×1080) or story (1080×1920) images for any month
   or the year so far, drawn in the visitor's language.
+
+**Ask the register**, in the charts dialog, counts any type of record in any country
+and period, and gives the sentence, the records, a link and a CSV. **Share** in a
+record draws a square or vertical card with its reviewed headline and full TL;DR.
+Outside English the card leaves out the status line, which exists only in English.
 
 Exported images and videos carry the active filters, the period and, when
 something is filtered out, “8 of 324 records”. Video is MP4 where the browser can
@@ -171,4 +190,4 @@ file are edited by hand.
    - Moved the timeline scrubber out of the permanent 158px bottom row so the map and feed get 100% of the viewport height.
    - Placed a compact floating **Replay History & Studio** pill on the map (and a `History & Record` button in the header) that expands into the **Timeline & Recording Studio**.
    - **Custom Time Intervals**: Pick any `From` and `To` date or use quick presets (`Full Year`, `Last 30d`, `Last 90d`, `Aug–Oct Surge`, `October`, `⚓ Ship Strikes`) to filter the map, feed, and replay bounds.
-   - **Download Your Own Recording**: Click **Record & Download Video** to render and download a self-contained 1280×720 `.webm`/`.mp4` video recording of the selected interval replay (complete with animated markers, ripples, date counter, live latest-headline ticker, and pentatonic + metallic bell audio), or export a **PNG snapshot** or **CSV dataset** of the selected interval.
+   - **Download Your Own Recording**: Click **Record & Download Video** to render and download a self-contained `.mp4`/`.webm` video (landscape, square or vertical) recording of the selected interval replay (complete with animated markers, ripples, date counter, live latest-headline ticker, and pentatonic + metallic bell audio), or export a **PNG snapshot** or **CSV dataset** of the selected interval.
