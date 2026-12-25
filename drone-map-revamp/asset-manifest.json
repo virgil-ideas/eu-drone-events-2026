@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "assets": {
     "analytics.js": "ee4813b12ef953db",
-    "app.js": "6c0f0d03d055e4c2",
+    "app.js": "cafe7eec2ccce4ef",
     "asset-loader.js": "a53422fd03496206",
     "black-sea/story.css": "7e54edfba0c185c5",
     "black-sea/story.js": "3d738192eb500553",
-    "changes.js": "359b9549638320c8",
+    "changes.js": "c5868346c04e4aba",
     "charts.js": "b1d80f2f4705bb12",
-    "events.js": "817dc20858df27ba",
+    "events.js": "b1e3f40e9f56fbc5",
     "geo-outline.js": "a95bd11f7524a1c1",
     "i18n/bg.js": "e555217a041c334e",
     "i18n/cs.js": "fdf84401b066975d",
@@ -63,7 +63,7 @@
     "page.css": "c6dde62b1005d5db",
     "pages-data.js": "9b4b22738139cac3",
     "replay-data.js": "edc29936f39bd6d3",
-    "site.js": "16a552412c3e461a",
+    "site.js": "6f1c35db5a06e926",
     "stats.js": "4dc365f768f61f42",
     "styles.css": "cbf7076966e997d0",
     "trend-data.js": "5c3a99aab47e0f0f",
@@ -71,6 +71,6 @@
     "updates/updates.js": "4e0e5fe24f02b270",
     "vendor/leaflet.css": "a783710282418482",
     "vendor/leaflet.js": "db49d009c841f5ca",
-    "view.js": "3d1ad36ab4a5dbd9"
+    "view.js": "28fde06c45cf3cc0"
   }
 }

@@ -64,6 +64,17 @@ test('"since your last visit" survives a reload and moves on with the next visit
   for (const broken of ['', 'nonsense', '{}', '[]', '{"seen":1}']) assert.equal(changes.visit(broken, 'u1', 5).after, '');
 });
 
+test('the latest withdrawal or reinstatement wins within and across days', () => {
+  const row = (day, time, added = [], withdrawn = [], changed = {}) => ({day, at: `${day}T${time}:00.000Z`, added, withdrawn, changed});
+  const list = [row('2027-01-02', '20:00', [], [], {A: ['sources']}), row('2027-01-02', '12:00', ['A']),
+    row('2027-01-02', '08:00', [], ['A']), row('2027-01-01', '08:00', [], ['A', 'B']),
+    row('2026-12-31', '08:00', ['A', 'B'])];
+  assert.equal(changes.byDay(list)[0].rows[0].kind, 'new');
+  assert.equal(changes.byDay(list)[0].rows[0].at, list[0].at);
+  assert.deepEqual(changes.count(list), {added: 1, changed: 0, withdrawn: 1});
+  assert.equal(changes.ofRecord(list, 'A').added, '2027-01-02');
+});
+
 test('feeds are complete in every language, escape what they quote and announce each record once', () => {
   const site = history.readSite();
   const [first, second] = [...site.records.keys()].filter(id => !site.excluded.has(id)).slice(-2), withdrawn = [...site.excluded][0];
@@ -87,6 +98,24 @@ test('feeds are complete in every language, escape what they quote and announce 
   assert.ok(!english.includes('\u0007'));
   const [country] = site.records.get(first).countries.replace(/\([^()]*\)/g, '').split(';').map(name => name.trim());
   assert.ok(history.feed({code: 'en', scope: country, updates: list, site}).includes(`record/${first}<`));
+});
+
+test('feeds give reinstatements unique IDs, update timestamps and announce only the latest withdrawal', () => {
+  const site = history.readSite();
+  const active = [...site.records.keys()].find(id => !site.excluded.has(id));
+  const withdrawn = [...site.excluded][0];
+  const row = (day, added = [], removed = [], changed = {}) => ({day, at: `${day}T08:00:00.000Z`, added, withdrawn: removed, changed});
+  const updates = [row('2027-01-03', [], [], {[active]: ['status']}), row('2027-01-02', [active], [withdrawn]),
+    row('2027-01-01', [], [active]), row('2026-12-31', [withdrawn], []), row('2026-12-30', [], [withdrawn]),
+    row('2026-12-29', [active, withdrawn])];
+  const entries = history.feed({code: 'en', scope: 'all', updates, site}).split('<entry>').slice(1);
+  const ids = entries.map(entry => entry.match(/<id>(.*?)<\/id>/)[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  assert.equal(entries.filter(entry => entry.includes(`record/${withdrawn}/`)).length, 1);
+  const initial = entries.find(entry => entry.includes(`record/${active}<`));
+  assert.match(initial, /<published>2026-12-29T08:00:00\.000Z<\/published>/);
+  assert.match(initial, /<updated>2027-01-03T08:00:00\.000Z<\/updated>/);
+  assert.ok(ids.includes(`tag:droneincidents.eu,2026:record/${active}/2027-01-02`));
 });
 
 test('every text the standalone pages ask for exists, and their files carry versions', () => {

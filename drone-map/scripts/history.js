@@ -101,27 +101,31 @@ function feed({code, scope, updates, site}) {
   // The text of a record is always today's. An older entry says when it was last
   // updated, so nobody reads "18 December" above something learned on the 19th.
   const updatedOn = new Map();
-  for (const {day, rows} of CHANGES.byDay(updates)) {
-    const at = updates.find(update => update.day === day).at;
-    for (const {id, kind, aspects} of rows) {
+  const days = CHANGES.byDay(updates);
+  // A reinstatement is a new announcement, but must not reuse the original
+  // Atom entry ID. Keep the original entry's ID stable across future builds.
+  const firstAdded = new Map();
+  for (const {day, rows} of days) for (const {id, kind} of rows) if (kind === 'new') firstAdded.set(id, day);
+  for (const {day, rows} of days) {
+    for (const {id, kind, aspects, at} of rows) {
       const later = updatedOn.get(id);
-      if (!later) updatedOn.set(id, day);
+      if (!later) updatedOn.set(id, {day, at});
       const record = site.records.get(id);
       if (!record || !inScope(record)) continue;
       // A record withdrawn since then is announced once, by its withdrawal.
       const withdrawn = site.excluded.has(id);
-      if (withdrawn !== (kind === 'withdrawn')) continue;
+      if (withdrawn !== (kind === 'withdrawn') || (withdrawn && later)) continue;
       const copy = withdrawn ? {headline: record.title, description: record.exclusionReason}
         : (code !== 'en' && site.copy[code]?.[id]) || site.copy.en[id];
       const link = code === 'en' || withdrawn ? `${SITE}/${record.page}` : `${SITE}/?lang=${code}#${record.page.split('/')[1]}`;
       const title = kind === 'new' ? copy.headline : t(kind === 'withdrawn' ? 'updates.feedWithdrawn' : 'updates.feedChanged', {headline: copy.headline});
-      const text = [later && !withdrawn ? t('updates.recordChanged', {list: long(later)}) : '', copy.description, kind === 'changed' ? t('updates.fields', {list: aspects.map(aspect => t(`updates.field.${aspect}`)).join(', ')}) : ''].filter(Boolean).join('\n\n');
+      const text = [later && !withdrawn ? t('updates.recordChanged', {list: long(later.day)}) : '', copy.description, kind === 'changed' ? t('updates.fields', {list: aspects.map(aspect => t(`updates.field.${aspect}`)).join(', ')}) : ''].filter(Boolean).join('\n\n');
       entries.push(`  <entry>
-    <id>tag:droneincidents.eu,2026:record/${id}${kind === 'new' ? '' : `/${day}`}</id>
+    <id>tag:droneincidents.eu,2026:record/${id}${kind === 'new' && firstAdded.get(id) === day ? '' : `/${day}`}</id>
     <title>${xml(title)}</title>
     <link rel="alternate" type="text/html" href="${xml(link)}"/>
     <published>${at}</published>
-    <updated>${at}</updated>
+    <updated>${later?.at || at}</updated>
     <category term="${kind}"/>
 ${countriesOf(record).map(item => `    <category term="${xml(item)}" label="${xml(country(item))}"/>`).join('\n')}
     <summary>${xml(text)}</summary>

@@ -33,7 +33,7 @@
   // ("0002-09-15" after the first digit of the year), so a date outside the register,
   // or on the wrong side of the other box, waits until the reader leaves the field.
   function typedInterval(edge, value, interval, bounds, finished) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return null;
+    if (!validDay(value)) return null;
     if (value < bounds.start || value > bounds.end) {
       if (!finished || value.slice(0, 4) < bounds.start.slice(0, 4)) return null;
       value = value < bounds.start ? bounds.start : bounds.end;
@@ -41,6 +41,14 @@
     const next = {...interval, [edge]: value};
     if (next.start <= next.end) return next;
     return finished ? {start: value, end: value} : null;
+  }
+
+  // Date.parse normalizes some impossible dates (e.g. February 31) into March.
+  // Only accept real calendar dates; links must not quietly select another day.
+  function validDay(value) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return false;
+    const time = Date.parse(`${value}T00:00:00Z`);
+    return Number.isFinite(time) && new Date(time).toISOString().slice(0, 10) === value;
   }
 
   // The current view as address parameters, so any selection can be linked, cited and
@@ -66,7 +74,7 @@
     const named = new Map(countries.flatMap(country => [[fold(country), country], [fold(codes[country] || country), country]]));
     const day = name => {
       const value = params.get(name) || '';
-      return /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) ? value : '';
+      return validDay(value) ? value : '';
     };
     const clamp = (value, fallback) => !value ? fallback : value < start ? start : value > end ? end : value;
     const from = clamp(day('from'), start), to = clamp(day('to'), end);
@@ -90,6 +98,12 @@
     // Commas are legal in a query and easier to read than %2C.
     const text = merged.toString().replaceAll('%2C', ',');
     return text ? `?${text}` : '';
+  }
+
+  // Unlike the live address bar, a copied citation is an explicit snapshot of
+  // the date range. Do not copy unrelated tracking or application parameters.
+  function shareParams(view, scope, language) {
+    return mergeParams('', {...(language ? {lang: language} : {}), ...toParams(view, scope), from: view.from, to: view.to});
   }
 
   // Great-circle distance in kilometres.
@@ -123,5 +137,5 @@
     return groups.map(({top, points: members}) => ({top, points: members, ids: [...new Set(members.map(point => point.id))]}));
   }
 
-  return {fold, matcher, activePreset, typedInterval, toParams, fromParams, mergeParams, distance, nearby, clusters};
+  return {fold, matcher, activePreset, typedInterval, toParams, fromParams, mergeParams, shareParams, distance, nearby, clusters};
 });

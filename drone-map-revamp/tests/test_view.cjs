@@ -41,6 +41,7 @@ test('typing a date applies it once it is whole and never rewrites the field mid
   assert.deepEqual(typed('end', '2026-01-10', true, autumn), {start: '2026-01-10', end: '2026-01-10'});
   assert.deepEqual(typed('end', '2027-03-01', true), interval, 'past the cutoff means the cutoff');
   assert.equal(typed('start', '0002-09-15', true), null, 'an unfinished year restores the old date');
+  for (const impossible of ['2026-02-29', '2026-02-31', '2026-04-31']) assert.equal(typed('start', impossible, true), null, impossible);
 });
 
 test('a ship record that names two countries still joins the escalation', () => {
@@ -109,11 +110,23 @@ test('a link opens the view it was copied from', () => {
 test('old, broken or hostile links still open the site', () => {
   const read = search => view.fromParams(search, scope);
   const full = read('');
-  for (const search of ['?country=ZZ&type=laser&only=__proto__', '?from=2026-13-45&to=soon', '?from=2026-12-01&to=2026-02-01', '?country=&type=,,,&q=%20', '?only=constructor']) assert.deepEqual(read(search), full, search);
+  for (const search of ['?country=ZZ&type=laser&only=__proto__', '?from=2026-13-45&to=soon', '?from=2026-12-01&to=2026-02-01', '?country=&type=,,,&q=%20', '?only=constructor', '?from=2026-02-31&to=2026-04-31']) assert.deepEqual(read(search), full, search);
   assert.deepEqual(read('?country=ro,Romania,bg').countries, ['Romania', 'Bulgaria']);
   assert.equal(read('?from=2020-01-01').from, START);
   assert.equal(read('?to=2099-01-01').to, cutoff);
   assert.equal(read(`?q=${'x'.repeat(5000)}`).query.length, 120);
+});
+
+test('copied full-register views freeze the date window across the new year', () => {
+  const full = view.fromParams('', scope);
+  const search = view.shareParams(full, scope, 'ro');
+  const params = new URLSearchParams(search);
+  assert.equal(params.get('lang'), 'ro');
+  assert.equal(params.get('from'), START);
+  assert.equal(params.get('to'), cutoff);
+  assert.deepEqual(view.fromParams(search, {...scope, end: '2027-01-05'}), full);
+  assert.equal(view.fromParams('?from=2027-01-01&to=2027-01-05', {...scope, end: '2027-01-05'}).from, '2027-01-01');
+  assert.equal(view.fromParams('?from=2028-02-29', {...scope, end: '2028-03-01'}).from, '2028-02-29');
 });
 
 test('every figure opens exactly the records it counts, for the EU and each country', () => {
@@ -182,11 +195,11 @@ test('a copied link shows what is on screen, in the language of its search', () 
   assert.equal(context.end(), cutoff);
   Object.assign(context, {allMode: false, currentDay: 180});
   assert.equal(context.end(), '2026-06-30', 'a paused replay ends at the playhead');
-  assert.equal(context.link({...full, to: context.end()}), 'https://droneincidents.eu/?from=2026-01-01&to=2026-06-30');
-  assert.equal(context.link({...full, query: 'Rumänien'}), 'https://droneincidents.eu/?lang=de&q=Rum%C3%A4nien');
-  assert.equal(context.link(full), 'https://droneincidents.eu/', 'without a search the reader opens it in their own language');
+  assert.equal(context.link({...full, to: context.end()}), 'https://droneincidents.eu/?lang=de&from=2026-01-01&to=2026-06-30');
+  assert.equal(context.link({...full, query: 'Rumänien'}), 'https://droneincidents.eu/?lang=de&q=Rum%C3%A4nien&from=2026-01-01&to='+cutoff);
+  assert.equal(context.link(full), 'https://droneincidents.eu/?lang=de&from=2026-01-01&to='+cutoff, 'the saved view retains its language and dates');
   context.choose('de');
-  assert.equal(context.link(full), 'https://droneincidents.eu/?lang=de');
+  assert.equal(context.link(full), 'https://droneincidents.eu/?lang=de&from=2026-01-01&to='+cutoff);
 });
 
 test('a position that arrives late does not reopen a panel the reader has closed', () => {

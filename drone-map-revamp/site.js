@@ -49,7 +49,7 @@
       return {headline: event.title, description: event.exclusionReason || event.circumstances || '', lang: 'en'};
     };
     // English readers get the record's own page; others the map, which has their language.
-    const recordHref = event => code === 'en' || !window.DRONE_PAGES[event.id] ? `../${event.page}` : `../#${event.page.split('/')[1]}`;
+    const recordHref = event => code === 'en' || !window.DRONE_PAGES[event.id] ? `../${event.page}` : `../?lang=${code}#${event.page.split('/')[1]}`;
     const countriesOf = event => event.countries.replace(/\([^()]*\)/g, '').split(';').map(name => name.trim()).filter(Boolean);
     return {...site, data, escape, copyOf, recordHref, countriesOf};
   }

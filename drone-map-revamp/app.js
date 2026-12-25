@@ -1657,7 +1657,7 @@
     return window.DRONE_VIEW.mergeParams(own, window.DRONE_VIEW.toParams(view, viewScope));
   };
   // A link others can open: the public address, never a local preview's.
-  const viewLink = (view, hash = '') => `https://droneincidents.eu/${viewSearch(view)}${hash}`;
+  const viewLink = (view, hash = '') => `https://droneincidents.eu/${window.DRONE_VIEW.shareParams(view, viewScope, lang)}${hash}`;
 
   let viewTimer = null;
   function syncAddress() {
@@ -3530,6 +3530,9 @@
     if (request !== languageRequest) return;
     if (!loaded) { $('language').value = lang; return; }
     try { localStorage.setItem(LANGUAGE_KEY, code); } catch { /* Ignore */ }
+    // An earlier shared URL may have set a session override. A deliberate language
+    // change supersedes it, including switching back to English.
+    try { sessionStorage.removeItem(LANGUAGE_KEY); } catch { /* Ignore */ }
     const url = new URL(location.href);
     if (code === 'en') url.searchParams.delete('lang');
     else url.searchParams.set('lang', code);

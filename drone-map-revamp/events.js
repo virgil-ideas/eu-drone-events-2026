@@ -21190,41 +21190,7 @@ window.DRONE_DATA = {
         ]
       }
     ],
-    "N160": [
-      {
-        "statement": "Maritime.bg: drones reportedly hit the tanker EVIAPETROL V and the bulk carrier MARSOL off Sulina",
-        "issuer": "Maritime.bg",
-        "date": "2026-11-14",
-        "original": "U306",
-        "sources": [
-          "U305",
-          "U306"
-        ]
-      }
-    ],
-    "N161": [
-      {
-        "statement": "Maritime.bg: drones reportedly hit the tanker EVIAPETROL V and the bulk carrier MARSOL off Sulina",
-        "issuer": "Maritime.bg",
-        "date": "2026-11-14",
-        "original": "U306",
-        "sources": [
-          "U305",
-          "U306"
-        ]
-      }
-    ],
     "N178": [
-      {
-        "statement": "StealthGas: GAS HUSKY was struck and its crew evacuated; what hit it is not identified",
-        "issuer": "StealthGas",
-        "date": "2026-11-18",
-        "original": "U521",
-        "sources": [
-          "U521",
-          "U522"
-        ]
-      },
       {
         "statement": "Bulgarian VTMIS: GAS HUSKY adrift, listing 45° with its bridge submerged (warning 871/26)",
         "issuer": "Bulgarian VTMIS",
@@ -21284,7 +21250,7 @@ window.DRONE_DATA = {
       {
         "statement": "Oris Maritime: the captain of ORIS SOFI is missing",
         "issuer": "Oris Maritime",
-        "date": "2026-12-19",
+        "date": null,
         "original": null,
         "sources": [
           "U626",

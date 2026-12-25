@@ -283,3 +283,21 @@ test('casualty badges come from the database flag, not an ID list in the interfa
   const flagged=active.filter(e=>e.casualties===true).map(e=>e.id);
   for(const id of ['E033','N080','N112','N188']) assert(flagged.includes(id),`${id} reports casualties`);
 });
+
+test('a deliberate language switch clears a shared-link session override', async () => {
+  const local = new Map(), session = new Map([['lang-key','de']]);
+  const context = {
+    lang:'de', addressLanguage:'de', LANGUAGES:{de:'Deutsch',en:'English'}, LANGUAGE_KEY:'lang-key',
+    loadLanguage:async()=>true, localStorage:{setItem:(k,v)=>local.set(k,v)},
+    sessionStorage:{removeItem:k=>session.delete(k)}, location:{href:'https://droneincidents.eu/?lang=de&from=2026-01-01'},
+    URL, $:elements(), localize(){}, history:{replaceState(_state,_title,url){context.location.href=String(url);}},
+    configureLanguage(code){context.lang=code;}
+  };
+  vm.createContext(context);
+  vm.runInContext(section('  let languageRequest = 0;', '  // Event Listeners'),context);
+  await vm.runInContext('changeLanguage("en")',context);
+  assert.equal(local.get('lang-key'),'en');
+  assert.equal(session.has('lang-key'),false);
+  assert.equal(context.addressLanguage,null);
+  assert.equal(context.location.href,'https://droneincidents.eu/?from=2026-01-01');
+});

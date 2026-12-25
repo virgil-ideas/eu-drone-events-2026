@@ -18,10 +18,10 @@
       const rows = days.get(update.day);
       const put = (id, kind, aspects = []) => {
         const row = rows.get(id);
-        if (!row) { rows.set(id, {id, kind, aspects: [...aspects]}); return; }
+        if (!row) { rows.set(id, {id, kind, aspects: [...aspects], at: update.at}); return; }
         // Newest first, so what is already there came later the same day.
-        if (row.kind === 'withdrawn' || kind === 'withdrawn') row.kind = 'withdrawn';
-        else if (kind === 'new') row.kind = 'new';
+        // A later reinstatement wins over an earlier withdrawal, and vice versa.
+        if (row.kind === 'changed' && kind !== 'changed') row.kind = kind;
         aspects.forEach(aspect => { if (!row.aspects.includes(aspect)) row.aspects.push(aspect); });
       };
       (update.withdrawn || []).forEach(id => put(id, 'withdrawn'));
@@ -37,7 +37,7 @@
     const kinds = new Map();
     for (const {rows} of byDay(updates, after)) for (const {id, kind} of rows) {
       const known = kinds.get(id);
-      if (!known || kind === 'withdrawn' || (kind === 'new' && known !== 'withdrawn')) kinds.set(id, kind);
+      if (!known || (known === 'changed' && kind !== 'changed')) kinds.set(id, kind);
     }
     const total = kind => [...kinds.values()].filter(value => value === kind).length;
     return {added: total('new'), changed: total('changed'), withdrawn: total('withdrawn')};
