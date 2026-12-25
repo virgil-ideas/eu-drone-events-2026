@@ -1145,7 +1145,7 @@
     "description": "1. oktobra 2026 je grška vojska sporočila, da je en turški UAV storil dve kršitvi zračnega prostora in eno kršitev območja FIR Atene v jugovzhodnem Egejskem morju.",
     "summary": [
       "1. oktobra 2026 je Generalštab grške nacionalne obrambe sporočil, da je en turški UAV dvakrat kršil državni zračni prostor in enkrat kršil pravila zračnega prometa v območju letalskih informacij (FIR) Atene nad jugovzhodnim Egejskim morjem. Navedbo je istega večera posredoval OnAlert, nato NewsIT. Otok, koordinate, časi ali pot leta niso bili objavljeni.",
-      "Turška opredelitev in ocena kršitve sta ocena grške vojske, pot leta pa ni bila neodvisno preverjena. Model drona ni bil naveden. Tri številke so različna merila dejavnosti enega drona, ne ločena zrakoplova ali incidenta.",
+      "Turška opredelitev in ocena kršitve sta ocena grške vojske, pot leta pa ni bila neodvisno preverjena. Model drona ni bil naveden. Tri številke so različna merila dejavnosti enega drona, ne ločeni zrakoplovi ali incidenti.",
       "Grške sile so UAV po poročilih identificirale in prestregle. O orožnem spopadu, sestrelitvi, strmoglavljenju, žrtvah ali škodi niso poročali."
     ],
     "basis": "02e27da763931a2d"
@@ -1613,7 +1613,7 @@
     "description": "Grško poročanje navaja šest turških UAV, trinajst kršitev državnega zračnega prostora in devet kršitev območja FIR Atene 23. oktobra 2026.",
     "summary": [
       "Navedba grške vojske, ki sta jo povzela OnAlert in NewsIT, navaja šest turških UAV, trinajst kršitev državnega zračnega prostora in devet kršitev območja FIR Atene v severovzhodnem, osrednjem in jugovzhodnem Egejskem morju 23. oktobra 2026. To so ločena merila v enem zapisu dnevne dejavnosti.",
-      "CN-235 in njegovi dve kršitvi FIR sta izključena. Poročali so o identifikaciji in prestrezanju, vendar oboroženi spopad z UAV ni ugotovljen. Poti letov, časi in tovori ostajajo neznani; ocena zračnega prostora je pripisana Grčiji, izvirni vojaški bilten pa ni bil pridobljen neposredno."
+      "CN-235 in njegovi dve kršitvi FIR so izključeni. Poročali so o identifikaciji in prestrezanju, vendar oboroženi spopad z UAV ni ugotovljen. Poti letov, časi in tovori ostajajo neznani; ocena zračnega prostora je pripisana Grčiji, izvirni vojaški bilten pa ni bil pridobljen neposredno."
     ],
     "basis": "6184eb65cd64c5e1"
   },
@@ -2548,9 +2548,9 @@
   },
   "N219": {
     "headline": "Egejsko morje: poročana dejavnost dronov 25. avgusta",
-    "description": "Grško dnevno poročilo je za 25. avgust navedlo 4 dronov.",
+    "description": "Grško dnevno poročilo je za 25. avgust navedlo 4 drone.",
     "summary": [
-      "Poročilo navaja 3 kršitev nacionalnega zračnega prostora in posebej 8 kršitev pravil v atenskem FIR, pripisanih dronom."
+      "Poročilo navaja 3 kršitve nacionalnega zračnega prostora in posebej 8 kršitev pravil v atenskem FIR, pripisanih dronom."
     ],
     "basis": "40c08f2166eac94a"
   },
@@ -2564,9 +2564,9 @@
   },
   "N221": {
     "headline": "Egejsko morje: poročana dejavnost dronov 29. avgusta",
-    "description": "Grško dnevno poročilo je za 29. avgust navedlo 2 dronov.",
+    "description": "Grško dnevno poročilo je za 29. avgust navedlo 2 drona.",
     "summary": [
-      "Poročilo navaja 2 kršitev nacionalnega zračnega prostora in posebej 2 kršitev pravil v atenskem FIR, pripisanih dronom."
+      "Poročilo navaja 2 kršitvi nacionalnega zračnega prostora in posebej 2 kršitvi pravil v atenskem FIR, pripisani dronom."
     ],
     "basis": "1c9f109199b69c30"
   },
@@ -2580,7 +2580,7 @@
   },
   "N223": {
     "headline": "Egejsko morje: poročana dejavnost dronov 28. novembra",
-    "description": "Grško dnevno poročilo je za 28. november navedlo 3 dronov.",
+    "description": "Grško dnevno poročilo je za 28. november navedlo 3 drone.",
     "summary": [
       "Poročilo navaja 5 kršitev nacionalnega zračnega prostora in posebej 5 kršitev pravil v atenskem FIR, pripisanih dronom."
     ],
