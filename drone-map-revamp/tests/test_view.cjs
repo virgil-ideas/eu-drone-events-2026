@@ -83,10 +83,10 @@ const site = (() => {
     matchesSearch: () => true, allCountriesOf: countriesOf, t: key => key, hasCasualties: event => event.casualties === true, window: {DRONE_STATS: stats}};
   vm.createContext(context);
   vm.runInContext(section('  function matchesCategoryGroup', '  function matchesSearch') + section('  const matchesCountries', '  function intervalEvents')
-    + section('  const CATEGORY_GROUPS', '  const groupColor') + section('  const COUNTRY_CODES', '};') + '};this.FACETS=FACETS;this.CATEGORY_GROUPS=CATEGORY_GROUPS;this.CODES=COUNTRY_CODES;', context);
+    + section('  const CATEGORY_GROUPS', '  const groupColor') + 'this.FACETS=FACETS;this.CATEGORY_GROUPS=CATEGORY_GROUPS;', context);
   return context;
 })();
-const scope = {codes: {...site.CODES}, countries: [...new Set(events.flatMap(countriesOf))], categories: [...site.CATEGORY_GROUPS], facets: Object.keys(site.FACETS), start: START, end: cutoff};
+const scope = {codes: require('../locale.js').COUNTRY_CODES, countries: [...new Set(events.flatMap(countriesOf))], categories: [...site.CATEGORY_GROUPS], facets: Object.keys(site.FACETS), start: START, end: cutoff};
 const shown = ({countries = [], categories = [], only = [], from = START, to = cutoff}) => {
   Object.assign(site, {selectedCountries: new Set(countries), selectedCategories: new Set(categories), selectedFacets: new Set(only)});
   return vm.runInContext('filteredBy()', site).filter(event => event.startDate >= from && event.startDate <= to).length;

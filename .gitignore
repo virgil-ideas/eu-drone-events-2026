@@ -5,3 +5,5 @@ drone-map/.openai/
 drone-map/data/translations/parts/
 drone-map-revamp/og-image.png
 drone-map-revamp/og-overview.png
+drone-map-revamp/changes.json
+drone-map-revamp/feeds/

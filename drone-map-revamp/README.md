@@ -119,6 +119,32 @@ tested in `tests/test_stats.cjs`), `charts.js` lays charts out as scenes that it
 draws as SVG on the page and onto a canvas for downloads, and `app.js` builds the
 view and its sentences. Strings are the `charts.*` keys in `i18n/<lang>.js`.
 
+## What changed, and feeds
+
+`updates/` lists every record added, changed or withdrawn, by day and country, with
+the withdrawn records and the reason. The map shows “Since your last visit: 8 new · 7
+updated” above the list, and each record says when it was added and updated.
+
+Nothing about this is maintained by hand. `node drone-map/scripts/history.js` compares
+the successive versions of `drone-map/data/events.json` in git and writes
+`changes.json` and one Atom feed per language and country, plus one for all records
+and one for the ships: `feeds/ro/romania.xml`, `feeds/en/ships.xml`. The deploy job
+runs it, so the files are not committed. Run it once to see them in a local copy;
+without them the notes stay hidden. Fields that only serve the research, such as
+review dates, are not announced (`ASPECTS` in the script). An entry always carries the
+record's current text; when that changed after the entry's date, it begins with
+“Updated: 19 December 2026”. `changes.js` reads the list.
+
+## The Black Sea, ship by ship
+
+`black-sea/` tells the escalation one record at a time while the reader scrolls. It
+takes its steps from `maritimeEscalation()`, like the banner, so a new ship record
+joins by itself. The map is drawn from `geo-outline.js`, without tiles. Every step has
+an address: `black-sea/#N267`.
+
+Both pages use `site.js` for the data, the language and the menu, and `locale.js`,
+shared with the map, for texts, dates and plurals.
+
 ## Social preview image
 
 The image shown when someone shares the site is drawn by `og/card.html` from

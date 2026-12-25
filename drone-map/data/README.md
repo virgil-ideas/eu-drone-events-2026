@@ -234,6 +234,30 @@ TRADER illustrates this progression: initially a fire-only lead, it was promoted
 to N090 on 16 October after later drone-strike reporting. Its dated watchlist note
 remains as history and is not an additional record.
 
+## Sources that repeat one statement
+
+Thirteen links can still be one confirmation, when most of them quote the same press
+release. `source-groups.json` joins such sources, and the record then says “3 of these
+sources repeat one statement”. The file is optional: a record without an entry shows
+its sources as before.
+
+```json
+"N271": [
+  {
+    "statement": "Romanian Defence Ministry: one drone entered national airspace and was shot down over the Black Sea",
+    "issuer": "Romanian Defence Ministry",
+    "date": "2026-12-19",
+    "original": null,
+    "sources": ["U614", "U616", "U617"]
+  }
+]
+```
+
+- Group sources only when their `audit` notes say that they carry the same statement
+  or the same agency report. When in doubt, leave them apart.
+- Leave out a source that adds reporting of its own.
+- `original` is the statement itself, if the record cites it, otherwise `null`.
+
 ## Generated files and checks
 
 `scripts/build-data.py` reads and validates the four files together, sorts events

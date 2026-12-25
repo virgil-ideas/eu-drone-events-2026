@@ -21136,6 +21136,216 @@ window.DRONE_DATA = {
       "audit": "Original joint statement directly reviewed 25 December; repeats the very likely Russian cruise missile assessment for 23 December. Not an independent technical identification."
     }
   },
+  "sourceGroups": {
+    "E031": [
+      {
+        "statement": "Reuters: Baltic and Finnish drone chronology",
+        "issuer": "Reuters",
+        "date": "2026-09-15",
+        "original": "S12",
+        "sources": [
+          "S12",
+          "S63"
+        ]
+      }
+    ],
+    "N079": [
+      {
+        "statement": "Bulgarian Prime Minister Rumen Radev: CHELSEA 3 reportedly hit by aerial drones; another ship sank",
+        "issuer": "Bulgarian Prime Minister Rumen Radev",
+        "date": "2026-10-13",
+        "original": null,
+        "sources": [
+          "U050",
+          "U051"
+        ]
+      }
+    ],
+    "N080": [
+      {
+        "statement": "Bulgarian Prime Minister Rumen Radev: a second ship, besides CHELSEA 3, sank off Krapets",
+        "issuer": "Bulgarian Prime Minister Rumen Radev",
+        "date": "2026-10-13",
+        "original": null,
+        "sources": [
+          "U050",
+          "U051"
+        ]
+      }
+    ],
+    "N095": [
+      {
+        "statement": "Romanian Defence Minister Radu Miruță: tentative assessment that the drones were Russian-origin Geran 4s",
+        "issuer": "Romanian Defence Minister Radu Miruță",
+        "date": "2026-10-18",
+        "original": null,
+        "sources": [
+          "U085",
+          "U089"
+        ]
+      }
+    ],
+    "N124": [
+      {
+        "statement": "Bulgarian Defence Minister Dimitar Stoyanov: three maritime drones struck a container ship",
+        "issuer": "Bulgarian Defence Minister Dimitar Stoyanov",
+        "date": "2026-10-28",
+        "original": null,
+        "sources": [
+          "U180",
+          "U182",
+          "U186"
+        ]
+      },
+      {
+        "statement": "Varna Radio: four containers adrift east of Burgas Bay (navigation warning 779)",
+        "issuer": "Varna Radio",
+        "date": "2026-11-01",
+        "original": "U187",
+        "sources": [
+          "U187",
+          "U212"
+        ]
+      }
+    ],
+    "N160": [
+      {
+        "statement": "Maritime.bg: drones reportedly hit the tanker EVIAPETROL V and the bulk carrier MARSOL off Sulina",
+        "issuer": "Maritime.bg",
+        "date": "2026-11-14",
+        "original": "U306",
+        "sources": [
+          "U305",
+          "U306"
+        ]
+      }
+    ],
+    "N161": [
+      {
+        "statement": "Maritime.bg: drones reportedly hit the tanker EVIAPETROL V and the bulk carrier MARSOL off Sulina",
+        "issuer": "Maritime.bg",
+        "date": "2026-11-14",
+        "original": "U306",
+        "sources": [
+          "U305",
+          "U306"
+        ]
+      }
+    ],
+    "N178": [
+      {
+        "statement": "StealthGas: GAS HUSKY was struck and its crew evacuated; what hit it is not identified",
+        "issuer": "StealthGas",
+        "date": "2026-11-18",
+        "original": "U521",
+        "sources": [
+          "U521",
+          "U522"
+        ]
+      },
+      {
+        "statement": "Bulgarian VTMIS: GAS HUSKY adrift, listing 45° with its bridge submerged (warning 871/26)",
+        "issuer": "Bulgarian VTMIS",
+        "date": "2026-11-27",
+        "original": "U517",
+        "sources": [
+          "U517",
+          "U518"
+        ]
+      }
+    ],
+    "N188": [
+      {
+        "statement": "Leningrad regional governor Alexander Drozdenko: SPARTA II has reached St Petersburg",
+        "issuer": "Leningrad regional governor Alexander Drozdenko",
+        "date": "2026-11-23",
+        "original": "U444",
+        "sources": [
+          "U444",
+          "U445"
+        ]
+      }
+    ],
+    "N254": [
+      {
+        "statement": "Romanian Defence Ministry: aerial target detected; pilots reported a possible weather balloon",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-15",
+        "original": null,
+        "sources": [
+          "U578",
+          "U579"
+        ]
+      },
+      {
+        "statement": "Romanian Defence Ministry: one balloon-like object shot down near Cujmir; a second vanished from radar",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-16",
+        "original": "U587",
+        "sources": [
+          "U587",
+          "U599"
+        ]
+      },
+      {
+        "statement": "Mehedinți prefect: interceptor fragment recovered in Braniștea; evacuated residents could return",
+        "issuer": "Mehedinți prefect",
+        "date": "2026-12-16",
+        "original": null,
+        "sources": [
+          "U589",
+          "U590"
+        ]
+      }
+    ],
+    "N267": [
+      {
+        "statement": "Oris Maritime: the captain of ORIS SOFI is missing",
+        "issuer": "Oris Maritime",
+        "date": "2026-12-19",
+        "original": null,
+        "sources": [
+          "U626",
+          "U629"
+        ]
+      },
+      {
+        "statement": "Turkish Shipowners Association: ORIS SOFI captain Koray Öztürk has died",
+        "issuer": "Turkish Shipowners Association",
+        "date": null,
+        "original": "U627",
+        "sources": [
+          "U627",
+          "U628"
+        ]
+      }
+    ],
+    "N271": [
+      {
+        "statement": "Romanian Defence Ministry: one drone entered national airspace and was shot down over the Black Sea",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-19",
+        "original": null,
+        "sources": [
+          "U614",
+          "U616",
+          "U617"
+        ]
+      }
+    ],
+    "N277": [
+      {
+        "statement": "Oulu police: the object shot down near Pyhäjärvi has been located",
+        "issuer": "Oulu police",
+        "date": "2026-12-24",
+        "original": null,
+        "sources": [
+          "U634",
+          "U642"
+        ]
+      }
+    ]
+  },
   "cutoff": "2026-12-24",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",

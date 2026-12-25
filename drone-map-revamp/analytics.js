@@ -16,7 +16,8 @@
   const isMap = [siteRoot, siteRoot + 'index.html'].includes(location.pathname);
   // Record pages (events/…) are counted by their own path.
   const isRecordPage = location.pathname.startsWith(siteRoot + 'events/');
-  if (!isMap && !isRecordPage) return;
+  const isOwnPage = ['updates/', 'black-sea/'].some(page => location.pathname.startsWith(siteRoot + page));
+  if (!isMap && !isRecordPage && !isOwnPage) return;
 
   window.goatcounter = {
     path: isMap ? '/' : '/' + location.pathname.slice(siteRoot.length).replace(/index\.html$/, ''),

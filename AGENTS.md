@@ -28,13 +28,16 @@ Do every step in the same update. The map shows whatever is committed to `main`.
 4. **Reviewed copy.** Write the headline, TL;DR and summary for each new record
    in `drone-map/data/pages.json` and stamp it. `python3 drone-map/scripts/pages.py`
    lists the records still on automatic copy.
-5. **Translations.** Translate every new or changed record into all 23 other
+5. **Repeated statements (optional).** When several sources of a ship, casualty or
+   shoot-down record only quote the same statement, join them in
+   `drone-map/data/source-groups.json`. The rules are in the data guide.
+6. **Translations.** Translate every new or changed record into all 23 other
    languages, following
    [drone-map/data/translations/README.md](drone-map/data/translations/README.md).
    Visitors reading the map in another language otherwise see English cards. Before
    you commit, `python3 drone-map/scripts/translations.py status` must show
    `0 stale, 0 missing` for every language. CI warns when it does not.
-6. **Build and check.** Run the same commands as CI (`.github/workflows/pages.yml`):
+7. **Build and check.** Run the same commands as CI (`.github/workflows/pages.yml`):
 
    ```sh
    python3 drone-map/scripts/build-data.py
@@ -46,10 +49,13 @@ Do every step in the same update. The map shows whatever is committed to `main`.
    node drone-map/scripts/check-i18n.js --dir drone-map-revamp/i18n
    ```
 
-7. **Commit** the JSON changes together with every generated file the build
+8. **Commit** the JSON changes together with every generated file the build
    touched (`drone-map/dist/`, `drone-map-revamp/`). Asset versions, the record
    pages and the social preview image update themselves; the image is rendered
    when `main` deploys.
+
+The list of changes (`updates/`) and the feeds are written from the commits to
+`events.json` when the site deploys. They need no step of their own.
 
 ## Interface text
 
