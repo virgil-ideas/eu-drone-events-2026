@@ -2362,7 +2362,7 @@
   const shortMonth = (month, narrow = false) => `${(narrow ? format.monthNarrow : format.month).format(monthDate(month)).replace(/\.$/, '')} '${month.slice(2, 4)}`;
 
   // Counts in "By the numbers", the share cards and their sentences are register
-  // records. When some of them have no confirmed drone, the text says how many.
+  // records. When some of them have no confirmed foreign drone, the text says how many.
   const unconfirmedNote = n => n ? t('charts.tile.unconfirmed', {n}).replace(' ', '\u00a0') : '';
   const sentences = parts => parts.filter(Boolean).join(' ');
 
@@ -2419,7 +2419,7 @@
       meta: [t('charts.tile.ofTotal', {total: k.total, n: k.total}), unconfirmedNote(k.shotdownUnconfirmed)].filter(Boolean).join(' · '),
       sentence: sentences([scoped('charts.sentence.shotdown', {n: k.shotdown, total: k.total, date}),
         k.shotdown === 1 && k.shotdownUnconfirmed ? t('charts.sentence.unconfirmedOne')
-          : k.shotdownUnconfirmed ? t('charts.sentence.targetUnconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
+          : k.shotdownUnconfirmed ? t('charts.sentence.unconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
     if (!scope || k.casualties || k.total >= STATS.MIN_BASE) tiles.push({id: 'casualties', label: t('charts.tile.casualties'), value: format.number.format(k.casualties),
       meta: t('charts.tile.casualtiesMeta'), sentence: scoped('charts.sentence.casualties', {n: k.casualties, total: k.total, date})});
     if (scope) {
@@ -2797,7 +2797,7 @@
         detail += ` · ${t('charts.tile.monthVs', {n: before, range: partial ? shortRange(`${previous}-01`, `${previous}-${lastDay}`) : monthName(previous)})}`;
       }
     }
-    const unconfirmed = counted.filter(event => event.recordClass === 'candidate').length;
+    const unconfirmed = counted.filter(STATS.droneUnconfirmed).length;
     if (unconfirmed) detail += ` · ${unconfirmedNote(unconfirmed)}`;
     const impact = counted.filter(event => STATS.outcomeOf(event) === 'impact').length;
     // A handful of records gets its real outcomes: "Shot down 1" says what happened,

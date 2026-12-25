@@ -71,8 +71,9 @@ same records as the map, so it updates with every data commit.
   already names the source. The month figure compares the current month so far
   with the same days of the previous month. Four of them also appear in Press.
   The rules that keep the sentences true:
-  - They count *records*, not incidents, attacks or drones, and say in how many a
-    drone has not been confirmed (`candidate` records).
+  - They count *records*, not incidents, attacks or drones, and say in how many no
+    foreign drone has been confirmed: the `candidate` records, where the object or
+    its foreign origin is unresolved, and the civil-protection warnings.
   - A country's records are “linked to this country”: some happened offshore or
     only passed through.
   - No percentage on fewer than ten earlier records (`MIN_BASE`); both counts are
