@@ -25,9 +25,12 @@
   const isoDay = time => new Date(time).toISOString().slice(0, 10);
   const DAY = 86400000;
 
-  // Records in which the sources do not confirm a drone: unidentified objects,
-  // and civil-protection alerts after an object nobody identified as one.
-  const droneUnconfirmed = event => event.recordClass === 'candidate' || event.recordType === 'civil_protection_air_alert';
+  // Selected civil-protection warnings. Each one is a record of the warning.
+  const isCivilAlert = event => ['civil_protection_air_alert', 'selected_civil_protection_alert'].includes(event.recordType);
+
+  // Records in which no source confirms a foreign drone: the candidates, where the
+  // object or its foreign origin is unresolved, and the warnings.
+  const droneUnconfirmed = event => event.recordClass === 'candidate' || isCivilAlert(event);
 
   // The Greek ministry's daily reports on UAV activity. Each day is one record, and
   // they start partway through the register, so they move its totals a lot.
@@ -168,7 +171,6 @@
     })).sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
   }
 
-  const isCivilAlert = event => ['civil_protection_air_alert', 'selected_civil_protection_alert'].includes(event.recordType);
 
   // What the 90-day change is made of: the record series that move it, then the rest.
   // Each record counts in exactly one part, so the parts add up to the totals.
@@ -202,7 +204,7 @@
     const shotdown = events.filter(event => includesStage(event, 'shotdown'));
     return {
       total: events.length,
-      unconfirmed: events.filter(event => event.recordClass === 'candidate').length,
+      unconfirmed: events.filter(droneUnconfirmed).length,
       firstDate,
       month,
       monthTotal: current,
@@ -211,10 +213,10 @@
       previousMonth: previous,
       previousSameDays,
       monthChange: percentChange(current, previousSameDays),
-      monthUnconfirmed: events.filter(event => monthOf(event.startDate) === month && event.recordClass === 'candidate').length,
+      monthUnconfirmed: events.filter(event => monthOf(event.startDate) === month && droneUnconfirmed(event)).length,
       busiest,
       // The same count as the "What happened" chart. Its sentence says in how many
-      // of these the target was never confirmed as a drone.
+      // of these no foreign drone was confirmed.
       shotdown: shotdown.length,
       shotdownUnconfirmed: shotdown.filter(droneUnconfirmed).length,
       impact: events.filter(event => outcomeOf(event) === 'impact').length,
@@ -225,7 +227,7 @@
   }
 
   const api = {IMPACT, STAGES, MIN_BASE, outcomeOf, countriesOf, inScope, monthsBetween, previousMonth, lastDayOf,
-    percentChange, droneUnconfirmed, isDailyReport, isCivilAlert, trendParts, hasDateNote, includesStage, monthly, byCountry, stages, daily, sourcing, vesselName, ships, keyFigures};
+    percentChange, droneUnconfirmed, isCivilAlert, isDailyReport, trendParts, hasDateNote, includesStage, monthly, byCountry, stages, daily, sourcing, vesselName, ships, keyFigures};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_STATS = api;
 })();

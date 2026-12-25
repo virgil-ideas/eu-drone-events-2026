@@ -24,13 +24,18 @@ test('interval framing keeps all October locations before the playhead advances'
   assert(pool.some(e => e.id === 'N112'));
   let fitted;
   const context = {intervalEvents:()=>pool, visibleEvents:[pool[0]], events:active,
-    map:{invalidateSize(){},fitBounds(points){fitted=points;}}, pendingMapFit:false,
+    map:{invalidateSize(){},fitBounds(points){fitted=points;}}, pendingMapFit:false, mapPlaced:false,
     $:()=>({clientWidth:390,clientHeight:700}), mapPadding:()=>({}), reducedMotion:true};
   vm.createContext(context);
   vm.runInContext(app.slice(app.indexOf('  function fitEvents'),app.indexOf('  // Media helpers'))+'\nfitEvents();',context);
   assert.equal(fitted.length,pool.reduce((n,event)=>n+event.positions.length,0));
   const khoryv=pool.find(event=>event.id==='N112').positions[0];
   assert(fitted.some(([lat,lng])=>lat===khoryv.lat&&lng===khoryv.lng));
+  // A link to a search without results still opens on a map; later such searches leave it alone.
+  fitted=null; vm.runInContext('fitEvents([]);',context);
+  assert.equal(fitted.length,active.reduce((n,event)=>n+event.positions.length,0));
+  fitted=null; vm.runInContext('mapPlaced=true;fitEvents([]);',context);
+  assert.equal(fitted,null);
 });
 
 test('country, date and empty filtered curves count records once', () => {
@@ -100,7 +105,7 @@ function recordingHarness(withAudio = true) {
     performance:{now:()=>now}, document:{hidden:false,addEventListener(name,fn){this[name]=fn;}},
     requestAnimationFrame(fn){const id=nextId++;frames.set(id,fn);return id;},cancelAnimationFrame(id){frames.delete(id);},
     setTimeout(fn,ms){const id=nextId++;timers.set(id,{fn,ms});return id;},clearTimeout(id){timers.delete(id);},
-    drawRecordingFrame(){trace.push('frame');}, render(){trace.push('render');}, renderPlayhead(){},
+    drawRecordingFrame(){trace.push('frame');}, numberStacks(){}, render(){trace.push('render');}, renderPlayhead(){},
     setIntervalControlsDisabled(){},stopVoices(){trace.push('stopVoices');},updatePlayButton(){},
     audioContext:withAudio ? {suspend(){trace.push('audio.suspend');return Promise.resolve();},resume(){trace.push('audio.resume');return Promise.resolve();}} : null,
     t:()=>'', $:()=>({value:'1',classList:{remove(){}},textContent:''})};

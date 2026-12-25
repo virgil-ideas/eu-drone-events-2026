@@ -50,7 +50,7 @@ test('stages count records that include them, so a record can count in several',
   for (const row of stats.stages(events)) assert.ok(row.count <= events.length);
 });
 
-test('the shoot-down figure and the chart count the same records, and say which targets were no confirmed drones', () => {
+test('the shoot-down figure and the chart count the same records, and say how many were no confirmed foreign drones', () => {
   const alert = record('alert', '2026-01-02', {recordType: 'civil_protection_air_alert',
     category: 'shotdown', stages: ['shotdown', 'flight', 'alert']});
   const object = record('object', '2026-01-02', {recordClass: 'candidate', category: 'shotdown', stages: ['shotdown']});
@@ -63,6 +63,17 @@ test('the shoot-down figure and the chart count the same records, and say which 
   for (const list of [sample, events, stats.inScope(events, 'Romania')]) {
     assert.equal(stats.keyFigures(list, cutoff).shotdown, stats.stages(list).find(stage => stage.key === 'shotdown').count);
   }
+});
+
+test('the note on unconfirmed drones counts candidates and warnings, whatever became of them', () => {
+  const sample = [record('drone', '2026-01-02'), record('candidate', '2026-01-02', {recordClass: 'candidate'}),
+    record('warning', '2026-01-03', {recordType: 'civil_protection_air_alert', category: 'alert', stages: ['alert']}),
+    record('selected', '2026-01-03', {recordType: 'selected_civil_protection_alert', category: 'alert', stages: ['alert']})];
+  const figures = stats.keyFigures(sample, '2026-01-03');
+  assert.equal(figures.unconfirmed, 3);
+  assert.equal(figures.monthUnconfirmed, 3);
+  // The register's own case: a drone shot down on a day of warnings, never identified.
+  assert.ok(stats.droneUnconfirmed(events.find(event => event.id === 'N254')));
 });
 
 test('no percentage is quoted on fewer than ten earlier records', () => {
