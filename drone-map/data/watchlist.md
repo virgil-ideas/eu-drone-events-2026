@@ -1937,3 +1937,5 @@ reporting cutoff.
 ### 25 December evening correction
 
 - **Finland (N277):** The [Finnish presidency’s 25 December statement](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) and [Nordic-Baltic joint statement](https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/) identify the object as very likely a Russian cruise missile according to the official investigation. There is no current basis to assume deliberate targeting of Finland. Retain the confirmed 23 December crossing and shoot-down on the same correction page, but exclude the record from the drone map and totals. The 24 December reporting cutoff and earlier research coverage limitations are unchanged.
+
+- **Scope clarification, 25 December:** N277 is restored as one confirmed airspace entry and shoot-down episode under the clarified register scope: modern cruise missiles count as drones for reporting and totals. The official very-likely-cruise-missile assessment remains explicit; no deliberate attack on Finland is inferred. This supersedes the earlier exclusion decision.

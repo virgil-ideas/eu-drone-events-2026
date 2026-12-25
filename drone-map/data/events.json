@@ -14257,15 +14257,15 @@
   },
   {
     "id": "N277",
-    "title": "Pyhäjärvi · likely cruise missile shot down",
-    "recordClass": "excluded",
-    "recordType": "unidentified_aerial_object_shootdown",
+    "title": "Pyhäjärvi · likely Russian cruise missile shot down",
+    "recordClass": "event",
+    "recordType": "reported_cruise_missile_incursion",
     "startDate": "2026-12-23",
     "dateLabel": "23 December 2026",
     "dateBasis": "Finnish local date of the confirmed crossing and shoot-down; police search continued on 24 December.",
     "countries": "Finland",
     "location": "Pyhäjärvi municipality, North Ostrobothnia; approximate regional reference.",
-    "status": "Excluded: Finnish authorities assess the object as very likely a Russian cruise missile",
+    "status": "Confirmed airspace entry and shoot-down; assessed as very likely a Russian cruise missile",
     "categories": "Airspace entry; shoot-down; investigation",
     "category": "shotdown",
     "stages": [
@@ -14289,9 +14289,9 @@
     "impact": "No injuries or damage established in the reviewed statements.",
     "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment. The Border Guard confirmed it opened a pretrial investigation and plans to make debris safe, collect and analyze it. Further communication expected on 28 December or earlier if new information.",
     "uncertainty": "The 25 December presidential and ministerial committee statement supersedes the earlier unidentified-object assessment. Identification remains an official preliminary assessment; no current basis to assume deliberate targeting of Finland.",
-    "deduplication": "One episode, distinct from E010 in Parikkala. Excluded from drone counts; follow-ups belong to this correction record.",
+    "deduplication": "One confirmed airspace entry and shoot-down episode, distinct from E010 in Parikkala. Included in the drone register under its cruise-missile scope; no deliberate attack on Finland established.",
     "provenance": "Finnish Defence Forces briefing, police and Border Guard statements of 23–24 December; 25 December Finnish presidency and Nordic-Baltic joint statements directly reviewed.",
-    "classificationNote": "Confirmed crossing and shoot-down retained on this correction page. Excluded from the drone map and totals because the current official assessment points to a cruise missile, not a drone.",
+    "classificationNote": "Purple marks the confirmed shoot-down. Modern cruise missiles count in this register’s drone reporting scope; object identification is an official preliminary assessment.",
     "sources": [
       "U632",
       "U633",
@@ -14301,8 +14301,7 @@
       "U656",
       "U657"
     ],
-    "reviewedOn": "2026-12-25",
-    "exclusionReason": "On 25 December, the Finnish presidency reported that the official investigation assessed the object as very likely a Russian cruise missile. The earlier drone-or-missile candidate is therefore excluded from drone records."
+    "reviewedOn": "2026-12-25"
   },
   {
     "id": "N278",
