@@ -228,7 +228,7 @@ test('the headline sentence names both years once the register crosses New Year,
     const context = {longDate: date => long.format(new Date(date)), utcDate: date => new Date(date),
       format: {dayMonth: new Intl.DateTimeFormat(language, {day: 'numeric', month: 'long', timeZone: 'UTC'})}};
     vm.createContext(context);
-    const start = to => vm.runInContext(`${helper} periodStart('2026-01-01', '${to}')`, context);
+    const start = to => vm.runInContext(`{ ${helper} periodStart('2026-01-01', '${to}'); }`, context);
     for (const key of ['charts.sentence.period', 'charts.sentence.periodCountry']) {
       const form = new Intl.PluralRules(language).select(334);
       const text = dictionary[key][form].replace('{n}', '334').replace('{country}', 'X').replace('{start}', start('2027-01-10')).replace('{date}', context.longDate('2027-01-10'));

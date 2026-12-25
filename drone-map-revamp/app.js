@@ -61,9 +61,16 @@
     lang = code;
     const requested = code === 'en' ? 'en-GB' : code;
     locale = Intl.DateTimeFormat.supportedLocalesOf([requested]).length ? requested : 'en-GB';
-    const date = options => new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
+    const date = options => {
+      const formatter = new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
+      if (code !== 'fr' || !options.day) return formatter;
+      // French writes the first of the month "1er".
+      const ordinal = text => text.replace(/(?<!\d)1(?=[\s–-])/g, '1er');
+      return {format: value => ordinal(formatter.format(value)), formatRange: (from, to) => ordinal(formatter.formatRange(from, to))};
+    };
     let regions = null;
-    try { regions = new Intl.DisplayNames([locale], {type:'region'}); } catch { /* Keep English names. */ }
+    // The Portuguese here is European; plain "pt" names countries as in Brazil.
+    try { regions = new Intl.DisplayNames([code === 'pt' ? 'pt-PT' : locale], {type:'region'}); } catch { /* Keep English names. */ }
     format = {
       plural: new Intl.PluralRules(code),
       number: new Intl.NumberFormat(locale),
@@ -90,10 +97,12 @@
     let text = translations[lang]?.[key] ?? translations.en[key] ?? key;
     if (typeof text === 'object') text = text[format.plural.select(vars.n ?? vars.total ?? 0)] ?? text.other;
     vars = {years: coverageYears, coverageStart: format.long.format(new Date(firstTime)), ...vars};
-    return text.replace(/\{(\w+)\}/g, (match, name) => {
+    text = text.replace(/\{(\w+)\}/g, (match, name) => {
       if (!Object.hasOwn(vars, name)) return match;
       return typeof vars[name] === 'number' ? format.number.format(vars[name]) : vars[name];
     });
+    // Italian joins the article to 8 and 11: "dall’8 dicembre", "all’11 dicembre".
+    return lang === 'it' ? text.replace(/\b([ad]al|[dn]el|sul|al) (?=(?:8|11)\b)/gi, '$1l’') : text;
   }
 
   const countryName = name => (COUNTRY_CODES[name] && format.regions?.of(COUNTRY_CODES[name])) || name;
@@ -2366,8 +2375,8 @@
     const date = longDate(cutoff);
     const country = scope ? countryName(scope) : '';
     const scoped = (key, vars) => leading(t(scope ? `${key}Country` : key, {...vars, country}), country);
-    const period = (from, n, unconfirmed) => sentences([
-      scoped('charts.sentence.period', {n, start: periodStart(from, cutoff), date}),
+    const period = (from, n, unconfirmed, record = '') => sentences([
+      scoped('charts.sentence.period', {n, start: periodStart(from, cutoff), date}), record,
       n === 1 && unconfirmed ? t('charts.sentence.unconfirmedOne') : unconfirmed ? t('charts.sentence.unconfirmed', {n: unconfirmed}) : ''
     ]);
     const tiles = [];
@@ -2383,8 +2392,9 @@
     tiles.push({id: 'month', label: k.monthComplete ? capitalize(monthName(k.month)) : t('charts.tile.month', {month: monthName(k.month)}),
       value: format.number.format(k.monthTotal),
       meta: [k.monthChange === null ? '' : format.delta.format(k.monthChange), t('charts.tile.monthVs', {n: k.previousSameDays, range: previousRange}), unconfirmedNote(k.monthUnconfirmed)].filter(Boolean).join(' · '),
-      sentence: sentences([period(`${k.month}-01`, k.monthTotal, k.monthUnconfirmed), compared,
-        k.monthIsRecord ? t(scope ? 'charts.sentence.monthRecordCountry' : 'charts.sentence.monthRecord') : ''])});
+      // "It is the highest total" follows its own number, never the previous month's.
+      sentence: sentences([period(`${k.month}-01`, k.monthTotal, k.monthUnconfirmed,
+        k.monthIsRecord ? t(scope ? 'charts.sentence.monthRecordCountry' : 'charts.sentence.monthRecord') : ''), compared])});
 
     const {recentTotal: recent, previousTotal: previous, hasComparison} = window.DRONE_TREND.rollingComparison(records, cutoff);
     if (hasComparison && recent + previous) {
@@ -2408,7 +2418,8 @@
     if (!scope || k.shotdown || k.total >= STATS.MIN_BASE) tiles.push({id: 'shotdown', label: t('charts.tile.shotdown'), value: format.number.format(k.shotdown),
       meta: [t('charts.tile.ofTotal', {total: k.total, n: k.total}), unconfirmedNote(k.shotdownUnconfirmed)].filter(Boolean).join(' · '),
       sentence: sentences([scoped('charts.sentence.shotdown', {n: k.shotdown, total: k.total, date}),
-        k.shotdownUnconfirmed ? t('charts.sentence.targetUnconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
+        k.shotdown === 1 && k.shotdownUnconfirmed ? t('charts.sentence.unconfirmedOne')
+          : k.shotdownUnconfirmed ? t('charts.sentence.targetUnconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
     if (!scope || k.casualties || k.total >= STATS.MIN_BASE) tiles.push({id: 'casualties', label: t('charts.tile.casualties'), value: format.number.format(k.casualties),
       meta: t('charts.tile.casualtiesMeta'), sentence: scoped('charts.sentence.casualties', {n: k.casualties, total: k.total, date})});
     if (scope) {
