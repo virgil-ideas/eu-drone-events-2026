@@ -15,7 +15,7 @@
       const formatter = new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
       if (code !== 'fr' || !options.day) return formatter;
       // French writes the first of the month "1er".
-      const ordinal = text => text.replace(/(?<!\d)1(?=[\s–-])/g, '1er');
+      const ordinal = text => text.replace(/\b1(?=[\s–-])/g, '1er');
       return {format: value => ordinal(formatter.format(value)), formatRange: (from, to) => ordinal(formatter.formatRange(from, to))};
     };
     let regions = null;
@@ -61,10 +61,12 @@
   function create(translations, code) {
     const {locale, format} = formats(code);
     const day = value => new Date(`${value}T00:00:00Z`);
+    // Names stand alone here, as labels: Irish ones begin with a lower-case article.
+    const label = name => name.charAt(0).toLocaleUpperCase(locale) + name.slice(1);
     return {
       code, locale, format,
       t: (key, vars = {}) => fill(translations[code]?.[key] ?? translations.en[key] ?? key, vars, {code, format}),
-      country: name => (COUNTRY_CODES[name] && format.regions?.of(COUNTRY_CODES[name])) || name,
+      country: name => label((COUNTRY_CODES[name] && format.regions?.of(COUNTRY_CODES[name])) || name),
       long: value => format.long.format(day(value)),
       short: value => format.short.format(day(value))
     };

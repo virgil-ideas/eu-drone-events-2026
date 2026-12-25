@@ -114,5 +114,6 @@ test('French, Italian and Portuguese dates and counts follow their own rules', (
   assert.equal(page('it').t('a', {d: '18 dicembre'}), 'dal 18 dicembre, al 18 dicembre');
   assert.equal(page('pt').t('n', {n: 0}), '0 registos');
   assert.equal(page('pt').country('Romania'), 'Roménia');
+  assert.equal(page('ga').country('Romania'), 'An Rómáin');
   assert.equal(page('en').t('missing.key'), 'missing.key');
 });
