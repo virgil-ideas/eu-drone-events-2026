@@ -65,7 +65,7 @@
       const formatter = new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
       if (code !== 'fr' || !options.day) return formatter;
       // French writes the first of the month "1er".
-      const ordinal = text => text.replace(/(?<!\d)1(?=[\s–-])/g, '1er');
+      const ordinal = text => text.replace(/\b1(?=[\s–-])/g, '1er');
       return {format: value => ordinal(formatter.format(value)), formatRange: (from, to) => ordinal(formatter.formatRange(from, to))};
     };
     let regions = null;

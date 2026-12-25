@@ -170,4 +170,11 @@ test('the reader\u2019s position stays out of the address, storage and requests'
   const near = section('  // ---- Near a place', '  function closeDetail');
   assert.ok(near.includes('getCurrentPosition'));
   assert.ok(!/fetch\(|localStorage|sessionStorage|sendBeacon|location\.(href|search|hash)|toParams|analytics|goatcounter/i.test(near));
+
+test('scripts avoid syntax that stops older phones from loading the site', () => {
+  const root = path.join(__dirname, '..');
+  const files = fs.readdirSync(root, {recursive: true}).map(String).filter(name => name.endsWith('.js') && !/^(vendor|tests|node_modules)/.test(name));
+  assert.ok(files.length > 10);
+  // Safari understands lookbehind only since 16.4; before that the whole file fails.
+  for (const name of files) assert.ok(!/\(\?<[!=]/.test(fs.readFileSync(path.join(root, name), 'utf8')), name);
 });
