@@ -139,12 +139,12 @@
   },
   "E015": {
     "headline": "Divi droni ielido Somijas gaisa telpā pie Virolahti",
-    "description": "Divi bezpilota lidaparāti 2026. gada 3. maijā lidoja Somijas gaisa telpā pie Virolahti, pirms šķērsoja robežu uz Krieviju. Izmeklētāji konstatēja to neatļautu ielidošanu.",
+    "description": "2026. gada 3. maijā divi UAV lidoja Somijas gaisa telpā pie Virolahti, pirms šķērsoja robežu uz Krieviju. Izmeklētāji konstatēja neatļautās ielidošanas.",
     "summary": [
-      "Somijas Robežsardze konstatēja, ka divi bezpilota lidaparāti 2026. gada 3. maijā lidoja Somijas gaisa telpā pie Virolahti, pirms šķērsoja robežu uz Krieviju. Neatļautie ielidojumi atbilda teritoriālā pārkāpuma sastāvam; izmeklēšana nekonstatēja nodomu pārkāpt Somijas gaisa telpu.",
-      "Gadījums joprojām ir viens grupēts ieraksts. Tā izcelsme un modelis šeit nav noteikti; nodoma trūkums neatceļ apstiprinātos ielidojumus."
+      "Somijas Robežsardze konstatēja, ka 2026. gada 3. maijā divi UAV lidoja Somijas gaisa telpā pie Virolahti, pirms šķērsoja robežu uz Krieviju. Neatļautās ielidošanas atbilda teritoriālā pārkāpuma pazīmēm; izmeklēšanā netika konstatēts nodoms pārkāpt Somijas gaisa telpu.",
+      "5. maijā Somijas Robežsardzes izmeklēšanas vadītājs novērtēja, ka abi droni, visticamāk, bija Ukrainas izcelsmes. To modelis un operators nav noskaidrots; izcelsmes vērtējums nav galīgs. Incidents paliek vienā grupētā ierakstā."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Trīs droni ielido Latvijā; divi avarē, viens sabojā naftas tvertnes Rēzeknē",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Trauksme par iespējamu dronu aptur Helsinku lidostas darbību Somijā",
-    "description": "2026. gada 15. maijā iespējami droni pie Helsinkiem Somijā izraisīja brīdinājumu uzturēties telpās un apturēja lidostas darbību. To ārvalstu izcelsme netika pierādīta.",
+    "headline": "Brīdinājuma par iespējamiem droniem dēļ apturēta Helsinku lidostas darbība Somijā",
+    "description": "15. maijā iespējamie droni izraisīja brīdinājumu palikt telpās un lidostas darbības traucējumus. Somija apstiprināja, ka ielidošanas tās teritorijā nebija.",
     "summary": [
-      "2026. gada 15. maijā iespējama dronu darbība Somijas Helsinku metropoles reģionā izraisīja plašus aizsardzības pasākumus. Iedzīvotāji tika aicināti palikt telpās, lidostas darbība tika apturēta un tika pacelti iznīcinātāji. Cik daudz dronu bija iesaistīti un kāda veida, nav noskaidrots.",
-      "Ārvalstu izcelsme nav pierādīta, un jebkuru dronu maršruts nav zināms. Somijas iestādes novērtēja apdraudējumu, un to tobrīd sniegtais paziņojums neapstiprināja tiešus militārus draudus. Epizode bija trauksme un traucējumi, nevis apstiprināts uzbrukums.",
-      "Par fizisku kaitējumu netika ziņots. Lidostas operators Finavia apstiprina, ka gaisa satiksme tika apturēta no plkst. 04:00 līdz 07:00 pēc vietējā laika un pēc tam atsākta, tajā dienā radot kavējumus un reisu atcelšanu. Tas nenorāda kopējo atcelto reisu skaitu un neidentificē dronu."
+      "2026. gada 15. maijā iespējama dronu aktivitāte izraisīja piesardzības brīdinājumu palikt telpās Helsinku apkaimē un traucēja lidostas gaisa satiksmi.",
+      "Somijas valdība apstiprināja, ka droni neielidoja Somijā un militārs spēks netika lietots. Dronu skaits un izcelsme joprojām nav noskaidroti.",
+      "Finavia apstiprināja, ka gaisa satiksme tika apturēta no 04:00 līdz 07:00 pēc vietējā laika un pēc tam atsākta, taču tajā dienā bija kavējumi un atcelti reisi. Par fizisku kaitējumu netika ziņots."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Iespējama Ukrainas drona atlūzas atrastas pie Utenas Lietuvā",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumānijas amatpersona ziņo, ka pie Sulinas droni trāpījuši vēl diviem kuģiem",
-    "description": "Rumānijas ārkārtas dienestu vadītājs sacīja, ka 18. decembrī pie Sulinas droni trāpījuši GMA SULTAN un QUEEN B II. Rumānija piedēvē triecienus Krievijai.",
+    "headline": "Rumānijas amatpersona ziņo par dronu triecieniem vēl diviem kuģiem pie Sulinas",
+    "description": "Rumānijas ārkārtas situāciju dienesta vadītājs sacīja, ka 18. decembrī droni pie Sulinas trāpīja GMA SULTAN un QUEEN B II. Rumānija piedēvē triecienus Krievijai.",
     "summary": [
-      "Rumānijas ārkārtas dienestu vadītājs abus trāpījumus raksturoja kā no ORIS SOFI incidenta atsevišķu notikumu.",
-      "Uz GMA SULTAN izcēlās ugunsgrēks, un kuģis raidīja Mayday signālu. QUEEN B II neziņoja par ievainotajiem un nelūdza palīdzību.",
-      "Rumānijas jūras glābšanas aģentūra paziņoja, ka ugunsgrēks uz GMA SULTAN tika nodzēsts plkst. 21.39 pēc vietējā laika un visa apkalpe palika uz kuģa.",
-      "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojuma trajektorijām, kas pārbaudītajos avotos netika publiskotas."
+      "Rumānijas ārkārtas situāciju dienesta vadītājs ziņoja par abiem triecieniem kā atsevišķu epizodi no ORIS SOFI incidenta.",
+      "GMA SULTAN aizdegās un raidīja Mayday signālu. QUEEN B II ziņoja, ka ievainoto nav, un nelūdza palīdzību.",
+      "Ugunsgrēks tika nodzēsts; vietējie mediji ziņo, ka pieci GMA SULTAN apkalpes locekļi īslaicīgi pārgāja uz SAR APOLLO un pēc tam atgriezās, visiem 16 atkal atrodoties uz kuģa.",
+      "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojumu trajektorijām, kas apskatītajos avotos nav publiskotas.",
+      "Sākotnējā Jūrniecības pārvaldes paziņojumā par QUEEN B II norādīts Kipras karogs, bet nav IMO numura. Kuģu izsekošanas dati Kipras vārdabrāli izvieto reisā Meksika–Florida, bet Panamas vārdabrāli pie Sulinas. Incidentā iesaistītā kuģa IMO numurs un karogs joprojām nav apstiprināti."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Dronu aktivitāte Egejas jūrā · 2026. gada 17. decembris",
@@ -3022,13 +3023,13 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Somija notriec neidentificētu lidojošu objektu pie Pyhäjärvi",
+    "headline": "Somija notriec neidentificētu gaisa objektu pie Pyhäjärvi",
     "description": "Somijas iestādes apstiprināja ielidošanu gaisa telpā un notriekšanu 23. decembrī. Objekts varēja būt drons vai raķete.",
     "summary": [
-      "Somijas iestādes apstiprināja, ka 23. decembrī objekts no Krievijas ielidoja Somijas gaisa telpā un tika notriekts pie Pyhäjärvi Ziemeļpohjanmā. Objekts varēja būt drons vai raķete; tā operators nav zināms.",
-      "24. decembrī policija pavēstīja Yle, ka objekts ir atrasts. Iekšlietu ministrija pavēstīja, ka apsvēra iespēju izplatīt publisku brīdinājumu par apdraudējumu, tomēr to neizplatīja."
+      "Somijas iestādes apstiprināja, ka 23. decembrī notikusi ielidošana gaisa telpā no Krievijas un objekts notriekts pie Pyhäjärvi, Ziemeļostrobotnijā. Objekts varēja būt drons vai raķete; tā operators nav zināms.",
+      "Policija objektu atrada 24. decembrī. Robežsardze sāka izmeklēšanu; bija plānota atlūzu savākšana un analīze, un identificēšana vēl nav pabeigta. Iekšlietu ministrija norādīja, ka apsvēra, bet neizdeva publisku brīdinājumu par briesmām."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulčā izsludina RO-Alert pēc neidentificēta gaisa mērķa konstatēšanas",
@@ -3038,5 +3039,23 @@
       "Ministrija neapstiprināja, ka mērķis bija drons, ka tas ielidoja Rumānijas gaisa telpā vai ka pret to tika lietoti ieroči."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea saņem RO-Alert pēc diviem neidentificētiem radara kontaktiem",
+    "description": "24. decembrī Rumānija izdeva vienu RO-Alert Tulcea ziemeļiem un austrumiem. Dronu identitāte un ielidošana Rumānijas gaisa telpā nav apstiprināta.",
+    "summary": [
+      "24. decembrī Rumānijas Aizsardzības ministrija ziņoja par diviem radara kontaktiem pie Čūsku salas un vienu RO-Alert Tulcea ziemeļiem un austrumiem.",
+      "Brīdinājums beidzās tajā pašā vakarā. Nav konstatēta dronu identitāte, ielidošana Rumānijas gaisa telpā vai kaujas darbība. Tā ir viena brīdinājuma epizode, atsevišķa no 23. decembra."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "UAV aktivitāte Egejas jūrā · 2026. gada 23. decembris",
+    "description": "HNDGS ziņo par 4 UAV, 1 apgalvotu valsts gaisa telpas pārkāpumu un 6 atsevišķiem Atēnu FIR pārkāpumiem.",
+    "summary": [
+      "Grieķijas bruņoto spēku dienas tabulā par 23. decembri uzskaitīti 4 UAV, 1 apgalvots valsts gaisa telpas pārkāpums un 6 atsevišķi Atēnu FIR pārkāpumi. Kaujas darbība nav norādīta.",
+      "Iepriekšējos preses ziņojumos bija norādīti 5 FIR pārkāpumi; priekšroka dodama pirmavota tabulai. Dienas skaitļi nav neatkarīgi apstiprināti uzbrukumi."
+    ],
+    "basis": "494f98434725b237"
   }
 }

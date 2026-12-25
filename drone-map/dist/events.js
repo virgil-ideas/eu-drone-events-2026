@@ -1372,21 +1372,22 @@ window.DRONE_DATA = {
       "status": "Confirmed unauthorized drone entries",
       "categories": "Airspace entries; detection; exit",
       "vehicle": "2 UAVs",
-      "attribution": "Origin/model unresolved",
+      "attribution": "Finnish Border Guard investigation chief assessed the two aircraft as very likely from Ukraine on 5 May; model and operator unresolved.",
       "route": "Flew in Finnish border airspace before crossing into Russia.",
       "circumstances": "Finnish Border Guard established two UAV entries near Virolahti on 3 May.",
       "payload": "Not reported",
       "impact": "No impact reported",
       "response": "Border Guard investigation concluded; no further criminal liability pursued.",
-      "uncertainty": "Unauthorized entries established; no intent to violate Finnish airspace found. Origin/model remain unresolved for this occurrence.",
+      "uncertainty": "Unauthorized entries established; no intent to violate Finnish airspace found. Likely Ukrainian origin was assessed on 5 May, not definitively established for these aircraft.",
       "deduplication": "One incident record; no duplicate stages added.",
-      "provenance": "Corrected 24 October 2026 from the final Finnish Police / Border Guard investigation release; existing occurrence retained.",
-      "sourceReferences": "[S12][S12]; [S24][S24]; [S63][S63]; [U161][U161]",
+      "provenance": "Corrected 24 October 2026 from the final Finnish Police / Border Guard investigation release; existing occurrence retained. Named Border Guard assessment in Yle reviewed 25 December.",
+      "sourceReferences": "[S12][S12]; [S24][S24]; [S63][S63]; [U161][U161]; [U651][U651]",
       "sources": [
         "S12",
         "S24",
         "S63",
-        "U161"
+        "U161",
+        "U651"
       ],
       "startDate": "2026-05-03",
       "title": "Virolahti",
@@ -1638,23 +1639,24 @@ window.DRONE_DATA = {
       "dateBasis": "15 May; EEST",
       "countries": "Finland",
       "location": "Helsinki metropolitan area and airport; EU territory",
-      "status": "Unresolved-origin alert",
+      "status": "Precautionary alert; Finnish government confirmed no entry",
       "categories": "Suspected drone detection; shelter warning; airport disruption; scramble",
       "vehicle": "Suspected UAV(s); count/type unresolved",
-      "attribution": "Foreign origin not proven in collected account",
+      "attribution": "Foreign origin not established; Finnish government reported a risk of drones straying into Finland.",
       "route": "Route unresolved",
-      "circumstances": "Suspected activity triggered broad protective measures.",
+      "circumstances": "Authorities issued a precautionary shelter warning after information about possible incoming drones. The Finnish Prime Minister’s Office confirmed drones did not enter Finland.",
       "payload": "Not reported",
       "impact": "Residents warned to stay indoors; no physical harm reported. Finavia confirms airport air traffic was suspended from 04:00 to 07:00 local on 15 May, then resumed, with delays and cancellations continuing that day.",
-      "response": "Fighters scrambled; Finnish authorities assessed threat.",
-      "uncertainty": "No confirmed direct military threat in contemporaneous statement.",
+      "response": "Authorities increased surveillance and redirected air and maritime traffic; no military force used. Fighters reported scrambled.",
+      "uncertainty": "Finnish government confirmed no territorial violation or use of military force; object count and origin remain unresolved.",
       "deduplication": "One alert/disruption record; not a confirmed attack or a separate event for each closure.",
-      "provenance": "Prior research retained. Airport disruption duration and resumption independently checked against Finavia on 1 November 2026; this source does not resolve the suspected drones or foreign origin.",
-      "sourceReferences": "[S12][S12]; [S63][S63]; [U208][U208]",
+      "provenance": "Prior research retained. Airport disruption duration and resumption independently checked against Finavia on 1 November 2026; this source does not resolve the suspected drones or foreign origin. Original government release rechecked 25 December.",
+      "sourceReferences": "[S12][S12]; [S63][S63]; [U208][U208]; [U650][U650]",
       "sources": [
         "S12",
         "S63",
-        "U208"
+        "U208",
+        "U650"
       ],
       "startDate": "2026-05-15",
       "title": "Helsinki metropolitan area",
@@ -1670,7 +1672,7 @@ window.DRONE_DATA = {
       "stages": [
         "alert"
       ],
-      "classificationNote": "",
+      "classificationNote": "Alert and airport disruption only, not an incursion or attack.",
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-05-15-suspected-drone-alert-helsinki-airport-finland/"
@@ -11157,11 +11159,12 @@ window.DRONE_DATA = {
       "response": "Border Guard investigates. Defence Forces imposed temporary air and maritime restrictions as precautionary measures.",
       "uncertainty": "Entry remains suspected, not confirmed. No identified origin, model, intent or proven connection to Baltic transits or attacks in Russia.",
       "deduplication": "One suspected entry, not one record per restriction or alert; no established shared track with N150 or Estonian entries.",
-      "provenance": "Source bodies directly read on 12 November 2026.",
-      "sourceReferences": "[U284][U284]; [U285][U285]",
+      "provenance": "Source bodies directly read on 12 November 2026. Original Ministry of Defence release directly reviewed on 25 December.",
+      "sourceReferences": "[U284][U284]; [U285][U285]; [U655][U655]",
       "sources": [
         "U284",
-        "U285"
+        "U285",
+        "U655"
       ],
       "dateBasis": "Occurrence after 02:00 local11 November; ministry account published that afternoon.",
       "classificationNote": "Provisional suspected airspace violation, not a confirmed incursion or attack.",
@@ -14170,19 +14173,22 @@ window.DRONE_DATA = {
       "route": "No verified drone route.",
       "circumstances": "Emergency chief Raed Arafat said drones hit GMA SULTAN and QUEEN B II near Sulina and reported them together, separately from ORIS SOFI.",
       "payload": "Unknown.",
-      "impact": "GMA SULTAN caught fire with 16 aboard. ARSVOM said all crew remained aboard after the fire was put out; the statement did not establish injury status. QUEEN B II reported no fire or injuries and did not ask for assistance; damage extent unknown.",
+      "impact": "GMA SULTAN caught fire with 16 aboard. Ziua de Constanța reported five temporarily transferred to SAR APOLLO and returned at their request; all 16 were back aboard that evening. Injury status not established. QUEEN B II reported no fire or injuries and did not ask for assistance; damage extent unknown.",
       "response": "The rescue agency dispatched SAR APOLLO after a Mayday and reported the fire extinguished at 21:39 EET (19:39 UTC) on 18 December.",
-      "uncertainty": "The attribution is official but not independently verified. Exact impact times, drone types, extent of damage and any link to reported radar contacts are unverified.",
+      "uncertainty": "The attribution is official but not independently verified. Exact impact times, drone types, extent of damage and any link to reported radar contacts are unverified. The preliminary ANR notice named QUEEN B II under Cyprus flag without an IMO. Commercial tracking places the Cyprus namesake on a Mexico–Florida voyage, and a Panama namesake near Sulina; actual incident IMO and flag remain unconfirmed.",
       "deduplication": "One reported episode involving two named ships, distinct from N267. The Mayday, fire and response do not create extra rows.",
-      "provenance": "Reviewed the emergency chief’s briefing, the Naval Authority statement and the rescue agency’s dispatch account.",
+      "provenance": "Reviewed the emergency chief’s briefing, the Naval Authority statement and the rescue agency’s dispatch account. Later crew-status detail and vessel-name discrepancy reviewed on 25 December.",
       "classificationNote": "Strike denotes an official report, not independent technical confirmation.",
-      "sourceReferences": "[U604][U604]; [U605][U605]; [U607][U607]; [U608][U608]; [U613][U613]",
+      "sourceReferences": "[U604][U604]; [U605][U605]; [U607][U607]; [U608][U608]; [U613][U613]; [U647][U647]; [U648][U648]; [U649][U649]",
       "sources": [
         "U604",
         "U605",
         "U607",
         "U608",
-        "U613"
+        "U613",
+        "U647",
+        "U648",
+        "U649"
       ],
       "page": "events/2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina/"
     },
@@ -14494,17 +14500,18 @@ window.DRONE_DATA = {
       "circumstances": "Finnish Defence Forces reported that one object crossed into Finnish airspace from Russia and was shot down.",
       "payload": "Unknown.",
       "impact": "No injuries or damage established in the reviewed statements.",
-      "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment.",
+      "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment. The Border Guard confirmed it opened a pretrial investigation and plans to make debris safe, collect and analyze it. Further communication expected on 28 December or earlier if new information.",
       "uncertainty": "Object identity and operator remain unknown; a crossing from Russian airspace does not establish Russian operation. Police reported locating the object on 24 December, not its removal or technical identification.",
       "deduplication": "One episode, distinct from E010 in Parikkala; not a confirmed drone incursion or attack.",
-      "provenance": "Finnish Defence Forces public briefing reported by Yle, police bulletin and 24 December police discovery update.",
+      "provenance": "Finnish Defence Forces public briefing reported by Yle, police bulletin and 24 December police discovery update. The Border Guard’s 24 December primary statement was reviewed on 25 December.",
       "classificationNote": "Purple marks confirmed shoot-down of unidentified aerial object. Candidate pending drone identification.",
-      "sourceReferences": "[U632][U632]; [U633][U633]; [U634][U634]; [U642][U642]",
+      "sourceReferences": "[U632][U632]; [U633][U633]; [U634][U634]; [U642][U642]; [U643][U643]",
       "sources": [
         "U632",
         "U633",
         "U634",
-        "U642"
+        "U642",
+        "U643"
       ],
       "page": "events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/"
     },
@@ -14550,6 +14557,96 @@ window.DRONE_DATA = {
         "U636"
       ],
       "page": "events/2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania/"
+    },
+    {
+      "id": "N280",
+      "title": "Aegean · 23 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-23",
+      "dateLabel": "23 December 2026",
+      "dateBasis": "Greek local date in the HNDGS monthly table, directly reviewed on 25 December.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean, per the HNDGS archive.",
+      "status": "Greek military daily figures in the HNDGS archive",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "4 UAVs; all aircraft listed that day were UAVs.",
+      "attribution": "Greek national reporting; operator and intent not independently established. Greece and Türkiye dispute the scope of Greek national airspace.",
+      "route": "Not established.",
+      "circumstances": "HNDGS reports 4 UAVs, 1 national-airspace violation and 6 separate Athens FIR infringements. An earlier Veteranos report gave 5 FIR infringements, superseded by the original table.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "HNDGS describes routine identification and interception; no engagements or overflight listed for the day.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "HNDGS Greek edition December table, directly reviewed on 25 December; earlier Veteranos coverage separately retained.",
+      "classificationNote": "One regional daily record. FIR infringements are separate from national-airspace violations; neither count is a count of confirmed attacks.",
+      "reported_UAVs": 4,
+      "reported_airspace_violations": 1,
+      "reported_FIR_infractions": 6,
+      "sourceReferences": "[U573][U573]; [U654][U654]",
+      "sources": [
+        "U573",
+        "U654"
+      ],
+      "page": "events/2026-12-23-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N279",
+      "title": "Tulcea · RO-Alert after two unidentified radar contacts",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-24",
+      "dateLabel": "24 December 2026",
+      "dateBasis": "Romanian local date of the official warning.",
+      "countries": "Romania",
+      "location": "Northern and eastern Tulcea County warning area; radar contacts reported near Snake Island.",
+      "status": "Confirmed civil-protection warning; drone identity and Romanian entry unconfirmed",
+      "categories": "Civil-protection alert; unidentified radar contacts",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.15,
+          "lng": 29.35,
+          "precision": "region",
+          "label": "Tulcea warning area — broad reference"
+        }
+      ],
+      "positionNote": "Broad warning-area reference, not radar contact positions or entry points.",
+      "vehicle": "Two unidentified radar contacts; number and type of aircraft not established.",
+      "attribution": "Operator, origin, intent and target unknown.",
+      "route": "No crossing or route established.",
+      "circumstances": "MApN reported two radar contacts west of Snake Island and a warning for northern and eastern Tulcea County.",
+      "payload": "Unknown.",
+      "impact": "Public warning; no damage, injury or debris established in the cited statements.",
+      "response": "MApN reported RO-Alert issuance at 17:26 EET and end of the alert at 18:07 EET. ISU reported receipt at 17:25 EET; the one-minute source difference is unresolved.",
+      "uncertainty": "No confirmed drone identity, Romanian entry, fighter launch or engagement. The end of an alert does not establish an all-clear broadcast.",
+      "deduplication": "One warning episode, distinct from N278 on 23 December; not one row per radar contact or a confirmed incursion.",
+      "provenance": "MApN statement relayed by News.ro and Radio Romania; separate ISU Delta Tulcea communiqué read via AGERPRES.",
+      "classificationNote": "Alert only; no confirmed drone or national-airspace entry.",
+      "sourceReferences": "[U644][U644]; [U645][U645]; [U646][U646]",
+      "sources": [
+        "U644",
+        "U645",
+        "U646"
+      ],
+      "page": "events/2026-12-24-tulcea-ro-alert-two-unidentified-radar-contacts-romania/"
     }
   ],
   "contexts": [
@@ -14878,6 +14975,21 @@ window.DRONE_DATA = {
       "sources": [
         "U639",
         "U640"
+      ]
+    },
+    {
+      "id": "NA014",
+      "dateLabel": "24 December 2026",
+      "countries": "Cyprus (UK Sovereign Base Areas; no EU incursion established)",
+      "status": "Non-additive precautionary warning context",
+      "vehicle": "Unidentified object.",
+      "attribution": "British Forces Cyprus confirmed a warning at Akrotiri after detecting an unidentified object, subsequently no longer considered a threat to the base. Republic of Cyprus spokesperson said no threat to the Republic.",
+      "uncertainty": "Object type, origin and location not established; no confirmed incursion into EU national airspace. Dhekelia personnel also alerted, not another occurrence.",
+      "deduplication": "One UK base warning, separate from NA013 technical accident; not a mapped incursion or attack.",
+      "sourceReferences": "[U652][U652]; [U653][U653]",
+      "sources": [
+        "U652",
+        "U653"
       ]
     }
   ],
@@ -20862,9 +20974,113 @@ window.DRONE_DATA = {
       "url": "https://yle.fi/a/74-20263956",
       "dateLabel": "24 December 2026",
       "audit": "Police confirmed finding the object and securing the area. No confirmation of removal, identity or operator; same incident as 23 December shoot-down. Corroborated by later update in U634 live article."
+    },
+    "U643": {
+      "id": "U643",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "The Finnish Border Guard is investigating a suspected airspace violation of 23 December 2026",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html",
+      "dateLabel": "24 December 2026",
+      "audit": "Agency release directly read. Object may be a UAV or missile; police located it, examination and removal pending. Further communication expected 28 December or earlier if new information."
+    },
+    "U644": {
+      "id": "U644",
+      "publisher": "News.ro, relaying MApN",
+      "title": "Two radar contacts west of Snake Island; RO-Alert issued",
+      "url": "https://www.news.ro/social/sistemul-de-supraveghere-radar-al-ministerului-apararii-nationale-a-detectat-doua-contacte-radar-la-vest-de-insula-serpilor-a-fost-transmis-un-mesaj-ro-alert-1922400924002026121823086130",
+      "dateLabel": "24 December 2026",
+      "audit": "Full ministry account read. Two radar contacts, one warning, no confirmed entry or identity. Ministry gives 17:26 EET issuance and 18:07 EET alert end."
+    },
+    "U645": {
+      "id": "U645",
+      "publisher": "ISU Delta Tulcea via AGERPRES",
+      "title": "Avertizare RO-Alert pentru nordul județului Tulcea",
+      "url": "https://agerpres.ro/comunicate/2026/12/24/comunicat-de-presa---inspectoratul-pentru-situatii-de-urgenta-delta-tulcea--1625448",
+      "dateLabel": "24 December 2026",
+      "audit": "Original emergency-inspectorate communiqué published by AGERPRES. Confirms warning after military notification; reports receipt at 17:25 EET, a one-minute source discrepancy, not a separate episode."
+    },
+    "U646": {
+      "id": "U646",
+      "publisher": "Radio Romania, relaying MApN",
+      "title": "Ținte aeriene, detectate la vest de Insula Şerpilor",
+      "url": "https://www.radioromania.ro/Actualitate/tinte-aeriene-detectate-la-vest-de-insula-serpilor-id253407.html",
+      "dateLabel": "24 December 2026",
+      "audit": "Same ministry account as U644, not an independent radar observation."
+    },
+    "U647": {
+      "id": "U647",
+      "publisher": "Ziua de Constanța",
+      "title": "GMA SULTAN fire extinguished; crew returned aboard",
+      "url": "https://www.ziuaconstanta.ro/stiri/eveniment/alerta-maritima-in-zona-sulina-arsvom-intervine-la-un-apel-mayday-transmis-de-nava-gma-sultan-964653.html",
+      "dateLabel": "18 December 2026; updated",
+      "audit": "Body specifies five seafarers temporarily transferred to SAR APOLLO, then returned at their request; all 16 aboard at end. Injury status not established."
+    },
+    "U648": {
+      "id": "U648",
+      "publisher": "MyShipTracking",
+      "title": "QUEEN B II (IMO 9430090) port calls",
+      "url": "https://www.myshiptracking.com/vessels/queen-b-ii-mmsi-210296000-imo-9430090",
+      "dateLabel": "Accessed 25 December 2026",
+      "audit": "Commercial AIS table places Cyprus-flagged namesake on Tampico–Port Manatee voyage, departed Mexico 16 December, arrived Florida 19 December. Not a primary identification of the struck ship."
+    },
+    "U649": {
+      "id": "U649",
+      "publisher": "Rynda",
+      "title": "QUEEN B II (IMO 8728828)",
+      "url": "https://rynda.io/vessels/8728828-queen-b-ii",
+      "dateLabel": "Accessed 24 December 2026",
+      "audit": "Commercial vessel tracking placed Panama-flagged namesake near Sulina during reporting window; not impact evidence or a positive identification."
+    },
+    "U650": {
+      "id": "U650",
+      "publisher": "Finnish Prime Minister’s Office",
+      "title": "Authorities worked together effectively to counter drone threat, public communication methods to be further developed",
+      "url": "https://valtioneuvosto.fi/en/-/authorities-worked-together-effectively-to-counter-drone-threat-public-communication-methods-to-be-further-developed",
+      "dateLabel": "15 May 2026",
+      "audit": "Original government post-event statement explicitly says drones did not enter Finland and military force was not used; warning and traffic diversion precautionary."
+    },
+    "U651": {
+      "id": "U651",
+      "publisher": "Yle, citing Finnish Border Guard",
+      "title": "Finland’s Defence Minister Häkkänen condemns Ukrainian drone incursions",
+      "url": "https://yle.fi/a/74-20224248",
+      "dateLabel": "5 May 2026",
+      "audit": "Named Border Guard investigation chief assessed the two 3 May entrants as very likely Ukrainian; this is an attributed assessment, not definitive identification."
+    },
+    "U652": {
+      "id": "U652",
+      "publisher": "Cyprus Mail, relaying British Forces Cyprus",
+      "title": "Unidentified object triggers air raid warning at Akrotiri",
+      "url": "https://cyprus-mail.com/2026/12/24/air-raid-warning-issued-for-akrotiri-residents",
+      "dateLabel": "24 December 2026",
+      "audit": "British Forces Cyprus reported warning due to unidentified object, then object moved away and no threat remained. Cyprus government said no threat to Republic."
+    },
+    "U653": {
+      "id": "U653",
+      "publisher": "AlphaNews, relaying British Forces Cyprus and Republic spokesperson",
+      "title": "Official statement from the bases regarding alert in Akrotiri",
+      "url": "https://en.alphanews.live/cyprus/our-systems-detected-an-unknown-object-the-official-statement-from-the-bases-regarding-the-alert-in-akrotiri/",
+      "dateLabel": "24 December 2026",
+      "audit": "Same BFC event; Dhekelia personnel also alerted. No exact location disclosed; Republic spokesperson said no threat. No separate incident or confirmed drone."
+    },
+    "U654": {
+      "id": "U654",
+      "publisher": "Veteranos",
+      "title": "Turkish UAVs in three Aegean areas; new reported national airspace violation",
+      "url": "https://veteranos.gr/tourkika-uav-se-treis-perioches-tou-aigaiou-nea-paraviasi-tou-ethnikou-enaeriou-chorou/",
+      "dateLabel": "23 December 2026",
+      "audit": "Earlier secondary military-tally report: 4 UAVs, 1 national violation, 5 FIR. Primary HNDGS table gives 6 FIR and takes precedence. One daily record, not separate occurrences."
+    },
+    "U655": {
+      "id": "U655",
+      "publisher": "Finnish Ministry of Defence",
+      "title": "Epäilty alueloukkaus itäisellä Suomenlahdella",
+      "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-itaisella-suomenlahdella",
+      "dateLabel": "11 November 2026",
+      "audit": "Original government portal ministry release directly read 25 December. Suspected violation, precautionary restrictions, Border Guard investigation; no confirmation of identity or entry."
     }
   },
-  "cutoff": "2026-12-23",
+  "cutoff": "2026-12-24",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

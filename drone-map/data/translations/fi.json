@@ -138,13 +138,13 @@
     "basis": "2b175fd9971ffd6a"
   },
   "E015": {
-    "headline": "Kaksi droonia tunkeutuu Suomen ilmatilaan Virolahden lähellä",
-    "description": "Kaksi UAV:ta lensi Suomen ilmatilassa Virolahden lähellä 3. toukokuuta 2026 ennen siirtymistä Venäjälle. Tutkijat totesivat luvattomat ilmatilaan tulot.",
+    "headline": "Kaksi droonia saapui Suomen ilmatilaan Virolahden lähellä",
+    "description": "Kaksi UAV:ta lensi Suomen ilmatilassa Virolahden lähellä 3. toukokuuta 2026 ennen siirtymistään Venäjälle. Tutkijat vahvistivat luvattomat ilmatilaan saapumiset.",
     "summary": [
-      "Rajavartiolaitos totesi, että kaksi UAV:ta lensi Suomen ilmatilassa Virolahden lähellä 3. toukokuuta 2026 ennen siirtymistään Venäjälle. Luvattomat ilmatilaan tulot täyttivät alueloukkauksen tunnusmerkistön; tutkinnassa ei havaittu aikomusta loukata Suomen ilmatilaa.",
-      "Tapahtuma säilyy yhtenä ryhmiteltynä merkintänä. Sen alkuperää ja mallia ei todeta tässä; aikomuksen puuttuminen ei kumoa vahvistettuja ilmatilaan tuloja."
+      "Suomen Rajavartiolaitos vahvisti, että kaksi UAV:ta lensi Suomen ilmatilassa Virolahden lähellä 3. toukokuuta 2026 ennen siirtymistään Venäjälle. Luvattomat ilmatilaan saapumiset täyttivät alueloukkauksen tunnusmerkistön; tutkinnassa ei todettu tarkoitusta loukata Suomen ilmatilaa.",
+      "Rajavartiolaitoksen tutkinnanjohtaja arvioi 5. toukokuuta, että molemmat droonit olivat hyvin todennäköisesti ukrainalaisia. Niiden mallia tai operaattoria ei ole selvitetty; alkuperäarvio ei ole lopullinen. Tapaus säilyy yhtenä koontimerkintänä."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Kolme droonia tulee Latviaan; kaksi putoaa, toinen vaurioittaa öljysäiliöitä Rēzeknessä",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Epäilty droonihälytys keskeyttää Helsingin lentoaseman toiminnan",
-    "description": "Epäillyt droonit Helsingin lähellä johtivat 15. toukokuuta 2026 sisälle jäämistä koskevaan varoitukseen ja pysäyttivät lentoaseman toiminnan. Ulkomaista alkuperää ei todistettu.",
+    "headline": "Drooniepäily keskeytti Helsingin lentoaseman toiminnan Suomessa",
+    "description": "Epäillyt droonit johtivat 15. toukokuuta kehotukseen pysyä sisätiloissa ja häiriöihin lentoasemalla. Suomi vahvisti, ettei sen alueelle tunkeuduttu.",
     "summary": [
-      "Epäilty droonitoiminta Helsingin seudulla Suomessa käynnisti 15. toukokuuta 2026 laajoja suojatoimia. Asukkaita varoitettiin pysymään sisällä, lentoaseman toiminta keskeytettiin ja hävittäjiä hälytettiin ilmaan. Sitä, kuinka monta droonia oli mukana ja minkä tyyppisiä, ei ole selvitetty.",
-      "Ulkomaista alkuperää ei ole todistettu, ja mahdollisten droonien reitti on tuntematon. Suomen viranomaiset arvioivat uhkaa, eivätkä he tuolloin antamassaan lausunnossa vahvistaneet suoraa sotilaallista uhkaa. Tapaus oli hälytys ja häiriö, ei vahvistettu hyökkäys.",
-      "Fyysisistä vahingoista ei ilmoitettu. Lentoaseman ylläpitäjä Finavia vahvistaa, että lentoliikenne oli keskeytettynä kello 04:00–07:00 paikallista aikaa ja jatkui sen jälkeen, ja päivän aikana oli viivästyksiä ja peruutuksia. Finavia ei kerro peruutusten kokonaismäärää eikä tunnista droonia."
+      "Epäilty droonitoiminta johti 15. toukokuuta 2026 varotoimena annettuun kehotukseen pysyä sisätiloissa Helsingin alueella ja keskeytti lentoaseman liikenteen.",
+      "Suomen hallitus vahvisti, etteivät droonit saapuneet Suomeen eikä sotilaallista voimaa käytetty. Droonien määrä ja alkuperä ovat edelleen selvittämättä.",
+      "Finavia vahvisti, että lentoliikenne oli keskeytetty klo 04:00–07:00 paikallista aikaa, minkä jälkeen se jatkui samana päivänä viivästyksin ja peruutuksin. Fyysisiä vahinkoja ei raportoitu."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Epäillyn ukrainalaisdroonin hylky löytyy Utenan läheltä Liettuasta",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Romanian viranomainen kertoo droonien osuneen kahteen muuhun alukseen Sulinan lähellä",
-    "description": "Romanian pelastusviranomaisten päällikön mukaan droonit osuivat 18. joulukuuta GMA SULTANiin ja QUEEN B II:een Sulinan lähellä. Romanian mukaan iskuista vastaa Venäjä.",
+    "headline": "Romanian viranomainen raportoi drooni-iskuista vielä kahteen alukseen Sulinan lähellä",
+    "description": "Romanian pelastusviranomaisen johtajan mukaan droonit iskivät GMA SULTANiin ja QUEEN B II:een Sulinan lähellä 18. joulukuuta. Romania pitää Venäjää iskujen tekijänä.",
     "summary": [
-      "Romanian pelastusviranomaisten päällikkö kuvasi kahta osumaa erilliseksi tapaukseksi ORIS SOFI -tapauksesta.",
-      "GMA SULTAN syttyi tuleen ja lähetti Mayday-hätäkutsun. QUEEN B II ei ilmoittanut loukkaantuneista eikä pyytänyt apua.",
-      "Romanian meripelastusviranomainen kertoi, että GMA SULTANin tulipalo oli sammutettu kello 21.39 paikallista aikaa ja koko miehistö jäi alukselle.",
-      "Romanian presidentti katsoi 19. joulukuuta Venäjän olevan iskujen takana ja viittasi lentoratoihin, joita ei julkaistu tarkastelluissa lähteissä."
+      "Romanian pelastusviranomaisen johtaja raportoi kahdesta iskusta ORIS SOFI -tapauksesta erillisenä tapahtumana.",
+      "GMA SULTAN syttyi tuleen ja lähetti Mayday-hätäkutsun. QUEEN B II ilmoitti, ettei kukaan ollut loukkaantunut, eikä pyytänyt apua.",
+      "Palo sammutettiin; paikallisen uutisoinnin mukaan viisi GMA SULTANin miehistön jäsentä siirtyi tilapäisesti SAR APOLLOlle ja palasi sitten, minkä jälkeen kaikki 16 olivat jälleen aluksella.",
+      "Romanian presidentti katsoi 19. joulukuuta Venäjän olevan iskujen takana ja viittasi lentoratoihin, joita ei ollut julkistettu tarkastetuissa lähteissä.",
+      "Merenkulkuviranomaisen alustavassa tiedotteessa QUEEN B II:n ilmoitettiin purjehtivan Kyproksen lipun alla, mutta IMO-numeroa ei annettu. Alusten seurantatiedot sijoittavat samannimisen kyproslaisen aluksen Meksikon ja Floridan väliselle matkalle ja samannimisen panamalaisen aluksen Sulinan lähelle. Tapaukseen liittyvän aluksen IMO-numero ja lippu ovat edelleen vahvistamatta."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Droonitoiminta Egeanmerellä · 17. joulukuuta 2026",
@@ -3022,13 +3023,13 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Suomi ampui tunnistamattoman lentävän kohteen alas Pyhäjärven lähellä",
-    "description": "Suomen viranomaiset vahvistivat ilmatilaan saapumisen ja alasampumisen 23. joulukuuta. Kohde saattoi olla drooni tai ohjus.",
+    "headline": "Suomi ampui alas tunnistamattoman ilmassa lentäneen kohteen Pyhäjärven lähellä",
+    "description": "Suomen viranomaiset vahvistivat 23. joulukuuta tapahtuneet ilmatilaan saapumisen ja alasampumisen. Kohde saattoi olla drooni tai ohjus.",
     "summary": [
-      "Suomen viranomaiset vahvistivat 23. joulukuuta kohteen saapuneen Suomen ilmatilaan Venäjältä ja tulleen ammutuksi alas Pyhäjärven lähellä Pohjois-Pohjanmaalla. Kohde saattoi olla drooni tai ohjus; sen käyttäjää ei tunneta.",
-      "Poliisi kertoi 24. joulukuuta Ylelle löytäneensä kohteen. Sisäministeriö kertoi harkinneensa vaaratiedotteen antamista, mutta tiedotetta ei annettu."
+      "Suomen viranomaiset vahvistivat Venäjältä Suomen ilmatilaan saapumisen ja alasampumisen Pyhäjärven lähellä Pohjois-Pohjanmaalla 23. joulukuuta. Kohde saattoi olla drooni tai ohjus; sen operaattori on tuntematon.",
+      "Poliisi paikansi kohteen 24. joulukuuta. Rajavartiolaitos aloitti tutkinnan; jäänteiden keräämistä ja analysointia suunniteltiin, eikä kohdetta ole vielä tunnistettu. Sisäministeriön mukaan vaaratiedotteen antamista harkittiin, mutta sitä ei annettu."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulceassa RO-Alert tunnistamattoman ilmamaalin havaitsemisen jälkeen",
@@ -3038,5 +3039,23 @@
       "Ministeriö ei vahvistanut, että kyseessä oli drooni, että kohde saapui Romanian ilmatilaan tai että siihen kohdistettiin aseellista torjuntaa."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulceaan RO-Alert kahden tunnistamattoman tutkahavainnon jälkeen",
+    "description": "Romania antoi 24. joulukuuta yhden RO-Alert-varoituksen Tulcean pohjois- ja itäosiin. Drooniksi tunnistaminen ja Romanian ilmatilaan saapuminen ovat vahvistamatta.",
+    "summary": [
+      "Romanian puolustusministeriö ilmoitti 24. joulukuuta kahdesta tutkahavainnosta Käärmesaaren lähellä sekä yhdestä RO-Alert-varoituksesta Tulcean pohjois- ja itäosiin.",
+      "Varoitus päättyi samana iltana. Drooniksi tunnistamista, Romanian ilmatilaan saapumista tai aseellista puuttumista ei ole vahvistettu. Tämä on yksi varoitustapaus, erillinen 23. joulukuuta tapahtuneesta."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "UAV-toimintaa Egeanmerellä · 23. joulukuuta 2026",
+    "description": "HNDGS ilmoittaa 4 UAV:ta, 1 väitetyn kansallisen ilmatilan loukkauksen ja 6 erillistä Ateenan FIR-alueen rikkomusta.",
+    "summary": [
+      "Kreikan asevoimien päivätaulukossa 23. joulukuuta on 4 UAV:ta, 1 väitetty kansallisen ilmatilan loukkaus ja 6 erillistä Ateenan FIR-alueen rikkomusta. Aseellista yhteenottoa ei ilmoitettu.",
+      "Aiemmassa uutisoinnissa ilmoitettiin 5 FIR-rikkomusta; ensisijainen taulukko on määräävä. Päivittäiset luvut eivät ole riippumattomasti vahvistettuja hyökkäyksiä."
+    ],
+    "basis": "494f98434725b237"
   }
 }

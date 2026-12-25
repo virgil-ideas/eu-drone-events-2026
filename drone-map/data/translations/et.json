@@ -138,13 +138,13 @@
     "basis": "2b175fd9971ffd6a"
   },
   "E015": {
-    "headline": "Kaks drooni sisenevad Soome õhuruumi Virolahti lähedal",
-    "description": "Kaks UAV-d lendasid 3. mail 2026 Soome õhuruumis Virolahti lähedal, enne kui ületasid piiri Venemaale. Uurijad tuvastasid nende loata sisenemised.",
+    "headline": "Kaks drooni sisenesid Soome õhuruumi Virolahti lähistel",
+    "description": "Kaks UAV-d lendasid 3. mail 2026 Virolahti lähedal Soome õhuruumis enne Venemaale suundumist. Uurijad tegid kindlaks nende loata sisenemise.",
     "summary": [
-      "Soome piirivalve tuvastas, et kaks UAV-d lendasid 3. mail 2026 Soome õhuruumis Virolahti lähedal, enne kui ületasid piiri Venemaale. Loata sisenemised vastasid territoriaalse rikkumise tunnustele; uurimine ei leidnud kavatsust Soome õhuruumi rikkuda.",
-      "Juhtum jääb üheks rühmitatud kirjeks. Selle päritolu ja mudelit siin ei tuvastata; kavatsuse puudumine ei tühista kinnitatud sisenemisi."
+      "Soome piirivalve tegi kindlaks, et kaks UAV-d lendasid 3. mail 2026 Virolahti lähistel Soome õhuruumis enne Venemaale suundumist. Loata sisenemised vastasid territoriaalse rikkumise tunnustele; uurimisel ei tuvastatud kavatsust Soome õhuruumi rikkuda.",
+      "Soome piirivalve uurimisjuht hindas 5. mail, et mõlemad droonid olid väga tõenäoliselt Ukraina päritolu. Nende mudelit ja operaatorit ei ole kindlaks tehtud; päritoluhinnang ei ole lõplik. Juhtum jääb üheks koondkirjeks."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Kolm drooni sisenevad Lätti; kaks kukub alla, üks kahjustab Rēzekne naftamahuteid",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Kahtlustatav droonihäire peatab Helsingi lennujaama tegevuse Soomes",
-    "description": "15. mail 2026 tingisid kahtlustatavad droonid Helsingi lähedal Soomes hoiatuse jääda siseruumidesse ja peatasid lennujaama tegevuse. Nende välismaist päritolu ei tõestatud.",
+    "headline": "Droonikahtlus peatas Soome Helsingi lennujaama tegevuse",
+    "description": "15. mail tingisid kahtlustatavad droonid hoiatuse siseruumidesse jäämiseks ja lennujaama töö häired. Soome kinnitas, et selle territooriumile ei sisenetud.",
     "summary": [
-      "15. mail 2026 vallandas kahtlustatav droonitegevus Soome Helsingi suurlinnapiirkonnas ulatuslikud kaitsemeetmed. Elanikke hoiatati jääma siseruumidesse, lennujaama tegevus peatati ja õhku tõsteti hävitajad. Mitu drooni oli kaasatud ja mis tüüpi need olid, on lahendamata.",
-      "Välismaist päritolu ei ole tõestatud ning mis tahes droonide teekond on teadmata. Soome ametiasutused hindasid ohtu ning nende toonane avaldus ei kinnitanud otsest sõjalist ohtu. Episood oli häire ja töökatkestus, mitte kinnitatud rünnak.",
-      "Füüsilist kahju ei teatatud. Lennujaama käitaja Finavia kinnitab, et lennuliiklus oli peatatud kohaliku aja järgi kella 04:00–07:00 ja seejärel taastati, kuid sel päeval esines hilinemisi ja tühistamisi. Finavia ei esita tühistamiste koguarvu ega tuvasta drooni."
+      "15. mail 2026 tingis kahtlustatav droonide tegevus ettevaatusabinõuna hoiatuse jääda Helsingi piirkonnas siseruumidesse ja katkestas lennujaama liikluse.",
+      "Soome valitsus kinnitas, et droonid ei sisenenud Soome ja sõjalist jõudu ei kasutatud. Droonide arv ja päritolu on endiselt teadmata.",
+      "Finavia kinnitas, et lennuliiklus oli peatatud kohaliku aja järgi 04:00–07:00 ning jätkus samal päeval hilinemiste ja tühistamistega. Füüsilistest kahjustustest ei teatatud."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Kahtlustatava Ukraina drooni rusud leiti Utena lähedalt Leedus",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumeenia ametnik teatas droonitabamustest veel kahel laeval Sulina lähistel",
-    "description": "Rumeenia päästejuhi sõnul tabasid droonid 18. detsembril Sulina lähistel laevu GMA SULTAN ja QUEEN B II. Rumeenia omistab tabamused Venemaale.",
+    "headline": "Rumeenia ametnik teatas droonirünnakutest veel kahe laeva vastu Sulina lähistel",
+    "description": "Rumeenia päästejuhi sõnul tabasid droonid 18. detsembril Sulina lähistel laevu GMA SULTAN ja QUEEN B II. Rumeenia omistab rünnakud Venemaale.",
     "summary": [
-      "Rumeenia päästejuht käsitles kaht tabamust ORIS SOFI juhtumist eraldiseisva sündmusena.",
-      "GMA SULTAN süttis ja saatis Mayday hädakutsungi. QUEEN B II teatas, et vigastatuid ei ole, ega palunud abi.",
-      "Rumeenia merepäästeteenistus teatas, et tulekahju GMA SULTANil oli kustutatud kell 21.39 kohaliku aja järgi ja kogu meeskond jäi pardale.",
-      "19. detsembril omistas Rumeenia president tabamused Venemaale, viidates lennutrajektooridele, mida vaadatud allikates ei avaldatud."
+      "Rumeenia päästejuht teatas kahest rünnakust kui ORIS SOFI juhtumist eraldiseisvast episoodist.",
+      "GMA SULTAN süttis ja saatis Mayday-hädakutsungi. QUEEN B II teatas, et vigastatuid ei ole, ega palunud abi.",
+      "Tulekahju kustutati; kohaliku meedia andmetel viidi viis GMA SULTANi meeskonnaliiget ajutiselt SAR APOLLO pardale ja nad naasid seejärel, nii et kõik 16 olid taas pardal.",
+      "19. detsembril omistas Rumeenia president rünnakud Venemaale, viidates lennutrajektooridele, mida läbi vaadatud allikates ei olnud avalikustatud.",
+      "Mereameti esialgne avaldus nimetas QUEEN B II lipuriigiks Küprost, kuid ei esitanud IMO-numbrit. Laevade jälgimisandmed näitavad, et samanimeline Küprose laev oli Mehhiko ja Florida vahelisel reisil ning samanimeline Panama laev Sulina lähistel. Juhtumiga seotud laeva IMO-number ja lipuriik on endiselt kinnitamata."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Droonitegevus Egeuse merel · 17. detsember 2026",
@@ -3022,13 +3023,13 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Soome tulistas Pyhäjärvi lähedal alla tuvastamata lennuobjekti",
-    "description": "Soome ametivõimud kinnitasid 23. detsembril õhuruumi sisenemist ja allatulistamist. Objekt võis olla droon või rakett.",
+    "headline": "Soome tulistas Pyhäjärvi lähistel alla tuvastamata õhuobjekti",
+    "description": "Soome ametiasutused kinnitasid 23. detsembril õhuruumi sisenemise ja allatulistamise. Objekt võis olla droon või rakett.",
     "summary": [
-      "Soome ametivõimud kinnitasid 23. detsembril Venemaalt Soome õhuruumi sisenemist ja objekti allatulistamist Pyhäjärvi lähedal Põhja-Pohjanmaal. Objekt võis olla droon või rakett; selle käitaja ei ole teada.",
-      "24. detsembril ütles politsei Ylele, et objekt on leitud. Siseministeerium teatas, et kaalus avaliku ohuteate väljastamist, kuid ei teinud seda."
+      "Soome ametiasutused kinnitasid 23. detsembril Venemaalt õhuruumi sisenemise ja allatulistamise Pyhäjärvi lähistel Põhja-Pohjanmaal. Objekt võis olla droon või rakett; selle operaator on teadmata.",
+      "Politsei leidis objekti 24. detsembril. Piirivalve alustas uurimist; rusude kogumine ja analüüs olid kavandatud ning tuvastamine on veel pooleli. Siseministeeriumi sõnul kaaluti avaliku ohuteate väljastamist, kuid seda ei tehtud."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulcea sai RO-Alerti pärast tuvastamata õhusihtmärgi avastamist",
@@ -3038,5 +3039,23 @@
       "Ministeerium ei kinnitanud, et tegu oli drooniga, et see sisenes Rumeenia õhuruumi või et sihtmärgi vastu kasutati relvi."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea sai pärast kahte tuvastamata radarikontakti RO-Alerti",
+    "description": "Rumeenia edastas 24. detsembril ühe RO-Alerti Tulcea põhja- ja idaosale. Droonide tuvastamine ja Rumeenia õhuruumi sisenemine on kinnitamata.",
+    "summary": [
+      "24. detsembril teatas Rumeenia kaitseministeerium kahest radarikontaktist Maosaare lähedal ning ühest RO-Alertist Tulcea põhja- ja idaosale.",
+      "Hoiatus lõppes samal õhtul. Drooniks tuvastamist, Rumeenia õhuruumi sisenemist ega relvastatud sekkumist ei ole kindlaks tehtud. See on üks hoiatusjuhtum, mis on eraldi 23. detsembri juhtumist."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "UAV-de tegevus Egeuse merel · 23. detsember 2026",
+    "description": "HNDGS teatab 4 UAV-st, 1 väidetavast riikliku õhuruumi rikkumisest ja 6 eraldi Ateena FIR-i rikkumisest.",
+    "summary": [
+      "Kreeka sõjaväe päevatabelis on 23. detsembril kirjas 4 UAV-d, 1 väidetav riikliku õhuruumi rikkumine ja 6 eraldi Ateena FIR-i rikkumist. Relvastatud kokkupõrget ei ole märgitud.",
+      "Varasemates meediakajastustes märgiti 5 FIR-i rikkumist; ülimuslik on esmane tabel. Päevaandmed ei ole sõltumatult kinnitatud rünnakud."
+    ],
+    "basis": "494f98434725b237"
   }
 }

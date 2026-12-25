@@ -319,5 +319,20 @@
       "U640"
     ],
     "reviewedOn": "2026-12-24"
+  },
+  {
+    "id": "NA014",
+    "dateLabel": "24 December 2026",
+    "countries": "Cyprus (UK Sovereign Base Areas; no EU incursion established)",
+    "status": "Non-additive precautionary warning context",
+    "vehicle": "Unidentified object.",
+    "attribution": "British Forces Cyprus confirmed a warning at Akrotiri after detecting an unidentified object, subsequently no longer considered a threat to the base. Republic of Cyprus spokesperson said no threat to the Republic.",
+    "uncertainty": "Object type, origin and location not established; no confirmed incursion into EU national airspace. Dhekelia personnel also alerted, not another occurrence.",
+    "deduplication": "One UK base warning, separate from NA013 technical accident; not a mapped incursion or attack.",
+    "sources": [
+      "U652",
+      "U653"
+    ],
+    "reviewedOn": "2026-12-25"
   }
 ]

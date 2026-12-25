@@ -139,12 +139,12 @@
   },
   "E015": {
     "headline": "Två drönare flyger in i finskt luftrum nära Virolahti",
-    "description": "Två UAV flög i finskt luftrum nära Virolahti den 3 maj 2026 innan de flög över till Ryssland. Utredarna fastställde att inflygningarna var otillåtna.",
+    "description": "Två UAV:er flög i finskt luftrum nära Virolahti den 3 maj 2026 innan de korsade gränsen till Ryssland. Utredarna fastställde att intrången var obehöriga.",
     "summary": [
-      "Den finska gränsbevakningen fastställde att två UAV flög i finskt luftrum nära Virolahti den 3 maj 2026 innan de flög över till Ryssland. De otillåtna inflygningarna uppfyllde rekvisiten för territorialkränkning; utredningen fann ingen avsikt att kränka finskt luftrum.",
-      "Händelsen kvarstår som en grupperad registrering. Dess ursprung och modell fastställs inte här; avsaknaden av avsikt upphäver inte de bekräftade inflygningarna."
+      "Finlands gränsbevakningsväsende fastställde att två UAV:er flög i finskt luftrum nära Virolahti den 3 maj 2026 innan de korsade gränsen till Ryssland. De obehöriga intrången uppfyllde rekvisiten för en territoriell kränkning; utredningen fann ingen avsikt att kränka finskt luftrum.",
+      "Chefen för gränsbevakningsväsendets utredning bedömde den 5 maj att båda drönarna mycket sannolikt var ukrainska. Deras modell och operatör är inte fastställda; ursprungsbedömningen är inte slutgiltig. Händelsen förblir en samlad registrering."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Tre drönare flyger in i Lettland; två störtar, en skadar oljecisterner i Rēzekne",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Misstänkt drönarlarm stoppar verksamheten på Helsingfors flygplats i Finland",
-    "description": "Den 15 maj 2026 ledde misstänkta drönare nära Helsingfors i Finland till en varning om att hålla sig inomhus och stoppade flygplatsverksamheten. Deras utländska ursprung bevisades inte.",
+    "headline": "Misstänkt drönaraktivitet stoppar flygplatstrafik i Helsingfors i Finland",
+    "description": "Den 15 maj ledde misstänkta drönare till en uppmaning att stanna inomhus och störningar på flygplatsen. Finland bekräftade att inget territoriellt intrång skedde.",
     "summary": [
-      "Den 15 maj 2026 utlöste misstänkt drönaraktivitet i huvudstadsregionen Helsingfors i Finland omfattande skyddsåtgärder. Invånare uppmanades att hålla sig inomhus, verksamheten på flygplatsen stoppades och stridsflygplan skickades upp. Hur många drönare som var inblandade, och av vilken typ, har inte klarlagts.",
-      "Utländskt ursprung har inte bevisats, och eventuella drönares färdväg är okänd. Finska myndigheter bedömde hotet, och deras uttalande vid den tidpunkten bekräftade inte något direkt militärt hot. Händelsen var ett larm och en störning, inte ett bekräftat angrepp.",
-      "Ingen fysisk skada rapporterades. Flygplatsoperatören Finavia bekräftar att flygtrafiken stoppades mellan klockan 04:00 och 07:00 lokal tid och därefter återupptogs, med förseningar och inställda flygningar den dagen. Operatören anger inget totalt antal inställda flygningar och identifierar ingen drönare."
+      "Den 15 maj 2026 föranledde misstänkt drönaraktivitet en uppmaning att stanna inomhus i Helsingforsområdet som försiktighetsåtgärd och avbröt flygplatstrafiken.",
+      "Finlands regering bekräftade att drönarna inte kom in i Finland och att militärt våld inte användes. Antalet drönare och deras ursprung är fortsatt oklart.",
+      "Finavia bekräftade att flygtrafiken stoppades mellan 04:00 och 07:00 lokal tid och därefter återupptogs med förseningar och inställda flyg samma dag. Inga fysiska skador rapporterades."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Vrakdelar av misstänkt ukrainsk drönare hittade nära Utena i Litauen",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumänsk tjänsteman uppger att drönare träffat ytterligare två fartyg nära Sulina",
-    "description": "Rumäniens räddningschef sade att drönare träffade GMA SULTAN och QUEEN B II nära Sulina den 18 december. Rumänien tillskriver Ryssland attackerna.",
+    "headline": "Rumänsk tjänsteman rapporterar drönarangrepp mot ytterligare två fartyg nära Sulina",
+    "description": "Rumäniens räddningschef uppgav att drönare träffade GMA SULTAN och QUEEN B II nära Sulina den 18 december. Rumänien tillskriver angreppen Ryssland.",
     "summary": [
-      "Rumäniens räddningschef beskrev de två träffarna som en separat händelse från incidenten med ORIS SOFI.",
-      "En brand bröt ut på GMA SULTAN och fartyget sände ett Mayday-anrop. QUEEN B II rapporterade inga skadade och begärde ingen hjälp.",
-      "Den rumänska sjöräddningsmyndigheten uppgav att branden på GMA SULTAN var släckt kl. 21.39 lokal tid och att hela besättningen stannade ombord.",
-      "Den 19 december tillskrev Rumäniens president Ryssland attackerna och hänvisade till flygspår som inte offentliggjorts i de granskade källorna."
+      "Rumäniens räddningschef rapporterade de två angreppen som en separat händelse från incidenten med ORIS SOFI.",
+      "GMA SULTAN började brinna och sände ett Mayday-nödanrop. QUEEN B II rapporterade inga skadade och begärde inte hjälp.",
+      "Branden släcktes; enligt lokal rapportering fördes fem av GMA SULTAN:s besättningsmedlemmar tillfälligt över till SAR APOLLO och återvände sedan, så att alla 16 åter var ombord.",
+      "Den 19 december tillskrev Rumäniens president angreppen Ryssland och hänvisade till flygspår som inte offentliggjorts i de granskade källorna.",
+      "Den rumänska sjöfartsmyndighetens preliminära meddelande angav cypriotisk flagg för QUEEN B II men inget IMO-nummer. Fartygsspårningsdata placerar det cypriotiska fartyget med samma namn på en resa mellan Mexiko och Florida och ett panamanskt fartyg med samma namn nära Sulina. Det drabbade fartygets IMO-nummer och flagg förblir obekräftade."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Drönaraktivitet i Egeiska havet · 17 december 2026",
@@ -3023,12 +3024,12 @@
   },
   "N277": {
     "headline": "Finland skjuter ned oidentifierat flygande föremål nära Pyhäjärvi",
-    "description": "Finländska myndigheter bekräftade ett intrång i luftrummet och en nedskjutning den 23 december. Föremålet kan ha varit en drönare eller robot.",
+    "description": "Finska myndigheter bekräftade ett intrång i luftrummet och en nedskjutning den 23 december. Föremålet kan ha varit en drönare eller robot.",
     "summary": [
-      "Finländska myndigheter bekräftade den 23 december ett intrång i luftrummet från Ryssland och en nedskjutning nära Pyhäjärvi i Norra Österbotten. Föremålet kan ha varit en drönare eller robot; operatören är okänd.",
-      "Den 24 december berättade polisen för Yle att föremålet hade lokaliserats. Inrikesministeriet uppgav att det övervägde att utfärda ett offentligt varningsmeddelande men avstod."
+      "Finska myndigheter bekräftade ett intrång i luftrummet från Ryssland och en nedskjutning nära Pyhäjärvi i Norra Österbotten den 23 december. Föremålet kan ha varit en drönare eller robot; operatören är okänd.",
+      "Polisen lokaliserade föremålet den 24 december. Gränsbevakningsväsendet inledde en utredning; insamling och analys av vrakdelar var planerade och identifieringen återstår. Inrikesministeriet uppgav att det övervägde, men inte utfärdade, ett offentligt faromeddelande."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulcea får RO-Alert efter att ett oidentifierat luftmål upptäckts",
@@ -3038,5 +3039,23 @@
       "Ministeriet bekräftade varken att målet var en drönare, att det hade trängt in i rumänskt luftrum eller att det hade bekämpats."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea får RO-Alert efter två oidentifierade radarkontakter",
+    "description": "Den 24 december utfärdade Rumänien en RO-Alert för norra och östra Tulcea. Drönaridentitet och intrång i rumänskt luftrum är fortsatt obekräftade.",
+    "summary": [
+      "Den 24 december rapporterade Rumäniens försvarsministerium två radarkontakter nära Ormön och en RO-Alert för norra och östra Tulcea.",
+      "Varningen upphörde samma kväll. Identifiering som drönare, intrång i rumänskt luftrum eller väpnat ingripande har inte fastställts. Detta är en varningsepisod, skild från den 23 december."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "UAV-aktivitet i Egeiska havet · 23 december 2026",
+    "description": "HNDGS rapporterar 4 UAV:er, 1 påstådd kränkning av nationellt luftrum och 6 separata överträdelser i Atens FIR.",
+    "summary": [
+      "Den grekiska försvarsmaktens dagliga tabell anger 4 UAV:er, 1 påstådd kränkning av nationellt luftrum och 6 separata överträdelser i Atens FIR den 23 december. Inget väpnat ingripande angavs.",
+      "Tidigare medierapporter angav 5 FIR-överträdelser; primärtabellen har företräde. Dagens siffror är inte oberoende bekräftade angrepp."
+    ],
+    "basis": "494f98434725b237"
   }
 }

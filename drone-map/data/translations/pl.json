@@ -138,13 +138,13 @@
     "basis": "2b175fd9971ffd6a"
   },
   "E015": {
-    "headline": "Dwa drony wlatują w fińską przestrzeń powietrzną koło Virolahti",
-    "description": "Dwa bezzałogowe statki powietrzne (BSP) przeleciały w fińskiej przestrzeni powietrznej koło Virolahti 3 maja 2026 r., zanim przekroczyły granicę z Rosją. Śledczy ustalili ich nieuprawnione wloty.",
+    "headline": "Dwa drony wleciały w fińską przestrzeń powietrzną w pobliżu Virolahti",
+    "description": "Dwa bezzałogowce leciały w fińskiej przestrzeni powietrznej koło Virolahti 3 maja 2026 r., zanim wleciały do Rosji. Śledczy ustalili, że wlot był nieuprawniony.",
     "summary": [
-      "Fińska Straż Graniczna ustaliła, że dwa BSP przeleciały w fińskiej przestrzeni powietrznej koło Virolahti 3 maja 2026 r., zanim przekroczyły granicę z Rosją. Nieuprawnione wloty wyczerpały znamiona naruszenia terytorium; śledztwo nie wykazało zamiaru naruszenia fińskiej przestrzeni powietrznej.",
-      "Zdarzenie pozostaje jednym zgrupowanym wpisem. Jego pochodzenia i modelu tu nie ustalono; brak zamiaru nie unieważnia potwierdzonych wlotów."
+      "Fińska Straż Graniczna ustaliła, że 3 maja 2026 r. dwa bezzałogowce leciały w fińskiej przestrzeni powietrznej w pobliżu Virolahti, po czym wleciały do Rosji. Nieuprawnione wloty spełniały znamiona naruszenia terytorialnego; postępowanie nie wykazało zamiaru naruszenia fińskiej przestrzeni powietrznej.",
+      "Kierownik śledztwa fińskiej Straży Granicznej ocenił 5 maja, że oba drony z dużym prawdopodobieństwem były ukraińskie. Nie ustalono ich modelu ani operatora; ocena pochodzenia nie jest ostateczna. Incydent pozostaje jednym zbiorczym rekordem."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Trzy drony wlatują na Łotwę; dwa się rozbijają, jeden uszkadza zbiorniki z ropą w Rēzekne",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Alarm z powodu podejrzewanych dronów wstrzymuje działalność lotniska w Helsinkach w Finlandii",
-    "description": "15 maja 2026 r. podejrzewane drony w pobliżu Helsinek w Finlandii wywołały ostrzeżenie o pozostaniu w domach i wstrzymały działalność lotniska. Ich zagraniczne pochodzenie nie zostało udowodnione.",
+    "headline": "Alarm o podejrzewanej obecności dronów wstrzymał ruch na lotnisku w Helsinkach w Finlandii",
+    "description": "15 maja podejrzenie obecności dronów skutkowało zaleceniem pozostania w budynkach i zakłóceniem pracy lotniska. Finlandia potwierdziła brak wlotu na jej terytorium.",
     "summary": [
-      "15 maja 2026 r. podejrzewana aktywność dronów w aglomeracji helsińskiej w Finlandii uruchomiła szerokie środki ochronne. Mieszkańców ostrzeżono, by pozostali w domach, działalność lotniska wstrzymano, a myśliwce poderwano. Ile dronów było zaangażowanych i jakiego typu, nie rozstrzygnięto.",
-      "Zagraniczne pochodzenie nie zostało udowodnione, a trasa ewentualnych dronów jest nieznana. Fińskie władze oceniły zagrożenie, a ich ówczesne oświadczenie nie potwierdziło bezpośredniego zagrożenia wojskowego. Epizod był alarmem i zakłóceniem, a nie potwierdzonym atakiem.",
-      "Nie zgłoszono szkód fizycznych. Operator lotniska Finavia potwierdza, że ruch lotniczy był wstrzymany od 04:00 do 07:00 czasu lokalnego, a następnie wznowiony, z opóźnieniami i odwołanymi lotami tego dnia. Nie podaje łącznej liczby odwołanych lotów i nie identyfikuje drona."
+      "15 maja 2026 r. podejrzewana aktywność dronów doprowadziła do zapobiegawczego zalecenia pozostania w budynkach w rejonie Helsinek i przerwania ruchu lotniczego.",
+      "Rząd Finlandii potwierdził, że drony nie znalazły się na terytorium Finlandii i nie użyto siły zbrojnej. Liczba i pochodzenie dronów nadal są nieustalone.",
+      "Finavia potwierdziła, że ruch lotniczy był wstrzymany od 04:00 do 07:00 czasu lokalnego, a następnie wznowiony; tego dnia dochodziło do opóźnień i odwołań lotów. Nie zgłoszono uszczerbku na zdrowiu."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Szczątki podejrzewanego ukraińskiego drona znalezione w rejonie Utena na Litwie",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumuński urzędnik poinformował o trafieniu przez drony dwóch kolejnych statków koło Suliny",
-    "description": "Szef rumuńskich służb ratunkowych powiedział, że 18 grudnia drony trafiły w GMA SULTAN i QUEEN B II koło Suliny. Rumunia przypisuje ataki Rosji.",
+    "headline": "Rumuński przedstawiciel informuje o uderzeniach dronów w dwa kolejne statki koło Suliny",
+    "description": "Szef rumuńskich służb ratunkowych powiedział, że 18 grudnia drony uderzyły w GMA SULTAN i QUEEN B II koło Suliny. Rumunia przypisuje uderzenia Rosji.",
     "summary": [
-      "Szef rumuńskich służb ratunkowych opisał oba trafienia jako zdarzenie odrębne od incydentu z ORIS SOFI.",
-      "Na GMA SULTAN wybuchł pożar i statek nadał sygnał Mayday. QUEEN B II nie zgłosił rannych i nie poprosił o pomoc.",
-      "Rumuńska agencja ratownictwa morskiego podała, że pożar na GMA SULTAN ugaszono o 21:39 czasu miejscowego i że cała załoga pozostała na pokładzie.",
-      "19 grudnia prezydent Rumunii przypisał ataki Rosji, powołując się na trajektorie lotu, których nie ujawniono w sprawdzonych źródłach."
+      "Szef rumuńskich służb ratunkowych poinformował o dwóch uderzeniach jako o epizodzie odrębnym od incydentu z ORIS SOFI.",
+      "Na GMA SULTAN wybuchł pożar i nadano sygnał alarmowy Mayday. QUEEN B II nie zgłosił obrażeń ani nie poprosił o pomoc.",
+      "Pożar ugaszono; według lokalnych doniesień pięciu członków załogi GMA SULTAN tymczasowo przeniosło się na SAR APOLLO, a następnie powróciło, więc cała 16-osobowa załoga znów była na pokładzie.",
+      "19 grudnia prezydent Rumunii przypisał uderzenia Rosji, powołując się na tory lotu, których nie upubliczniono w przeanalizowanych źródłach.",
+      "Wstępny komunikat urzędu morskiego wskazywał cypryjską banderę QUEEN B II, ale nie podawał IMO. Według danych śledzenia statków cypryjska jednostka o tej nazwie odbywała rejs z Meksyku na Florydę, a panamska jednostka o tej samej nazwie znajdowała się koło Suliny. IMO i bandera statku uczestniczącego w incydencie nadal nie są potwierdzone."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Aktywność dronów nad Morzem Egejskim · 17 grudnia 2026 r.",
@@ -3023,12 +3024,12 @@
   },
   "N277": {
     "headline": "Finlandia zestrzeliła niezidentyfikowany obiekt powietrzny w pobliżu Pyhäjärvi",
-    "description": "Fińskie władze potwierdziły naruszenie przestrzeni powietrznej i zestrzelenie 23 grudnia. Obiekt mógł być dronem lub pociskiem rakietowym.",
+    "description": "Fińskie władze potwierdziły wlot w przestrzeń powietrzną i zestrzelenie 23 grudnia. Obiekt mógł być dronem lub pociskiem rakietowym.",
     "summary": [
-      "Fińskie władze potwierdziły, że 23 grudnia obiekt wleciał z Rosji do fińskiej przestrzeni powietrznej i został zestrzelony w pobliżu Pyhäjärvi w Ostrobotni Północnej. Obiekt mógł być dronem lub pociskiem rakietowym; jego operator pozostaje nieznany.",
-      "24 grudnia policja poinformowała Yle, że zlokalizowała obiekt. Ministerstwo Spraw Wewnętrznych poinformowało, że rozważało wydanie publicznego ostrzeżenia o zagrożeniu, lecz go nie wydało."
+      "Fińskie władze potwierdziły wlot w przestrzeń powietrzną od strony Rosji i zestrzelenie w pobliżu Pyhäjärvi w Ostrobotni Północnej 23 grudnia. Obiekt mógł być dronem lub pociskiem rakietowym; jego operator nie jest znany.",
+      "Policja zlokalizowała obiekt 24 grudnia. Straż Graniczna wszczęła śledztwo; zaplanowano zebranie i analizę szczątków, a identyfikacja nadal jest w toku. Ministerstwo Spraw Wewnętrznych podało, że rozważało, lecz nie wydało publicznego komunikatu o zagrożeniu."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulcza otrzymuje RO-Alert po wykryciu niezidentyfikowanego celu powietrznego",
@@ -3038,5 +3039,23 @@
       "Ministerstwo nie potwierdziło, że obiekt był dronem, że naruszył rumuńską przestrzeń powietrzną ani że użyto wobec niego uzbrojenia."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcza otrzymała RO-Alert po wykryciu dwóch niezidentyfikowanych kontaktów radarowych",
+    "description": "24 grudnia Rumunia wydała jeden RO-Alert dla północnej i wschodniej części Tulczy. Tożsamość dronów i wlot w rumuńską przestrzeń pozostają niepotwierdzone.",
+    "summary": [
+      "24 grudnia rumuńskie Ministerstwo Obrony poinformowało o dwóch kontaktach radarowych w pobliżu Wyspy Wężowej i jednym RO-Alert dla północnej i wschodniej części Tulczy.",
+      "Ostrzeżenie zakończyło się tego wieczoru. Nie ustalono tożsamości dronów, wlotu w rumuńską przestrzeń powietrzną ani użycia siły. To jeden epizod ostrzegawczy, odrębny od 23 grudnia."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "Aktywność bezzałogowców na Morzu Egejskim · 23 grudnia 2026 r.",
+    "description": "HNDGS podaje 4 bezzałogowce, 1 deklarowane naruszenie narodowej przestrzeni powietrznej i 6 odrębnych naruszeń FIR Ateny.",
+    "summary": [
+      "Dzienna tabela greckiego wojska na 23 grudnia podaje 4 bezzałogowce, 1 deklarowane naruszenie narodowej przestrzeni powietrznej i 6 odrębnych naruszeń FIR Ateny. Nie wymieniono użycia siły.",
+      "Wcześniejsze doniesienia prasowe podawały 5 naruszeń FIR; pierwszeństwo ma tabela źródłowa. Dane dzienne nie są niezależnie potwierdzonymi atakami."
+    ],
+    "basis": "494f98434725b237"
   }
 }

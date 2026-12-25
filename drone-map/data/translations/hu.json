@@ -138,13 +138,13 @@
     "basis": "2b175fd9971ffd6a"
   },
   "E015": {
-    "headline": "Két drón lép be a finn légtérbe Virolahti közelében",
-    "description": "Két UAV 2026. május 3-án a finn légtérben repült Virolahti közelében, mielőtt átrepült Oroszországba. Jogosulatlan belépésüket a nyomozók megállapították.",
+    "headline": "Két drón lépett be a finn légtérbe Virolahti közelében",
+    "description": "2026. május 3-án két pilóta nélküli légi jármű repült a finn légtérben Virolahti közelében, majd átrepültek Oroszországba. A nyomozók megállapították a jogosulatlan belépést.",
     "summary": [
-      "A finn határőrség megállapította, hogy két UAV repült a finn légtérben Virolahti közelében 2026. május 3-án, mielőtt átrepült Oroszországba. A jogosulatlan belépések megvalósították a területsértés tényállását; a vizsgálat nem talált szándékot a finn légtér megsértésére.",
-      "Az eset egyetlen csoportos bejegyzés marad. Eredetét és típusát itt nem állapítjuk meg; a szándék hiánya nem szünteti meg a megerősített belépéseket."
+      "A finn határőrség megállapította, hogy 2026. május 3-án két pilóta nélküli légi jármű repült a finn légtérben Virolahti közelében, majd átrepültek Oroszországba. A jogosulatlan belépések megvalósították a területi szuverenitás megsértésének tényállási elemeit; a nyomozás nem állapított meg szándékot a finn légtér megsértésére.",
+      "A finn határőrség nyomozásvezetője május 5-én mindkét drónt nagyon valószínűen ukrán eredetűnek ítélte. Típusukat és üzemeltetőjüket nem állapították meg; az eredet értékelése nem végleges. Az incidens egyetlen összevont bejegyzés marad."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Három drón lép be Lettországba; kettő lezuhan, az egyik olajtartályokat rongál meg Rēzeknében",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Feltételezett drónriasztás miatt szünetel a helsinki repülőtér működése Finnországban",
-    "description": "2026. május 15-én a finnországi Helsinki közelében feltételezett drónok miatt bent maradásra figyelmeztettek, és leállt a repülőtéri tevékenység. Külföldi eredetük nem bizonyított.",
+    "headline": "Feltételezett drónok miatti riasztás függesztette fel a finnországi helsinki repülőtér forgalmát",
+    "description": "Május 15-én feltételezett drónok miatt beltérben maradásra figyelmeztettek, és fennakadás volt a repülőtéren. Finnország megerősítette, hogy nem történt behatolás.",
     "summary": [
-      "2026. május 15-én a finnországi Helsinki nagyvárosi térségében feltételezett drónműködés széles körű védelmi intézkedéseket váltott ki. A lakosokat figyelmeztették, hogy maradjanak bent, a repülőtér működését felfüggesztették, vadászgépek szálltak fel. Hogy hány drón volt érintett, és milyen típusú, nem tisztázott.",
-      "A külföldi eredet nem bizonyított, az esetleges drónok útvonala ismeretlen. A finn hatóságok értékelték a fenyegetést, és az akkori nyilatkozatuk nem erősített meg közvetlen katonai fenyegetést. Az eset riasztás és fennakadás volt, nem megerősített támadás.",
-      "Fizikai kárról nem számoltak be. A repülőteret üzemeltető Finavia megerősíti, hogy a légi forgalmat helyi idő szerint 04:00 és 07:00 között felfüggesztették, majd újraindították, aznap késésekkel és járattörlésekkel. A törölt járatok összesített számát nem közli, és drónt nem azonosít."
+      "2026. május 15-én feltételezett dróntevékenység miatt elővigyázatosságból zárt térben maradásra figyelmeztettek Helsinki térségében, és megszakadt a repülőtér forgalma.",
+      "A finn kormány megerősítette, hogy a drónok nem léptek be Finnország területére, és nem alkalmaztak katonai erőt. A drónok száma és eredete továbbra sem tisztázott.",
+      "A Finavia megerősítette, hogy helyi idő szerint 04:00 és 07:00 között a légi forgalmat felfüggesztették, majd újraindították; aznap késések és járattörlések voltak. Fizikai sérülésről nem érkezett jelentés."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Feltételezetten ukrán drón roncsát találták meg a litvániai Utena közelében",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Román tisztviselő szerint újabb két hajót ért dróntalálat Sulina közelében",
-    "description": "A román katasztrófavédelem vezetője szerint december 18-án drónok találták el a GMA SULTAN és a QUEEN B II hajót Sulina közelében. Románia Oroszországnak tulajdonítja a támadásokat.",
+    "headline": "Román tisztviselő két további hajó elleni dróncsapásról számolt be Sulinánál",
+    "description": "A román katasztrófavédelem vezetője szerint december 18-án drónok csaptak le a GMA SULTAN és a QUEEN B II hajókra Sulinánál. Románia Oroszországnak tulajdonítja a csapásokat.",
     "summary": [
-      "A román katasztrófavédelem vezetője szerint a két találat az ORIS SOFI esetétől különálló esemény volt.",
-      "A GMA SULTAN kigyulladt és Mayday vészjelzést adott le. A QUEEN B II nem jelentett sérülteket és nem kért segítséget.",
-      "A román tengeri mentőszolgálat közölte, hogy a GMA SULTAN fedélzetén a tüzet helyi idő szerint 21:39-re eloltották, és a teljes legénység a fedélzeten maradt.",
-      "December 19-én Románia elnöke Oroszországnak tulajdonította a támadásokat, olyan repülési pályákra hivatkozva, amelyeket az áttekintett forrásokban nem hoztak nyilvánosságra."
+      "A román katasztrófavédelem vezetője a két csapást az ORIS SOFI incidensétől különálló eseményként jelentette.",
+      "A GMA SULTAN kigyulladt és Mayday vészjelzést adott le. A QUEEN B II nem jelentett sérüléseket, és nem kért segítséget.",
+      "A tüzet eloltották; helyi beszámolók szerint a GMA SULTAN öt tengerésze átmenetileg átszállt a SAR APOLLO fedélzetére, majd visszatért, így mind a 16 tengerész újra a hajón volt.",
+      "December 19-én Románia elnöke Oroszországnak tulajdonította a csapásokat, az áttekintett forrásokban nyilvánosságra nem hozott repülési nyomvonalakra hivatkozva.",
+      "A tengerészeti hatóság előzetes közleménye ciprusi lobogót adott meg a QUEEN B II hajóra, IMO-számot azonban nem. A hajókövetési adatok a ciprusi névrokont Mexikó–Florida útvonalra, egy panamai névrokont pedig Sulina közelébe helyezik. Az incidensben szereplő hajó IMO-száma és lobogója továbbra sem megerősített."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Dróntevékenység az Égei-tengeren · 2026. december 17.",
@@ -3023,12 +3024,12 @@
   },
   "N277": {
     "headline": "Finnország azonosítatlan légi objektumot lőtt le Pyhäjärvi közelében",
-    "description": "A finn hatóságok megerősítették, hogy december 23-án egy objektum belépett a légtérbe, majd lelőtték. Az objektum drón vagy rakéta lehetett.",
+    "description": "A finn hatóságok megerősítették a légtérbe való belépést és a lelövést december 23-án. Az objektum drón vagy rakéta lehetett.",
     "summary": [
-      "A finn hatóságok megerősítették, hogy december 23-án egy objektum Oroszország felől belépett a légtérbe, majd az Észak-Pohjanmaa régióban található Pyhäjärvi közelében lelőtték. Drón vagy rakéta lehetett; üzemeltetője ismeretlen.",
-      "December 24-én a rendőrség közölte a Yle-lel, hogy megtalálták az objektumot. A belügyminisztérium közölte, hogy fontolóra vette a lakossági veszélyjelzés kiadását, de nem adott ki ilyet."
+      "A finn hatóságok megerősítették az Oroszország felől történt légtérbehatolást és az észak-pohjanmaai Pyhäjärvi közelében történt lelövést december 23-án. Az objektum drón vagy rakéta lehetett; üzemeltetője ismeretlen.",
+      "A rendőrség december 24-én megtalálta az objektumot. A határőrség vizsgálatot indított; a roncsok begyűjtését és elemzését tervezték, az azonosítás még folyamatban van. A belügyminisztérium közölte, hogy mérlegelte, de nem adott ki lakossági veszélyjelzést."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulcea RO-Alert figyelmeztetést kapott egy azonosítatlan légi cél észlelése után",
@@ -3038,5 +3039,23 @@
       "A minisztérium nem erősítette meg, hogy drónról volt szó, hogy az objektum belépett a román légtérbe, vagy hogy fegyveresen felléptek ellene."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea RO-Alert riasztást kapott két azonosítatlan radarjel után",
+    "description": "December 24-én Románia egy RO-Alert riasztást adott ki Tulcea északi és keleti részére. A drónok azonosítása és a román légtérbe lépés továbbra sem megerősített.",
+    "summary": [
+      "December 24-én a román védelmi minisztérium két radarjelet jelentett a Kígyó-sziget közelében, valamint egy RO-Alert riasztást Tulcea északi és keleti részére.",
+      "A riasztás aznap este véget ért. Drón azonosítását, a román légtérbe való belépést vagy fegyveres fellépést nem állapítottak meg. Ez egyetlen riasztási esemény, amely különbözik a december 23-itól."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "Pilóta nélküli légi járművek tevékenysége az Égei-tengeren · 2026. december 23.",
+    "description": "A HNDGS 4 pilóta nélküli légi járműről, 1 jelentett nemzeti légtérsértésről és 6 külön athéni FIR-szabálysértésről számolt be.",
+    "summary": [
+      "A görög haderő napi táblázata december 23-án 4 pilóta nélküli légi járművet, 1 jelentett nemzeti légtérsértést és 6 külön athéni FIR-szabálysértést sorol fel. Fegyveres összecsapást nem tüntettek fel.",
+      "Korábbi sajtóbeszámolók 5 FIR-szabálysértést közöltek; az elsődleges táblázat élvez elsőbbséget. A napi adatok nem függetlenül megerősített támadások."
+    ],
+    "basis": "494f98434725b237"
   }
 }

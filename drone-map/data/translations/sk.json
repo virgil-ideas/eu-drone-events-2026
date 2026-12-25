@@ -139,12 +139,12 @@
   },
   "E015": {
     "headline": "Dva drony vstúpili do fínskeho vzdušného priestoru pri Virolahti",
-    "description": "Dva UAV preleteli 3. mája 2026 fínskym vzdušným priestorom pri Virolahti, než prešli do Ruska. Vyšetrovatelia preukázali ich neoprávnené vstupy.",
+    "description": "Dva bezpilotné lietadlá leteli 3. mája 2026 vo fínskom vzdušnom priestore pri Virolahti a potom preleteli do Ruska. Vyšetrovatelia potvrdili ich neoprávnené vstupy.",
     "summary": [
-      "Fínska pohraničná stráž preukázala, že dva UAV preleteli 3. mája 2026 fínskym vzdušným priestorom pri Virolahti, než prešli do Ruska. Neoprávnené vstupy napĺňali znaky porušenia územia; vyšetrovanie nezistilo úmysel porušiť fínsky vzdušný priestor.",
-      "Udalosť zostáva jedným zoskupeným záznamom. Jej pôvod a model tu nie sú stanovené; absencia úmyslu potvrdené vstupy neruší."
+      "Fínska pohraničná stráž zistila, že 3. mája 2026 dva bezpilotné lietadlá leteli vo fínskom vzdušnom priestore pri Virolahti a potom preleteli do Ruska. Neoprávnené vstupy naplnili znaky narušenia územnej zvrchovanosti; vyšetrovanie nezistilo úmysel narušiť fínsky vzdušný priestor.",
+      "Vedúci vyšetrovania fínskej pohraničnej stráže 5. mája vyhodnotil oba drony ako veľmi pravdepodobne ukrajinské. Ich model a prevádzkovateľ neboli zistení; posúdenie pôvodu nie je definitívne. Incident zostáva jedným súhrnným záznamom."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Tri drony vstúpili do Lotyšska; dva spadli, jeden poškodil ropné nádrže v Rēzekne",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Poplach pre podozrivý dron pozastavil činnosť letiska v Helsinkách vo Fínsku",
-    "description": "Dňa 15. mája 2026 podozrivé drony pri Helsinkách vo Fínsku vyvolali výzvu zostať doma a zastavili činnosť letiska. Ich zahraničný pôvod nebol preukázaný.",
+    "headline": "Varovanie pred možnými dronmi prerušilo prevádzku letiska v Helsinkách vo Fínsku",
+    "description": "Dňa 15. mája viedlo podozrenie na drony k výzve zostať vnútri a k narušeniu prevádzky letiska. Fínsko potvrdilo, že na jeho územie nevstúpili.",
     "summary": [
-      "Dňa 15. mája 2026 podozrivá činnosť dronov v helsinskej metropolitnej oblasti vo Fínsku vyvolala rozsiahle ochranné opatrenia. Obyvateľov varovali, aby zostali doma, činnosť na letisku bola pozastavená a boli zdvihnuté stíhačky. Koľko dronov sa na tom podieľalo a akého typu, nebolo objasnené.",
-      "Zahraničný pôvod nebol preukázaný a trasa prípadných dronov je neznáma. Fínske orgány hodnotili hrozbu a ich vtedajšie vyhlásenie priamu vojenskú hrozbu nepotvrdilo. Išlo o poplach a narušenie prevádzky, nie o potvrdený útok.",
-      "Nebola hlásená žiadna fyzická ujma. Prevádzkovateľ letiska Finavia potvrdzuje, že letecká prevádzka bola pozastavená od 04:00 do 07:00 miestneho času a potom obnovená, pričom v ten deň dochádzalo k meškaniam a zrušeným letom. Neuvádza celkový počet zrušených letov a neidentifikuje žiadny dron."
+      "Dňa 15. mája 2026 viedla podozrivá aktivita dronov k preventívnej výzve zostať vnútri budov v oblasti Helsínk a prerušila leteckú dopravu.",
+      "Fínska vláda potvrdila, že drony nevstúpili na územie Fínska a vojenská sila nebola použitá. Počet a pôvod dronov zostávajú nejasné.",
+      "Finavia potvrdila, že letecká doprava bola prerušená od 04:00 do 07:00 miestneho času a potom obnovená, pričom v ten deň došlo k meškaniam a rušeniu letov. Nebola hlásená žiadna fyzická ujma."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Trosky podozrivého ukrajinského dronu nájdené pri Utene v Litve",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumunský predstaviteľ oznámil zásahy dronov na ďalších dvoch lodiach pri Suline",
-    "description": "Šéf rumunských záchranných služieb uviedol, že 18. decembra pri Suline drony zasiahli GMA SULTAN a QUEEN B II. Rumunsko pripisuje útoky Rusku.",
+    "headline": "Rumunský predstaviteľ hlási zásahy dronov do ďalších dvoch lodí pri Suline",
+    "description": "Šéf rumunských záchranných zložiek uviedol, že drony 18. decembra zasiahli lode GMA SULTAN a QUEEN B II pri Suline. Rumunsko pripisuje zásahy Rusku.",
     "summary": [
-      "Šéf rumunských záchranných služieb opísal oba zásahy ako udalosť oddelenú od incidentu s ORIS SOFI.",
-      "Na GMA SULTAN vypukol požiar a loď vyslala signál Mayday. QUEEN B II nehlásila zranených ani nepožiadala o pomoc.",
-      "Rumunská námorná záchranná služba uviedla, že požiar na GMA SULTAN bol uhasený o 21:39 miestneho času a celá posádka zostala na palube.",
-      "Rumunský prezident 19. decembra pripísal útoky Rusku a odvolal sa na letové dráhy nezverejnené v preverovaných zdrojoch."
+      "Šéf rumunských záchranných zložiek ohlásil dva zásahy ako epizódu oddelenú od incidentu lode ORIS SOFI.",
+      "Na lodi GMA SULTAN vypukol požiar a vyslala núdzový signál Mayday. QUEEN B II nehlásila zranenia ani nepožiadala o pomoc.",
+      "Požiar bol uhasený; podľa miestnych médií päť členov posádky GMA SULTAN dočasne prešlo na SAR APOLLO a potom sa vrátilo, takže všetkých 16 bolo opäť na palube.",
+      "Dňa 19. decembra rumunský prezident pripísal zásahy Rusku s odvolaním sa na letové dráhy, ktoré v preskúmaných zdrojoch neboli zverejnené.",
+      "Predbežné vyhlásenie námorného úradu uviedlo pri QUEEN B II cyperskú vlajku, ale nie číslo IMO. Údaje o sledovaní lodí umiestňujú cyperskú loď rovnakého mena na plavbu Mexiko–Florida a panamskú loď rovnakého mena blízko Suliny. Číslo IMO a vlajka lode z incidentu zostávajú nepotvrdené."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Aktivita dronov v Egejskom mori · 17. decembra 2026",
@@ -3023,12 +3024,12 @@
   },
   "N277": {
     "headline": "Fínsko zostrelilo neidentifikovaný vzdušný objekt pri Pyhäjärvi",
-    "description": "Fínske úrady potvrdili vstup do vzdušného priestoru a zostrelenie objektu 23. decembra. Mohlo ísť o dron alebo raketu.",
+    "description": "Fínske úrady potvrdili vstup do vzdušného priestoru a zostrelenie 23. decembra. Mohlo ísť o dron alebo raketu.",
     "summary": [
-      "Fínske úrady potvrdili, že 23. decembra objekt vstúpil do vzdušného priestoru z Ruska a bol zostrelený pri Pyhäjärvi v Severnej Ostrobotnii. Mohlo ísť o dron alebo raketu; jeho prevádzkovateľ nie je známy.",
-      "Polícia 24. decembra pre Yle uviedla, že objekt našla. Ministerstvo vnútra uviedlo, že zvažovalo vydanie verejnej výstrahy pred nebezpečenstvom, ale nevydalo ju."
+      "Fínske úrady potvrdili vstup do vzdušného priestoru z Ruska a zostrelenie pri Pyhäjärvi v Severnej Pohjanmaa 23. decembra. Mohlo ísť o dron alebo raketu; prevádzkovateľ nie je známy.",
+      "Polícia objekt lokalizovala 24. decembra. Pohraničná stráž začala vyšetrovanie; plánoval sa zber a analýza trosiek a identifikácia ešte nebola ukončená. Ministerstvo vnútra uviedlo, že zvažovalo, no nevydalo verejné varovanie pred nebezpečenstvom."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulcea dostala výstrahu RO-Alert po zistení neidentifikovaného vzdušného cieľa",
@@ -3038,5 +3039,23 @@
       "Ministerstvo nepotvrdilo, že išlo o dron, že objekt vstúpil do rumunského vzdušného priestoru alebo že proti nemu ozbrojene zasiahli."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea dostala RO-Alert po dvoch neidentifikovaných radarových kontaktoch",
+    "description": "Dňa 24. decembra Rumunsko vydalo jedno RO-Alert pre severnú a východnú časť Tulcey. Identita dronov a vstup do rumunského vzdušného priestoru zostávajú nepotvrdené.",
+    "summary": [
+      "Dňa 24. decembra rumunské ministerstvo obrany oznámilo dva radarové kontakty pri Haďom ostrove a jedno RO-Alert pre severnú a východnú časť Tulcey.",
+      "Varovanie skončilo v ten večer. Nebola potvrdená identifikácia dronov, vstup do rumunského vzdušného priestoru ani ozbrojený zásah. Ide o jednu varovnú epizódu, oddelenú od 23. decembra."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "Aktivita bezpilotných lietadiel v Egejskom mori · 23. decembra 2026",
+    "description": "HNDGS hlási 4 bezpilotné lietadlá, 1 uvádzané narušenie národného vzdušného priestoru a 6 samostatných porušení aténskej FIR.",
+    "summary": [
+      "Denná tabuľka gréckej armády uvádza 4 bezpilotné lietadlá, 1 uvádzané narušenie národného vzdušného priestoru a 6 samostatných porušení aténskej FIR dňa 23. decembra. Žiaden ozbrojený zásah nebol uvedený.",
+      "Skoršie správy médií uvádzali 5 porušení FIR; prednosť má primárna tabuľka. Denné údaje nie sú nezávisle potvrdenými útokmi."
+    ],
+    "basis": "494f98434725b237"
   }
 }

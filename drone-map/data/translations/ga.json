@@ -138,13 +138,13 @@
     "basis": "2b175fd9971ffd6a"
   },
   "E015": {
-    "headline": "Téann dhá dhrón isteach i spás aeir na Fionlainne in aice le Virolahti",
-    "description": "D’eitil dhá UAV i spás aeir na Fionlainne in aice le Virolahti an 3 Bealtaine 2026 sular thrasnaigh siad isteach sa Rúis. Bhunaigh imscrúdaitheoirí a n-iontrálacha gan údarás.",
+    "headline": "Téann dhá dhrón isteach in aerspás na Fionlainne gar do Virolahti",
+    "description": "D'eitil dhá UAV in aerspás na Fionlainne gar do Virolahti an 3 Bealtaine 2026 sular thrasnaigh siad isteach sa Rúis. Dheimhnigh imscrúdaitheoirí an dá iontráil neamhúdaraithe.",
     "summary": [
-      "Bhunaigh Garda Teorann na Fionlainne gur eitil dhá UAV i spás aeir na Fionlainne in aice le Virolahti an 3 Bealtaine 2026 sular thrasnaigh siad isteach sa Rúis. Chomhlíon na hiontrálacha gan údarás eilimintí an tsáraithe chríochaigh; ní bhfuair an t-imscrúdú aon rún spás aeir na Fionlainne a shárú.",
-      "Fanann an tarlú ina thaifead grúpáilte amháin. Níl a bhunús ná a shamhail bunaithe anseo; ní dhéanann easpa rúin na hiontrálacha deimhnithe a neamhniú."
+      "Dheimhnigh Garda Teorann na Fionlainne gur eitil dhá UAV in aerspás na Fionlainne gar do Virolahti an 3 Bealtaine 2026 sular thrasnaigh siad isteach sa Rúis. Chomhlíon na hiontrálacha neamhúdaraithe na heilimintí de shárú críochach; níor aimsigh an t-imscrúdú aon rún aerspás na Fionlainne a shárú.",
+      "An 5 Bealtaine, mheas ceannasaí imscrúduithe Gharda Teorann na Fionlainne gur dócha go mór gur ón Úcráin a tháinig an dá dhrón. Níl a samhail ná a n-oibreoir bunaithe; níl measúnú an tionscnaimh cinntitheach. Coimeádtar an eachtra mar aon taifead grúpáilte."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Téann trí dhrón isteach sa Laitvia; tuairteálann dhá cheann, agus déanann ceann amháin damáiste d’umair ola ag Rēzekne",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Cuireann foláireamh dróin amhrasta gníomhaíocht aerfoirt Heilsincí san Fhionlainn ar fionraí",
-    "description": "Ar an 15 Bealtaine 2026 spreag dróin amhrasta in aice le Heilsincí, san Fhionlainn, rabhadh fanacht istigh agus chuir siad stop le gníomhaíocht an aerfoirt. Níor cruthaíodh gur de bhunús coigríche iad.",
+    "headline": "Cuireann foláireamh faoi dhróin amhrasta gníomhaíocht aerfort Heilsincí ar fionraí san Fhionlainn",
+    "description": "An 15 Bealtaine, spreag dróin amhrasta foláireamh fanacht istigh agus cur isteach ar an aerfort. Dheimhnigh an Fhionlainn nár tháinig siad isteach ina críoch.",
     "summary": [
-      "Ar an 15 Bealtaine 2026 spreag gníomhaíocht amhrasta dróin i gceantar cathrach Heilsincí san Fhionlainn bearta cosanta fairsinge. Tugadh rabhadh do chónaitheoirí fanacht istigh, cuireadh gníomhaíocht ag an aerfort ar fionraí agus cuireadh scairdeitleáin chomhraic ar eitilt go práinneach. Níor réitíodh cé mhéad drón a bhí i gceist, ná cén cineál.",
-      "Níor cruthaíodh bunús coigríche, agus ní eol bealach aon dróin. Rinne údaráis na Fionlainne measúnú ar an mbagairt, agus níor dheimhnigh a ráiteas ag an am bagairt mhíleata dhíreach. Foláireamh agus cur isteach a bhí sa tréimhse, ní ionsaí deimhnithe.",
-      "Níor tuairiscíodh aon díobháil choirp. Deimhníonn oibreoir an aerfoirt, Finavia, gur cuireadh an trácht aeir ar fionraí ó 04:00 go 07:00 am áitiúil agus gur atosaíodh é ansin, le moilleanna agus cealuithe an lá sin. Ní thugann sé líon iomlán na gcealuithe agus ní shainaithníonn sé drón."
+      "An 15 Bealtaine 2026, spreag gníomhaíocht amhrasta drón foláireamh réamhchúraim fanacht istigh i gceantar Heilsincí agus chuir sí isteach ar aerthrácht an aerfoirt.",
+      "Dheimhnigh rialtas na Fionlainne nár tháinig na dróin isteach san Fhionlainn agus nár úsáideadh fórsa míleata. Níl líon ná tionscnamh na ndrón réitithe go fóill.",
+      "Dheimhnigh Finavia gur cuireadh aerthrácht ar fionraí ó 04:00 go 07:00 am áitiúil agus gur atosaíodh é ansin le moilleanna agus cealuithe an lá sin. Níor tuairiscíodh aon díobháil choirp."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Raic dróin Úcránaigh amhrasta aimsithe in aice le Utena, sa Liotuáin",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Tuairiscíonn oifigeach Rómánach gur bhuail ladrainn dhá long eile gar do Sulina",
-    "description": "Dúirt ceannasaí sheirbhísí éigeandála na Rómáine gur bhuail ladrainn GMA SULTAN agus QUEEN B II gar do Sulina an 18 Nollaig. Deir an Rómáin gurbh í an Rúis a rinne na hionsaithe.",
+    "headline": "Tuairiscíonn oifigeach Rómánach ionsaithe drón ar dhá long eile gar do Sulina",
+    "description": "Dúirt ceannasaí éigeandála na Rómáine gur bhuail dróin GMA SULTAN agus QUEEN B II gar do Sulina an 18 Nollaig. Cuireann an Rómáin na hionsaithe i leith na Rúise.",
     "summary": [
-      "Thuairiscigh ceannasaí sheirbhísí éigeandála na Rómáine gur eachtra ar leith ó eachtra ORIS SOFI a bhí sa dá bhuille.",
-      "Chuaigh GMA SULTAN trí thine agus sheol sí glao Mayday. Níor thuairiscigh QUEEN B II aon ghortuithe agus níor iarr sí cabhair.",
-      "Dúirt gníomhaireacht tarrthála muirí na Rómáine go raibh an tine ar GMA SULTAN múchta faoi 21:39 am áitiúil agus gur fhan an criú ar fad ar bord.",
-      "Ar an 19 Nollaig, dúirt uachtarán na Rómáine gurbh í an Rúis a rinne na hionsaithe, agus luaigh sé conairí eitilte nár foilsíodh sna foinsí a scrúdaíodh."
+      "Thuairiscigh ceannasaí éigeandála na Rómáine an dá ionsaí mar eachtra ar leith ó eachtra ORIS SOFI.",
+      "Chuaigh GMA SULTAN trí thine agus sheol sí glao Mayday. Thuairiscigh QUEEN B II nach raibh aon ghortuithe ann agus níor iarr sí cabhair.",
+      "Múchadh an tine; de réir tuairiscí áitiúla, aistríodh cúigear de chriú GMA SULTAN go sealadach chuig SAR APOLLO agus d'fhill siad ansin, agus bhí an 16 ar fad ar bord arís.",
+      "An 19 Nollaig, chuir uachtarán na Rómáine na hionsaithe i leith na Rúise, agus luaigh sé rianta eitilte nár foilsíodh sna foinsí a ndearnadh athbhreithniú orthu.",
+      "Sa réamhráiteas ón Údarás Cabhlaigh, tugadh bratach na Cipire le haghaidh QUEEN B II ach níor tugadh IMO. Léiríonn sonraí rianaithe long go raibh an long Chipireach den ainm céanna aruras Meicsiceo–Florida agus long Phanama den ainm céanna gar do Sulina. Níl IMO ná bratach na loinge a bhain leis an eachtra deimhnithe go fóill."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Gníomhaíocht drón sa Mhuir Aeigéach · 17 Nollaig 2026",
@@ -3023,12 +3024,12 @@
   },
   "N277": {
     "headline": "Scaoileann an Fhionlainn réad aeir neamhaitheanta anuas gar do Pyhäjärvi",
-    "description": "Dheimhnigh údaráis na Fionlainne iontráil san aerspás agus gur scaoileadh réad anuas an 23 Nollaig. D’fhéadfadh gur drón nó diúracán a bhí ann.",
+    "description": "Dheimhnigh údaráis na Fionlainne iontráil san aerspás agus gur scaoileadh réad anuas an 23 Nollaig. D’fhéadfadh drón nó diúracán a bheith ann.",
     "summary": [
-      "Dheimhnigh údaráis na Fionlainne iontráil san aerspás ón Rúis agus gur scaoileadh réad anuas gar do Pyhäjärvi, in Ostrobothnia Thuaidh, an 23 Nollaig. D’fhéadfadh gur drón nó diúracán a bhí ann; ní fios cé a bhí á oibriú.",
-      "An 24 Nollaig, dúirt na póilíní le Yle go raibh an réad aimsithe acu. Dúirt Aireacht an Taobh Istigh gur bhreithnigh sí rabhadh poiblí contúirte a eisiúint ach nár eisigh sí é."
+      "Dheimhnigh údaráis na Fionlainne gur tháinig réad isteach ina haerspás ón Rúis agus gur scaoileadh anuas é gar do Pyhäjärvi, Ostrobothnia Thuaidh, an 23 Nollaig. D’fhéadfadh drón nó diúracán a bheith ann; níl a oibreoir ar eolas.",
+      "D'aimsigh na póilíní an réad an 24 Nollaig. D'oscail an Garda Teorann imscrúdú; beartaíodh iarsmaí a bhailiú agus a anailísiú, agus tá an sainaithint fós ar feitheamh. Dúirt an Aireacht Intíre gur breithníodh foláireamh contúirte poiblí a eisiúint ach nár eisíodh é."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Faigheann Tulcea foláireamh RO-Alert tar éis sprioc aeir neamhaitheanta a bhrath",
@@ -3038,5 +3039,23 @@
       "Níor dheimhnigh an aireacht gur drón a bhí ann, gur tháinig sé isteach in aerspás na Rómáine ná go ndearnadh idirghabháil armtha."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Faigheann Tulcea RO-Alert i ndiaidh dhá theagmháil radair neamhaitheanta",
+    "description": "An 24 Nollaig d'eisigh an Rómáin RO-Alert amháin do thuaisceart agus d'oirthear Tulcea. Níl aitheantas drón ná iontráil in aerspás na Rómáine deimhnithe.",
+    "summary": [
+      "An 24 Nollaig, thuairiscigh Aireacht Cosanta na Rómáine dhá theagmháil radair gar d'Oileán na Nathrach agus RO-Alert amháin do thuaisceart agus d'oirthear Tulcea.",
+      "Tháinig deireadh leis an bhfoláireamh an tráthnóna sin. Níor bunaíodh aon sainaithint dróin, iontráil in aerspás na Rómáine ná comhrac. Is aon eachtra foláirimh amháin í seo, ar leith ón 23 Nollaig."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "Gníomhaíocht UAV san Aeigéach · 23 Nollaig 2026",
+    "description": "Tuairiscíonn HNDGS 4 UAV, 1 sárú líomhnaithe ar aerspás náisiúnta agus 6 shárú ar leith ar FIR na hAithne.",
+    "summary": [
+      "Liostaítear i dtábla laethúil mhíleata na Gréige 4 UAV, 1 sárú líomhnaithe ar aerspás náisiúnta agus 6 shárú ar leith ar FIR na hAithne an 23 Nollaig. Níor liostaíodh aon chomhrac.",
+      "Thug tuairiscí níos luaithe sa phreas 5 shárú FIR; tugtar tús áite don tábla príomha. Ní ionsaithe arna ndeimhniú go neamhspleách iad na figiúirí laethúla."
+    ],
+    "basis": "494f98434725b237"
   }
 }

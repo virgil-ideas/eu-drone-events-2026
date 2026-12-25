@@ -5979,5 +5979,109 @@
     "url": "https://yle.fi/a/74-20263956",
     "dateLabel": "24 December 2026",
     "audit": "Police confirmed finding the object and securing the area. No confirmation of removal, identity or operator; same incident as 23 December shoot-down. Corroborated by later update in U634 live article."
+  },
+  "U643": {
+    "id": "U643",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "The Finnish Border Guard is investigating a suspected airspace violation of 23 December 2026",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html",
+    "dateLabel": "24 December 2026",
+    "audit": "Agency release directly read. Object may be a UAV or missile; police located it, examination and removal pending. Further communication expected 28 December or earlier if new information."
+  },
+  "U644": {
+    "id": "U644",
+    "publisher": "News.ro, relaying MApN",
+    "title": "Two radar contacts west of Snake Island; RO-Alert issued",
+    "url": "https://www.news.ro/social/sistemul-de-supraveghere-radar-al-ministerului-apararii-nationale-a-detectat-doua-contacte-radar-la-vest-de-insula-serpilor-a-fost-transmis-un-mesaj-ro-alert-1922400924002026121823086130",
+    "dateLabel": "24 December 2026",
+    "audit": "Full ministry account read. Two radar contacts, one warning, no confirmed entry or identity. Ministry gives 17:26 EET issuance and 18:07 EET alert end."
+  },
+  "U645": {
+    "id": "U645",
+    "publisher": "ISU Delta Tulcea via AGERPRES",
+    "title": "Avertizare RO-Alert pentru nordul județului Tulcea",
+    "url": "https://agerpres.ro/comunicate/2026/12/24/comunicat-de-presa---inspectoratul-pentru-situatii-de-urgenta-delta-tulcea--1625448",
+    "dateLabel": "24 December 2026",
+    "audit": "Original emergency-inspectorate communiqué published by AGERPRES. Confirms warning after military notification; reports receipt at 17:25 EET, a one-minute source discrepancy, not a separate episode."
+  },
+  "U646": {
+    "id": "U646",
+    "publisher": "Radio Romania, relaying MApN",
+    "title": "Ținte aeriene, detectate la vest de Insula Şerpilor",
+    "url": "https://www.radioromania.ro/Actualitate/tinte-aeriene-detectate-la-vest-de-insula-serpilor-id253407.html",
+    "dateLabel": "24 December 2026",
+    "audit": "Same ministry account as U644, not an independent radar observation."
+  },
+  "U647": {
+    "id": "U647",
+    "publisher": "Ziua de Constanța",
+    "title": "GMA SULTAN fire extinguished; crew returned aboard",
+    "url": "https://www.ziuaconstanta.ro/stiri/eveniment/alerta-maritima-in-zona-sulina-arsvom-intervine-la-un-apel-mayday-transmis-de-nava-gma-sultan-964653.html",
+    "dateLabel": "18 December 2026; updated",
+    "audit": "Body specifies five seafarers temporarily transferred to SAR APOLLO, then returned at their request; all 16 aboard at end. Injury status not established."
+  },
+  "U648": {
+    "id": "U648",
+    "publisher": "MyShipTracking",
+    "title": "QUEEN B II (IMO 9430090) port calls",
+    "url": "https://www.myshiptracking.com/vessels/queen-b-ii-mmsi-210296000-imo-9430090",
+    "dateLabel": "Accessed 25 December 2026",
+    "audit": "Commercial AIS table places Cyprus-flagged namesake on Tampico–Port Manatee voyage, departed Mexico 16 December, arrived Florida 19 December. Not a primary identification of the struck ship."
+  },
+  "U649": {
+    "id": "U649",
+    "publisher": "Rynda",
+    "title": "QUEEN B II (IMO 8728828)",
+    "url": "https://rynda.io/vessels/8728828-queen-b-ii",
+    "dateLabel": "Accessed 24 December 2026",
+    "audit": "Commercial vessel tracking placed Panama-flagged namesake near Sulina during reporting window; not impact evidence or a positive identification."
+  },
+  "U650": {
+    "id": "U650",
+    "publisher": "Finnish Prime Minister’s Office",
+    "title": "Authorities worked together effectively to counter drone threat, public communication methods to be further developed",
+    "url": "https://valtioneuvosto.fi/en/-/authorities-worked-together-effectively-to-counter-drone-threat-public-communication-methods-to-be-further-developed",
+    "dateLabel": "15 May 2026",
+    "audit": "Original government post-event statement explicitly says drones did not enter Finland and military force was not used; warning and traffic diversion precautionary."
+  },
+  "U651": {
+    "id": "U651",
+    "publisher": "Yle, citing Finnish Border Guard",
+    "title": "Finland’s Defence Minister Häkkänen condemns Ukrainian drone incursions",
+    "url": "https://yle.fi/a/74-20224248",
+    "dateLabel": "5 May 2026",
+    "audit": "Named Border Guard investigation chief assessed the two 3 May entrants as very likely Ukrainian; this is an attributed assessment, not definitive identification."
+  },
+  "U652": {
+    "id": "U652",
+    "publisher": "Cyprus Mail, relaying British Forces Cyprus",
+    "title": "Unidentified object triggers air raid warning at Akrotiri",
+    "url": "https://cyprus-mail.com/2026/12/24/air-raid-warning-issued-for-akrotiri-residents",
+    "dateLabel": "24 December 2026",
+    "audit": "British Forces Cyprus reported warning due to unidentified object, then object moved away and no threat remained. Cyprus government said no threat to Republic."
+  },
+  "U653": {
+    "id": "U653",
+    "publisher": "AlphaNews, relaying British Forces Cyprus and Republic spokesperson",
+    "title": "Official statement from the bases regarding alert in Akrotiri",
+    "url": "https://en.alphanews.live/cyprus/our-systems-detected-an-unknown-object-the-official-statement-from-the-bases-regarding-the-alert-in-akrotiri/",
+    "dateLabel": "24 December 2026",
+    "audit": "Same BFC event; Dhekelia personnel also alerted. No exact location disclosed; Republic spokesperson said no threat. No separate incident or confirmed drone."
+  },
+  "U654": {
+    "id": "U654",
+    "publisher": "Veteranos",
+    "title": "Turkish UAVs in three Aegean areas; new reported national airspace violation",
+    "url": "https://veteranos.gr/tourkika-uav-se-treis-perioches-tou-aigaiou-nea-paraviasi-tou-ethnikou-enaeriou-chorou/",
+    "dateLabel": "23 December 2026",
+    "audit": "Earlier secondary military-tally report: 4 UAVs, 1 national violation, 5 FIR. Primary HNDGS table gives 6 FIR and takes precedence. One daily record, not separate occurrences."
+  },
+  "U655": {
+    "id": "U655",
+    "publisher": "Finnish Ministry of Defence",
+    "title": "Epäilty alueloukkaus itäisellä Suomenlahdella",
+    "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-itaisella-suomenlahdella",
+    "dateLabel": "11 November 2026",
+    "audit": "Original government portal ministry release directly read 25 December. Suspected violation, precautionary restrictions, Border Guard investigation; no confirmation of identity or entry."
   }
 }

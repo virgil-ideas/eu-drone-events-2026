@@ -138,13 +138,13 @@
     "basis": "2b175fd9971ffd6a"
   },
   "E015": {
-    "headline": "Zwei Drohnen dringen bei Virolahti in finnischen Luftraum ein",
-    "description": "Zwei UAVs flogen am 3. Mai 2026 bei Virolahti im finnischen Luftraum, bevor sie nach Russland weiterflogen. Ihre unbefugten Einflüge wurden von den Ermittlern festgestellt.",
+    "headline": "Zwei Drohnen dringen bei Virolahti in den finnischen Luftraum ein",
+    "description": "Zwei UAV flogen am 3. Mai 2026 bei Virolahti im finnischen Luftraum, bevor sie nach Russland weiterflogen. Die unerlaubten Einflüge wurden von Ermittlern festgestellt.",
     "summary": [
-      "Der Finnische Grenzschutz stellte fest, dass am 3. Mai 2026 zwei UAVs bei Virolahti im finnischen Luftraum flogen, bevor sie nach Russland weiterflogen. Die unbefugten Einflüge erfüllten die Tatbestandsmerkmale einer Gebietsverletzung; die Ermittlungen ergaben keine Absicht, den finnischen Luftraum zu verletzen.",
-      "Das Ereignis bleibt ein zusammengefasster Eintrag. Herkunft und Modell sind hier nicht festgestellt; das Fehlen einer Absicht hebt die bestätigten Einflüge nicht auf."
+      "Der finnische Grenzschutz stellte fest, dass am 3. Mai 2026 zwei UAV bei Virolahti im finnischen Luftraum flogen, bevor sie nach Russland weiterflogen. Die unerlaubten Einflüge erfüllten den Tatbestand einer Territorialverletzung; die Ermittlungen ergaben keine Absicht, den finnischen Luftraum zu verletzen.",
+      "Der Ermittlungsleiter des finnischen Grenzschutzes schätzte beide Drohnen am 5. Mai als sehr wahrscheinlich ukrainisch ein. Modell und Betreiber stehen nicht fest; die Einschätzung der Herkunft ist nicht abschließend. Der Vorfall bleibt ein zusammengefasster Datensatz."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Drei Drohnen fliegen in Lettland ein; zwei stürzen ab, eine beschädigt Öltanks in Rēzekne",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Mutmaßlicher Drohnenalarm setzt Betrieb am Flughafen Helsinki in Finnland aus",
-    "description": "Am 15. Mai 2026 lösten mutmaßliche Drohnen bei Helsinki in Finnland eine Warnung zum Verbleib in Gebäuden aus und stoppten den Flughafenbetrieb. Ihre ausländische Herkunft wurde nicht bewiesen.",
+    "headline": "Drohnenverdacht führt zur Unterbrechung des Flughafenbetriebs in Helsinki, Finnland",
+    "description": "Am 15. Mai führten mutmaßliche Drohnen zu einer Aufforderung, in Gebäuden zu bleiben, und zu Störungen am Flughafen. Finnland bestätigte, dass kein Einflug ins Staatsgebiet erfolgte.",
     "summary": [
-      "Am 15. Mai 2026 löste mutmaßliche Drohnenaktivität im Großraum Helsinki in Finnland umfassende Schutzmaßnahmen aus. Die Bevölkerung wurde aufgefordert, in den Gebäuden zu bleiben, der Betrieb am Flughafen wurde ausgesetzt, und Kampfflugzeuge wurden im Alarmstart eingesetzt. Wie viele Drohnen beteiligt waren und von welchem Typ, wurde nicht geklärt.",
-      "Eine ausländische Herkunft wurde nicht bewiesen, und die Route etwaiger Drohnen ist unbekannt. Die finnischen Behörden bewerteten die Bedrohung, und ihre damalige Erklärung bestätigte keine unmittelbare militärische Bedrohung. Das Ereignis war ein Alarm mit Störungen, kein bestätigter Angriff.",
-      "Körperliche Schäden wurden nicht gemeldet. Der Flughafenbetreiber Finavia bestätigt, dass der Flugverkehr von 04:00 bis 07:00 Uhr Ortszeit ausgesetzt war und danach wieder aufgenommen wurde, mit Verspätungen und Annullierungen an diesem Tag. Er nennt keine Gesamtzahl der Annullierungen und identifiziert keine Drohne."
+      "Am 15. Mai 2026 führten mutmaßliche Drohnenaktivitäten im Raum Helsinki zu einer vorsorglichen Aufforderung, in Gebäuden zu bleiben, und einer Unterbrechung des Flughafenverkehrs.",
+      "Die finnische Regierung bestätigte, dass die Drohnen nicht nach Finnland eindrangen und keine militärische Gewalt eingesetzt wurde. Zahl und Herkunft der Drohnen bleiben ungeklärt.",
+      "Finavia bestätigte, dass der Flugverkehr von 04:00 bis 07:00 Uhr Ortszeit eingestellt war und anschließend mit Verspätungen und Annullierungen an diesem Tag wieder aufgenommen wurde. Physische Schäden wurden nicht gemeldet."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Wrackteile einer mutmaßlich ukrainischen Drohne bei Utena in Litauen gefunden",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumänischer Behördenvertreter meldet Drohnentreffer auf zwei weitere Schiffe vor Sulina",
-    "description": "Rumäniens Katastrophenschutzchef sagte, Drohnen hätten am 18. Dezember GMA SULTAN und QUEEN B II vor Sulina getroffen. Rumänien schreibt die Angriffe Russland zu.",
+    "headline": "Rumänischer Amtsträger meldet Drohnentreffer auf zwei weitere Schiffe bei Sulina",
+    "description": "Rumäniens Katastrophenschutzchef meldete Drohnentreffer auf GMA SULTAN und QUEEN B II bei Sulina am 18. Dezember. Rumänien schreibt die Angriffe Russland zu.",
     "summary": [
-      "Rumäniens Katastrophenschutzchef beschrieb die beiden Treffer als einen vom Vorfall mit ORIS SOFI getrennten Vorgang.",
-      "Auf GMA SULTAN brach Feuer aus, und das Schiff setzte einen Mayday-Notruf ab. QUEEN B II meldete keine Verletzten und bat nicht um Hilfe.",
-      "Die rumänische Seenotrettung teilte mit, das Feuer auf GMA SULTAN sei um 21:39 Uhr Ortszeit gelöscht gewesen und die gesamte Besatzung an Bord geblieben.",
-      "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den geprüften Quellen nicht veröffentlicht wurden."
+      "Rumäniens Katastrophenschutzchef meldete die beiden Treffer als vom Vorfall der ORIS SOFI getrenntes Ereignis.",
+      "Die GMA SULTAN geriet in Brand und setzte einen Mayday-Notruf ab. Die QUEEN B II meldete keine Verletzten und bat nicht um Hilfe.",
+      "Das Feuer wurde gelöscht; laut lokalen Berichten wechselten fünf Besatzungsmitglieder der GMA SULTAN vorübergehend auf die SAR APOLLO und kehrten anschließend zurück, sodass alle 16 wieder an Bord waren.",
+      "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den ausgewerteten Quellen nicht veröffentlicht wurden.",
+      "Die vorläufige Mitteilung der Schifffahrtsbehörde nannte für die QUEEN B II die zyprische Flagge, aber keine IMO-Nummer. Schiffsverfolgungsdaten verorten das zyprische Schiff gleichen Namens auf einer Reise zwischen Mexiko und Florida und ein gleichnamiges Schiff unter panamaischer Flagge bei Sulina. IMO-Nummer und Flagge des betroffenen Schiffs bleiben unbestätigt."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Drohnenaktivität in der Ägäis · 17. Dezember 2026",
@@ -3022,13 +3023,13 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finnland schießt unidentifiziertes Flugobjekt nahe Pyhäjärvi ab",
-    "description": "Finnische Behörden bestätigten einen Luftraumeintritt und Abschuss am 23. Dezember. Das Objekt könnte eine Drohne oder ein Flugkörper gewesen sein.",
+    "headline": "Finnland schießt unidentifiziertes Flugobjekt bei Pyhäjärvi ab",
+    "description": "Finnische Behörden bestätigten am 23. Dezember einen Einflug in ihren Luftraum und einen Abschuss. Das Objekt könnte eine Drohne oder ein Flugkörper gewesen sein.",
     "summary": [
-      "Finnische Behörden bestätigten am 23. Dezember einen Eintritt in den Luftraum aus Russland und einen Abschuss nahe Pyhäjärvi in Nordösterbotten. Das Objekt könnte eine Drohne oder ein Flugkörper gewesen sein; der Betreiber ist unbekannt.",
-      "Am 24. Dezember teilte die Polizei Yle mit, dass sie das Objekt gefunden hatte. Das Innenministerium erklärte, es habe eine öffentliche Gefahrenwarnung erwogen, aber nicht herausgegeben."
+      "Finnische Behörden bestätigten am 23. Dezember einen Einflug aus Russland in ihren Luftraum und einen Abschuss bei Pyhäjärvi in Nordösterbotten. Das Objekt könnte eine Drohne oder ein Flugkörper gewesen sein; sein Betreiber ist unbekannt.",
+      "Die Polizei fand das Objekt am 24. Dezember. Der Grenzschutz leitete Ermittlungen ein; Bergung und Analyse der Trümmer waren vorgesehen, die Identifizierung steht noch aus. Das Innenministerium erklärte, eine öffentliche Gefahrenwarnung erwogen, aber nicht ausgegeben zu haben."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "RO-Alert für Tulcea nach Erfassung eines unidentifizierten Luftziels",
@@ -3038,5 +3039,23 @@
       "Das Ministerium bestätigte weder die Identifizierung als Drohne noch einen Eintritt in den rumänischen Luftraum oder eine Bekämpfung."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "RO-Alert für Tulcea nach zwei unidentifizierten Radarkontakten",
+    "description": "Am 24. Dezember gab Rumänien einen RO-Alert für den Norden und Osten von Tulcea aus. Drohnenidentität und Einflug in den rumänischen Luftraum bleiben unbestätigt.",
+    "summary": [
+      "Am 24. Dezember meldete Rumäniens Verteidigungsministerium zwei Radarkontakte bei der Schlangeninsel und einen RO-Alert für den Norden und Osten von Tulcea.",
+      "Die Warnung endete an diesem Abend. Weder eine Identifizierung als Drohne noch ein Einflug in den rumänischen Luftraum oder ein Waffeneinsatz wurden festgestellt. Dies ist ein vom 23. Dezember getrenntes Warnereignis."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "UAV-Aktivität in der Ägäis · 23. Dezember 2026",
+    "description": "HNDGS meldet 4 UAV, 1 geltend gemachte Verletzung des nationalen Luftraums und 6 separate Verstöße im FIR Athen.",
+    "summary": [
+      "Die Tagestabelle des griechischen Militärs führt am 23. Dezember 4 UAV, 1 geltend gemachte Verletzung des nationalen Luftraums und 6 separate Verstöße im FIR Athen auf. Kein Waffeneinsatz war aufgeführt.",
+      "Frühere Presseberichte nannten 5 FIR-Verstöße; die Primärtabelle hat Vorrang. Die Tageszahlen sind keine unabhängig bestätigten Angriffe."
+    ],
+    "basis": "494f98434725b237"
   }
 }

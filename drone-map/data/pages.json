@@ -153,13 +153,13 @@
   },
   "E015": {
     "slug": "2026-05-03-suspected-drone-virolahti-finland",
+    "basis": "9bf1b77e6bafec41",
     "headline": "Two drones enter Finnish airspace near Virolahti",
     "description": "Two UAVs flew in Finnish airspace near Virolahti on 3 May 2026 before crossing into Russia. Their unauthorized entries were established by investigators.",
     "summary": [
       "The Finnish Border Guard established that two UAVs flew in Finnish airspace near Virolahti on 3 May 2026 before crossing into Russia. The unauthorized entries met the elements of territorial violation; the investigation found no intention to violate Finnish airspace.",
-      "The occurrence remains one grouped record. Its origin and model are not established here; absence of intent does not negate the confirmed entries."
-    ],
-    "basis": "c328d940e795c40a"
+      "Finland’s Border Guard investigation chief assessed both drones as very likely Ukrainian on 5 May. Their model and operator are not established; the origin assessment is not definitive. The incident remains one grouped record."
+    ]
   },
   "E016": {
     "slug": "2026-05-07-drones-crash-rezekne-oil-tanks-latvia",
@@ -185,14 +185,14 @@
   },
   "E018": {
     "slug": "2026-05-15-suspected-drone-alert-helsinki-airport-finland",
+    "basis": "179fc6276c68fcc6",
     "headline": "Suspected drone alert suspends Helsinki airport activity in Finland",
-    "description": "On 15 May 2026 suspected drones near Helsinki, Finland, prompted a stay-indoors warning and halted airport activity. Their foreign origin was not proven.",
+    "description": "On 15 May, suspected drones prompted a stay-indoors warning and airport disruption. Finland confirmed no territorial entry.",
     "summary": [
-      "On 15 May 2026 suspected drone activity in the Helsinki metropolitan area of Finland triggered broad protective measures. Residents were warned to stay indoors, activity at the airport was suspended and fighter jets were scrambled. How many drones were involved, and of what type, has not been resolved.",
-      "Foreign origin has not been proven, and the route of any drones is unknown. Finnish authorities assessed the threat, and their statement at the time did not confirm a direct military threat. The episode was an alert and disruption, not a confirmed attack.",
-      "No physical harm was reported. Airport operator Finavia confirms that air traffic was suspended from 04:00 to 07:00 local, then resumed, with delays and cancellations that day. It gives no cancellation total and does not identify a drone."
-    ],
-    "basis": "bc01874b1419384e"
+      "On 15 May 2026, suspected drone activity prompted a precautionary stay-indoors warning in the Helsinki area and interrupted airport traffic.",
+      "The Finnish government confirmed the drones did not enter Finland and military force was not used. The drone count and origin remain unresolved.",
+      "Finavia confirmed air traffic was suspended from 04:00 to 07:00 local time, then resumed with delays and cancellations that day. No physical harm was reported."
+    ]
   },
   "E019": {
     "slug": "2026-05-17-drone-wreckage-explosives-samane-utena-lithuania",
@@ -2055,7 +2055,7 @@
       "Border Guard investigates. Defence Forces imposed temporary air and maritime restrictions as precautionary measures.",
       "Entry remains suspected, not confirmed. No identified origin, model, intent or proven connection to Baltic transits or attacks in Russia."
     ],
-    "basis": "43b1958a05868ac0"
+    "basis": "787b3558c12e1763"
   },
   "N153": {
     "slug": "2026-11-11-estonia-brief-drone-incursions-over-the-gulf-of",
@@ -3243,14 +3243,15 @@
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
-    "basis": "a731b4b74c1e1259",
+    "basis": "e853db5902dfedfb",
     "headline": "Romanian official reports drone strikes on two more ships near Sulina",
     "description": "Romania’s emergency chief said drones struck GMA SULTAN and QUEEN B II near Sulina on 18 December. Romania attributes the strikes to Russia.",
     "summary": [
       "Romania’s emergency chief reported the two strikes as a separate episode from the ORIS SOFI incident.",
       "GMA SULTAN caught fire and sent a Mayday. QUEEN B II reported no injuries and did not request help.",
-      "The Romanian maritime rescue agency said the GMA SULTAN fire was out at 21:39 local time and all crew remained aboard.",
-      "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed."
+      "The fire was extinguished; local reporting says five GMA SULTAN crew temporarily transferred to SAR APOLLO and then returned, with all 16 back aboard.",
+      "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed.",
+      "The preliminary Naval Authority statement gave a Cyprus flag for QUEEN B II but no IMO. Vessel-tracking data place the Cyprus namesake on a Mexico–Florida voyage and a Panama namesake near Sulina. The incident vessel’s IMO and flag remain unconfirmed."
     ]
   },
   "N269": {
@@ -3330,13 +3331,13 @@
   },
   "N277": {
     "slug": "2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland",
+    "basis": "21ba0ff616dcde86",
     "headline": "Finland shoots down unidentified aerial object near Pyhäjärvi",
     "description": "Finnish authorities confirmed an airspace entry and shoot-down on 23 December. The object may have been a drone or missile.",
     "summary": [
       "Finnish authorities confirmed an airspace entry from Russia and shoot-down near Pyhäjärvi, North Ostrobothnia, on 23 December. The object may have been a drone or missile; its operator is unknown.",
-      "On 24 December, police told Yle they had located the object. The Interior Ministry said it considered but did not issue a public danger bulletin."
-    ],
-    "basis": "dcf929e69f8882c3"
+      "Police located the object on 24 December. The Border Guard opened an investigation; debris collection and analysis were planned, and identification remains pending. The Interior Ministry said it considered but did not issue a public danger bulletin."
+    ]
   },
   "N278": {
     "slug": "2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania",
@@ -3347,5 +3348,25 @@
       "The ministry did not confirm drone identity, Romanian airspace entry or engagement."
     ],
     "basis": "1c4db666fd6f176a"
+  },
+  "N279": {
+    "slug": "2026-12-24-tulcea-ro-alert-two-unidentified-radar-contacts-romania",
+    "basis": "f4ca4f42ed84d6df",
+    "headline": "Tulcea receives RO-Alert after two unidentified radar contacts",
+    "description": "On 24 December, Romania issued one RO-Alert for northern and eastern Tulcea. Drone identity and Romanian airspace entry remain unconfirmed.",
+    "summary": [
+      "On 24 December, Romania’s Defence Ministry reported two radar contacts near Snake Island and one RO-Alert for northern and eastern Tulcea.",
+      "The warning ended that evening. No drone identification, Romanian airspace entry or engagement has been established. This is one warning episode, separate from 23 December."
+    ]
+  },
+  "N280": {
+    "slug": "2026-12-23-reported-aegean-uav-activity-greece",
+    "basis": "42fc6076931313c6",
+    "headline": "Aegean UAV activity · 23 December 2026",
+    "description": "HNDGS reports 4 UAVs, 1 claimed national-airspace violation and 6 separate Athens FIR infringements.",
+    "summary": [
+      "The Greek military’s daily table lists 4 UAVs, 1 claimed national-airspace violation and 6 separate Athens FIR infringements on 23 December. No engagement was listed.",
+      "Earlier press coverage gave 5 FIR infringements; the primary table takes precedence. Daily figures are not independently confirmed attacks."
+    ]
   }
 }

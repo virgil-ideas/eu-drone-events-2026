@@ -139,12 +139,12 @@
   },
   "E015": {
     "headline": "Deux drones pénètrent dans l’espace aérien finlandais près de Virolahti",
-    "description": "Deux UAV ont volé dans l’espace aérien finlandais près de Virolahti le 3 mai 2026 avant de passer en Russie. Les enquêteurs ont établi leurs entrées non autorisées.",
+    "description": "Deux UAV ont volé dans l’espace aérien finlandais près de Virolahti le 3 mai 2026 avant de passer en Russie. Les enquêteurs ont établi ces incursions non autorisées.",
     "summary": [
-      "La Garde frontière finlandaise a établi que deux UAV avaient volé dans l’espace aérien finlandais près de Virolahti le 3 mai 2026 avant de passer en Russie. Ces entrées non autorisées réunissaient les éléments constitutifs d’une violation du territoire ; l’enquête n’a trouvé aucune intention de violer l’espace aérien finlandais.",
-      "L’événement reste une fiche groupée unique. Son origine et son modèle ne sont pas établis ici ; l’absence d’intention n’annule pas les entrées confirmées."
+      "Le garde-frontière finlandais a établi que deux UAV ont volé dans l’espace aérien finlandais près de Virolahti le 3 mai 2026 avant de passer en Russie. Les incursions non autorisées constituaient une violation territoriale ; l’enquête n’a révélé aucune intention de violer l’espace aérien finlandais.",
+      "Le 5 mai, le responsable des enquêtes du garde-frontière finlandais a estimé que les deux drones étaient très probablement ukrainiens. Leur modèle et leur opérateur ne sont pas établis ; l’évaluation de leur origine n’est pas définitive. L’incident reste une seule fiche regroupée."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Trois drones entrent en Lettonie ; deux s’écrasent, dont un endommage des réservoirs de pétrole à Rēzekne",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "headline": "Une alerte à des drones présumés suspend l’activité de l’aéroport d’Helsinki, en Finlande",
-    "description": "Le 15 mai 2026, des drones présumés près d’Helsinki, en Finlande, ont entraîné une consigne de rester à l’intérieur et l’arrêt de l’activité de l’aéroport. Leur origine étrangère n’a pas été prouvée.",
+    "headline": "Une alerte liée à des drones présumés suspend l’activité de l’aéroport d’Helsinki, en Finlande",
+    "description": "Le 15 mai, des drones présumés ont entraîné une consigne de rester à l’intérieur et des perturbations aéroportuaires. La Finlande a confirmé l’absence d’incursion territoriale.",
     "summary": [
-      "Le 15 mai 2026, une activité présumée de drones dans l’agglomération d’Helsinki, en Finlande, a déclenché de vastes mesures de protection. Les habitants ont été invités à rester à l’intérieur, l’activité de l’aéroport a été suspendue et des avions de chasse ont décollé en urgence. Le nombre de drones impliqués, et leur type, n’ont pas été établis.",
-      "L’origine étrangère n’a pas été prouvée, et la trajectoire d’éventuels drones est inconnue. Les autorités finlandaises ont évalué la menace, et leur déclaration de l’époque ne confirmait pas de menace militaire directe. L’épisode était une alerte et une perturbation, et non une attaque confirmée.",
-      "Aucun dommage physique n’a été signalé. L’exploitant aéroportuaire Finavia confirme que le trafic aérien a été suspendu de 04:00 à 07:00, heure locale, puis a repris, avec des retards et des annulations ce jour-là. Il ne donne pas de nombre total d’annulations et n’identifie aucun drone."
+      "Le 15 mai 2026, une activité présumée de drones a entraîné une consigne de précaution de rester à l’intérieur dans la région d’Helsinki et l’interruption du trafic aéroportuaire.",
+      "Le gouvernement finlandais a confirmé que les drones n’étaient pas entrés en Finlande et qu’aucune force militaire n’avait été utilisée. Le nombre et l’origine des drones restent indéterminés.",
+      "Finavia a confirmé que le trafic aérien avait été suspendu de 04:00 à 07:00, heure locale, avant de reprendre le jour même avec des retards et des annulations. Aucun dommage physique n’a été signalé."
     ],
-    "basis": "22793f6506f0bdbc"
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Des débris d’un drone ukrainien présumé découverts près d’Utena, en Lituanie",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Un responsable roumain signale que deux autres navires ont été touchés par des drones près de Sulina",
-    "description": "Le chef des secours roumains a déclaré que des drones avaient touché GMA SULTAN et QUEEN B II près de Sulina le 18 décembre. La Roumanie attribue les frappes à la Russie.",
+    "headline": "Un responsable roumain signale des frappes de drones contre deux autres navires près de Sulina",
+    "description": "Le chef roumain des secours a déclaré que des drones avaient frappé GMA SULTAN et QUEEN B II près de Sulina le 18 décembre. La Roumanie attribue les frappes à la Russie.",
     "summary": [
-      "Le chef des secours roumains a présenté les deux impacts comme un épisode distinct de l’incident de l’ORIS SOFI.",
+      "Le chef roumain des secours a présenté les deux frappes comme un épisode distinct de l’incident de l’ORIS SOFI.",
       "Le GMA SULTAN a pris feu et lancé un Mayday. Le QUEEN B II n’a signalé aucun blessé et n’a pas demandé d’aide.",
-      "L’agence roumaine de sauvetage en mer a indiqué que l’incendie du GMA SULTAN était éteint à 21 h 39, heure locale, et que tout l’équipage était resté à bord.",
-      "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des trajectoires de vol non rendues publiques dans les sources consultées."
+      "L’incendie a été maîtrisé ; selon la presse locale, cinq membres d’équipage du GMA SULTAN ont temporairement rejoint le SAR APOLLO avant de revenir, les 16 membres étant de nouveau à bord.",
+      "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des tracés de vol non rendus publics dans les sources consultées.",
+      "Le communiqué préliminaire de l’autorité maritime indiquait un pavillon chypriote pour le QUEEN B II, mais aucun numéro IMO. Les données de suivi des navires situent l’homonyme chypriote sur une liaison Mexique-Floride et un homonyme panaméen près de Sulina. Le numéro IMO et le pavillon du navire impliqué restent non confirmés."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Activité de drones en mer Égée · 17 décembre 2026",
@@ -3023,12 +3024,12 @@
   },
   "N277": {
     "headline": "La Finlande abat un objet aérien non identifié près de Pyhäjärvi",
-    "description": "Les autorités finlandaises ont confirmé une entrée dans l’espace aérien et un abattage le 23 décembre. L’objet pouvait être un drone ou un missile.",
+    "description": "Les autorités finlandaises ont confirmé une entrée dans l’espace aérien et un abattage le 23 décembre. L’objet pourrait avoir été un drone ou un missile.",
     "summary": [
-      "Les autorités finlandaises ont confirmé une entrée dans l’espace aérien depuis la Russie et un abattage près de Pyhäjärvi, en Ostrobotnie du Nord, le 23 décembre. L’objet pouvait être un drone ou un missile ; son opérateur est inconnu.",
-      "Le 24 décembre, la police a indiqué à Yle avoir localisé l’objet. Le ministère de l’Intérieur a indiqué avoir envisagé, sans la diffuser, une alerte publique de danger."
+      "Les autorités finlandaises ont confirmé le 23 décembre une entrée dans l’espace aérien depuis la Russie et un abattage près de Pyhäjärvi, en Ostrobotnie du Nord. L’objet pourrait avoir été un drone ou un missile ; son opérateur est inconnu.",
+      "La police a localisé l’objet le 24 décembre. Le garde-frontière a ouvert une enquête ; la collecte et l’analyse des débris étaient prévues, et l’identification reste en attente. Le ministère de l’Intérieur a déclaré avoir envisagé, mais ne pas avoir diffusé, d’avertissement public de danger."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulcea reçoit une alerte RO-Alert après la détection d’une cible aérienne non identifiée",
@@ -3038,5 +3039,23 @@
       "Le ministère n’a confirmé ni qu’il s’agissait d’un drone, ni une entrée dans l’espace aérien roumain, ni un engagement."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea reçoit un RO-Alert après deux contacts radar non identifiés",
+    "description": "Le 24 décembre, la Roumanie a diffusé un RO-Alert pour le nord et l’est de Tulcea. L’identification des drones et l’entrée dans l’espace aérien roumain restent non confirmées.",
+    "summary": [
+      "Le 24 décembre, le ministère roumain de la Défense a signalé deux contacts radar près de l’île des Serpents et un RO-Alert pour le nord et l’est de Tulcea.",
+      "L’alerte a pris fin ce soir-là. Aucune identification de drone, entrée dans l’espace aérien roumain ou action armée n’a été établie. Il s’agit d’un épisode d’alerte distinct de celui du 23 décembre."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "Activité d’UAV en mer Égée · 23 décembre 2026",
+    "description": "Le HNDGS signale 4 UAV, 1 violation revendiquée de l’espace aérien national et 6 infractions distinctes dans la FIR d’Athènes.",
+    "summary": [
+      "Le tableau quotidien des forces armées grecques recense le 23 décembre 4 UAV, 1 violation revendiquée de l’espace aérien national et 6 infractions distinctes dans la FIR d’Athènes. Aucun engagement n’y est mentionné.",
+      "Les précédents articles de presse faisaient état de 5 infractions FIR ; le tableau primaire prévaut. Les chiffres journaliers ne sont pas des attaques confirmées de manière indépendante."
+    ],
+    "basis": "494f98434725b237"
   }
 }

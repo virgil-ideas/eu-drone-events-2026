@@ -139,12 +139,12 @@
   },
   "E015": {
     "headline": "Du dronai įskrido į Suomijos oro erdvę netoli Virolahti",
-    "description": "Du bepiločiai orlaiviai 2026 m. gegužės 3 d. skrido Suomijos oro erdvėje netoli Virolahti ir tada kirto sieną į Rusiją. Tyrėjai nustatė neteisėtus įskridimus.",
+    "description": "2026 m. gegužės 3 d. du UAV skrido Suomijos oro erdvėje netoli Virolahti, prieš kirsdami sieną į Rusiją. Tyrėjai nustatė neteisėtus įskridimus.",
     "summary": [
-      "Suomijos pasienio apsauga nustatė, kad du bepiločiai orlaiviai 2026 m. gegužės 3 d. skrido Suomijos oro erdvėje netoli Virolahti ir tada kirto sieną į Rusiją. Neteisėti įskridimai atitiko teritorijos pažeidimo sudėtį; tyrimas neatskleidė ketinimo pažeisti Suomijos oro erdvę.",
-      "Įvykis lieka vienu sugrupuotu įrašu. Jo kilmė ir modelis čia nenustatyti; ketinimo nebuvimas nepaneigia patvirtintų įskridimų."
+      "Suomijos sienos apsaugos tarnyba nustatė, kad 2026 m. gegužės 3 d. du UAV skrido Suomijos oro erdvėje netoli Virolahti, prieš kirsdami sieną į Rusiją. Neteisėti įskridimai atitiko teritorinių pažeidimų požymius; tyrimas nenustatė ketinimo pažeisti Suomijos oro erdvę.",
+      "Gegužės 5 d. Suomijos sienos apsaugos tarnybos tyrimo vadovas įvertino abu dronus kaip labai tikėtinai ukrainietiškus. Jų modelis ir operatorius nenustatyti; kilmės vertinimas nėra galutinis. Incidentas lieka vienu sugrupuotu įrašu."
     ],
-    "basis": "5e2138239b835ee1"
+    "basis": "809d9033e3ffb36b"
   },
   "E016": {
     "headline": "Į Latviją įskrido trys dronai; du sudužo, vienas apgadino naftos rezervuarus Rėzeknėje",
@@ -167,14 +167,14 @@
     "basis": "565c21f60c6549a3"
   },
   "E018": {
-    "basis": "22793f6506f0bdbc",
-    "headline": "Įtariamų dronų pavojus sustabdė Helsinkio oro uosto veiklą Suomijoje",
-    "description": "2026 m. gegužės 15 d. įtariami dronai prie Helsinkio (Suomija) sukėlė įspėjimą likti patalpose ir sustabdė oro uosto veiklą. Jų užsienio kilmė neįrodyta.",
+    "headline": "Dėl įtariamų dronų perspėjimo sustabdyta Helsinkio oro uosto veikla Suomijoje",
+    "description": "Gegužės 15 d. dėl įtariamų dronų perspėta likti patalpose ir sutrikdyta oro uosto veikla. Suomija patvirtino, kad jos teritorija nebuvo pažeista.",
     "summary": [
-      "2026 m. gegužės 15 d. įtariama dronų veikla Suomijos Helsinkio didmiestyje sukėlė plataus masto apsaugos priemones. Gyventojai buvo perspėti likti patalpose, oro uosto veikla sustabdyta, o naikintuvai pakelti. Kiek dronų dalyvavo ir kokio tipo, neišaiškinta.",
-      "Užsienio kilmė neįrodyta, o galimų dronų maršrutas nežinomas. Suomijos institucijos įvertino grėsmę, o jų tuometiniame pareiškime tiesioginė karinė grėsmė nebuvo patvirtinta. Epizodas buvo pavojaus signalas ir sutrikimas, o ne patvirtinta ataka.",
-      "Fizinės žalos nepranešta. Oro uosto operatorė Finavia patvirtina, kad oro eismas buvo sustabdytas nuo 04:00 iki 07:00 vietos laiku, vėliau atnaujintas, o tą dieną būta vėlavimų ir atšaukimų. Ji nenurodo bendro atšauktų skrydžių skaičiaus ir neidentifikuoja drono."
-    ]
+      "2026 m. gegužės 15 d. įtariama dronų veikla paskatino prevencinį perspėjimą likti patalpose Helsinkio regione ir sutrikdė oro eismą oro uoste.",
+      "Suomijos vyriausybė patvirtino, kad dronai į Suomiją nepateko ir karinė jėga nebuvo panaudota. Dronų skaičius ir kilmė lieka neišaiškinti.",
+      "Finavia patvirtino, kad oro eismas buvo sustabdytas nuo 04:00 iki 07:00 vietos laiku, vėliau atnaujintas, tačiau tą dieną skrydžiai vėlavo ir buvo atšaukiami. Apie fizinę žalą nepranešta."
+    ],
+    "basis": "c5f0d2fa38afd545"
   },
   "E019": {
     "headline": "Prie Utenos (Lietuva) rastos įtariamo ukrainietiško drono nuolaužos",
@@ -2944,15 +2944,16 @@
     "basis": "7047042caa03f48e"
   },
   "N268": {
-    "headline": "Rumunijos pareigūnas pranešė apie dronų smūgius dar dviem laivams prie Sulinos",
-    "description": "Rumunijos ekstremaliųjų situacijų tarnybos vadovas sakė, kad gruodžio 18 d. dronai prie Sulinos pataikė į GMA SULTAN ir QUEEN B II. Rumunija smūgius priskiria Rusijai.",
+    "headline": "Rumunijos pareigūnas praneša apie dronų smūgius dar dviem laivams netoli Sulinos",
+    "description": "Rumunijos ekstremaliųjų situacijų tarnybos vadovas teigė, kad dronai gruodžio 18 d. smogė GMA SULTAN ir QUEEN B II netoli Sulinos. Rumunija smūgius priskiria Rusijai.",
     "summary": [
-      "Rumunijos ekstremaliųjų situacijų tarnybos vadovas du smūgius apibūdino kaip atskirą įvykį nuo incidento su ORIS SOFI.",
-      "Laive GMA SULTAN kilo gaisras ir jis perdavė Mayday signalą. QUEEN B II nepranešė apie sužeistuosius ir neprašė pagalbos.",
-      "Rumunijos gelbėjimo jūroje agentūra pranešė, kad gaisras laive GMA SULTAN užgesintas 21:39 vietos laiku ir visa įgula liko laive.",
-      "Gruodžio 19 d. Rumunijos prezidentas smūgius priskyrė Rusijai, remdamasis skrydžio trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paskelbtos."
+      "Rumunijos ekstremaliųjų situacijų tarnybos vadovas pranešė apie du smūgius kaip atskirą įvykį nuo ORIS SOFI incidento.",
+      "GMA SULTAN užsidegė ir pasiuntė Mayday signalą. QUEEN B II nepranešė apie sužeidimus ir neprašė pagalbos.",
+      "Gaisras užgesintas; vietos žiniasklaida praneša, kad penki GMA SULTAN įgulos nariai laikinai perkelti į SAR APOLLO ir vėliau grįžo, tad visi 16 vėl buvo laive.",
+      "Gruodžio 19 d. Rumunijos prezidentas priskyrė smūgius Rusijai, remdamasis skrydžių trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paviešintos.",
+      "Pirminiame Laivybos tarnybos pranešime nurodyta QUEEN B II Kipro vėliava, bet nenurodytas IMO numeris. Laivų sekimo duomenimis, bendravardis Kipro laivas plaukė iš Meksikos į Floridą, o Panamos bendravardis buvo netoli Sulinos. Incidento laivo IMO numeris ir vėliava lieka nepatvirtinti."
     ],
-    "basis": "7617013fd2955a71"
+    "basis": "5bcd5c469e7b7ebc"
   },
   "N269": {
     "headline": "Dronų veikla Egėjo jūroje · 2026 m. gruodžio 17 d.",
@@ -3022,13 +3023,13 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Suomija numušė neatpažintą skraidantį objektą netoli Pyhäjärvi",
-    "description": "Suomijos institucijos patvirtino įskridimą į oro erdvę ir numušimą gruodžio 23 d. Objektas galėjo būti dronas arba raketa.",
+    "headline": "Suomija numušė neatpažintą oro objektą netoli Pyhäjärvi",
+    "description": "Suomijos institucijos patvirtino gruodžio 23 d. įskridimą į oro erdvę ir numušimą. Objektas galėjo būti dronas arba raketa.",
     "summary": [
-      "Suomijos institucijos patvirtino, kad gruodžio 23 d. objektas įskrido į Suomijos oro erdvę iš Rusijos ir buvo numuštas netoli Pyhäjärvi, Šiaurės Ostrobotnijoje. Objektas galėjo būti dronas arba raketa; jo operatorius nežinomas.",
-      "Gruodžio 24 d. policija pranešė Yle, kad objektas rastas. Vidaus reikalų ministerija nurodė svarsčiusi galimybę skelbti viešą pavojaus pranešimą, tačiau jo nepaskelbė."
+      "Suomijos institucijos patvirtino, kad gruodžio 23 d. objektas įskrido į oro erdvę iš Rusijos ir buvo numuštas netoli Pyhäjärvi, Šiaurės Ostrobotnijoje. Tai galėjo būti dronas arba raketa; jo operatorius nežinomas.",
+      "Policija objektą aptiko gruodžio 24 d. Sienos apsaugos tarnyba pradėjo tyrimą; planuota surinkti ir ištirti nuolaužas, o objekto tapatybė dar nenustatyta. Vidaus reikalų ministerija nurodė svarsčiusi paskelbti visuotinį pavojaus perspėjimą, bet jo nepaskelbė."
     ],
-    "basis": "663ffd33cfe42c9d"
+    "basis": "ed28f906819f057e"
   },
   "N278": {
     "headline": "Tulčos apskrityje paskelbtas RO-Alert aptikus neatpažintą oro taikinį",
@@ -3038,5 +3039,23 @@
       "Ministerija nepatvirtino, kad tai buvo dronas, kad jis įskrido į Rumunijos oro erdvę ar kad prieš jį panaudotas ginklas."
     ],
     "basis": "ae460686b11f0566"
+  },
+  "N279": {
+    "headline": "Tulcea gavo RO-Alert po dviejų neatpažintų radarų kontaktų",
+    "description": "Gruodžio 24 d. Rumunija išsiuntė vieną RO-Alert šiaurinei ir rytinei Tulcea daliai. Dronų tapatybė ir įskridimas į Rumunijos oro erdvę nepatvirtinti.",
+    "summary": [
+      "Gruodžio 24 d. Rumunijos gynybos ministerija pranešė apie du radarų kontaktus netoli Gyvačių salos ir vieną RO-Alert šiaurinei bei rytinei Tulcea daliai.",
+      "Perspėjimas baigėsi tą patį vakarą. Nenustatyta nei dronų tapatybė, nei įskridimas į Rumunijos oro erdvę, nei koviniai veiksmai. Tai vienas perspėjimo epizodas, atskiras nuo gruodžio 23 d."
+    ],
+    "basis": "335a87ff3672db5b"
+  },
+  "N280": {
+    "headline": "UAV veikla Egėjo jūroje · 2026 m. gruodžio 23 d.",
+    "description": "HNDGS praneša apie 4 UAV, 1 nurodomą nacionalinės oro erdvės pažeidimą ir 6 atskirus Atėnų FIR pažeidimus.",
+    "summary": [
+      "Graikijos karinių pajėgų dienos lentelėje gruodžio 23 d. nurodyti 4 UAV, 1 nurodomas nacionalinės oro erdvės pažeidimas ir 6 atskiri Atėnų FIR pažeidimai. Kovinių veiksmų nenurodyta.",
+      "Ankstesniuose spaudos pranešimuose nurodyti 5 FIR pažeidimai; pirmenybė teikiama pirminei lentelei. Dienos duomenys nėra nepriklausomai patvirtinti išpuoliai."
+    ],
+    "basis": "494f98434725b237"
   }
 }
