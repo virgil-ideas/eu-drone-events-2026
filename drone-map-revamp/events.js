@@ -14469,53 +14469,6 @@ window.DRONE_DATA = {
       "page": "events/2026-12-21-reported-aegean-uav-activity-greece/"
     },
     {
-      "id": "N277",
-      "title": "Pyhäjärvi · unidentified aerial object shot down",
-      "recordClass": "candidate",
-      "recordType": "unidentified_aerial_object_shootdown",
-      "startDate": "2026-12-23",
-      "dateLabel": "23 December 2026",
-      "dateBasis": "Finnish local date of the confirmed crossing and shoot-down; police search continued on 24 December.",
-      "countries": "Finland",
-      "location": "Pyhäjärvi municipality, North Ostrobothnia; approximate regional reference.",
-      "status": "Confirmed airspace entry and shoot-down; drone identification pending",
-      "categories": "Airspace entry; shoot-down; investigation",
-      "category": "shotdown",
-      "stages": [
-        "shotdown",
-        "flight"
-      ],
-      "positions": [
-        {
-          "lat": 63.68,
-          "lng": 25.98,
-          "precision": "region",
-          "label": "Pyhäjärvi municipality — approximate regional reference"
-        }
-      ],
-      "positionNote": "Municipality reference, not an exact interception point, debris location or route.",
-      "vehicle": "One unidentified aerial object; Finnish authorities said it could be a drone or missile.",
-      "attribution": "Entered from Russian airspace according to the Finnish Defence Forces; operator, launch origin, intent and intended target not established.",
-      "route": "Cross-border entry reported; exact route not independently established.",
-      "circumstances": "Finnish Defence Forces reported that one object crossed into Finnish airspace from Russia and was shot down.",
-      "payload": "Unknown.",
-      "impact": "No injuries or damage established in the reviewed statements.",
-      "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment. The Border Guard confirmed it opened a pretrial investigation and plans to make debris safe, collect and analyze it. Further communication expected on 28 December or earlier if new information.",
-      "uncertainty": "Object identity and operator remain unknown; a crossing from Russian airspace does not establish Russian operation. Police reported locating the object on 24 December, not its removal or technical identification.",
-      "deduplication": "One episode, distinct from E010 in Parikkala; not a confirmed drone incursion or attack.",
-      "provenance": "Finnish Defence Forces public briefing reported by Yle, police bulletin and 24 December police discovery update. The Border Guard’s 24 December primary statement was reviewed on 25 December.",
-      "classificationNote": "Purple marks confirmed shoot-down of unidentified aerial object. Candidate pending drone identification.",
-      "sourceReferences": "[U632][U632]; [U633][U633]; [U634][U634]; [U642][U642]; [U643][U643]",
-      "sources": [
-        "U632",
-        "U633",
-        "U634",
-        "U642",
-        "U643"
-      ],
-      "page": "events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/"
-    },
-    {
       "id": "N278",
       "title": "Tulcea · RO-Alert after unidentified aerial target",
       "recordClass": "event",
@@ -14650,6 +14603,15 @@ window.DRONE_DATA = {
     }
   ],
   "excluded": [
+    {
+      "id": "N277",
+      "title": "Pyhäjärvi · likely cruise missile shot down",
+      "startDate": "2026-12-23",
+      "countries": "Finland",
+      "reviewedOn": "2026-12-25",
+      "exclusionReason": "On 25 December, the Finnish presidency reported that the official investigation assessed the object as very likely a Russian cruise missile. The earlier drone-or-missile candidate is therefore excluded from drone records.",
+      "page": "events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/"
+    },
     {
       "id": "E041",
       "title": "Mechernich · reported drones likely passenger aircraft",
@@ -21116,6 +21078,22 @@ window.DRONE_DATA = {
       "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-itaisella-suomenlahdella",
       "dateLabel": "11 November 2026",
       "audit": "Original government portal ministry release directly read 25 December. Suspected violation, precautionary restrictions, Border Guard investigation; no confirmation of identity or entry."
+    },
+    "U656": {
+      "id": "U656",
+      "publisher": "Office of the President of the Republic of Finland",
+      "title": "TP-UTVA:ssa esillä 23.12.2026 tapahtunut alueloukkaus",
+      "url": "https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/",
+      "dateLabel": "25 December 2026",
+      "audit": "Original statement directly reviewed 25 December. Official investigation assesses the object as very likely a Russian cruise missile; no current basis to assume intentional targeting of Finland."
+    },
+    "U657": {
+      "id": "U657",
+      "publisher": "Office of the President of the Republic of Finland",
+      "title": "Joint statement by the leaders of the Nordic-Baltic Eight",
+      "url": "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/",
+      "dateLabel": "25 December 2026",
+      "audit": "Original joint statement directly reviewed 25 December; repeats the very likely Russian cruise missile assessment for 23 December. Not an independent technical identification."
     }
   },
   "sourceGroups": {
