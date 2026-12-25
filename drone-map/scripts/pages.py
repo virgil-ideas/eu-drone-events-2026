@@ -441,7 +441,7 @@ def index_page(database, pages, slugs):
 
 def sitemap(database, slugs):
     cutoff = database['dataset']['cutoff']
-    entries = [(f'{SITE}/', cutoff), (f'{SITE}/events/', cutoff)]
+    entries = [(f'{SITE}/', cutoff), (f'{SITE}/events/', cutoff), (f'{SITE}/updates/', cutoff), (f'{SITE}/black-sea/', cutoff)]
     entries += [(f'{SITE}/events/{slugs[record["id"]]}/', record.get('reviewedOn'))
                 for record in sorted(database['events'], key=lambda item: (item['startDate'], item['id']))]
     urls = ''.join(f'  <url><loc>{esc(url)}</loc>' + (f'<lastmod>{modified}</lastmod>' if modified else '') + '</url>\n'

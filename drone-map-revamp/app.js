@@ -24,10 +24,9 @@
 
   // Interface language. Record fields, source titles and notes stay in the
   // register's original English; everything else goes through t().
-  const LANGUAGES = {bg:'Български', cs:'Čeština', da:'Dansk', de:'Deutsch', el:'Ελληνικά', en:'English', es:'Español', et:'Eesti', fi:'Suomi', fr:'Français', ga:'Gaeilge', hr:'Hrvatski', hu:'Magyar', it:'Italiano', lt:'Lietuvių', lv:'Latviešu', mt:'Malti', nl:'Nederlands', pl:'Polski', pt:'Português', ro:'Română', sk:'Slovenčina', sl:'Slovenščina', sv:'Svenska'};
+  const {LANGUAGES, COUNTRY_CODES} = window.DRONE_LOCALE;
   const LANGUAGE_KEY = 'drone-events-lang';
   const translations = window.DRONE_I18N;
-  const COUNTRY_CODES = {Bulgaria:'BG', Estonia:'EE', Finland:'FI', Germany:'DE', Greece:'GR', Latvia:'LV', Lithuania:'LT', Poland:'PL', Romania:'RO', Sweden:'SE'};
   let lang = 'en';
   let locale = 'en-GB';
   let format = {};
@@ -59,53 +58,12 @@
 
   function configureLanguage(code) {
     lang = code;
-    const requested = code === 'en' ? 'en-GB' : code;
-    locale = Intl.DateTimeFormat.supportedLocalesOf([requested]).length ? requested : 'en-GB';
-    const date = options => {
-      const formatter = new Intl.DateTimeFormat(locale, {timeZone:'UTC', ...options});
-      if (code !== 'fr' || !options.day) return formatter;
-      // French writes the first of the month "1er".
-      const ordinal = text => text.replace(/(?<!\d)1(?=[\s–-])/g, '1er');
-      return {format: value => ordinal(formatter.format(value)), formatRange: (from, to) => ordinal(formatter.formatRange(from, to))};
-    };
-    let regions = null;
-    // The Portuguese here is European; plain "pt" names countries as in Brazil.
-    try { regions = new Intl.DisplayNames([code === 'pt' ? 'pt-PT' : locale], {type:'region'}); } catch { /* Keep English names. */ }
-    format = {
-      // European Portuguese counts zero as plural: "0 registos".
-      plural: new Intl.PluralRules(code === 'pt' ? 'pt-PT' : code),
-      number: new Intl.NumberFormat(locale),
-      dailyAverage: new Intl.NumberFormat(locale, {minimumFractionDigits:2, maximumFractionDigits:2}),
-      km: new Intl.NumberFormat(locale, {style:'unit', unit:'kilometer', unitDisplay:'short'}),
-      days: new Intl.NumberFormat(locale, {style:'unit', unit:'day', unitDisplay:'long'}),
-      percent: new Intl.NumberFormat(locale, {style:'percent', maximumFractionDigits:0}),
-      percentFine: new Intl.NumberFormat(locale, {style:'percent', maximumSignificantDigits:1}),
-      signed: new Intl.NumberFormat(locale, {signDisplay:'exceptZero'}),
-      delta: new Intl.NumberFormat(locale, {style:'percent', maximumFractionDigits:0, signDisplay:'exceptZero'}),
-      list: new Intl.ListFormat(locale, {style:'narrow', type:'unit'}),
-      and: new Intl.ListFormat(locale, {style:'long', type:'conjunction'}),
-      short: date({day:'numeric', month:'short'}),
-      shortYear: date({day:'numeric', month:'short', year:'numeric'}),
-      long: date({day:'numeric', month:'long', year:'numeric'}),
-      month: date({month:'short'}),
-      monthNarrow: date({month:'narrow'}),
-      monthLong: date({month:'long'}),
-      monthYear: date({month:'long', year:'numeric'}),
-      dayMonth: date({day:'numeric', month:'long'}),
-      regions
-    };
+    ({locale, format} = window.DRONE_LOCALE.formats(code));
   }
 
   function t(key, vars = {}) {
-    let text = translations[lang]?.[key] ?? translations.en[key] ?? key;
-    if (typeof text === 'object') text = text[format.plural.select(vars.n ?? vars.total ?? 0)] ?? text.other;
-    vars = {years: coverageYears, coverageStart: format.long.format(new Date(firstTime)), ...vars};
-    text = text.replace(/\{(\w+)\}/g, (match, name) => {
-      if (!Object.hasOwn(vars, name)) return match;
-      return typeof vars[name] === 'number' ? format.number.format(vars[name]) : vars[name];
-    });
-    // Italian joins the article to 8 and 11: "dall’8 dicembre", "all’11 dicembre".
-    return lang === 'it' ? text.replace(/\b([ad]al|[dn]el|sul|al) (?=(?:8|11)\b)/gi, '$1l’') : text;
+    const text = translations[lang]?.[key] ?? translations.en[key] ?? key;
+    return window.DRONE_LOCALE.fill(text, {years: coverageYears, coverageStart: format.long.format(new Date(firstTime)), ...vars}, {code: lang, format});
   }
 
   const countryName = name => (COUNTRY_CODES[name] && format.regions?.of(COUNTRY_CODES[name])) || name;
@@ -929,6 +887,19 @@
     }));
   }
 
+  // Sources that repeat one official statement stand together, so thirteen links do
+  // not read as thirteen confirmations. The groups are curated (source-groups.json).
+  function groupedSources(event) {
+    const groups = window.DRONE_DATA.sourceGroups?.[event.id] || [];
+    if (!groups.length) return sourceLinks(event.sources);
+    const grouped = new Set(groups.flatMap(group => group.sources));
+    const rest = event.sources.filter(id => !grouped.has(id));
+    return groups.map(group => `<div class="source-group">
+        <p><strong>${escape(t('groups.title', {n: group.sources.length}))}</strong> <span lang="en">${escape(group.statement)}</span></p>
+        ${sourceLinks(group.original ? [group.original, ...group.sources.filter(id => id !== group.original)] : group.sources)}
+      </div>`).join('') + `<p class="source-group-note">${escape(t('groups.note'))}</p>${rest.length ? `<h4 class="source-group-rest">${escape(t('groups.others'))}</h4>${sourceLinks(rest)}` : ''}`;
+  }
+
   function sourceLinks(ids) {
     return ids.map(id => {
       const s = sources[id];
@@ -1030,8 +1001,10 @@
         <div class="detail-media"></div>
         <section class="detail-sources">
           <h3 tabindex="-1">📰 ${escape(t('detail.sources', {n: event.sources.length}))}</h3>
-          ${sourceLinks(event.sources)}
+          ${groupedSources(event)}
         </section>
+
+        <p class="record-history" hidden></p>
 
         <!-- 5. Native <details> Disclosure for Full Register Audit Fields (Searchable via Find-in-Page) -->
         <section class="detail-record">
@@ -1048,6 +1021,52 @@
     $('detail').querySelector('.detail-share').addEventListener('click', () => openRecordCard(event));
     $('detail').querySelector('.detail-jump').addEventListener('click', showDetailSources);
     renderMedia(event);
+    renderRecordHistory();
+  }
+
+  // ---- What changed ------------------------------------------------------------------
+  // changes.json is written from the git history when the site deploys. Without it (a
+  // local copy, an offline reader) the notes below simply do not appear.
+  let changes = null, changesAfter = '';
+  async function loadChanges() {
+    try {
+      const response = await fetch('changes.json', {cache: 'no-cache'});
+      const data = response.ok ? await response.json() : null;
+      if (!window.DRONE_CHANGES.valid(data)) return;
+      let stored = null;
+      try { stored = localStorage.getItem('drone-events-updates'); } catch { /* Private window. */ }
+      const visit = window.DRONE_CHANGES.visit(stored, data.updates[0].at, Date.now());
+      try { localStorage.setItem('drone-events-updates', visit.store); } catch { /* Private window. */ }
+      changes = data;
+      changesAfter = visit.after;
+      renderUpdatesStrip();
+      renderRecordHistory();
+    } catch { /* No list of changes, no notes about them. */ }
+  }
+
+  function renderUpdatesStrip() {
+    if (!changes) return;
+    const {count, byDay} = window.DRONE_CHANGES;
+    const list = ({added, changed, withdrawn}) => [added && t('updates.nAdded', {n: added}), changed && t('updates.nChanged', {n: changed}),
+      withdrawn && t('updates.nWithdrawn', {n: withdrawn})].filter(Boolean).join(' · ');
+    const since = changesAfter ? list(count(changes.updates, changesAfter)) : '';
+    // Everything published on the last day, for a first visit and when nothing is new.
+    const day = changes.updates[0].day, rows = byDay(changes.updates)[0].rows;
+    const last = {added: rows.filter(row => row.kind === 'new').length, changed: rows.filter(row => row.kind === 'changed').length, withdrawn: rows.filter(row => row.kind === 'withdrawn').length};
+    const strip = $('updates-strip');
+    strip.textContent = since ? t('updates.sinceVisit', {list: since}) : t('updates.latest', {date: shortDate(day), list: list(last)});
+    strip.classList.toggle('fresh', Boolean(since));
+    strip.hidden = false;
+  }
+
+  function renderRecordHistory() {
+    const line = $('detail').querySelector('.record-history');
+    if (!line || !changes || !selectedId) return;
+    const {added, changed} = window.DRONE_CHANGES.ofRecord(changes.updates, selectedId);
+    const parts = [added ? t('updates.recordAdded', {date: shortDateYear(added)}) : '',
+      changed.length ? t('updates.recordChanged', {list: changed.slice(0, 5).map(({day}) => day.slice(0, 4) === cutoff.slice(0, 4) ? shortDate(day) : shortDateYear(day)).join(', ') + (changed.length > 5 ? ', …' : '')}) : ''].filter(Boolean);
+    line.textContent = parts.join(' · ');
+    line.hidden = !parts.length;
   }
 
   function showDetailSources() {
@@ -3473,6 +3492,7 @@
     updatePlayButton();
     updateSoundButton();
     render();
+    renderUpdatesStrip();
     if (selectedId && !$('detail').hidden) renderDetail(events.find(event => event.id === selectedId));
     else if (listPanel && !$('detail').hidden) renderListPanel();
     else if (openAreaId && !$('detail').hidden) renderArea(AREAS.find(area => area.id === openAreaId));
@@ -4081,6 +4101,7 @@
   openFromHash();
   startupDone = true;
   syncAddress();
+  loadChanges();
   // Browsers send "hashchange" only when nothing but the hash differs, so a step that
   // also changes the filters is handled here in full.
   window.addEventListener('popstate', () => {

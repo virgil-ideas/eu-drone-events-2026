@@ -10,7 +10,7 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parents[1] / 'scripts'
 sys.path.insert(0, str(SCRIPTS))
-from database import DataError, DESCRIPTIVE, browser_data, load_database, read_json, validate_database
+from database import DataError, DESCRIPTIVE, browser_data, load_database, read_json, validate_database, validate_source_groups
 
 spec = importlib.util.spec_from_file_location('build_data', SCRIPTS / 'build-data.py')
 builder = importlib.util.module_from_spec(spec)
@@ -122,6 +122,23 @@ class DatabaseTests(unittest.TestCase):
         self.assertEqual(exported[0]['stages'], ['strike'])
         self.assertEqual(exported[0]['reported_UAVs'], 3)
         self.build(check=True)
+
+    def test_source_groups_only_join_sources_of_their_own_record(self):
+        first = self.database['events'][0]
+        first['sources'] = ['S01', 'S02']
+        self.database['sources']['S02'] = {**self.database['sources']['S01'], 'id': 'S02', 'url': 'https://example.com/2'}
+        group = {'statement': 'Ministry: one drone', 'issuer': 'Ministry', 'date': '2026-01-02', 'original': 'S01', 'sources': ['S01', 'S02']}
+        def check(record=first['id'], **changes):
+            self.database['sourceGroups'] = {'schemaVersion': 1, 'groups': {record: [{**group, **changes}]}}
+            validate_source_groups(self.database)
+        check()
+        self.assertEqual(browser_data(self.database)['sourceGroups'][first['id']][0]['original'], 'S01')
+        check(date=None, original=None)
+        for changes, message in [({'record': 'E999'}, 'unknown record'), ({'sources': ['S01']}, 'at least two'),
+                                 ({'sources': ['S01', 'S01']}, 'at least two'), ({'sources': ['S01', 'S99']}, 'not among'),
+                                 ({'original': 'S99'}, 'one of the sources'), ({'statement': ' '}, 'empty')]:
+            with self.subTest(changes), self.assertRaisesRegex(DataError, message):
+                check(**changes)
 
     def test_source_references_cannot_dangle_or_repeat(self):
         for collection in ('events', 'contexts'):

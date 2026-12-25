@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Validate JavaScript and source data
         run: |
           python3 -m unittest discover -s drone-map/tests -v
@@ -39,8 +41,10 @@ jobs:
           python3 drone-map-revamp/build-pages-data.py --check
           python3 -m unittest discover -s drone-map-revamp/tests -v
           node --test drone-map-revamp/tests/*.cjs
-          for file in drone-map-revamp/*.js drone-map-revamp/og/*.js drone-map-revamp/i18n/*.js; do node --check "$file"; done
+          for file in drone-map-revamp/*.js drone-map-revamp/og/*.js drone-map-revamp/i18n/*.js drone-map-revamp/updates/*.js drone-map-revamp/black-sea/*.js; do node --check "$file"; done
           node drone-map/scripts/check-i18n.js --dir drone-map-revamp/i18n
+      - name: Build the change list and feeds
+        run: node drone-map/scripts/history.js --out "$RUNNER_TEMP/history"
       - name: Report untranslated records
         run: |
           python3 drone-map/scripts/translations.py status | tee "$RUNNER_TEMP/translations.txt"
@@ -61,8 +65,13 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # The change list and the feeds are read from the full history.
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build the change list and feeds
+        run: node drone-map/scripts/history.js
       - name: Render social preview image
         run: python3 drone-map-revamp/og/render.py
       - name: Configure GitHub Pages
