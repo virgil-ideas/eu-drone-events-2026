@@ -6083,5 +6083,21 @@
     "url": "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-itaisella-suomenlahdella",
     "dateLabel": "11 November 2026",
     "audit": "Original government portal ministry release directly read 25 December. Suspected violation, precautionary restrictions, Border Guard investigation; no confirmation of identity or entry."
+  },
+  "U656": {
+    "id": "U656",
+    "publisher": "Office of the President of the Republic of Finland",
+    "title": "TP-UTVA:ssa esillä 23.12.2026 tapahtunut alueloukkaus",
+    "url": "https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/",
+    "dateLabel": "25 December 2026",
+    "audit": "Original statement directly reviewed 25 December. Official investigation assesses the object as very likely a Russian cruise missile; no current basis to assume intentional targeting of Finland."
+  },
+  "U657": {
+    "id": "U657",
+    "publisher": "Office of the President of the Republic of Finland",
+    "title": "Joint statement by the leaders of the Nordic-Baltic Eight",
+    "url": "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/",
+    "dateLabel": "25 December 2026",
+    "audit": "Original joint statement directly reviewed 25 December; repeats the very likely Russian cruise missile assessment for 23 December. Not an independent technical identification."
   }
 }
