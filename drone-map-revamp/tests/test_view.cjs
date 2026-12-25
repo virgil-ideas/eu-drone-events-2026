@@ -170,6 +170,7 @@ test('the reader\u2019s position stays out of the address, storage and requests'
   const near = section('  // ---- Near a place', '  function closeDetail');
   assert.ok(near.includes('getCurrentPosition'));
   assert.ok(!/fetch\(|localStorage|sessionStorage|sendBeacon|location\.(href|search|hash)|toParams|analytics|goatcounter/i.test(near));
+});
 
 test('scripts avoid syntax that stops older phones from loading the site', () => {
   const root = path.join(__dirname, '..');
