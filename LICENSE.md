@@ -18,6 +18,8 @@ These parts belong to others and keep their own terms:
 - **Map tiles** on the interactive map are © OpenStreetMap contributors, under the
   [Open Database Licence](https://www.openstreetmap.org/copyright). Keep that credit
   visible when the map appears in a screenshot.
+- **Coastlines and borders** in exported images, videos and share cards are based on
+  [Natural Earth](https://www.naturalearthdata.com/), which is in the public domain.
 - **Cited news reports and their titles** belong to their publishers. The register
   links to them; it does not republish them.
 - **Third-party libraries** in `drone-map-revamp/vendor/` and `drone-map/dist/vendor/`

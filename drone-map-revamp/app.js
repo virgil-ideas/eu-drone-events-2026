@@ -1251,7 +1251,9 @@
           : `<div class="maritime-vessel-summary" lang="${copy.lang}">${escape(copy.description)}</div>`}
       </button>`;
     };
-    container.innerHTML = [...maritimeEscalation.records, ...maritimeEscalation.precursors].map(renderItem).join('');
+    // Newest first, like the incident feed: one list by date, summer precursors included.
+    container.innerHTML = [...maritimeEscalation.ships].reverse()
+      .sort((a, b) => b.startDate.localeCompare(a.startDate)).map(renderItem).join('');
   }
 
   // Replay the same dated shipping records described by the banner and dialog.
@@ -1646,8 +1648,8 @@
   let recCanvas = null;
   let recCtx = null;
 
-  // Simplified European & Black Sea / Baltic coastline & border polylines for crisp, CORS-proof canvas rendering
-  const {lines: GEO_LINES, labels: COUNTRY_LABELS} = window.DRONE_GEO;
+  // Land and borders for maps drawn on a canvas, where OpenStreetMap tiles cannot be exported.
+  const COUNTRY_LABELS = window.DRONE_GEO.labels;
   const mapLabel = label => (label.key ? t(label.key) : countryName(label.country)).toLocaleUpperCase(locale);
 
   function createRecordingCanvas() {
@@ -1663,6 +1665,30 @@
   function mercY(lat) {
     const rad = Math.max(-85, Math.min(85, lat)) * Math.PI / 180;
     return Math.log(Math.tan(Math.PI / 4 + rad / 2));
+  }
+
+  // The land under the markers. A recording draws the same outline 30 times a
+  // second, so it is kept until the framing changes.
+  let recordingLand = null;
+  function recordingLandLayer(width, height, key, project) {
+    if (recordingLand?.key === key) return recordingLand.canvas;
+    const canvas = document.createElement('canvas');
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext('2d');
+    const {land, borders} = window.DRONE_GEO.paths(project);
+    const landPath = new Path2D(land);
+    ctx.lineJoin = 'round';
+    ctx.fillStyle = '#1f3d47';
+    ctx.fill(landPath, 'evenodd');
+    ctx.strokeStyle = 'rgba(162, 205, 212, 0.26)';
+    ctx.lineWidth = 1;
+    ctx.stroke(new Path2D(borders));
+    ctx.strokeStyle = 'rgba(162, 205, 212, 0.55)';
+    ctx.lineWidth = 1.2;
+    ctx.stroke(landPath);
+    recordingLand = {key, canvas};
+    return canvas;
   }
 
   function drawRecordingFrame() {
@@ -1706,44 +1732,34 @@
       return [x, y];
     };
 
-    // 2. Subtle Lat/Lng Grid
+    // 2. Land, then a subtle lat/lng grid. The map fills the frame between the
+    // header and the HUD; the records keep the inner margins.
+    const bandTop = 68;
+    const bandBottom = H - 114;
     ctx.save();
     ctx.beginPath();
-    ctx.rect(mapLeft, mapTop, mapW, mapH);
+    ctx.rect(0, bandTop, W, bandBottom - bandTop);
     ctx.clip();
+    ctx.drawImage(recordingLandLayer(W, H, [W, H, scale, offsetX, offsetY, minLng, maxMY].join(), project), 0, 0);
 
     ctx.strokeStyle = 'rgba(156, 208, 203, 0.08)';
     ctx.lineWidth = 1;
-    for (let lat = 35; lat <= 65; lat += 5) {
+    for (let lat = 30; lat <= 70; lat += 5) {
       const [, y] = project(lat, minLng);
       ctx.beginPath();
-      ctx.moveTo(mapLeft, y);
-      ctx.lineTo(mapLeft + mapW, y);
+      ctx.moveTo(0, y);
+      ctx.lineTo(W, y);
       ctx.stroke();
     }
-    for (let lng = 10; lng <= 40; lng += 5) {
+    for (let lng = -60; lng <= 100; lng += 5) {
       const [x] = project(minLat, lng);
       ctx.beginPath();
-      ctx.moveTo(x, mapTop);
-      ctx.lineTo(x, mapTop + mapH);
+      ctx.moveTo(x, bandTop);
+      ctx.lineTo(x, bandBottom);
       ctx.stroke();
     }
 
-    // 3. Draw Coastlines & Borders
-    ctx.strokeStyle = 'rgba(162, 205, 212, 0.36)';
-    ctx.lineWidth = 1.8;
-    ctx.lineJoin = 'round';
-    GEO_LINES.forEach(line => {
-      ctx.beginPath();
-      line.forEach(([lat, lng], i) => {
-        const [x, y] = project(lat, lng);
-        if (i === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
-      });
-      ctx.stroke();
-    });
-
-    // 4. Country & Sea Labels
+    // 3. Country & Sea Labels
     ctx.textAlign = 'center';
     COUNTRY_LABELS.forEach(lbl => {
       const [x, y] = project(lbl.lat, lbl.lng);
@@ -1753,7 +1769,7 @@
       ctx.fillText(mapLabel(lbl), x, y);
     });
 
-    // 5. Draw Active Incident Markers
+    // 4. Draw Active Incident Markers
     const activeDate = dayToDate(allMode ? intervalEndDay : currentDay);
     visibleEvents.forEach(event => {
       const isToday = !allMode && event.startDate === activeDate;
@@ -1776,7 +1792,7 @@
       });
     });
 
-    // 6. Expanding Ripples for Newly Revealed Incidents
+    // 5. Expanding Ripples for Newly Revealed Incidents
     const nowPerf = performance.now();
     for (let i = recentRipples.length - 1; i >= 0; i--) {
       const r = recentRipples[i];
@@ -1796,7 +1812,7 @@
     }
     ctx.restore();
 
-    // 7. Top Broadcast Header Bar
+    // 6. Top Broadcast Header Bar
     ctx.fillStyle = 'rgba(13, 27, 33, 0.92)';
     ctx.fillRect(0, 0, W, 68);
     ctx.strokeStyle = '#25434d';
@@ -1825,7 +1841,7 @@
     ctx.font = '800 22px Manrope, system-ui, sans-serif';
     ctx.fillText(t('revamp.recordsInInterval', {n: visibleEvents.length}), W - 32, 53);
 
-    // 8. Bottom HUD: Latest Incident Ticker + Progress Bar + Legend
+    // 7. Bottom HUD: Latest Incident Ticker + Progress Bar + Legend
     ctx.fillStyle = 'rgba(13, 27, 33, 0.94)';
     ctx.fillRect(0, H - 114, W, 114);
     ctx.strokeStyle = '#25434d';
@@ -2318,7 +2334,7 @@
           values: row.months, dim: Boolean(chartsScope) && row.country !== chartsScope, country: row.country,
           data: i => row.months[i] ? {month: statsMonths[i], country: row.country} : {}})),
         tipFor: (row, i) => leading(t('charts.countries.tip', {country: countryName(row.country), month: format.monthYear.format(monthDate(statsMonths[i])), n: row.values[i]}), countryName(row.country))}),
-      table: () => ({headers: [t('charts.table.country'), t('charts.table.records'), ...statsMonths.map(shortMonth)],
+      table: () => ({headers: [t('charts.table.country'), t('charts.table.records'), ...statsMonths.map(month => shortMonth(month))],
         rows: countryRows.map(row => [countryLabel(row.country), row.total, ...row.months])})
     };
 
@@ -2580,8 +2596,10 @@
       value: format.number.format(n),
       label: t('charts.share.label', {n}),
       detail,
-      months: STATS.monthly(records, statsMonths).map(item => ({
-        label: shortMonth(item.month, statsMonths.length > 12),
+      months: STATS.monthly(records, statsMonths).map((item, i) => ({
+        label: format.month.format(monthDate(item.month)).replace(/\.$/, ''),
+        initial: format.monthNarrow.format(monthDate(item.month)),
+        year: i === 0 || item.month.endsWith('-01') ? item.month.slice(0, 4) : '',
         value: item.total, valueText: format.number.format(item.total),
         highlight: period === 'year' || item.month === period
       })),
@@ -2592,7 +2610,7 @@
       map: {
         bounds: {minLat: Math.max(34, Math.min(...lats) - 1.2), maxLat: Math.min(66, Math.max(...lats) + 1.2),
           minLng: Math.max(8, Math.min(...lngs) - 2), maxLng: Math.min(38, Math.max(...lngs) + 2)},
-        lines: GEO_LINES,
+        outline: window.DRONE_GEO,
         labels: COUNTRY_LABELS.map(label => ({...label, text: mapLabel(label)})),
         points: events.flatMap(event => event.positions.map(position => ({lat: position.lat, lng: position.lng, hot: countedIds.has(event.id)})))
       },

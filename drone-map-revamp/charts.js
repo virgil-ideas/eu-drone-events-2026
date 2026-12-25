@@ -374,6 +374,38 @@
     cardText(ctx, label, x + 62, y + 10, {size: 30, weight: 700, spacing: 0.5});
   }
 
+  // The land fades out towards the edges of its box, so the map sits on the card
+  // without a frame.
+  function drawCardLand(ctx, {land, borders}, box) {
+    const layer = document.createElement('canvas');
+    layer.width = box.w;
+    layer.height = box.h;
+    const c = layer.getContext('2d');
+    c.translate(-box.x, -box.y);
+    const landPath = new Path2D(land);
+    c.lineJoin = 'round';
+    c.fillStyle = '#1c3741';
+    c.fill(landPath, 'evenodd');
+    c.strokeStyle = '#35545d';
+    c.lineWidth = 1.2;
+    c.stroke(new Path2D(borders));
+    c.strokeStyle = '#4d7079';
+    c.lineWidth = 1.4;
+    c.stroke(landPath);
+    c.setTransform(1, 0, 0, 1, 0, 0);
+    c.globalCompositeOperation = 'destination-in';
+    for (const [x, y, share] of [[box.w, 0, 0.16], [0, box.h, 0.08]]) {
+      const fade = c.createLinearGradient(0, 0, x, y);
+      fade.addColorStop(0, 'rgba(0, 0, 0, 0)');
+      fade.addColorStop(share, '#000');
+      fade.addColorStop(1 - share, '#000');
+      fade.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      c.fillStyle = fade;
+      c.fillRect(0, 0, box.w, box.h);
+    }
+    ctx.drawImage(layer, box.x, box.y);
+  }
+
   function drawCardMap(ctx, map, box) {
     const mercY = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
     const {bounds} = map;
@@ -382,18 +414,11 @@
     const scale = Math.min(box.w / spanX, box.h / spanY);
     const ox = box.x + (box.w - spanX * scale) / 2, oy = box.y + (box.h - spanY * scale) / 2;
     const project = (lat, lng) => [ox + (lng - bounds.minLng) * Math.PI / 180 * scale, oy + (mercY(bounds.maxLat) - mercY(lat)) * scale];
+    drawCardLand(ctx, map.outline.paths(project), box);
     ctx.save();
     ctx.beginPath();
     ctx.rect(box.x, box.y, box.w, box.h);
     ctx.clip();
-    ctx.strokeStyle = '#3d5b63';
-    ctx.lineWidth = 1.6;
-    ctx.lineJoin = 'round';
-    for (const line of map.lines) {
-      ctx.beginPath();
-      line.forEach(([lat, lng], i) => { const [px, py] = project(lat, lng); i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); });
-      ctx.stroke();
-    }
     // Country names only: sea names collide with the coastal markers at card size.
     for (const label of map.labels.filter(item => !item.sea)) {
       const [lx, py] = project(label.lat, label.lng);
@@ -425,14 +450,20 @@
     const max = Math.max(1, ...months.map(month => month.value));
     const band = box.w / months.length;
     const barW = Math.min(46, band * 0.62);
+    // Month names share one size that keeps the longest inside its column, and
+    // turn into initials once that is too small to read. The year sits below.
+    const sizeFor = key => Math.min(20, 20 * (band - 8) / Math.max(1, ...months.map(month => measure(month[key], 20, 700))));
+    const key = sizeFor('label') < 14 ? 'initial' : 'label';
+    const labelSize = sizeFor(key);
     months.forEach((month, i) => {
-      const h = month.value / max * (box.h - 64);
+      const h = month.value / max * (box.h - 88);
       const x = box.x + band * i + (band - barW) / 2;
-      const base = box.y + box.h - 34;
+      const base = box.y + box.h - 58;
       ctx.fillStyle = month.highlight ? CARD.coral : CARD.bar;
       if (h > 0) ctx.fill(new Path2D(columnPath(x, base - Math.max(h, 3), barW, Math.max(h, 3), 6)));
       if (month.highlight && month.value) cardText(ctx, month.valueText, x + barW / 2, base - Math.max(h, 3) - 12, {size: 24, weight: 700, color: CARD.text, align: 'center'});
-      cardText(ctx, month.label, x + barW / 2, box.y + box.h, {size: 20, weight: month.highlight ? 700 : 500, color: month.highlight ? CARD.text : CARD.muted, align: 'center'});
+      cardText(ctx, month[key], x + barW / 2, box.y + box.h - 26, {size: labelSize, weight: month.highlight ? 700 : 500, color: month.highlight ? CARD.text : CARD.muted, align: 'center'});
+      if (month.year) cardText(ctx, month.year, x + barW / 2, box.y + box.h, {size: 18, weight: 500, color: CARD.muted, align: 'center'});
     });
   }
 
@@ -472,7 +503,7 @@
     if (model.detail) y += drawWrapped(ctx, model.detail, pad, y, textW, 38, 2, {size: 28, weight: 500, color: CARD.muted}) * 38;
 
     const footY = H - (story ? 70 : pad);
-    const chartBox = story ? {x: pad, y: 1480, w: W - pad * 2, h: 200} : {x: pad, y: 660, w: W - pad * 2, h: 190};
+    const chartBox = story ? {x: pad, y: 1480, w: W - pad * 2, h: 206} : {x: pad, y: 660, w: W - pad * 2, h: 200};
     const mapTop = story ? Math.max(720, y + 20) : 150;
     const mapBox = story ? {x: pad - 30, y: mapTop, w: W - pad * 2 + 60, h: chartBox.y - 40 - mapTop} : {x: 560, y: 150, w: 470, h: 520};
     drawCardMap(ctx, model.map, mapBox);
@@ -498,7 +529,7 @@
   }
 
   const api = {C, CARD, CARD_SIZES, measure, fit, wrap, columns, smallMultiples, rankedBars, calendar, shipRows,
-    toSVG, drawShape, chartImage, drawShareCard, fontsReady, columnPath, barPath, rectPath};
+    toSVG, drawShape, chartImage, drawCardColumns, drawShareCard, fontsReady, columnPath, barPath, rectPath};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else window.DRONE_CHARTS = api;
 })();

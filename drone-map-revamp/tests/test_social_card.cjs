@@ -6,6 +6,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const fonts = require('../og/fonts.js');
 const trend = require('../trend-data.js');
+const geo = require('../geo-outline.js');
 
 test('missing stylesheet cannot pass as loaded fonts', async () => {
   await assert.rejects(fonts.load({load: async () => [], check: () => true}, 'Sample'), /Required card font/);
@@ -36,7 +37,7 @@ async function card(search = '') {
       fonts: {load: async () => [{status: 'loaded'}]}},
     window: {
       location: {search}, DRONE_I18N: {}, DRONE_OG_FONTS: fonts, DRONE_TREND: trend,
-      DRONE_GEO: {lines: [], labels: []},
+      DRONE_GEO: {...geo, labels: []},
       DRONE_DATA: {cutoff: '2026-10-28', events: [
         {id: 'old', startDate: '2026-06-01', countries: 'Romania', recordClass: 'event', positions: [{lat: 44, lng: 29}], title: 'Older incident'},
         {id: 'new', startDate: '2026-10-28', countries: 'Bulgaria (offshore)', recordClass: 'event', positions: [{lat: 43, lng: 28}], title: 'Newest incident'}
@@ -55,6 +56,7 @@ test('homepage card retains the latest incident and highlighted marker', async (
   assert.equal(element('latest-headline').textContent, 'CONTSHIP JET report');
   assert.match(element('latest-label').innerHTML, /Latest/);
   assert.match(element('map').innerHTML, /class="newest"/);
+  assert.match(element('map').innerHTML, /class="land" d="M[^"]{10000,}Z"/);
 });
 
 test('event-link overview names no unrelated incident and highlights no latest marker', async () => {

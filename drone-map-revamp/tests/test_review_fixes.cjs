@@ -141,6 +141,12 @@ test('maritime dates, focus counts and vessel list share the latest shipping rec
   assert.match($('maritime-vessel-list').innerHTML,/data-maritime-event="N124"/);
   assert.match($('maritime-vessel-list').innerHTML,/N168 · 2026-11-14 – 2026-11-15/);
   assert.match(labels[1].textContent,/2026-10-05 – 2026-11-15/);
+  // One list, newest first: the summer precursors close it instead of following December.
+  const listed=[...$('maritime-vessel-list').innerHTML.matchAll(/data-maritime-event="(\w+)"/g)].map(match=>match[1]);
+  const dates=listed.map(id=>active.find(event=>event.id===id).startDate);
+  assert.deepEqual(dates,[...dates].sort().reverse());
+  assert.deepEqual(listed.slice(-3),['E053','E034','E033']);
+  assert.equal(new Set(listed).size,16);
 });
 
 test('maritime replay uses the last ship date and includes CONTSHIP JET through the actual filter', () => {
