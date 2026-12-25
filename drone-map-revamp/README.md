@@ -53,7 +53,8 @@ manifests or HTML asset URLs. Commit these generated changes with the data updat
   one holds the narrower questions behind the figures (`casualties`, `unconfirmed`,
   `daily`, `no-daily`, `alerts`, `rest`, `with-shotdown` and the other stages; see
   `FACETS` in `app.js`). `view.js` reads and writes them and ignores what it does not
-  know. Every figure, chart row and part of the 90-day change opens the records it
+  know. A link with a search also names its language, since “Rumänien” finds nothing in
+  English. Every figure, chart row and part of the 90-day change opens the records it
   counts through such a view, and a test compares the two numbers.
 - **Several records on one point.** Dots that cover each other form one group. The
   top dot shows how many records it holds, and a click lists them.
@@ -84,8 +85,9 @@ same records as the map, so it updates with every data commit.
   already names the source. The month figure compares the current month so far
   with the same days of the previous month. Four of them also appear in Press.
   The rules that keep the sentences true:
-  - They count *records*, not incidents, attacks or drones, and say in how many a
-    drone has not been confirmed (`candidate` records).
+  - They count *records*, not incidents, attacks or drones, and say in how many no
+    foreign drone has been confirmed: the `candidate` records, where the object or
+    its foreign origin is unresolved, and the civil-protection warnings.
   - A country's records are “linked to this country”: some happened offshore or
     only passed through.
   - No percentage on fewer than ten earlier records (`MIN_BASE`); both counts are
@@ -129,7 +131,9 @@ the successive versions of `drone-map/data/events.json` in git and writes
 and one for the ships: `feeds/ro/romania.xml`, `feeds/en/ships.xml`. The deploy job
 runs it, so the files are not committed. Run it once to see them in a local copy;
 without them the notes stay hidden. Fields that only serve the research, such as
-review dates, are not announced (`ASPECTS` in the script). `changes.js` reads the list.
+review dates, are not announced (`ASPECTS` in the script). An entry always carries the
+record's current text; when that changed after the entry's date, it begins with
+“Updated: 19 December 2026”. `changes.js` reads the list.
 
 ## The Black Sea, ship by ship
 

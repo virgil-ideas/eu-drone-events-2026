@@ -41,7 +41,7 @@ test('filtering a hidden mobile map defers framing until it is visible again', (
   const context = {window:{innerWidth:390}, document:{querySelector:()=>workspace},
     $:()=>size, intervalEvents:()=>pool, reducedMotion:true, mapPadding:()=>({}),
     selectedId:null,openAreaId:null, syncMobileTabs(){}, requestAnimationFrame:fn=>fn(),
-    map:{invalidateSize(){},fitBounds(points){fits.push(points);}}};
+    map:{invalidateSize(){},fitBounds(points){fits.push(points);}},mapPlaced:true,events:active};
   vm.createContext(context);
   vm.runInContext(section('  let pendingMapFit', '  // Media helpers')
     + section('  function setMobileView', '  function selectEvent')

@@ -93,14 +93,19 @@ const countriesOf = record => record.countries.replace(/\([^()]*\)/g, '').split(
 const scopeFile = name => name.toLowerCase().replace(/[^a-z]+/g, '-');
 
 function feed({code, scope, updates, site}) {
-  const {t, country} = LOCALE.create(site.translations, code);
+  const {t, country, long} = LOCALE.create(site.translations, code);
   const name = scope === 'all' ? t('charts.scopeAll') : scope === 'ships' ? t('charts.tile.ships') : country(scope);
   const self = `${SITE}/feeds/${code}/${scopeFile(scope)}.xml`;
   const inScope = record => scope === 'all' || (scope === 'ships' ? site.ships.has(record.id) : countriesOf(record).includes(scope));
   const entries = [];
+  // The text of a record is always today's. An older entry says when it was last
+  // updated, so nobody reads "18 December" above something learned on the 19th.
+  const updatedOn = new Map();
   for (const {day, rows} of CHANGES.byDay(updates)) {
     const at = updates.find(update => update.day === day).at;
     for (const {id, kind, aspects} of rows) {
+      const later = updatedOn.get(id);
+      if (!later) updatedOn.set(id, day);
       const record = site.records.get(id);
       if (!record || !inScope(record)) continue;
       // A record withdrawn since then is announced once, by its withdrawal.
@@ -110,7 +115,7 @@ function feed({code, scope, updates, site}) {
         : (code !== 'en' && site.copy[code]?.[id]) || site.copy.en[id];
       const link = code === 'en' || withdrawn ? `${SITE}/${record.page}` : `${SITE}/?lang=${code}#${record.page.split('/')[1]}`;
       const title = kind === 'new' ? copy.headline : t(kind === 'withdrawn' ? 'updates.feedWithdrawn' : 'updates.feedChanged', {headline: copy.headline});
-      const text = [copy.description, kind === 'changed' ? t('updates.fields', {list: aspects.map(aspect => t(`updates.field.${aspect}`)).join(', ')}) : ''].filter(Boolean).join('\n\n');
+      const text = [later && !withdrawn ? t('updates.recordChanged', {list: long(later)}) : '', copy.description, kind === 'changed' ? t('updates.fields', {list: aspects.map(aspect => t(`updates.field.${aspect}`)).join(', ')}) : ''].filter(Boolean).join('\n\n');
       entries.push(`  <entry>
     <id>tag:droneincidents.eu,2026:record/${id}${kind === 'new' ? '' : `/${day}`}</id>
     <title>${xml(title)}</title>

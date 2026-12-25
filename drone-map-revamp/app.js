@@ -291,6 +291,8 @@
   // Initialize Leaflet Map
   // Short mobile viewports need a wider overview when the studio is open.
   const map = L.map('map', {zoomControl:false, minZoom:1, maxZoom:16, scrollWheelZoom:true, zoomSnap:0.25, worldCopyJump:true});
+  let mapPlaced = false;
+  map.whenReady(() => { mapPlaced = true; });
   const zoomControl = L.control.zoom({position:'topright'}).addTo(map);
   L.control.scale({position:'bottomright', imperial:false}).addTo(map);
   let tileFailures = 0;
@@ -435,7 +437,9 @@
     }
     pendingMapFit = false;
     map.invalidateSize({animate: false});
-    const points = pool.flatMap(e => e.positions.map(p => [p.lat, p.lng]));
+    // An empty selection leaves the map where it is. A page that opens with one has no
+    // such place yet, so it shows the whole register.
+    const points = (pool.length || mapPlaced ? pool : events).flatMap(e => e.positions.map(p => [p.lat, p.lng]));
     if (points.length) map.fitBounds(points, {...mapPadding(), maxZoom: 8, animate});
   }
 
@@ -565,7 +569,7 @@
   // count through these, so the list always matches the number.
   const FACETS = {
     casualties: {label: () => t('charts.tile.casualties'), test: hasCasualties},
-    unconfirmed: {label: () => t('facet.unconfirmed'), test: event => event.recordClass === 'candidate'},
+    unconfirmed: {label: () => t('facet.unconfirmed'), test: event => window.DRONE_STATS.droneUnconfirmed(event)},
     daily: {label: () => t('facet.daily'), test: event => window.DRONE_STATS.isDailyReport(event)},
     alerts: {label: () => t('facet.alerts'), test: event => window.DRONE_STATS.isCivilAlert(event)},
     'no-daily': {label: () => t('facet.noDaily'), test: event => !window.DRONE_STATS.isDailyReport(event)},
@@ -1286,6 +1290,7 @@
   // around it are requested, as for any other view.
   const NEAR_RADII = [25, 50, 100];
   let near = {place: null, km: 50};
+  let positionRequest = 0;
   let nearCircle = null;
   let pickingPlace = false;
   function clearNearCircle() { nearCircle?.remove(); nearCircle = null; }
@@ -1329,12 +1334,16 @@
 
   function locateReader() {
     if (!navigator.geolocation) { nearMessage('near.unavailable'); return; }
+    // The position can take a while. By then the reader may have closed the panel,
+    // opened a record from it or started again.
+    const request = ++positionRequest, panel = listPanel;
+    const waiting = () => request === positionRequest && listPanel === panel && !selectedId;
     const button = $('detail').querySelector('[data-near="locate"]');
     button.disabled = true;
     button.textContent = t('near.locating');
     navigator.geolocation.getCurrentPosition(
-      ({coords}) => showNear({lat: coords.latitude, lng: coords.longitude}),
-      () => { near.place = null; if (listPanel?.eyebrow === 'near.eyebrow') { renderListPanel(); nearMessage('near.unavailable'); } },
+      ({coords}) => { if (waiting()) showNear({lat: coords.latitude, lng: coords.longitude}); },
+      () => { if (waiting()) { near.place = null; renderListPanel(); nearMessage('near.unavailable'); } },
       {timeout: 15000, maximumAge: 300000}
     );
   }
@@ -1622,7 +1631,9 @@
     return parts;
   }
   const isFullInterval = () => intervalStartDay === 0 && intervalEndDay === totalDays;
-  const shownRange = () => dateRange(dayToDate(intervalStartDay), dayToDate(allMode ? intervalEndDay : Math.max(intervalStartDay, Math.min(intervalEndDay, currentDay))));
+  // The last day on screen: the playhead's while the replay is under way or paused.
+  const shownEnd = () => dayToDate(allMode ? intervalEndDay : Math.max(intervalStartDay, Math.min(intervalEndDay, currentDay)));
+  const shownRange = () => dateRange(dayToDate(intervalStartDay), shownEnd());
   // The same filters as a file name: "romania-strike-explosion".
   const filterSlug = () => [...selectedCountries, ...selectedCategories, ...selectedFacets, searchQuery].filter(Boolean)
     .map(part => window.DRONE_VIEW.fold(part).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')).filter(Boolean).join('-').slice(0, 60);
@@ -1636,7 +1647,15 @@
     countries: [...selectedCountries], categories: [...selectedCategories], only: [...selectedFacets],
     from: dayToDate(intervalStartDay), to: dayToDate(intervalEndDay), query: searchQuery, tab: feedMode
   });
-  const viewSearch = view => window.DRONE_VIEW.mergeParams(location.search, window.DRONE_VIEW.toParams(view, viewScope));
+  // A search is written in one language ("Rumänien"), so its address names that language.
+  // Without a search the address keeps only a language the reader chose.
+  let addressLanguage = new URLSearchParams(location.search).get('lang');
+  const viewSearch = view => {
+    const own = new URLSearchParams(location.search), code = view.query ? lang : addressLanguage;
+    if (code) own.set('lang', code);
+    else own.delete('lang');
+    return window.DRONE_VIEW.mergeParams(own, window.DRONE_VIEW.toParams(view, viewScope));
+  };
   // A link others can open: the public address, never a local preview's.
   const viewLink = (view, hash = '') => `https://droneincidents.eu/${viewSearch(view)}${hash}`;
 
@@ -1802,7 +1821,9 @@
   }
 
   function pause(stopSound = true) {
+    const replaying = playing;
     playing = false;
+    if (replaying) numberStacks();
     cancelAnimationFrame(animationFrame);
     animationFrame = null;
     lastFrameTime = null;
@@ -2814,7 +2835,7 @@
   const shortMonth = (month, narrow = false) => `${(narrow ? format.monthNarrow : format.month).format(monthDate(month)).replace(/\.$/, '')} '${month.slice(2, 4)}`;
 
   // Counts in "By the numbers", the share cards and their sentences are register
-  // records. When some of them have no confirmed drone, the text says how many.
+  // records. When some of them have no confirmed foreign drone, the text says how many.
   const unconfirmedNote = n => n ? t('charts.tile.unconfirmed', {n}).replace(' ', '\u00a0') : '';
   const sentences = parts => parts.filter(Boolean).join(' ');
 
@@ -2873,7 +2894,7 @@
       meta: [t('charts.tile.ofTotal', {total: k.total, n: k.total}), unconfirmedNote(k.shotdownUnconfirmed)].filter(Boolean).join(' · '),
       sentence: sentences([scoped('charts.sentence.shotdown', {n: k.shotdown, total: k.total, date}),
         k.shotdown === 1 && k.shotdownUnconfirmed ? t('charts.sentence.unconfirmedOne')
-          : k.shotdownUnconfirmed ? t('charts.sentence.targetUnconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
+          : k.shotdownUnconfirmed ? t('charts.sentence.unconfirmed', {n: k.shotdownUnconfirmed}) : ''])});
     if (!scope || k.casualties || k.total >= STATS.MIN_BASE) tiles.push({id: 'casualties', view: {countries, only: ['casualties']}, count: k.casualties, label: t('charts.tile.casualties'), value: format.number.format(k.casualties),
       meta: t('charts.tile.casualtiesMeta'), sentence: scoped('charts.sentence.casualties', {n: k.casualties, total: k.total, date})});
     if (scope) {
@@ -2951,7 +2972,7 @@
   function renderAsk() {
     const records = askRecords();
     const n = records.length;
-    const unconfirmed = records.filter(event => event.recordClass === 'candidate').length;
+    const unconfirmed = records.filter(window.DRONE_STATS.droneUnconfirmed).length;
     const what = askOptions().find(([value]) => value === ask.what)[1];
     const country = chartsScope ? countryLabel(chartsScope) : '';
     const values = {n, start: periodStart(ask.from, ask.to), date: longDate(ask.to)};
@@ -3323,7 +3344,7 @@
         detail += ` · ${t('charts.tile.monthVs', {n: before, range: partial ? shortRange(`${previous}-01`, `${previous}-${lastDay}`) : monthName(previous)})}`;
       }
     }
-    const unconfirmed = counted.filter(event => event.recordClass === 'candidate').length;
+    const unconfirmed = counted.filter(STATS.droneUnconfirmed).length;
     if (unconfirmed) detail += ` · ${unconfirmedNote(unconfirmed)}`;
     const impact = counted.filter(event => STATS.outcomeOf(event) === 'impact').length;
     // A handful of records gets its real outcomes: "Shot down 1" says what happened,
@@ -3513,6 +3534,7 @@
     if (code === 'en') url.searchParams.delete('lang');
     else url.searchParams.set('lang', code);
     history.replaceState(history.state, '', url);
+    addressLanguage = url.searchParams.get('lang');
     configureLanguage(code);
     localize();
     $('announcer').textContent = LANGUAGES[code];
@@ -3613,7 +3635,7 @@
     row.scrollLeft += e.deltaY;
     e.preventDefault();
   }, {passive: false}));
-  $('copy-view-link').addEventListener('click', event => copyFrom(event.currentTarget, viewLink(currentView())));
+  $('copy-view-link').addEventListener('click', event => copyFrom(event.currentTarget, viewLink({...currentView(), to: shownEnd()})));
   $('banner-csv').addEventListener('click', () => downloadIntervalCSV());
   $('reset-all-filters').addEventListener('click', () => {
     $('filter-selects').classList.remove('mobile-open');
@@ -4107,8 +4129,10 @@
   window.addEventListener('popstate', () => {
     if (keepView) { keepView = false; syncAddress(); }
     else {
-      if (!location.hash && !history.state?.panel && !$('detail').hidden) closeDetail(true);
-      if (!location.hash || location.hash === '#stats') restoreViewFromAddress();
+      const {href} = location, {state} = history;
+      if (!location.hash && !state?.panel && !$('detail').hidden) closeDetail(true);
+      // Restoring closes the open record, which clears its hash; this step may name it.
+      if (restoreViewFromAddress() && location.href !== href) history.replaceState(state, '', href);
     }
     openFromHash();
   });

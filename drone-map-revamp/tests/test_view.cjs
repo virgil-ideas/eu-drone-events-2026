@@ -172,6 +172,41 @@ test('the reader\u2019s position stays out of the address, storage and requests'
   assert.ok(!/fetch\(|localStorage|sessionStorage|sendBeacon|location\.(href|search|hash)|toParams|analytics|goatcounter/i.test(near));
 });
 
+test('a copied link shows what is on screen, in the language of its search', () => {
+  const context = {window: {DRONE_VIEW: view}, location: {search: ''}, URLSearchParams, viewScope: {codes: {}, start: START, end: cutoff}, lang: 'de',
+    allMode: true, intervalStartDay: 0, intervalEndDay: 357, currentDay: 357, dayToDate: day => new Date(Date.parse(START) + day * 86400000).toISOString().slice(0, 10), dateRange: () => ''};
+  vm.createContext(context);
+  vm.runInContext(section('  // The last day on screen', '  // The same filters as a file name') + section('  // A search is written in one language', '  let viewTimer')
+    + 'this.link=viewLink;this.end=shownEnd;this.choose=code=>{addressLanguage=code;};', context);
+  const full = {countries: [], categories: [], only: [], from: START, to: cutoff, query: '', tab: 'incidents'};
+  assert.equal(context.end(), cutoff);
+  Object.assign(context, {allMode: false, currentDay: 180});
+  assert.equal(context.end(), '2026-06-30', 'a paused replay ends at the playhead');
+  assert.equal(context.link({...full, to: context.end()}), 'https://droneincidents.eu/?from=2026-01-01&to=2026-06-30');
+  assert.equal(context.link({...full, query: 'Rumänien'}), 'https://droneincidents.eu/?lang=de&q=Rum%C3%A4nien');
+  assert.equal(context.link(full), 'https://droneincidents.eu/', 'without a search the reader opens it in their own language');
+  context.choose('de');
+  assert.equal(context.link(full), 'https://droneincidents.eu/?lang=de');
+});
+
+test('a position that arrives late does not reopen a panel the reader has closed', () => {
+  const shown = [];
+  let found, failed;
+  const context = {navigator: {geolocation: {getCurrentPosition(ok, no) { found = ok; failed = no; }}}, positionRequest: 0, listPanel: {}, selectedId: null, near: {},
+    $: () => ({querySelector: () => ({})}), t: key => key, showNear: place => shown.push(place), renderListPanel: () => shown.push('error'), nearMessage() {}};
+  vm.createContext(context);
+  vm.runInContext(section('  function locateReader', '  function pickPlace') + 'this.locate=locateReader;', context);
+  const position = {coords: {latitude: 45, longitude: 28}};
+  context.locate(); found(position);
+  assert.equal(shown.length, 1);
+  context.locate(); context.listPanel = null; found(position); failed();
+  context.listPanel = {}; context.locate(); context.selectedId = 'N279'; found(position); failed();
+  context.selectedId = null; context.locate(); const first = found; context.locate(); first(position);
+  assert.equal(shown.length, 1);
+  found(position);
+  assert.equal(shown.length, 2);
+});
+
 test('scripts avoid syntax that stops older phones from loading the site', () => {
   const root = path.join(__dirname, '..');
   const files = fs.readdirSync(root, {recursive: true}).map(String).filter(name => name.endsWith('.js') && !/^(vendor|tests|node_modules)/.test(name));

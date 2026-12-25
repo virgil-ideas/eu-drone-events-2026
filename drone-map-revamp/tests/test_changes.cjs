@@ -79,6 +79,10 @@ test('feeds are complete in every language, escape what they quote and announce 
     assert.equal(new Set(ids).size, ids.length, code);
   }
   const english = history.feed({code: 'en', scope: 'all', updates: list, site});
+  const summary = (id, day) => english.split('<entry>').find(entry => entry.includes(`record/${id}${day ? `/${day}` : ''}<`)).match(/<summary>([^]*?)<\/summary>/)[1];
+  assert.ok(summary(second).startsWith('Updated: 24 December 2026\n\n'), 'an old entry shows today\u2019s text and says since when');
+  assert.ok(!summary(second, '2026-12-24').startsWith('Updated: '));
+  assert.ok(!summary(first).startsWith('Updated: '));
   assert.ok(english.includes('Fire &amp; &lt;smoke&gt; &quot;near&quot; Sulina'));
   assert.ok(!english.includes('\u0007'));
   const [country] = site.records.get(first).countries.replace(/\([^()]*\)/g, '').split(';').map(name => name.trim());
