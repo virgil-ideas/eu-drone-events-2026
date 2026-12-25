@@ -72,7 +72,8 @@
     // The Portuguese here is European; plain "pt" names countries as in Brazil.
     try { regions = new Intl.DisplayNames([code === 'pt' ? 'pt-PT' : locale], {type:'region'}); } catch { /* Keep English names. */ }
     format = {
-      plural: new Intl.PluralRules(code),
+      // European Portuguese counts zero as plural: "0 registos".
+      plural: new Intl.PluralRules(code === 'pt' ? 'pt-PT' : code),
       number: new Intl.NumberFormat(locale),
       dailyAverage: new Intl.NumberFormat(locale, {minimumFractionDigits:2, maximumFractionDigits:2}),
       km: new Intl.NumberFormat(locale, {style:'unit', unit:'kilometer', unitDisplay:'short'}),
@@ -1295,6 +1296,8 @@
   function showNear(place) {
     near.place = place;
     clearNearCircle();
+    // The list covers the whole register, so the map has to show all of it too.
+    if (filterLabels().length || !isFullInterval() || !allMode) showAll();
     nearCircle = L.circle([place.lat, place.lng], {radius: near.km * 1000, color: '#112228', weight: 1.5, dashArray: '5 6', fillColor: '#1e827b', fillOpacity: 0.08, interactive: false}).addTo(map);
     openListPanel({eyebrow: 'near.eyebrow', render: renderNear});
     const wide = window.innerWidth > 860;

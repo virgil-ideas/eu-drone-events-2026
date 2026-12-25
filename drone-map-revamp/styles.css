@@ -5377,8 +5377,17 @@ dialog p.stats-foot {
   background: var(--teal-pale);
 }
 
+/* Icons only beside an open briefing: the period and the record count need the room. */
+.map-stage.detail-open .map-actions .map-button span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 @media (max-width: 860px) {
-  /* Icons only: the period and the record count need the room. */
   .map-actions .map-button { min-height: 34px; }
   .map-actions .map-button span {
     position: absolute;
