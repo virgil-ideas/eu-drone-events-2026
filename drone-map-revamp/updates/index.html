@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#152b32">
+  <title>What changed in the register · droneincidents.eu</title>
+  <meta name="description" content="Every record added, corrected or withdrawn in the register of foreign drones reaching EU countries, with feeds for each country.">
+  <link rel="canonical" href="https://droneincidents.eu/updates/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Europe Foreign Drone Events">
+  <meta property="og:title" content="What changed in the register">
+  <meta property="og:description" content="Every record added, corrected or withdrawn in the register of foreign drones reaching EU countries, with feeds for each country.">
+  <meta property="og:url" content="https://droneincidents.eu/updates/">
+  <meta property="og:image" content="https://droneincidents.eu/og-overview.png?v=8616a771e548525e">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A map of the records in the register of foreign drones reaching EU countries.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/atom+xml" title="All records and updates" href="../feeds/en/all.xml">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23152b32'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23a2c9c5'/%3E%3Cpath d='M16 3v26M3 16h26' stroke='%23a2c9c5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ed754f'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var supported = 'bg cs da de el en es et fi fr ga hr hu it lt lv mt nl pl pt ro sk sl sv'.split(' ');
+      var pick = function (value) { value = String(value || '').toLowerCase().slice(0, 2); return supported.indexOf(value) >= 0 ? value : ''; };
+      var lang = '';
+      // A language in the link holds for this visit, across the record pages and back,
+      // without replacing the one the reader chose for themselves.
+      try {
+        lang = pick(new URLSearchParams(location.search).get('lang'));
+        if (lang) sessionStorage.setItem('drone-events-lang', lang);
+        else lang = pick(sessionStorage.getItem('drone-events-lang')) || pick(localStorage.getItem('drone-events-lang'));
+      } catch (e) {}
+      if (!lang) {
+        var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+        for (var i = 0; i < prefs.length && !lang; i++) lang = pick(prefs[i]);
+      }
+      window.DRONE_LANG = lang || 'en';
+      if (window.DRONE_LANG !== 'en') {
+        document.documentElement.lang = window.DRONE_LANG;
+        document.documentElement.setAttribute('data-i18n-pending', '');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../page.css?v=c6dde62b1005d5db">
+  <link rel="stylesheet" href="updates.css?v=161eb2d6bc4ac867">
+  <script defer src="../asset-loader.js?v=a53422fd03496206" data-base="../"></script>
+  <script defer src="../i18n/en.js?v=df0007f2a5cfdb43"></script>
+  <script defer src="../locale.js?v=05dea446091a769d"></script>
+  <script defer src="../changes.js?v=c5868346c04e4aba"></script>
+  <script defer src="../replay-data.js?v=edc29936f39bd6d3"></script>
+  <script defer src="../site.js?v=6f1c35db5a06e926"></script>
+  <script defer src="updates.js?v=4e0e5fe24f02b270"></script>
+  <script defer src="../analytics.js?v=ee4813b12ef953db"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="5"/><path d="M16 1v8m0 14v8M1 16h8m14 0h8"/></svg><span>droneincidents.eu</span></a><nav class="topnav" aria-label="Site"><a href="../events/" data-i18n="sidebar.pages">All records</a><a class="topnav-map" href="../" data-i18n="updates.map">Interactive map</a><label class="site-language"><span class="sr-only" data-i18n="language.label">Language</span><select id="language" aria-label="Language" data-i18n-aria="language.label"><option value="en">English</option></select></label></nav></header>
+  <main class="page">
+    <header class="index-head">
+      <h1 data-i18n="updates.title">What changed in the register</h1>
+      <p class="lede" data-i18n="updates.lede">New facts change old records. Every addition, correction and withdrawal is listed here.</p>
+    </header>
+
+    <section class="follow" aria-labelledby="follow-title">
+      <h2 id="follow-title" data-i18n="updates.followTitle">Follow the updates</h2>
+      <div class="follow-row">
+        <label><span data-i18n="updates.topic">Country or topic</span><select id="scope"></select></label>
+        <div class="feed-address"><code id="feed-url"></code><button type="button" id="copy-feed" data-i18n="updates.copyFeed">Copy the feed address</button></div>
+      </div>
+      <p data-i18n="updates.followText">Paste the address into a feed reader, or into Slack or Teams, to get new records and corrections as they are published. No account or email is needed.</p>
+    </section>
+
+    <section aria-labelledby="changes-title">
+      <h2 id="changes-title" data-i18n="updates.listTitle">Latest changes</h2>
+      <div id="changes" aria-live="polite"></div>
+      <button type="button" id="more" class="more" data-i18n="updates.more" hidden>Show earlier changes</button>
+      <p id="since" class="since"></p>
+    </section>
+
+    <section aria-labelledby="withdrawn-title" id="withdrawn">
+      <h2 id="withdrawn-title" data-i18n="updates.withdrawnTitle">Withdrawn records</h2>
+      <p data-i18n="updates.withdrawnText">These records were published, and later evidence showed that they do not belong in the register. Their pages stay online and say why.</p>
+      <ul id="withdrawn-list" class="withdrawn-list"></ul>
+    </section>
+  </main>
+  <footer class="page-foot"><p data-i18n="sidebar.foot">Record counts ≠ confirmed attacks or unique drones.</p><p><a href="https://github.com/virgil-ideas/eu-drone-events-2026/commits/main/drone-map/data" data-i18n="updates.github">The complete change history on GitHub</a> · CC BY 4.0</p></footer>
+  <noscript><p class="page">This page needs JavaScript. <a href="../events/">Browse all records</a> or <a href="../feeds/en/all.xml">read the feed</a>.</p></noscript>
+</body>
+</html>

@@ -14602,6 +14602,53 @@ window.DRONE_DATA = {
       "page": "events/2026-12-24-tulcea-ro-alert-two-unidentified-radar-contacts-romania/"
     }
   ],
+  "excluded": [
+    {
+      "id": "N277",
+      "title": "Pyhäjärvi · likely cruise missile shot down",
+      "startDate": "2026-12-23",
+      "countries": "Finland",
+      "reviewedOn": "2026-12-25",
+      "exclusionReason": "On 25 December, the Finnish presidency reported that the official investigation assessed the object as very likely a Russian cruise missile. The earlier drone-or-missile candidate is therefore excluded from drone records.",
+      "page": "events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/"
+    },
+    {
+      "id": "E041",
+      "title": "Mechernich · reported drones likely passenger aircraft",
+      "startDate": "2026-08-06",
+      "countries": "Germany",
+      "reviewedOn": "2026-12-12",
+      "exclusionReason": "Cologne prosecutors said flight data pointed to ordinary passenger aircraft and found no concrete basis to suspect a drone flight.",
+      "page": "events/2026-08-07-drones-sighted-military-base-western-germany/"
+    },
+    {
+      "id": "N187",
+      "title": "Rudnik nad Sanem · preliminarily identified cruise-missile debris",
+      "startDate": "2026-11-20",
+      "countries": "Poland",
+      "reviewedOn": "2026-11-27",
+      "exclusionReason": "Lublin prosecutors’ preliminary 22 November examination identified Kh-101 cruise-missile fragments at Rudnik nad Sanem, superseding the earlier drone suspicion. Expert examination is pending; current evidence does not support counting this as a drone event.",
+      "page": "events/2026-11-20-rudnik-nad-sanem-disputed-object-poland/"
+    },
+    {
+      "id": "N185",
+      "title": "Mołodycz · preliminarily identified cruise-missile debris",
+      "startDate": "2026-11-20",
+      "countries": "Poland",
+      "reviewedOn": "2026-11-27",
+      "exclusionReason": "Lublin prosecutors’ preliminary 22 November examination identified Kh-101 cruise-missile fragments at Mołodycz, superseding the earlier drone suspicion. Expert examination is pending; current evidence does not support counting this as a drone event.",
+      "page": "events/2026-11-20-molodycz-likely-drone-debris-poland/"
+    },
+    {
+      "id": "N081",
+      "title": "Karwia beach · Polish test-drone wreckage",
+      "startDate": "2026-10-13",
+      "countries": "Poland",
+      "reviewedOn": "2026-10-15",
+      "exclusionReason": "Poland’s defence minister identified the wreckage as a domestic Polish test drone from exercises near Ustka. It does not qualify as a foreign-drone event.",
+      "page": "events/2026-10-13-possible-drone-wreckage-karwia-beach-poland/"
+    }
+  ],
   "contexts": [
     {
       "id": "A001",
@@ -21048,6 +21095,170 @@ window.DRONE_DATA = {
       "dateLabel": "25 December 2026",
       "audit": "Original joint statement directly reviewed 25 December; repeats the very likely Russian cruise missile assessment for 23 December. Not an independent technical identification."
     }
+  },
+  "sourceGroups": {
+    "E031": [
+      {
+        "statement": "Reuters: Baltic and Finnish drone chronology",
+        "issuer": "Reuters",
+        "date": "2026-09-15",
+        "original": "S12",
+        "sources": [
+          "S12",
+          "S63"
+        ]
+      }
+    ],
+    "N079": [
+      {
+        "statement": "Bulgarian Prime Minister Rumen Radev: CHELSEA 3 reportedly hit by aerial drones; another ship sank",
+        "issuer": "Bulgarian Prime Minister Rumen Radev",
+        "date": "2026-10-13",
+        "original": null,
+        "sources": [
+          "U050",
+          "U051"
+        ]
+      }
+    ],
+    "N080": [
+      {
+        "statement": "Bulgarian Prime Minister Rumen Radev: a second ship, besides CHELSEA 3, sank off Krapets",
+        "issuer": "Bulgarian Prime Minister Rumen Radev",
+        "date": "2026-10-13",
+        "original": null,
+        "sources": [
+          "U050",
+          "U051"
+        ]
+      }
+    ],
+    "N095": [
+      {
+        "statement": "Romanian Defence Minister Radu Miruță: tentative assessment that the drones were Russian-origin Geran 4s",
+        "issuer": "Romanian Defence Minister Radu Miruță",
+        "date": "2026-10-18",
+        "original": null,
+        "sources": [
+          "U085",
+          "U089"
+        ]
+      }
+    ],
+    "N124": [
+      {
+        "statement": "Bulgarian Defence Minister Dimitar Stoyanov: three maritime drones struck a container ship",
+        "issuer": "Bulgarian Defence Minister Dimitar Stoyanov",
+        "date": "2026-10-28",
+        "original": null,
+        "sources": [
+          "U180",
+          "U182",
+          "U186"
+        ]
+      },
+      {
+        "statement": "Varna Radio: four containers adrift east of Burgas Bay (navigation warning 779)",
+        "issuer": "Varna Radio",
+        "date": "2026-11-01",
+        "original": "U187",
+        "sources": [
+          "U187",
+          "U212"
+        ]
+      }
+    ],
+    "N178": [
+      {
+        "statement": "Bulgarian VTMIS: GAS HUSKY adrift, listing 45° with its bridge submerged (warning 871/26)",
+        "issuer": "Bulgarian VTMIS",
+        "date": "2026-11-27",
+        "original": "U517",
+        "sources": [
+          "U517",
+          "U518"
+        ]
+      }
+    ],
+    "N188": [
+      {
+        "statement": "Leningrad regional governor Alexander Drozdenko: SPARTA II has reached St Petersburg",
+        "issuer": "Leningrad regional governor Alexander Drozdenko",
+        "date": "2026-11-23",
+        "original": "U444",
+        "sources": [
+          "U444",
+          "U445"
+        ]
+      }
+    ],
+    "N254": [
+      {
+        "statement": "Romanian Defence Ministry: aerial target detected; pilots reported a possible weather balloon",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-15",
+        "original": null,
+        "sources": [
+          "U578",
+          "U579"
+        ]
+      },
+      {
+        "statement": "Romanian Defence Ministry: one balloon-like object shot down near Cujmir; a second vanished from radar",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-16",
+        "original": "U587",
+        "sources": [
+          "U587",
+          "U599"
+        ]
+      },
+      {
+        "statement": "Mehedinți prefect: interceptor fragment recovered in Braniștea; evacuated residents could return",
+        "issuer": "Mehedinți prefect",
+        "date": "2026-12-16",
+        "original": null,
+        "sources": [
+          "U589",
+          "U590"
+        ]
+      }
+    ],
+    "N267": [
+      {
+        "statement": "Oris Maritime: the captain of ORIS SOFI is missing",
+        "issuer": "Oris Maritime",
+        "date": null,
+        "original": null,
+        "sources": [
+          "U626",
+          "U629"
+        ]
+      },
+      {
+        "statement": "Turkish Shipowners Association: ORIS SOFI captain Koray Öztürk has died",
+        "issuer": "Turkish Shipowners Association",
+        "date": null,
+        "original": "U627",
+        "sources": [
+          "U627",
+          "U628"
+        ]
+      }
+    ],
+    "N271": [
+      {
+        "statement": "Romanian Defence Ministry: one drone entered national airspace and was shot down over the Black Sea",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-19",
+        "original": null,
+        "sources": [
+          "U614",
+          "U616",
+          "U617"
+        ]
+      }
+    ]
   },
   "cutoff": "2026-12-24",
   "sourceFiles": [

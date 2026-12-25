@@ -7,12 +7,13 @@
   <meta name="description" content="Explore the EU foreign-drone research register since 2026: latest incidents, executive TL;DR summaries, cited news articles, interactive map, custom time intervals, and downloadable replay recordings.">
   <title>Europe Foreign Drone Events</title>
   <link rel="canonical" href="https://droneincidents.eu/">
+  <link rel="alternate" type="application/atom+xml" title="All records and updates" href="feeds/en/all.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Europe Foreign Drone Events">
   <meta property="og:title" content="Europe Foreign Drone Events">
   <meta property="og:description" content="Interactive map and latest incident briefings of drones that reached EU countries from abroad since 2026, with TL;DR summaries, sources, and custom interval video export.">
   <meta property="og:url" content="https://droneincidents.eu/">
-  <meta property="og:image" content="https://droneincidents.eu/og-image.png?v=008194033e908623">
+  <meta property="og:image" content="https://droneincidents.eu/og-image.png?v=8616a771e548525e">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,7 +25,13 @@
       var supported = 'bg cs da de el en es et fi fr ga hr hu it lt lv mt nl pl pt ro sk sl sv'.split(' ');
       var pick = function (value) { value = String(value || '').toLowerCase().slice(0, 2); return supported.indexOf(value) >= 0 ? value : ''; };
       var lang = '';
-      try { lang = pick(new URLSearchParams(location.search).get('lang')) || pick(localStorage.getItem('drone-events-lang')); } catch (e) {}
+      // A language in the link holds for this visit, across the record pages and back,
+      // without replacing the one the reader chose for themselves.
+      try {
+        lang = pick(new URLSearchParams(location.search).get('lang'));
+        if (lang) sessionStorage.setItem('drone-events-lang', lang);
+        else lang = pick(sessionStorage.getItem('drone-events-lang')) || pick(localStorage.getItem('drone-events-lang'));
+      } catch (e) {}
       if (!lang) {
         var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
         for (var i = 0; i < prefs.length && !lang; i++) lang = pick(prefs[i]);
@@ -40,20 +47,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="vendor/leaflet.css?v=a783710282418482">
-  <link rel="stylesheet" href="styles.css?v=d8133217554186d6">
+  <link rel="stylesheet" href="styles.css?v=cbf7076966e997d0">
   <script defer src="vendor/leaflet.js?v=db49d009c841f5ca"></script>
   <script defer src="landmark.js?v=3b28066123468c28"></script>
-  <script defer src="asset-loader.js?v=fe87e7c8436b2ecc"></script>
+  <script defer src="asset-loader.js?v=a53422fd03496206"></script>
   <script defer src="trend-data.js?v=5c3a99aab47e0f0f"></script>
-  <script defer src="i18n/en.js?v=eab8cc4d9105ba00"></script>
-  <script defer src="geo-outline.js?v=7a797e7d85757752"></script>
-  <script defer src="stats.js?v=51572b8930050527"></script>
-  <script defer src="charts.js?v=d0a0b67c8e0d4ccd"></script>
-  <script defer src="replay-data.js?v=0166423b9c3fb68c"></script>
-  <script defer src="app.js?v=372aeadb19ca350f"></script>
-  <script defer src="analytics.js?v=5c514d0cea945c53"></script>
+  <script defer src="i18n/en.js?v=df0007f2a5cfdb43"></script>
+  <script defer src="geo-outline.js?v=a95bd11f7524a1c1"></script>
+  <script defer src="stats.js?v=4dc365f768f61f42"></script>
+  <script defer src="charts.js?v=b1d80f2f4705bb12"></script>
+  <script defer src="view.js?v=28fde06c45cf3cc0"></script>
+  <script defer src="locale.js?v=05dea446091a769d"></script>
+  <script defer src="changes.js?v=c5868346c04e4aba"></script>
+  <script defer src="replay-data.js?v=edc29936f39bd6d3"></script>
+  <script defer src="app.js?v=cafe7eec2ccce4ef"></script>
+  <script defer src="analytics.js?v=ee4813b12ef953db"></script>
 </head>
 <body>
+  <button type="button" id="skip-to-map" class="skip-link" data-i18n="skip.map">Skip to the map</button>
   <!-- Compact Command Topbar -->
   <header class="topbar" data-compact="0">
     <div class="topbar-brand-group">
@@ -63,21 +74,21 @@
           <path d="M16 2v28M2 16h28"/>
         </svg>
         <div class="brand-text">
-          <span class="brand-title"><span data-i18n="brand.primary">EUROPE</span> <span class="brand-light" data-i18n="brand.secondary">/ FOREIGN DRONE EVENTS</span></span>
+          <span class="brand-title"><span data-i18n="brand.primary">EUROPE</span> <span class="brand-light" id="brand-secondary">/ FOREIGN DRONE EVENTS</span></span>
           <span class="brand-sub" data-i18n="revamp.brandSub">Research Register · Latest Incidents, TL;DR &amp; News</span>
         </div>
       </a>
     </div>
 
     <!-- Live Register Pulse & Interactive Trend Pill (Desktop) -->
-    <div class="topbar-pulse" aria-label="Register summary statistics">
-      <span class="pulse-stat"><strong id="record-total">164</strong> <span data-i18n="stats.records">records</span></span>
+    <div class="topbar-pulse">
+      <span class="pulse-stat"><strong id="record-total">…</strong> <span data-i18n="stats.records">records</span></span>
       <span class="pulse-sep" aria-hidden="true">·</span>
-      <span class="pulse-stat"><strong id="country-total">10</strong> <span data-i18n="stats.countries">EU countries</span></span>
+      <span class="pulse-stat"><strong id="country-total">…</strong> <span data-i18n="stats.countries">EU countries</span></span>
       <span class="pulse-sep pulse-cutoff" aria-hidden="true">·</span>
-      <span class="pulse-stat pulse-cutoff"><strong id="cutoff-label">23 Oct</strong> <span data-i18n="stats.cutoff">coverage cutoff</span></span>
+      <span class="pulse-stat pulse-cutoff"><strong id="cutoff-label">…</strong> <span data-i18n="stats.cutoff">coverage cutoff</span></span>
       <button id="trend-pill-button" class="trend-pill" type="button" title="View monthly breakdown and 90-day comparison" data-i18n-title="revamp.trendPillTitle">
-        <span class="trend-pill-delta" id="trend-pill-delta">▲ +324%</span>
+        <span class="trend-pill-delta" id="trend-pill-delta">…</span>
         <span class="trend-pill-label" data-i18n="trend.legendRecent">last 90d</span>
         <span class="mini-spark" id="mini-spark" aria-hidden="true"></span>
         <span class="trend-pill-cta" data-i18n="revamp.trendPillCta">Trends ▾</span>
@@ -90,7 +101,7 @@
     <div class="topbar-right">
       <!-- Compact 90d surge badge on mobile -->
       <button id="mobile-trend-btn" class="mobile-trend-btn" type="button" aria-label="View monthly breakdown and 90-day comparison" data-i18n-aria="revamp.trendPillTitle">
-        <span id="mobile-trend-delta">▲ +324%</span>
+        <span id="mobile-trend-delta">…</span>
         <small>90d</small>
       </button>
       <button id="toggle-studio-btn" class="studio-trigger-btn" type="button" aria-expanded="false" aria-controls="timeline-drawer" title="Open timeline replay, custom date interval &amp; video recorder" data-i18n-title="revamp.studioBtnTitle">
@@ -114,12 +125,12 @@
   </header>
 
   <!-- Unified 3-Button Mobile View Switcher (Incidents | News | Map & Replay) -->
-  <nav class="mobile-view-switcher" aria-label="Mobile view switcher">
+  <nav class="mobile-view-switcher" aria-label="Event register" data-i18n-aria="register.aria">
     <button type="button" id="mob-tab-feed" class="mob-tab active" aria-pressed="true">
-      <span data-i18n="revamp.mobIncidents">Incidents</span> <small id="mob-feed-count">164</small>
+      <span data-i18n="revamp.mobIncidents">Incidents</span> <small id="mob-feed-count">…</small>
     </button>
     <button type="button" id="mob-tab-news" class="mob-tab" aria-pressed="false">
-      <span data-i18n="revamp.mobNews">News</span> <small id="mob-news-count">215</small>
+      <span data-i18n="revamp.mobNews">News</span> <small id="mob-news-count">…</small>
     </button>
     <button type="button" id="mob-tab-map" class="mob-tab" aria-pressed="false">
       <span data-i18n="revamp.mobMap">Map &amp; Replay</span>
@@ -132,14 +143,14 @@
       <h1 class="sr-only" data-i18n="meta.title">Europe Foreign Drone Events</h1>
       <div class="feed-controls">
         <!-- Desktop Mode Switcher: Latest Incidents vs Cited News Articles -->
-        <div class="feed-mode-tabs" role="group" aria-label="Feed view mode">
+        <div class="feed-mode-tabs" role="group" aria-label="Event register" data-i18n-aria="register.aria">
           <button type="button" id="tab-incidents" class="feed-tab active" aria-pressed="true">
             <span data-i18n="revamp.tabIncidents">Latest Incidents</span>
-            <span class="feed-tab-badge" id="visible-count">164</span>
+            <span class="feed-tab-badge" id="visible-count">…</span>
           </button>
           <button type="button" id="tab-news" class="feed-tab" aria-pressed="false">
             <span aria-hidden="true">📰</span> <span data-i18n="revamp.tabNews">News Articles</span>
-            <span class="feed-tab-badge" id="news-count">215</span>
+            <span class="feed-tab-badge" id="news-count">…</span>
           </button>
         </div>
 
@@ -170,16 +181,28 @@
           </div>
           <div id="active-filter-banner" class="active-filter-banner" hidden>
             <span id="active-filter-text">Filtered view</span>
-            <button type="button" id="reset-all-filters" class="reset-filters-btn" data-i18n="revamp.resetFilters">Reset</button>
+            <span class="banner-actions">
+              <button type="button" id="copy-view-link" class="banner-btn" data-i18n="view.copyLink">Copy link</button>
+              <button type="button" id="banner-csv" class="banner-btn" title="Download filtered records for this interval as CSV" data-i18n-title="revamp.csvTitle">CSV</button>
+              <button type="button" id="reset-all-filters" class="reset-filters-btn" data-i18n="revamp.resetFilters">Reset</button>
+            </span>
           </div>
         </div>
       </div>
 
       <!-- Subheader with Browse All link -->
       <div class="list-subhead">
-        <span id="list-title" class="list-title" data-i18n="revamp.listTitleIncidents">Latest incidents · TL;DR &amp; sources</span>
-        <a class="browse-pages-link" href="events/" data-i18n="sidebar.pages">Browse all records</a>
+        <span id="list-title" class="sr-only" data-i18n="revamp.listTitleIncidents">Latest incidents · TL;DR &amp; sources</span>
+        <span class="list-links">
+          <button type="button" id="feed-charts-link" class="browse-pages-link" data-i18n="charts.open">Charts &amp; figures</button>
+          <button type="button" id="near-feed-btn" class="browse-pages-link" data-i18n="near.button">Near me</button>
+          <a class="browse-pages-link" href="events/" data-i18n="sidebar.pages">Browse all records</a>
+        </span>
       </div>
+
+      <!-- The banner scrolls away with the records, so it never takes room from them -->
+      <div id="feed-scroll" class="feed-scroll">
+      <a id="updates-strip" class="updates-strip" href="updates/" hidden></a>
 
       <!-- Featured Turning Point Spotlight: October 2026 Black Sea Ship Strikes -->
       <section id="maritime-turn-banner" class="maritime-turn-banner" aria-labelledby="maritime-turn-heading">
@@ -203,6 +226,7 @@
             <button type="button" id="open-maritime-modal-btn" class="maritime-action-btn ghost">
               <span data-i18n="revamp.darkTurnModalBtn">Timeline &amp; Vessels →</span>
             </button>
+            <a class="maritime-action-btn ghost" href="black-sea/" data-i18n="story.link">Ship by ship →</a>
           </div>
         </div>
       </section>
@@ -211,7 +235,8 @@
       <div id="event-list" class="event-list" role="region" aria-label="Scrollable chronological event list" data-i18n-aria="list.aria"></div>
 
       <!-- Scrollable Dedicated News Articles Stream -->
-      <div id="news-list" class="news-list" role="region" aria-label="Cited news articles and source audits" hidden></div>
+      <div id="news-list" class="news-list" role="region" aria-label="Cited news articles and source audits" data-i18n-aria="revamp.listTitleNews" hidden></div>
+      </div>
 
       <footer class="sidebar-foot">
         <span class="foot-note" data-i18n="sidebar.foot">Record counts ≠ confirmed attacks or unique drones.</span>
@@ -225,13 +250,18 @@
 
       <!-- Compact Map Status Pill + Fit Button -->
       <div class="map-top">
-        <div class="map-status-pill" aria-live="polite">
+        <div class="map-status-pill" id="map-status" aria-live="polite">
           <span class="status-dot" aria-hidden="true"></span>
-          <strong id="map-period">27 Jan — 23 Oct 2026</strong>
+          <span id="map-filters" class="map-filters" hidden></span>
+          <strong id="map-period">…</strong>
           <span class="map-status-sep" aria-hidden="true">·</span>
-          <span id="map-visible-summary">164 visible</span>
+          <span id="map-visible-summary"></span>
         </div>
         <div class="map-actions">
+          <button id="near-btn" class="map-button" type="button" title="What has been recorded near me?" aria-label="Near me" data-i18n-title="near.title" data-i18n-aria="near.button">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 0 0-12 0c0 4.8 6 10 6 10Z"/><circle cx="10" cy="8" r="2.2"/></svg>
+            <span data-i18n="near.button">Near me</span>
+          </button>
           <button id="fit-map" class="map-button" type="button" title="Fit all visible events" data-i18n-title="map.fitTitle">
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg>
             <span data-i18n="map.fit">Fit events</span>
@@ -242,6 +272,10 @@
       <!-- Compact Map Legend -->
       <div id="map-legend" class="legend" aria-label="Map legend" data-i18n-aria="legend.aria"></div>
       <p class="map-note" data-i18n="map.note">Individual records · approximate positions</p>
+      <div id="pick-hint" class="pick-hint" role="status" hidden>
+        <span data-i18n="near.pickHint">Choose a point on the map</span>
+        <button type="button" id="pick-cancel" data-i18n="near.cancel">Cancel</button>
+      </div>
       <p id="map-error" class="map-error" role="status" hidden data-i18n="map.tileError">Map tiles are unavailable. Event markers and the register still work; check your connection.</p>
 
       <!-- Minimized Floating Replay & Interval Pill (Bottom-Right of Map) -->
@@ -266,7 +300,7 @@
           <div class="studio-title-group">
             <span class="eyebrow" data-i18n="timeline.eyebrow">TIMELINE</span>
             <strong id="current-date" aria-live="polite">All dates</strong>
-            <span id="timeline-status" class="studio-status">164 records · cumulative replay</span>
+            <span id="timeline-status" class="studio-status"></span>
           </div>
           <div class="studio-header-actions">
             <button id="show-all" class="show-all" type="button" aria-pressed="true" title="Show all records" data-i18n="showAll.label" data-i18n-title="showAll.title">Show all</button>
@@ -280,21 +314,21 @@
             <span class="interval-label" data-i18n="revamp.intervalLabel">Time Interval:</span>
             <label class="date-field">
               <span data-i18n="revamp.intervalFrom">From</span>
-              <input type="date" id="interval-start" min="2026-01-01" max="2026-10-23" value="2026-01-01">
+              <input type="date" id="interval-start" min="2026-01-01" value="2026-01-01">
             </label>
             <span class="interval-arrow" aria-hidden="true">→</span>
             <label class="date-field">
               <span data-i18n="revamp.intervalTo">To</span>
-              <input type="date" id="interval-end" min="2026-01-01" max="2026-10-23" value="2026-10-23">
+              <input type="date" id="interval-end" min="2026-01-01">
             </label>
           </div>
-          <div class="interval-presets" role="group" aria-label="Quick interval presets">
+          <div class="interval-presets" role="group" aria-label="Time interval" data-i18n-aria="revamp.intervalLabel">
             <button type="button" class="preset-chip active" data-preset="all" aria-pressed="true" data-i18n="revamp.presetAll">All records</button>
             <button type="button" class="preset-chip" data-preset="90d" aria-pressed="false" data-i18n="trend.legendRecent">Last 90d</button>
             <button type="button" class="preset-chip" data-preset="30d" aria-pressed="false" data-i18n="revamp.preset30d">Last 30d</button>
             <button type="button" class="preset-chip" data-preset="prevmonth" aria-pressed="false">October</button>
             <button type="button" class="preset-chip" data-preset="month" aria-pressed="false">November</button>
-            <button type="button" class="preset-chip maritime-preset" data-preset="maritime" aria-pressed="false" data-maritime-i18n="revamp.presetMaritime">⚓ Ship Strikes</button>
+            <button type="button" class="preset-chip preset-maritime" data-preset="maritime" aria-pressed="false" data-maritime-i18n="revamp.presetMaritime">⚓ Ship Strikes</button>
           </div>
         </div>
 
@@ -307,7 +341,7 @@
               <button type="button" id="brush-start" class="brush-handle start" role="slider" aria-label="Interval start" data-i18n-aria="revamp.brushStartAria"></button>
               <button type="button" id="brush-end" class="brush-handle end" role="slider" aria-label="Interval end" data-i18n-aria="revamp.brushEndAria"></button>
             </div>
-            <input id="timeline-range" type="range" min="0" max="295" value="295" step="1" aria-label="Timeline date" data-i18n-aria="timeline.rangeAria">
+            <input id="timeline-range" type="range" min="0" max="365" value="365" step="1" aria-label="Timeline date" data-i18n-aria="timeline.rangeAria">
           </div>
           <div class="month-labels" aria-hidden="true"></div>
         </div>
@@ -345,7 +379,12 @@
               <span class="rec-dot" aria-hidden="true"></span>
               <span id="record-video-label" data-i18n="revamp.recordVideo">Record Video</span>
             </button>
-            <button type="button" id="export-snapshot-btn" class="export-secondary-btn" title="Download a 1280×720 PNG chart snapshot of the current interval" data-i18n-title="revamp.snapshotTitle">
+            <select id="export-format" class="export-format" aria-label="Picture format" data-i18n-aria="export.format">
+              <option value="wide" data-i18n="export.wide">Landscape 16:9</option>
+              <option value="square" data-i18n="export.square">Square 1:1</option>
+              <option value="tall" data-i18n="export.tall">Vertical 9:16</option>
+            </select>
+            <button type="button" id="export-snapshot-btn" class="export-secondary-btn" title="Download the map of the current interval as a PNG picture" data-i18n-title="revamp.snapshotTitle">
               <span aria-hidden="true">📷</span> PNG
             </button>
             <button type="button" id="export-data-btn" class="export-secondary-btn" title="Download filtered records for this interval as CSV" data-i18n-title="revamp.csvTitle">
@@ -353,6 +392,7 @@
             </button>
           </div>
         </div>
+        <div id="studio-legend" class="studio-legend" aria-hidden="true"></div>
         <div id="recording-status-bar" class="recording-status-bar" role="status" aria-live="polite" hidden>
           <span class="rec-pulse" aria-hidden="true"></span>
           <span id="recording-status-text"></span>
@@ -389,8 +429,9 @@
       <button type="button" id="modal-replay-maritime-btn" class="maritime-action-btn">
         <span data-maritime-i18n="revamp.darkTurnReplayBtn">▶ Replay escalation</span>
       </button>
+      <a class="maritime-action-btn" href="black-sea/" data-i18n="story.title">The Black Sea, ship by ship</a>
     </div>
-    <h3 class="maritime-vessels-heading" data-i18n="revamp.darkTurnVesselsTitle">Chronological Black Sea Vessel Records (Click to inspect on map)</h3>
+    <h3 class="maritime-vessels-heading" data-i18n="revamp.darkTurnVesselsTitle">Black Sea Vessel Records, Newest First (Click to inspect on map)</h3>
     <div id="maritime-vessel-list" class="maritime-vessel-list"></div>
   </dialog>
 
@@ -401,13 +442,18 @@
       <button id="close-trend" type="button" aria-label="Close" data-i18n-aria="dialog.close">×</button>
     </div>
     <h2 id="trend-dialog-title" data-i18n="revamp.trendDialogTitle">Monthly distribution &amp; 90-day comparison</h2>
-    <section class="trend" aria-label="Records per month">
+    <section class="trend" aria-label="Records per month" data-i18n-aria="trend.eyebrow">
       <div class="trend-figure">
-        <strong id="trend-delta" class="trend-delta">+324%</strong>
+        <strong id="trend-delta" class="trend-delta">…</strong>
         <span id="trend-delta-label" class="trend-delta-label" data-i18n="trend.deltaLabel">last 90 days vs the preceding 90 days</span>
       </div>
       <p id="trend-compare" class="trend-compare"></p>
       <div id="trend-chart" class="trend-chart" role="img"></div>
+      <div id="trend-parts" class="trend-parts">
+        <h3 data-i18n="trend.partsTitle">What makes up the change</h3>
+        <p id="trend-parts-sum"></p>
+        <ul id="trend-parts-list"></ul>
+      </div>
       <ul id="trend-blocks" class="trend-blocks"></ul>
       <p id="trend-partial" class="trend-note trend-partial" hidden></p>
     </section>
@@ -423,10 +469,12 @@
       <p class="eyebrow" data-i18n="about.projectEyebrow">ABOUT THIS PROJECT</p>
       <button id="close-about" type="button" aria-label="Close about the data" data-i18n-aria="about.close">×</button>
     </div>
-    <section class="about-project" aria-label="Project">
+    <section class="about-project" aria-label="Project" data-i18n-aria="about.projectEyebrow">
       <p id="about-project-lead" class="about-project-lead"></p>
       <p id="about-project-reuse"></p>
       <button type="button" id="about-press-link" class="about-press-link" data-i18n="press.aboutLink">Press &amp; media: reuse and credit →</button>
+      <button type="button" id="about-charts-link" class="about-press-link" data-i18n="charts.allLink">All charts &amp; figures →</button>
+      <a class="about-press-link" href="updates/" data-i18n="updates.link">What changed, and feeds to follow →</a>
     </section>
     <p class="eyebrow about-section-eyebrow" data-i18n="about.eyebrow">READING THE MAP</p>
     <h2 id="about-title"><span data-i18n="about.title1">A research register,</span> <span data-i18n="about.title2">not a confirmed attack count.</span></h2>
@@ -440,7 +488,7 @@
     <h3 data-i18n="about.mediaTitle">Images and video</h3><p data-i18n="about.media"></p>
     <h3 data-i18n="about.uncertaintyTitle">Keep the uncertainty</h3><p data-i18n="about.uncertainty"></p>
     <h3 data-i18n="about.languagesTitle">Languages</h3><p data-i18n="about.languages"></p>
-    <h3 id="context-title">8 context records · excluded from the map count</h3><div id="context-records" lang="en"></div>
+    <h3 id="context-title"></h3><div id="context-records"></div>
     <a class="download-link" href="eu_foreign_drone_events_2026_consolidated.md" download data-i18n="about.downloadRegister">Download the original research register ↓</a>
     <a class="download-link" href="eu_foreign_drone_events_2026_final_update_deduped.md" download data-i18n="about.downloadUpdate">Download the deduplicated research update ↓</a>
     <p class="credits"><span data-i18n="about.credits">Map:</span> <a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></p>
@@ -480,7 +528,7 @@
         <strong data-i18n="press.snapshotTitle">Map image (PNG)</strong>
         <span data-i18n="press.snapshotBody">The current dates and filters as a 1280×720 image.</span>
       </button>
-      <a id="press-card" class="press-action" href="og-image.png" download="droneincidents-eu-summary.png">
+      <a id="press-card" class="press-action" href="og-image.png?v=8616a771e548525e" download="droneincidents-eu-summary.png">
         <strong data-i18n="press.cardTitle">Summary card (PNG)</strong>
         <span data-i18n="press.cardBody">The 90-day trend, a map and the latest incident, redrawn with each data update.</span>
       </a>
@@ -503,7 +551,7 @@
   </dialog>
 
   <!-- Charts & figures: drawn by charts.js from the same records as the map -->
-  <dialog id="stats-dialog" class="stats-dialog" aria-labelledby="stats-title">
+  <dialog id="stats-dialog" class="stats-dialog" aria-labelledby="stats-title" closedby="any">
     <div class="stats-shell">
       <header class="stats-head">
         <div class="stats-heading">
@@ -520,6 +568,31 @@
       <div id="stats-body" class="stats-body"></div>
     </div>
     <div id="stats-tip" class="stats-tip" aria-hidden="true" hidden></div>
+  </dialog>
+
+  <!-- A picture of one record, to share or publish -->
+  <dialog id="record-dialog" class="record-dialog" aria-labelledby="record-dialog-title" closedby="any">
+    <div class="dialog-heading">
+      <p class="eyebrow" data-i18n="record.eyebrow">ONE RECORD</p>
+      <button id="close-record" type="button" aria-label="Close" data-i18n-aria="dialog.close">×</button>
+    </div>
+    <h2 id="record-dialog-title" data-i18n="record.shareTitle">Share this record</h2>
+    <p data-i18n="record.shareIntro">A picture with the summary, the status and the source, in the language of this page.</p>
+    <div class="share-layout">
+      <div class="share-controls">
+        <div class="share-field">
+          <span data-i18n="charts.share.format">Format</span>
+          <div class="share-formats" role="group" aria-label="Format" data-i18n-aria="charts.share.format">
+            <button type="button" data-record-format="square" aria-pressed="true" data-i18n="charts.share.square">Square · 1080×1080</button>
+            <button type="button" data-record-format="story" aria-pressed="false" data-i18n="charts.share.story">Story · 1080×1920</button>
+          </div>
+        </div>
+        <button type="button" id="record-native" class="share-download" data-i18n="record.native" hidden>Share…</button>
+        <button type="button" id="record-download" class="share-download" data-i18n="charts.share.download">Download PNG</button>
+        <button type="button" id="record-link" class="share-secondary" data-i18n="view.copyLink">Copy link</button>
+      </div>
+      <div class="share-preview" data-format="square"><canvas id="record-canvas" role="img"></canvas></div>
+    </div>
   </dialog>
 
   <!-- Shown only in clean screenshot mode -->

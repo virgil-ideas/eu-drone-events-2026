@@ -20,16 +20,18 @@ function harness(overrides = {}) {
   const manifest = {schemaVersion:1, assets};
   overrides.changeManifest?.(manifest);
   let clock = 1000;
+  const base = overrides.base || '';
   const context = {window,Date:{now:()=>clock++},
     fetch:async (url, options) => {
       requests.push({url,options});
       if (overrides.offline) throw new Error('offline');
       return {ok:!overrides.httpError,status:overrides.httpError || 200,json:async()=>manifest};
     },
-    document:{createElement:()=>({remove(){}}),head:{append(script){
+    document:{currentScript:base ? {dataset:{base}} : null,createElement:()=>({remove(){}}),head:{append(script){
       scripts.push(script.src);
-      if (overrides.failScript === script.src.split('?')[0] || !resources[script.src]) script.onerror();
-      else { resources[script.src](); script.onload(); }
+      const name = script.src.slice(base.length);
+      if (overrides.failScript === name.split('?')[0] || !resources[name]) script.onerror();
+      else { resources[name](); script.onload(); }
     }}}
   };
   vm.runInNewContext(loader,context);
@@ -83,9 +85,24 @@ test('failed data script rejects startup rather than combining old and new data'
   await assert.rejects(h.api.loadData(),/Could not load events.js/);
 });
 
+test('a page in a folder of its own loads the same files from the root of the site', async () => {
+  const h = harness({base:'../',failScript:'media.js'});
+  await h.api.loadData();
+  assert.equal(h.window.DRONE_DATA.events.length,170);
+  assert.match(h.requests[0].url,/^\.\.\/asset-manifest\.json\?fresh=/);
+  assert(h.scripts.every(src => src.startsWith('../')));
+});
+
+test('the records open without their preview images, never with yesterday\u2019s', async () => {
+  const h = harness({failScript:'media.js'});
+  await h.api.loadData();
+  assert.equal(h.window.DRONE_DATA.events.length,170);
+  assert.equal(h.window.DRONE_MEDIA,undefined);
+});
+
 test('startup waits for data and presents a retry when loading fails', async () => {
   const app = fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
-  const startup = app.slice(0,app.indexOf('  const {events, contexts, sources, cutoff}'));
+  const startup = app.slice(0,app.indexOf('  const {events, contexts, sources, cutoff'));
   let completed = false, message, retry;
   const context = {window:{DRONE_ASSETS:{loadData:async()=>{throw new Error('offline');}}},
     console:{error(){}},location:{reload(){completed=true;}},
@@ -94,6 +111,7 @@ test('startup waits for data and presents a retry when loading fails', async () 
       body:{replaceChildren:node=>{message=node;}}}};
   await vm.runInNewContext(startup+'throw new Error("must not initialize with stale data");})();',context);
   assert.match(message.innerHTML,/Could not load the latest records/);
+  assert.match(message.innerHTML,/href="events\/"/,'the record pages work without the map');
   assert.equal(message.lang,'en');
   retry();
   assert.equal(completed,true);

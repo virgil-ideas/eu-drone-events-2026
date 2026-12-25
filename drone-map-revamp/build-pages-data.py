@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import html
 import json
+import posixpath
 import re
 import sys
 from pathlib import Path
@@ -21,10 +22,15 @@ import translations  # noqa: E402
 
 SHARED_ASSETS = ('events.js', 'sitemap.xml', 'robots.txt', 'page.css', 'media.js', 'trend-data.js', 'landmark.js')
 DATA_ASSETS = ('events.js', 'pages-data.js', 'media.js')
+# Pages whose script and style links carry content versions.
+PAGES = ('index.html', 'updates/index.html', 'black-sea/index.html')
 ASSET_LINK = re.compile(r'\b(?:src|href)=(?P<quote>["\'])(?P<url>[^"\']+)(?P=quote)')
 # The social preview card (og/card.html) is drawn from these files and rendered
 # to the home and neutral overview PNGs when the site deploys.
 OG_IMAGE = re.compile(r'(?P<url>https://droneincidents\.eu/og-(?:image|overview)\.png)(?:\?v=[0-9a-f]*)?')
+# The Press dialog's download link, versioned with the same hash so a returning
+# visitor never saves yesterday's card.
+OG_DOWNLOAD = re.compile(r'(?<=href=")og-image\.png(?:\?v=[0-9a-f]*)?(?=")')
 OG_INPUTS = ('events.js', 'pages-data.js', 'trend-data.js', 'geo-outline.js', 'i18n/en.js',
              'og/card.html', 'og/card.js', 'og/fonts.js')
 
@@ -47,41 +53,44 @@ def version_social_images(markup, version):
 
 def refresh_asset_versions(directory, check=False):
     """Content versions for the page and lazily loaded data/languages, never dates."""
-    index = directory / 'index.html'
-    markup = index.read_text(encoding='utf-8')
+    pages = {name: (directory / name).read_text(encoding='utf-8')
+             for name in PAGES if (directory / name).is_file()}
 
-    def local_asset(value):
+    def local_asset(page, value):
+        """The file a link points to, as a path from the site root, or None."""
         parsed = urlsplit(html.unescape(value))
         if parsed.scheme or parsed.netloc or not parsed.path.endswith(('.js', '.css')):
             return None
-        return parsed
+        return posixpath.normpath(posixpath.join(posixpath.dirname(page), parsed.path))
 
     names = set(DATA_ASSETS)
     names.update(path.relative_to(directory).as_posix() for path in (directory / 'i18n').rglob('*.js'))
-    names.update(parsed.path for match in ASSET_LINK.finditer(markup)
-                 if (parsed := local_asset(match['url'])))
+    names.update(asset for page, markup in pages.items() for match in ASSET_LINK.finditer(markup)
+                 if (asset := local_asset(page, match['url'])))
     assets = {name: hashlib.sha256((directory / name).read_bytes()).hexdigest()[:16]
               for name in sorted(names)}
 
-    def versioned(match):
-        parsed = local_asset(match['url'])
-        if not parsed:
+    def versioned(page, match):
+        asset = local_asset(page, match['url'])
+        if not asset:
             return match[0]
+        parsed = urlsplit(html.unescape(match['url']))
         query = [(key, value) for key, value in parse_qsl(parsed.query, keep_blank_values=True) if key != 'v']
-        query.append(('v', assets[parsed.path]))
+        query.append(('v', assets[asset]))
         target = html.escape(urlunsplit(parsed._replace(query=urlencode(query))), quote=True)
         return match[0].replace(match['url'], target, 1)
 
-    page = ASSET_LINK.sub(versioned, markup)
-    if OG_IMAGE.search(page):
-        # Social sites cache previews by URL, so the image URL changes whenever
-        # anything the card shows changes.
-        page = version_social_images(page, social_image_version(directory))
+    outputs = {}
+    for name, markup in pages.items():
+        page = ASSET_LINK.sub(lambda match, name=name: versioned(name, match), markup)
+        if OG_IMAGE.search(page):
+            # Social sites cache previews by URL, so the image URL changes whenever
+            # anything the card shows changes.
+            version = social_image_version(directory)
+            page = OG_DOWNLOAD.sub(f'og-image.png?v={version}', version_social_images(page, version))
+        outputs[name] = page
 
-    outputs = {
-        'index.html': page,
-        'asset-manifest.json': json.dumps({'schemaVersion': 1, 'assets': assets}, indent=2) + '\n',
-    }
+    outputs['asset-manifest.json'] = json.dumps({'schemaVersion': 1, 'assets': assets}, indent=2) + '\n'
     stale = [name for name, text in outputs.items()
              if not (directory / name).is_file() or (directory / name).read_text(encoding='utf-8') != text]
     if check:
