@@ -337,9 +337,13 @@ def event_page(record, index, ordered, database, pages, slugs, media):
         ('next', ordered[index + 1] if index + 1 < len(ordered) else None))
     for rel, neighbour in neighbours:
         if neighbour:
-            arrow = '← Earlier' if rel == 'prev' else 'Later →'
+            # Records on one day are ordered by ID, which says nothing about the hour.
+            same_day = neighbour['startDate'] == record['startDate']
+            arrow = ('← Same day' if same_day else '← Earlier') if rel == 'prev' else ('Same day →' if same_day else 'Later →')
             pager += (f'<a rel="{rel}" class="pager-{rel}" href="../{slugs[neighbour["id"]]}/"><small>{arrow} · '
                       f'{long_date(neighbour["startDate"])}</small><span>{esc(copy_for(neighbour, pages, database["sources"])[0])}</span></a>')
+    if pager:
+        pager = f'<nav class="pager" aria-label="Neighbouring records">{pager}</nav>'
     country = countries(record)[0]
     distance = lambda other: abs((date.fromisoformat(other['startDate']) - date.fromisoformat(record['startDate'])).days)
     nearby = sorted((other for other in ordered if other['id'] != record['id'] and country in countries(other)),
@@ -380,7 +384,7 @@ def event_page(record, index, ordered, database, pages, slugs, media):
         <p class="record-id">Record {record['id']}{reviewed}. Record fields keep the register’s original wording.</p>
       </section>
     </article>
-    <nav class="pager" aria-label="Neighbouring records">{pager}</nav>
+    {pager}
     {related}
   </main>"""
     structured = breadcrumbs(('Map', f'{SITE}/'), ('All records', f'{SITE}/events/'), (headline, canonical))

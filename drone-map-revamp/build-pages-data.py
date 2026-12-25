@@ -25,6 +25,9 @@ ASSET_LINK = re.compile(r'\b(?:src|href)=(?P<quote>["\'])(?P<url>[^"\']+)(?P=quo
 # The social preview card (og/card.html) is drawn from these files and rendered
 # to the home and neutral overview PNGs when the site deploys.
 OG_IMAGE = re.compile(r'(?P<url>https://droneincidents\.eu/og-(?:image|overview)\.png)(?:\?v=[0-9a-f]*)?')
+# The Press dialog's download link, versioned with the same hash so a returning
+# visitor never saves yesterday's card.
+OG_DOWNLOAD = re.compile(r'(?<=href=")og-image\.png(?:\?v=[0-9a-f]*)?(?=")')
 OG_INPUTS = ('events.js', 'pages-data.js', 'trend-data.js', 'geo-outline.js', 'i18n/en.js',
              'og/card.html', 'og/card.js', 'og/fonts.js')
 
@@ -76,7 +79,8 @@ def refresh_asset_versions(directory, check=False):
     if OG_IMAGE.search(page):
         # Social sites cache previews by URL, so the image URL changes whenever
         # anything the card shows changes.
-        page = version_social_images(page, social_image_version(directory))
+        version = social_image_version(directory)
+        page = OG_DOWNLOAD.sub(f'og-image.png?v={version}', version_social_images(page, version))
 
     outputs = {
         'index.html': page,

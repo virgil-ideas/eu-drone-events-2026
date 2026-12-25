@@ -42,7 +42,13 @@ manifests or HTML asset URLs. Commit these generated changes with the data updat
 - **Date range.** In the timeline studio, drag either handle on the running-total
   chart to change the range, or drag the shaded window to move it. Arrow keys,
   Page Up/Down, Home and End work on a focused handle. The month presets follow
-  the coverage cutoff (the current month so far and the previous month).
+  the coverage cutoff (the current month so far and the previous month). A preset
+  is lit while its dates (and, for ship incidents, its type) are the ones on
+  screen, whichever control set them (`view.js`).
+- **Search** ignores case and accents and also covers source IDs, publishers and
+  the country and type names of the current language.
+- **Back button.** Opening a record or the charts adds one history entry, so Back
+  closes it. On a phone it returns to the list where the record was opened.
 - **Press.** The *Press* button explains that everything is CC BY 4.0 and gives a
   copyable credit line. It also offers a clean screenshot mode (controls hidden,
   credit badge shown, Esc to leave), the PNG snapshot, the summary card, the
@@ -64,6 +70,17 @@ same records as the map, so it updates with every data commit.
 - **By the numbers.** Headline figures, each with a sentence to quote that
   already names the source. The month figure compares the current month so far
   with the same days of the previous month. Four of them also appear in Press.
+  The rules that keep the sentences true:
+  - They count *records*, not incidents, attacks or drones, and say in how many a
+    drone has not been confirmed (`candidate` records).
+  - A country's records are “linked to this country”: some happened offshore or
+    only passed through.
+  - No percentage on fewer than ten earlier records (`MIN_BASE`); both counts are
+    given instead.
+  - The 90-day trend also states the change without the Greek military's daily
+    reports, which start on 30 July and count one record a day.
+  - The shoot-down figure and the *What happened* chart use the same count. The
+    map's type filter can differ, because each record has one colour there.
 - **Charts.** Records per month (by outcome), records by country, what happened
   (stages), Black Sea ship incidents, a calendar of every day, sources per record
   and the most cited publishers. Each chart has a one-line takeaway, a table, a
@@ -72,6 +89,10 @@ same records as the map, so it updates with every data commit.
 - **Country.** The selector at the top scopes every figure, chart and card.
 - **Share cards.** Square (1080×1080) or story (1080×1920) images for any month
   or the year so far, drawn in the visitor's language.
+
+Exported images and videos carry the active filters, the period and, when
+something is filtered out, “8 of 324 records”. Video is MP4 where the browser can
+record it and WebM elsewhere.
 
 The code is split three ways: `stats.js` computes the figures (pure functions,
 tested in `tests/test_stats.cjs`), `charts.js` lays charts out as scenes that it

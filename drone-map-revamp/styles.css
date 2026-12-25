@@ -78,6 +78,26 @@ a {
   border: 0;
 }
 
+/* Shown only while a keyboard is on it: the way past the feed to the map. */
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: 8px;
+  z-index: 1000;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 6px 24px rgba(17, 34, 40, 0.35);
+}
+
+.skip-link:not(:focus-visible) {
+  transform: translateY(-200%);
+}
+
 /* Interface language: hide the English markup until the chosen strings apply. */
 html[data-i18n-pending] body {
   visibility: hidden;
@@ -778,7 +798,18 @@ html[data-i18n-pending] body {
   margin: 0;
 }
 
+.list-links {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  gap: 14px;
+}
+
 .browse-pages-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  white-space: nowrap;
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--teal);
@@ -919,14 +950,20 @@ html[data-i18n-pending] body {
   color: #fff;
 }
 
-/* Scrollable Feed Containers with Container Query support (size-aware-styling) */
-.event-list,
-.news-list {
+/* One scroller for the banner and the lists, so the records get the whole height. */
+.feed-scroll {
   flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
   scrollbar-color: #c2cfd2 transparent;
+  background: #f5f8f9;
+}
+
+/* Feed lists with Container Query support (size-aware-styling) */
+.event-list,
+.news-list {
   background: #f5f8f9;
   padding: 8px 10px 16px;
   display: flex;
@@ -937,7 +974,7 @@ html[data-i18n-pending] body {
 
 .event-month {
   position: sticky;
-  top: -8px;
+  top: 0;
   background: rgba(245, 248, 249, 0.96);
   backdrop-filter: blur(4px);
   padding: 5px 4px;
@@ -1197,6 +1234,7 @@ html[data-i18n-pending] body {
 }
 
 .source-more-chip {
+  border: 0;
   display: inline-flex;
   align-items: center;
   min-height: 24px;
@@ -1456,14 +1494,47 @@ html[data-i18n-pending] body {
   box-shadow: 0 0 0 3px rgba(30, 130, 123, 0.2);
 }
 
+.map-status-pill {
+  min-width: 0;
+}
+
+.map-status-pill > * {
+  flex-shrink: 0;
+}
+
+/* The active filters lead the pill and give way first when it runs out of room. */
+.map-status-pill > .map-filters {
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
 .map-status-sep {
   color: #9cb0b5;
 }
 
 .map-actions {
   display: flex;
+  flex-shrink: 0;
   gap: 8px;
   pointer-events: auto;
+}
+
+/* With the studio open, the briefing ends above it instead of running underneath. */
+@media (min-width: 861px) {
+  .map-stage.studio-open .detail { bottom: calc(var(--studio-height, 0px) + 24px); }
+}
+
+/* An open briefing covers the right side of the map; its controls move beside it. */
+@media (min-width: 1200px) {
+  .map-stage.detail-open .map-top { right: 493px; }
+  .map-stage.detail-open .leaflet-top.leaflet-right { right: 493px; }
+  .map-stage.detail-open .replay-launcher { right: 493px; }
 }
 
 .map-button {
@@ -1518,6 +1589,29 @@ html[data-i18n-pending] body {
 }
 
 .legend i {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+}
+
+/* The same key inside the studio, which covers the one on the map. */
+.studio-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 13px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.studio-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.studio-legend i {
   height: 7px;
   width: 7px;
   border-radius: 50%;
@@ -2573,6 +2667,21 @@ html[data-i18n-pending] body {
   border-radius: 0 4px 4px 0;
 }
 
+.detail-jump {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--teal);
+  white-space: nowrap;
+}
+
+.detail-jump:hover {
+  text-decoration: underline;
+}
+
 .detail-page {
   font-size: 0.75rem;
   font-weight: 700;
@@ -2669,6 +2778,19 @@ html[data-i18n-pending] body {
   color: var(--ink);
 }
 
+.key-fact-card small {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.key-fact-card small span {
+  display: inline;
+  font-size: inherit;
+}
+
 /* Uncertainty & Attribution Callout */
 .uncertainty-callout {
   background: #fffaf0;
@@ -2679,6 +2801,10 @@ html[data-i18n-pending] body {
   font-size: 0.78rem;
   line-height: 1.46;
   color: #4a3b13;
+}
+
+.uncertainty-callout div + div {
+  margin-top: 9px;
 }
 
 .uncertainty-callout strong {
@@ -3266,6 +3392,8 @@ dialog details p {
   background: var(--block-color);
 }
 
+/* Blocks older than the last rule keep the default. */
+.trend [data-age] { --block-color: #eef3f4; }
 .trend [data-age="0"] { --block-color: var(--trend-recent); }
 .trend [data-age="1"] { --block-color: var(--trend-previous); }
 .trend [data-age="2"] { --block-color: var(--trend-earlier); }
@@ -3612,11 +3740,13 @@ dialog details p {
     overflow: hidden;
   }
   .topbar:not([data-compact="0"]) .brand-sub,
-  .topbar:is([data-compact="2"], [data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) :is(.trend-pill-label, .trend-pill-cta),
-  .topbar:is([data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) .pulse-cutoff,
+  /* The ship pill repeats the banner and a filter chip, so it goes early. What the
+     percentage covers and how fresh the data is go last. */
+  .topbar:is([data-compact="2"], [data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) .trend-pill-cta,
+  .topbar:is([data-compact="3"], [data-compact="4"], [data-compact="5"], [data-compact="6"]) .maritime-turn-pill,
   .topbar:is([data-compact="4"], [data-compact="5"], [data-compact="6"]) .studio-trigger-text,
-  .topbar:is([data-compact="5"], [data-compact="6"]) .maritime-turn-pill,
-  .topbar[data-compact="6"] .brand-light {
+  .topbar:is([data-compact="5"], [data-compact="6"]) .brand-light,
+  .topbar[data-compact="6"] :is(.trend-pill-label, .pulse-cutoff) {
     display: none;
   }
   .topbar[data-layout="stacked"] {
@@ -3738,7 +3868,8 @@ dialog details p {
   /* Unified 3-tab mobile navigation bar (Incidents | News | Map & Replay) */
   .mobile-view-switcher {
     display: grid;
-    grid-template-columns: 1fr 1fr 1.1fr;
+    /* Wide labels take the room the short ones leave, and shrink before they overflow. */
+    grid-template-columns: repeat(3, minmax(0, auto));
     background: #162b32;
     padding: 4px 8px 5px;
     gap: 5px;
@@ -3751,13 +3882,19 @@ dialog details p {
     color: #b8cfd4;
     border-radius: 5px;
     padding: 5px 6px;
-    font-size: 0.74rem;
+    font-size: clamp(0.6rem, 3.1vw, 0.74rem);
     font-weight: 700;
+    min-width: 0;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
     white-space: nowrap;
+  }
+
+  .mob-tab > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .mob-tab.active {
@@ -3948,8 +4085,31 @@ dialog details p {
   }
 }
 
-@media (max-width: 440px) {
+/* Long tab names ("Incidentai", "Περιστατικά") get the full width; the count goes below. */
+@media (max-width: 430px) {
+  .mob-tab {
+    flex-direction: column;
+    gap: 1px;
+    padding: 4px 3px 3px;
+    line-height: 1.2;
+  }
+  .mob-tab > span { max-width: 100%; }
+}
+
+/* Narrow phones stack the name, so the page still says what it is about. */
+@media (max-width: 860px) {
+  .brand-title {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
   .brand-light {
+    font-size: 0.56rem;
+    letter-spacing: 0.05em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .brand-slash {
     display: none;
   }
 }
@@ -4581,6 +4741,16 @@ dialog p.stats-take {
 .stats-table thead th:first-child {
   text-align: left;
   font-weight: 600;
+}
+
+.table-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  color: var(--teal-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .stats-table thead th {

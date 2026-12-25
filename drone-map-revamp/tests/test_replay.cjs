@@ -225,18 +225,18 @@ test('mobile tabs, feed tabs and interval presets expose their actual pressed st
   const elements=new Map();
   const element=id=>{if(!elements.has(id))elements.set(id,{classList:{toggle(){}},attributes:{},setAttribute(k,v){this.attributes[k]=v;}});return elements.get(id);};
   const workspace={dataset:{mobileView:'map'}};
-  const chips=['all','oct'].map(preset=>Object.assign(element(preset),{dataset:{preset}}));
-  const context={feedMode:'incidents',$:element,t:x=>x,renderNewsList(){},
+  const chips=['all','month'].map(preset=>Object.assign(element(preset),{dataset:{preset}}));
+  const context={feedMode:'incidents',$:element,t:x=>x,renderNewsList(){},currentPreset:()=>'month',
     document:{querySelector:()=>workspace,querySelectorAll:()=>chips}};
   vm.createContext(context);
   const mobile=app.slice(app.indexOf('  function syncMobileTabs'),app.indexOf('  function setMobileView'));
   const feed=app.slice(app.indexOf('  function setFeedMode'),app.indexOf("  $('tab-incidents').addEventListener"));
   const presets=app.slice(app.indexOf('  function updatePresetChips'),app.indexOf('  function applyInterval'));
-  vm.runInContext(mobile+feed+presets+'syncMobileTabs();updatePresetChips("oct");',context);
+  vm.runInContext(mobile+feed+presets+'syncMobileTabs();updatePresetChips();',context);
   assert.equal(element('mob-tab-feed').attributes['aria-pressed'],'false');
   assert.equal(element('mob-tab-map').attributes['aria-pressed'],'true');
   assert.equal(element('all').attributes['aria-pressed'],'false');
-  assert.equal(element('oct').attributes['aria-pressed'],'true');
+  assert.equal(element('month').attributes['aria-pressed'],'true');
   workspace.dataset.mobileView='feed';
   vm.runInContext('setFeedMode("news");',context);
   assert.equal(element('tab-incidents').attributes['aria-pressed'],'false');
@@ -251,7 +251,7 @@ test('the cumulative chart describes the filtered totals and refreshes on empty 
     intervalEvents:()=>active.filter(e=>e.countries==='Greece'&&e.startDate>='2026-10-01'&&e.startDate<='2026-10-04'),
     dayOf:date=>Math.round((Date.parse(date)-Date.parse('2026-01-01'))/86400000),
     dayToDate:day=>new Date(Date.parse('2026-01-01')+day*86400000).toISOString().slice(0,10),
-    $:()=>chart,t:(key,values)=>values?JSON.stringify(values):key,shortDate:x=>x,escape:x=>x,format:{number:{format:String}}};
+    $:()=>chart,t:(key,values)=>values?JSON.stringify(values):key,shortDate:x=>x,dateRange:(a,b)=>`${a} – ${b}`,escape:x=>x,format:{number:{format:String}}};
   vm.createContext(context);
   vm.runInContext(app.slice(app.indexOf("  let cumulativeKey = ''"),app.indexOf('  // Render the Black Sea Maritime Escalation'))+'renderCumulative();',context);
   assert.deepEqual(JSON.parse(attrs['aria-label']),{first:0,firstDate:'2026-09-30',last:2,lastDate:'2026-10-04'});

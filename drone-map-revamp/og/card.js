@@ -77,8 +77,10 @@
     // Fit the records within the video recorder's limits, with tighter margins.
     const positions = events.flatMap(event => event.positions);
     const lats = positions.map(p => p.lat), lngs = positions.map(p => p.lng);
-    const minLat = Math.max(34, Math.min(...lats) - 1.2), maxLat = Math.min(66, Math.max(...lats) + 1.2);
-    const minLng = Math.max(8, Math.min(...lngs) - 2), maxLng = Math.min(38, Math.max(...lngs) + 2);
+    // The margins stop at the region's edge; a record outside it still shows.
+    const south = Math.min(...lats), north = Math.max(...lats), west = Math.min(...lngs), east = Math.max(...lngs);
+    const minLat = Math.min(south - 0.6, Math.max(34, south - 1.2)), maxLat = Math.max(north + 0.6, Math.min(66, north + 1.2));
+    const minLng = Math.min(west - 1, Math.max(8, west - 2)), maxLng = Math.max(east + 1, Math.min(38, east + 2));
     const spanX = (maxLng - minLng) * Math.PI / 180, spanY = mercY(maxLat) - mercY(minLat);
     const scale = Math.min((W - 2 * pad) / spanX, (H - 2 * pad) / spanY);
     const offsetX = (W - spanX * scale) / 2, offsetY = (H - spanY * scale) / 2;

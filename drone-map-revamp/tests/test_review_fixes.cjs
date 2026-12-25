@@ -77,10 +77,11 @@ test('news shows only known source dates, never the linked incident date', () =>
 });
 
 test('incident cards mark qualified dates while exact dates stay compact', () => {
-  const $=elements();
+  const $=elements(), window={DRONE_STATS:require('../stats.js')};
   const precise={...active[0],id:'E001',startDate:'2026-01-28',dateLabel:'2026-01-28',sources:[]};
   const approximate={...precise,id:'E002',dateLabel:'Late January 2026'};
-  const context={$,visibleEvents:[precise,approximate],lang:'en',locale:'en-GB',renderedRecordKey:'',
+  const written={...precise,id:'E003',dateLabel:'28 January 2026'};
+  const context={$,window,visibleEvents:[precise,approximate,written],lang:'en',locale:'en-GB',renderedRecordKey:'',
     selectedId:null,allMode:true,colors:{},sources:{},pageCopyFor:()=>({headline:'Test',description:'Summary'}),
     shortDate:()=> '28 Jan',utcDate:date=>new Date(date),t:key=>key==='card.dateNotes'?'date notes':key,
     allCountriesOf:()=>['Romania'],countryName:x=>x,mediaFor:()=>[],isMaritimeVessel:()=>false,hasCasualties:()=>false,
@@ -95,7 +96,7 @@ test('CSV preserves original date labels and basis, with an Excel UTF-8 signatur
   let blob;
   const context={visibleEvents:[{...active[0],dateLabel:'Late January 2026',dateBasis:'Discovery date; exact crash date unknown',sources:[]}],
     pageCopyFor:()=>({headline:'Sfântu Gheorghe',description:'Summary'}),sources:{},Blob,
-    URL:{createObjectURL:b=>(blob=b,'blob:test'),revokeObjectURL(){}},
+    exportFileName:()=>'eu-drone-incidents',URL:{createObjectURL:b=>(blob=b,'blob:test'),revokeObjectURL(){}},
     document:{body:{append(){}},createElement:()=>({click(){},remove(){}})},setTimeout(){},
     dayToDate:()=> '2026-01-28',intervalStartDay:0,intervalEndDay:1,currentDay:1,allMode:true};
   vm.createContext(context);
@@ -111,10 +112,11 @@ test('CSV preserves original date labels and basis, with an Excel UTF-8 signatur
 test('localization preserves News mode and the active recording action', () => {
   const $=elements(), context={$,feedMode:'news',isRecordingVideo:true,selectedId:null,openAreaId:null,cutoff:'2026-10-23',
     document:{documentElement:{removeAttribute(){}}},t:key=>'translated:'+key,shortDate:x=>x,
+    format:{number:{format:String}},countryCount:10,events:active,
     applyStaticText(){ $('list-title').textContent='Incidents';$('record-video-label').textContent='Record Video'; }};
   for (const name of ['populateFilterDropdowns','renderLegend','renderMonthLabels','renderAbout','renderMaritimeDialog',
     'renderTrend','renderCumulative','labelMarkers','labelAreas','updatePlayButton','updateSoundButton','render',
-    'renderNewsList','syncMobileTabs','labelMonthPresets','scheduleTopbarFit','renderChartsView']) context[name]=()=>{};
+    'renderNewsList','syncMobileTabs','labelMonthPresets','renderContexts','scheduleTopbarFit','renderChartsView']) context[name]=()=>{};
   vm.createContext(context);
   vm.runInContext(section('  function localize()', '  async function changeLanguage')
     + section('  function setFeedMode', "  $('tab-incidents').addEventListener")+'localize();',context);
@@ -187,7 +189,7 @@ test('every interface language renders current maritime ranges and plural-aware 
     const short=new Intl.DateTimeFormat(lang,{day:'numeric',month:'short',timeZone:'UTC'});
     const end=short.format(new Date('2026-10-28'));
     const range=`${short.format(new Date('2026-10-05'))} – ${end}`;
-    const count=strings['revamp.recordsInInterval'][new Intl.PluralRules(lang).select(9)].replace('{n}','9');
+    const count=strings['records.count'][new Intl.PluralRules(lang).select(9)].replace('{n}','9');
     for(const key of keys) {
       const text=strings[key].replace('{range}',range).replace('{rangeYear}',`${range} 2026`).replace('{count}',count);
       assert(!/\{\w+\}/.test(text),`${lang}: ${key} has an unfilled parameter`);

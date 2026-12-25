@@ -248,6 +248,14 @@ def browser_data(database, slugs=None):
     return {
         'events': [browser_record(record, slugs.get(record['id'])) for record in sorted(
             mapped_events(database), key=lambda record: (record['startDate'], record['id']))],
+        # Links to a record that was later excluded lead to its correction page.
+        'excluded': [{key: value for key, value in {
+            'id': record['id'], 'title': record['title'], 'startDate': record['startDate'],
+            'countries': record['countries'], 'reviewedOn': record['reviewedOn'],
+            'exclusionReason': record['exclusionReason'],
+            'page': f"events/{slugs[record['id']]}/" if record['id'] in slugs else ''}.items()}
+            for record in sorted((record for record in database['events'] if record['recordClass'] == 'excluded'),
+                                 key=lambda record: (record['reviewedOn'], record['id']), reverse=True)],
         'contexts': [browser_record(record) for record in database['contexts']],
         'sources': database['sources'],
         'cutoff': database['dataset']['cutoff'],
