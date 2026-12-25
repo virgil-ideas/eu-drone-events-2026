@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Atskaņot eskalāciju {range}",
   "revamp.darkTurnModalBtn": "Laika josla un kuģi →",
   "revamp.darkTurnDismissAria": "Sakļaut pagrieziena punkta joslu",
-  "revamp.darkTurnVesselsTitle": "Melnās jūras kuģu ieraksti hronoloģiskā secībā (klikšķiniet, lai skatītu kartē)",
+  "revamp.darkTurnVesselsTitle": "Melnās jūras kuģu ieraksti, jaunākie vispirms (klikšķiniet, lai skatītu kartē)",
   "revamp.darkTurnEyebrow": "Pagrieziena punkts · 2026. g. okt. · Melnā jūra un Rumānijas ūdeņi",
   "revamp.darkTurnTitle": "Kad notikumi ieguva drūmu pavērsienu: nāvējoši triecieni Melnās jūras kuģniecībai",
   "revamp.darkTurnBody": "{count}. Pie Rumānijas un Bulgārijas tirdzniecības kuģiem trāpīts vai, kā ziņots, tie bijuši uzbrukumu mērķi; apkalpju locekļi ir gājuši bojā, ievainoti vai pazuduši. Katrs ieraksts nošķir teritoriālos ūdeņus no jūras teritorijām ārpus tiem un saglabā nenoteiktību par uzbrucēju.",

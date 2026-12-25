@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Predvajaj stopnjevanje {range}",
   "revamp.darkTurnModalBtn": "Časovnica in plovila →",
   "revamp.darkTurnDismissAria": "Skrči pasico prelomnice",
-  "revamp.darkTurnVesselsTitle": "Kronološki zapisi plovil v Črnem morju (kliknite za prikaz na zemljevidu)",
+  "revamp.darkTurnVesselsTitle": "Zapisi plovil v Črnem morju, najnovejši najprej (kliknite za prikaz na zemljevidu)",
   "revamp.darkTurnEyebrow": "Prelomnica · okt. 2026 · Črno morje in romunske vode",
   "revamp.darkTurnTitle": "Ko se je stanje poslabšalo: smrtonosni napadi na ladijski promet v Črnem morju",
   "revamp.darkTurnBody": "{count}. Trgovske ladje so bile zadete ali po poročilih tarče napadov ob Romuniji in Bolgariji, z mrtvimi, ranjenimi in pogrešanimi člani posadk. Vsak zapis razlikuje teritorialne vode od območij zunaj njih in ohranja negotovost glede napadalca.",

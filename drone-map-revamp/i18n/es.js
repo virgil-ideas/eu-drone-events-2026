@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Reproducir la escalada {range}",
   "revamp.darkTurnModalBtn": "Cronología y barcos →",
   "revamp.darkTurnDismissAria": "Contraer el aviso de escalada",
-  "revamp.darkTurnVesselsTitle": "Registros marítimos del mar Negro por fecha (pulsa para ver en el mapa)",
+  "revamp.darkTurnVesselsTitle": "Registros marítimos del mar Negro, los más recientes primero (pulsa para ver en el mapa)",
   "revamp.darkTurnEyebrow": "Punto de inflexión · oct. 2026 · Mar Negro y aguas rumanas",
   "revamp.darkTurnTitle": "Cuando las cosas dieron un giro oscuro: ataques letales contra el transporte marítimo del mar Negro",
   "revamp.darkTurnBody": "{count}. Buques mercantes fueron alcanzados o presuntamente atacados frente a Rumanía y Bulgaria, con muertos, heridos y tripulantes desaparecidos. Cada registro distingue las aguas territoriales de las zonas situadas fuera de ellas y conserva la incertidumbre sobre el atacante.",

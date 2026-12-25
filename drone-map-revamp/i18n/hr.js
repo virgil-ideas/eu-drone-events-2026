@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Reproduciraj eskalaciju {range}",
   "revamp.darkTurnModalBtn": "Vremenska crta i plovila →",
   "revamp.darkTurnDismissAria": "Sažmi natpis o prekretnici",
-  "revamp.darkTurnVesselsTitle": "Kronološki zapisi plovila u Crnom moru (kliknite za prikaz na karti)",
+  "revamp.darkTurnVesselsTitle": "Zapisi plovila u Crnom moru, najnoviji prvi (kliknite za prikaz na karti)",
   "revamp.darkTurnEyebrow": "Prekretnica · lis. 2026. · Crno more i rumunjske vode",
   "revamp.darkTurnTitle": "Kad su stvari poprimile mračan obrat: smrtonosni udari na pomorski promet u Crnom moru",
   "revamp.darkTurnBody": "{count}. Trgovački brodovi pogođeni su ili su prema izvješćima bili mete napada kod Rumunjske i Bugarske, uz poginule, ozlijeđene i nestale članove posada. Svaki zapis razlikuje teritorijalne vode od područja izvan njih i zadržava neizvjesnost o napadaču.",

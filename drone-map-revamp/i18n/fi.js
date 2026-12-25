@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Toista kärjistyminen {range}",
   "revamp.darkTurnModalBtn": "Aikajana ja alukset →",
   "revamp.darkTurnDismissAria": "Pienennä käännekohtapalkki",
-  "revamp.darkTurnVesselsTitle": "Mustanmeren alusten tietueet aikajärjestyksessä (avaa kartalla napsauttamalla)",
+  "revamp.darkTurnVesselsTitle": "Mustanmeren alusten tietueet, uusimmat ensin (avaa kartalla napsauttamalla)",
   "revamp.darkTurnEyebrow": "Käännekohta · loka 2026 · Musta meri ja Romanian aluevedet",
   "revamp.darkTurnTitle": "Kun tilanne kärjistyi: kuolettavat iskut Mustanmeren meriliikenteeseen",
   "revamp.darkTurnBody": "{count}. Kauppa-aluksiin on osuttu tai niiden on kerrottu olleen hyökkäysten kohteina Romanian ja Bulgarian edustalla. Miehistön jäseniä on kuollut, loukkaantunut ja kadonnut. Jokainen merkintä erottaa aluevedet niiden ulkopuolisista merialueista ja säilyttää epävarmuuden hyökkääjästä.",

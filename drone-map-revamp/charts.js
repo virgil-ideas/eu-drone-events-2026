@@ -455,13 +455,14 @@
     const sizeFor = key => Math.min(20, 20 * (band - 8) / Math.max(1, ...months.map(month => measure(month[key], 20, 700))));
     const key = sizeFor('label') < 14 ? 'initial' : 'label';
     const labelSize = sizeFor(key);
+    const valueSize = Math.min(24, 24 * (band - 6) / Math.max(1, ...months.map(month => measure(month.valueText, 24, 700))));
     months.forEach((month, i) => {
       const h = month.value / max * (box.h - 88);
       const x = box.x + band * i + (band - barW) / 2;
       const base = box.y + box.h - 58;
       ctx.fillStyle = month.highlight ? CARD.coral : CARD.bar;
       if (h > 0) ctx.fill(new Path2D(columnPath(x, base - Math.max(h, 3), barW, Math.max(h, 3), 6)));
-      if (month.highlight && month.value) cardText(ctx, month.valueText, x + barW / 2, base - Math.max(h, 3) - 12, {size: 24, weight: 700, color: CARD.text, align: 'center'});
+      if (month.highlight && month.value) cardText(ctx, month.valueText, x + barW / 2, base - Math.max(h, 3) - 12, {size: valueSize, weight: 700, color: CARD.text, align: 'center'});
       cardText(ctx, month[key], x + barW / 2, box.y + box.h - 26, {size: labelSize, weight: month.highlight ? 700 : 500, color: month.highlight ? CARD.text : CARD.muted, align: 'center'});
       if (month.year) cardText(ctx, month.year, x + barW / 2, box.y + box.h, {size: 18, weight: 500, color: CARD.muted, align: 'center'});
     });
@@ -490,7 +491,9 @@
     ctx.fillStyle = CARD.bg;
     ctx.fillRect(0, 0, W, H);
     drawBrand(ctx, pad, pad + 22, model.brand);
-    cardText(ctx, model.eyebrow, pad, pad + 128, {size: 27, weight: 700, color: CARD.teal, spacing: 3});
+    // On the square card the map starts beside this line, so a long one shrinks.
+    const eyebrowFit = Math.min(1, (story ? W - pad * 2 : 470) / (measure(model.eyebrow, 27, 700) + model.eyebrow.length * 3));
+    cardText(ctx, model.eyebrow, pad, pad + 128, {size: 27 * eyebrowFit, weight: 700, color: CARD.teal, spacing: 3 * eyebrowFit});
 
     // The number shrinks to fit its column; the map takes what the text leaves.
     const valueMax = story ? W - pad * 2 : 470;

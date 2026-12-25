@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Athsheinn an géarú {range}",
   "revamp.darkTurnModalBtn": "Amlíne agus longa →",
   "revamp.darkTurnDismissAria": "Laghdaigh meirge an chasphointe",
-  "revamp.darkTurnVesselsTitle": "Taifid long sa Mhuir Dhubh in ord ama (cliceáil le feiceáil ar an léarscáil)",
+  "revamp.darkTurnVesselsTitle": "Taifid long sa Mhuir Dhubh, na cinn is déanaí ar dtús (cliceáil le feiceáil ar an léarscáil)",
   "revamp.darkTurnEyebrow": "Casphointe · Deireadh Fómhair 2026 · An Mhuir Dhubh agus uiscí na Rómáine",
   "revamp.darkTurnTitle": "Nuair a Tháinig Casadh Dorcha ar Chúrsaí: Ionsaithe Marfacha ar Loingseoireacht na Muirí Duibhe",
   "revamp.darkTurnBody": "{count}. Buaileadh longa ceannaíochta nó tuairiscíodh gur díríodh orthu amach ó chóstaí na Rómáine agus na Bulgáire, agus maraíodh, gortaíodh nó cailleadh baill foirne. Déanann gach taifead idirdhealú idir uiscí críochacha agus limistéir amach uathu agus coinníonn sé an éiginnteacht faoi chéannacht an ionsaitheora.",

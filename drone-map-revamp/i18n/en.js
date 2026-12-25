@@ -258,7 +258,7 @@
   "revamp.darkTurnReplayBtn": "▶ Replay {range} Escalation",
   "revamp.darkTurnModalBtn": "Timeline & Vessels →",
   "revamp.darkTurnDismissAria": "Collapse turning point banner",
-  "revamp.darkTurnVesselsTitle": "Chronological Black Sea Vessel Records (Click to inspect on map)",
+  "revamp.darkTurnVesselsTitle": "Black Sea Vessel Records, Newest First (Click to inspect on map)",
   "revamp.darkTurnEyebrow": "Turning point · Oct 2026 · Black Sea & Romanian waters",
   "revamp.darkTurnTitle": "When Things Took a Dark Turn: Lethal Strikes on Black Sea Shipping",
   "revamp.darkTurnBody": "{count}. Merchant ships have been struck or reportedly targeted off Romania and Bulgaria, with deaths, injuries and missing crew. Each record distinguishes territorial waters from offshore locations and preserves uncertainty about the attacker.",

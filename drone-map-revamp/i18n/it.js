@@ -256,7 +256,7 @@
   "revamp.darkTurnReplayBtn": "▶ Riproduci l’escalation {range}",
   "revamp.darkTurnModalBtn": "Cronologia e navi →",
   "revamp.darkTurnDismissAria": "Comprimi il riquadro dell’escalation",
-  "revamp.darkTurnVesselsTitle": "Schede delle navi nel Mar Nero in ordine cronologico (clicca per vedere sulla mappa)",
+  "revamp.darkTurnVesselsTitle": "Schede delle navi nel Mar Nero, dalla più recente (clicca per vedere sulla mappa)",
   "revamp.darkTurnEyebrow": "Punto di svolta · ott. 2026 · Mar Nero e acque rumene",
   "revamp.darkTurnTitle": "Quando la situazione ha preso una piega oscura: attacchi letali alle navi mercantili nel Mar Nero",
   "revamp.darkTurnBody": "{count}. Navi mercantili sono state colpite o sarebbero state prese di mira al largo di Romania e Bulgaria, con morti, feriti e membri degli equipaggi dispersi. Ogni scheda distingue le acque territoriali dalle zone al di fuori di esse e mantiene le incertezze sull’autore dell’attacco.",
