@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Três mísseis de cruzeiro russos terão entrado na Polónia em 20 de novembro",
+    "description": "A Polónia confirmou três entradas no espaço aéreo e quedas. Os procuradores identificaram preliminarmente destroços de mísseis de cruzeiro russos nos três locais.",
+    "summary": [
+      "A 20 de novembro, a Polónia confirmou que três objetos entraram no seu espaço aéreo e caíram junto de Mołodycz, Rudnik nad Sanem e Nowy Lipowiec.",
+      "A 22 de novembro, os procuradores identificaram preliminarmente destroços de mísseis de cruzeiro russos nos três locais. Não foram comunicados feridos; foi comunicada uma explosão e um incêndio perto de Nowy Lipowiec. Os três locais constituem um único episódio no mapa. A intenção continua por estabelecer."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egeu · Atividade de UAV turcos comunicada em 20 de novembro",
     "description": "As autoridades gregas comunicaram três UAV turcos e três violações do espaço aéreo nacional em 20 de novembro. Os números distintos da FIR não são contagens de incidentes.",
@@ -2939,9 +2948,9 @@
       "A 19 de dezembro, o presidente romeno atribuiu os ataques à Rússia, citando trajetórias de voo que não foram divulgadas nas fontes consultadas.",
       "O responsável romeno pelos serviços de emergência disse que o navio de salvamento SAR APOLLO comunicou que um drone caiu no mar e explodiu nas proximidades durante a operação de salvamento do ORIS SOFI. Não houve relatos de que o SAR APOLLO tenha sido atingido. O local exato é desconhecido.",
       "A Administração Fluvial do Baixo Danúbio informou que o seu rebocador SULINA 2 recolheu os 13 sobreviventes. Um foi transferido para o SAR APOLLO para receber assistência médica; os outros 12 regressaram no rebocador.",
-      "A associação turca de armadores comunicou posteriormente a morte do capitão Koray Öztürk. A data, o local e as circunstâncias da recuperação do corpo continuam por verificar."
+      "A associação turca de armadores comunicou posteriormente a morte do capitão Koray Öztürk. A data, o local e as circunstâncias da recuperação do corpo continuam por verificar. A DHA noticiou o seu funeral em Ordu a 25 de dezembro."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Responsável romeno relata ataques de drones contra mais dois navios perto de Sulina",
@@ -3027,9 +3036,10 @@
     "description": "A 23 de dezembro, a Finlândia confirmou uma entrada no seu espaço aéreo e um abate. A 25 de dezembro, as autoridades avaliaram que o objeto era muito provavelmente um míssil de cruzeiro russo.",
     "summary": [
       "A 23 de dezembro, um objeto aéreo entrou no espaço aéreo finlandês vindo da Rússia e foi abatido perto de Pyhäjärvi. A polícia localizou-o a 24 de dezembro.",
-      "A 25 de dezembro, a presidência finlandesa declarou que, segundo a investigação, o objeto era muito provavelmente um míssil de cruzeiro russo e que, até ao momento, não havia fundamento para supor que a Finlândia tivesse sido deliberadamente visada."
+      "A 25 de dezembro, a presidência finlandesa declarou que, segundo a investigação, o objeto era muito provavelmente um míssil de cruzeiro russo e que, até ao momento, não havia fundamento para supor que a Finlândia tivesse sido deliberadamente visada.",
+      "A 25 de dezembro, a polícia de Oulu confirmou que o objeto tinha sido tornado seguro; a área continuava isolada."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea recebe alerta RO-Alert após deteção de alvo aéreo não identificado",
@@ -3057,5 +3067,23 @@
       "A imprensa indicara anteriormente 5 infrações FIR; prevalece a tabela da fonte primária. Os números diários não são ataques confirmados de forma independente."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Míssil de cruzeiro russo cai perto de Tarnawa-Kolonia, na Polónia",
+    "description": "A Polónia confirmou que um míssil de cruzeiro russo entrou no seu espaço aéreo e caiu perto de Tarnawa-Kolonia a 30 de julho. A intenção permanece desconhecida.",
+    "summary": [
+      "A 30 de julho, um míssil de cruzeiro russo entrou no espaço aéreo polaco e caiu perto de Tarnawa-Kolonia, segundo o vice-ministro da Defesa. Explodiu no impacto.",
+      "Não foram comunicados feridos nem danos materiais. Não foi estabelecido que a Polónia tenha abatido o míssil nem que tenha sido deliberadamente visada."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea recebe RO-Alert na manhã de Natal após contacto radar não identificado",
+    "description": "A 25 de dezembro, Tulcea recebeu, segundo relatos, duas mensagens de aviso. Foi comunicado um contacto radar; a identidade de drone e a entrada no espaço aéreo não estão confirmadas.",
+    "summary": [
+      "A 25 de dezembro, o Ministério da Defesa da Roménia comunicou um contacto radar não identificado perto da Ilha das Serpentes. O ISU comunicou duas mensagens RO-Alert na zona norte de Tulcea.",
+      "O alerta terminou nessa manhã. Não foi estabelecido um segundo motivo distinto, a identificação de um drone nem a entrada confirmada no espaço aéreo romeno. Trata-se de um único episódio de alerta selecionado."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

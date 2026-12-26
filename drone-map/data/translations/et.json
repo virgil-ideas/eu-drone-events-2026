@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "20. novembril teatati kolme Venemaa tiibraketi sisenemisest Poolasse",
+    "description": "Poola kinnitas kolme objekti sisenemise oma õhuruumi ja allakukkumise. Prokuratuur tuvastas esialgu kõigis kolmes kohas Venemaa tiibrakettide jäänused.",
+    "summary": [
+      "20. novembril kinnitas Poola, et kolm objekti sisenesid riigi õhuruumi ja kukkusid alla Mołodyczi, Rudnik nad Sanemi ja Nowy Lipowieci lähistel.",
+      "22. novembril tuvastas prokuratuur esialgu kõigis kolmes kohas Venemaa tiibrakettide jäänused. Vigastatutest ei teatatud; Nowy Lipowieci lähistel teatati plahvatusest ja põlengust. Kolm kohta moodustavad ühe kaardistatud juhtumi. Kavatsus pole kindlaks tehtud."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egeuse meri · 20. novembril teatatud Türgi UAV-de tegevus",
     "description": "Kreeka ametiasutused teatasid 20. novembril kolmest Türgi UAV-st ja kolmest riikliku õhuruumi rikkumisest. Eraldi FIR-i arvud ei ole juhtumite arvud.",
@@ -2939,9 +2948,9 @@
       "19. detsembril omistas Rumeenia president tabamused Venemaale, viidates lennutrajektooridele, mida vaadatud allikates ei avaldatud.",
       "Rumeenia hädaolukordade ameti juht ütles, et päästelaev SAR APOLLO teatas ORIS SOFI päästeoperatsiooni ajal drooni merre kukkumisest ja plahvatusest laeva lähedal. SAR APOLLO tabamusest ei teatatud. Täpne asukoht pole teada.",
       "Alam-Doonau jõeameti teatel võttis selle puksiir SULINA 2 pardale kõik 13 ellujäänut. Üks viidi arstiabi saamiseks üle laevale SAR APOLLO; ülejäänud 12 naasid puksiiriga.",
-      "Türgi laevaomanike ühendus teatas hiljem kapten Koray Öztürki surmast. Surnukeha leidmise kuupäev, koht ja asjaolud on endiselt kinnitamata."
+      "Türgi laevaomanike ühendus teatas hiljem kapten Koray Öztürki surmast. Surnukeha leidmise kuupäev, koht ja asjaolud on endiselt kinnitamata. DHA teatas tema matmisest Ordus 25. detsembril."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumeenia ametnik teatas droonirünnakutest veel kahe laeva vastu Sulina lähistel",
@@ -3027,9 +3036,10 @@
     "description": "23. detsembril kinnitas Soome õhuruumi sisenemist ja objekti allatulistamist. 25. detsembril hindasid ametivõimud, et tegu oli väga tõenäoliselt Venemaa tiibraketiga.",
     "summary": [
       "23. detsembril sisenes lendav objekt Venemaalt Soome õhuruumi ja tulistati alla Pyhäjärvi lähedal. Politsei leidis selle 24. detsembril.",
-      "25. detsembril teatas Soome presidendi kantselei, et uurimise hinnangul oli tegu väga tõenäoliselt Venemaa tiibraketiga ning praegu pole alust eeldada, et Soome oli tahtlik sihtmärk."
+      "25. detsembril teatas Soome presidendi kantselei, et uurimise hinnangul oli tegu väga tõenäoliselt Venemaa tiibraketiga ning praegu pole alust eeldada, et Soome oli tahtlik sihtmärk.",
+      "25. detsembril kinnitas Oulu politsei, et objekt oli ohutuks tehtud; ala jäi suletuks."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea sai RO-Alerti pärast tuvastamata õhusihtmärgi avastamist",
@@ -3057,5 +3067,23 @@
       "Varasemates meediakajastustes märgiti 5 FIR-i rikkumist; ülimuslik on esmane tabel. Päevaandmed ei ole sõltumatult kinnitatud rünnakud."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Venemaa tiibrakett kukub alla Poolas Tarnawa-Kolonia lähedal",
+    "description": "Poola kinnitas, et 30. juulil sisenes Venemaa tiibrakett riigi õhuruumi ja kukkus alla Tarnawa-Kolonia lähistel. Kavatsus on teadmata.",
+    "summary": [
+      "30. juulil sisenes kaitseministri asetäitja sõnul Venemaa tiibrakett Poola õhuruumi ja kukkus alla Tarnawa-Kolonia lähistel. See plahvatas kokkupõrkel maapinnaga.",
+      "Vigastustest ega varakahjustustest ei teatatud. Poolapoolset allatulistamist või Poola tahtlikku sihikule võtmist pole tuvastatud."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea saab tuvastamata radarikontakti järel jõuluhommikul RO-Alerti hoiatuse",
+    "description": "25. detsembril teatati kahest Tulceas saadud hoiatussõnumist. Teatati ühest radarikontaktist; drooni tuvastamine ja õhuruumi sisenemine on kinnitamata.",
+    "summary": [
+      "25. detsembril teatas Rumeenia kaitseministeerium ühest tuvastamata radarikontaktist Maosaare lähistel. ISU teatas kahest RO-Alerti sõnumist Tulcea põhjaosas.",
+      "Hoiatus lõppes samal hommikul. Eraldi teist käivitavat sündmust, drooni tuvastamist ega kinnitatud sisenemist Rumeenia õhuruumi ei tuvastatud. See on üks valitud hoiatusjuhtum."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

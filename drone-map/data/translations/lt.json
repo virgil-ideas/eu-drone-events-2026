@@ -2246,6 +2246,15 @@
       "Registre nurodyti 4 nacionalinės oro erdvės pažeidimai ir 4 atskiri Atėnų FIR pažeidimai. Tai Graikijos institucijų skaičiai, o ne nepriklausomai patikrinti takai, unikalių įvykių skaičiai ar atakos. Karinis įsikišimas nenurodytas."
     ]
   },
+  "N185": {
+    "headline": "Pranešta, kad lapkričio 20 d. į Lenkiją įskrido trys Rusijos sparnuotosios raketos",
+    "description": "Lenkija patvirtino tris patekimo į oro erdvę ir kritimo atvejus. Prokurorai preliminariai identifikavo Rusijos sparnuotųjų raketų nuolaužas visose trijose vietose.",
+    "summary": [
+      "Lapkričio 20 d. Lenkija patvirtino, kad trys objektai pateko į jos oro erdvę ir nukrito netoli Mołodycz, Rudnik nad Sanem ir Nowy Lipowiec.",
+      "Lapkričio 22 d. prokurorai preliminariai identifikavo Rusijos sparnuotųjų raketų nuolaužas visose trijose vietose. Apie sužeistuosius nepranešta; netoli Nowy Lipowiec pranešta apie sprogimą ir gaisrą. Trys vietos sudaro vieną žemėlapyje pažymėtą epizodą. Ketinimas nenustatytas."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "basis": "394520276666d168",
     "headline": "Egėjo jūra · pranešta Turkijos bepiločių orlaivių veikla lapkričio 20 d.",
@@ -2939,9 +2948,9 @@
       "Gruodžio 19 d. Rumunijos prezidentas smūgius priskyrė Rusijai, remdamasis skrydžio trajektorijomis, kurios peržiūrėtuose šaltiniuose nebuvo paskelbtos.",
       "Rumunijos ekstremaliųjų situacijų tarnybos vadovas sakė, kad gelbėjimo laivas „SAR APOLLO“ pranešė, jog per „ORIS SOFI“ gelbėjimo operaciją dronas nukrito į jūrą ir sprogo netoliese. Nebuvo pranešta, kad į „SAR APOLLO“ būtų pataikyta. Tiksli vieta nežinoma.",
       "Dunojaus žemupio administracija pranešė, kad jos vilkikas „SULINA 2“ priėmė į denį visus 13 išgyvenusiųjų. Vienas buvo perkeltas į „SAR APOLLO“ suteikti medicinos pagalbos, o kiti 12 grįžo vilkiku.",
-      "Turkijos laivų savininkų asociacija vėliau pranešė apie kapitono Koray Öztürk mirtį. Kūno radimo data, vieta ir aplinkybės lieka nepatvirtintos."
+      "Turkijos laivų savininkų asociacija vėliau pranešė apie kapitono Koray Öztürk mirtį. Kūno radimo data, vieta ir aplinkybės lieka nepatvirtintos. DHA pranešė apie jo laidotuves Ordu gruodžio 25 d."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumunijos pareigūnas praneša apie dronų smūgius dar dviem laivams netoli Sulinos",
@@ -3027,9 +3036,10 @@
     "description": "Gruodžio 23 d. Suomija patvirtino objekto patekimą į jos oro erdvę ir numušimą. Gruodžio 25 d. institucijos įvertino, kad objektas labai tikėtinai buvo Rusijos sparnuotoji raketa.",
     "summary": [
       "Gruodžio 23 d. oro objektas iš Rusijos pateko į Suomijos oro erdvę ir buvo numuštas netoli Pyhäjärvi. Policija jį aptiko gruodžio 24 d.",
-      "Gruodžio 25 d. Suomijos prezidentūra pranešė, kad tyrimo duomenimis objektas labai tikėtinai buvo Rusijos sparnuotoji raketa ir šiuo metu nėra pagrindo manyti, kad į Suomiją taikytasi tyčia."
+      "Gruodžio 25 d. Suomijos prezidentūra pranešė, kad tyrimo duomenimis objektas labai tikėtinai buvo Rusijos sparnuotoji raketa ir šiuo metu nėra pagrindo manyti, kad į Suomiją taikytasi tyčia.",
+      "Gruodžio 25 d. Oulu policija patvirtino, kad objektas padarytas saugus; teritorija liko aptverta."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulčos apskrityje paskelbtas RO-Alert aptikus neatpažintą oro taikinį",
@@ -3057,5 +3067,23 @@
       "Ankstesniuose spaudos pranešimuose nurodyti 5 FIR pažeidimai; pirmenybė teikiama pirminei lentelei. Dienos duomenys nėra nepriklausomai patvirtinti išpuoliai."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Rusijos sparnuotoji raketa nukrito netoli Tarnawa-Kolonia Lenkijoje",
+    "description": "Lenkija patvirtino, kad liepos 30 d. Rusijos sparnuotoji raketa pateko į jos oro erdvę ir nukrito netoli Tarnawa-Kolonia. Ketinimas nežinomas.",
+    "summary": [
+      "Pasak gynybos viceministro, liepos 30 d. Rusijos sparnuotoji raketa pateko į Lenkijos oro erdvę ir nukrito netoli Tarnawa-Kolonia. Atsitrenkusi ji sprogo.",
+      "Apie sužeistuosius ar žalą turtui nepranešta. Nenustatyta, kad Lenkija ją numušė ar kad buvo sąmoningai taikytasi į Lenkiją."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea Kalėdų rytą gavo RO-Alert po nenustatyto radaro kontakto",
+    "description": "Gruodžio 25 d. pranešta apie du Tulcea gautus įspėjimus. Pranešta apie vieną radaro kontaktą; drono tapatybė ir patekimas nepatvirtinti.",
+    "summary": [
+      "Gruodžio 25 d. Rumunijos gynybos ministerija pranešė apie vieną nenustatytą radaro kontaktą prie Gyvačių salos. ISU pranešė apie du RO-Alert pranešimus šiaurinėje Tulcea dalyje.",
+      "Įspėjimas baigėsi tą rytą. Nenustatyta atskiro antro įspėjimo pagrindo, drono tapatybės ar patvirtinto patekimo į Rumunijos oro erdvę. Tai vienas atrinktas įspėjimo epizodas."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

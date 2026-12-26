@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Tuairiscíodh gur tháinig trí dhiúracán cúrsála Rúiseacha isteach sa Pholainn an 20 Samhain",
+    "description": "Dheimhnigh an Pholainn trí iontráil ina haerspás agus trí thitim. D’aithin ionchúisitheoirí go réamhtháscach smionagar diúracán cúrsála Rúiseach ag gach ceann de na trí láthair.",
+    "summary": [
+      "An 20 Samhain, dheimhnigh an Pholainn gur tháinig trí réad isteach ina haerspás agus gur thit siad gar do Mołodycz, Rudnik nad Sanem agus Nowy Lipowiec.",
+      "An 22 Samhain, d’aithin ionchúisitheoirí go réamhtháscach smionagar diúracán cúrsála Rúiseach ag na trí láthair. Níor tuairiscíodh aon ghortú; tuairiscíodh pléascadh agus tine gar do Nowy Lipowiec. Is teagmhas mapáilte amháin atá sna trí láthair. Níor suíodh an rún."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "An Mhuir Éigéach · Gníomhaíocht UAV Tuircíocha tuairiscithe an 20 Samhain",
     "description": "Thuairiscigh údaráis na Gréige trí UAV Tuircíocha agus trí shárú ar an spás aeir náisiúnta an 20 Samhain. Ní comhaireamh teagmhas iad na figiúirí FIR ar leith.",
@@ -2939,9 +2948,9 @@
       "Ar an 19 Nollaig, dúirt uachtarán na Rómáine gurbh í an Rúis a rinne na hionsaithe, agus luaigh sé conairí eitilte nár foilsíodh sna foinsí a scrúdaíodh.",
       "Dúirt ceannasaí seirbhísí éigeandála na Rómáine gur thuairiscigh an soitheach tarrthála SAR APOLLO gur thit drón san fharraige agus gur phléasc sé in aice leis le linn oibríocht tarrthála an ORIS SOFI. Níor tuairiscíodh gur buaileadh an SAR APOLLO. Ní fios cén áit go díreach ar tharla sé.",
       "Dúirt Riarachán Abhann na Danóibe Íochtaraí gur thóg a thuga SULINA 2 an 13 mharthanóir ar bord. Aistríodh duine amháin chuig SAR APOLLO le haghaidh cúram leighis; d’fhill an 12 eile ar an tuga.",
-      "Thuairiscigh cumann úinéirí long na Tuirce bás an Chaptaein Koray Öztürk ina dhiaidh sin. Níl dáta, áit ná imthosca aimsiú an choirp fíoraithe fós."
+      "Thuairiscigh cumann úinéirí long na Tuirce bás an Chaptaein Koray Öztürk ina dhiaidh sin. Níl dáta, áit ná imthosca aimsiú an choirp fíoraithe fós. Thuairiscigh DHA gur cuireadh é in Ordu an 25 Nollaig."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Tuairiscíonn oifigeach Rómánach ionsaithe drón ar dhá long eile gar do Sulina",
@@ -3027,9 +3036,10 @@
     "description": "An 23 Nollaig, dheimhnigh an Fhionlainn gur tháinig réad isteach ina haerspás agus gur scaoileadh anuas é. An 25 Nollaig, mheas na húdaráis gur dhóichí go mór gur diúracán cúrsála Rúiseach a bhí ann.",
     "summary": [
       "An 23 Nollaig, tháinig réad eitilte isteach in aerspás na Fionlainne ón Rúis agus scaoileadh anuas é gar do Pyhäjärvi. D’aimsigh na póilíní é an 24 Nollaig.",
-      "An 25 Nollaig, dúirt uachtaránacht na Fionlainne go raibh sé an-dóchúil, de réir an imscrúdaithe, gur diúracán cúrsála Rúiseach a bhí ann, agus nach raibh aon bhunús ann faoi láthair lena cheapadh gur díríodh ar an bhFionlainn d’aon ghnó."
+      "An 25 Nollaig, dúirt uachtaránacht na Fionlainne go raibh sé an-dóchúil, de réir an imscrúdaithe, gur diúracán cúrsála Rúiseach a bhí ann, agus nach raibh aon bhunús ann faoi láthair lena cheapadh gur díríodh ar an bhFionlainn d’aon ghnó.",
+      "An 25 Nollaig dheimhnigh Póilíní Oulu go ndearnadh an réad sábháilte; bhí an ceantar fós faoi gharda."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Faigheann Tulcea foláireamh RO-Alert tar éis sprioc aeir neamhaitheanta a bhrath",
@@ -3057,5 +3067,23 @@
       "Thug tuairiscí níos luaithe sa phreas 5 shárú FIR; tugtar tús áite don tábla príomha. Ní ionsaithe arna ndeimhniú go neamhspleách iad na figiúirí laethúla."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Timpiste diúracáin cúrsála Rúisigh gar do Tarnawa-Kolonia sa Pholainn",
+    "description": "Dheimhnigh an Pholainn gur tháinig diúracán cúrsála Rúiseach isteach ina haerspás agus gur thit sé gar do Tarnawa-Kolonia an 30 Iúil. Ní fios an rún.",
+    "summary": [
+      "An 30 Iúil tháinig diúracán cúrsála Rúiseach isteach in aerspás na Polainne agus thit sé gar do Tarnawa-Kolonia, dar leis an leas-aire cosanta. Phléasc sé ar imbhualadh.",
+      "Níor tuairiscíodh aon ghortú ná damáiste do mhaoin. Níor suíodh gur scaoil an Pholainn anuas é ná gur díríodh ar an bPolainn d’aon ghnó."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Fuair Tulcea RO-Alert maidin Nollag tar éis teagmháil radair neamhaitheanta",
+    "description": "An 25 Nollaig, tuairiscíodh go bhfuair Tulcea dhá theachtaireacht rabhaidh. Tuairiscíodh teagmháil radair amháin; níl aitheantas dróin ná iontráil deimhnithe.",
+    "summary": [
+      "An 25 Nollaig, thuairiscigh Aireacht Cosanta na Rómáine teagmháil radair neamhaitheanta amháin gar d’Oileán na Nathrach. Thuairiscigh ISU dhá theachtaireacht RO-Alert i dtuaisceart Tulcea.",
+      "Tháinig deireadh leis an bhfoláireamh an mhaidin sin. Níor suíodh dara cúis ar leith don fholáireamh, aitheantas dróin ná iontráil dheimhnithe in aerspás na Rómáine. Is teagmhas rabhaidh roghnaithe amháin é seo."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

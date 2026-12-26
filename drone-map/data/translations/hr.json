@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Prijavljen ulazak triju ruskih krstarećih projektila u Poljsku 20. studenoga",
+    "description": "Poljska je potvrdila tri ulaska u zračni prostor i tri pada. Tužitelji su preliminarno identificirali ostatke ruskih krstarećih projektila na svim trima lokacijama.",
+    "summary": [
+      "Poljska je 20. studenoga potvrdila da su tri objekta ušla u njezin zračni prostor i pala u blizini Mołodycza, Rudnika nad Sanemom i Nowog Lipowieca.",
+      "Tužitelji su 22. studenoga preliminarno identificirali ostatke ruskih krstarećih projektila na svim trima lokacijama. Ozljede nisu prijavljene; kod Nowog Lipowieca prijavljeni su eksplozija i požar. Tri lokacije čine jedan kartirani događaj. Namjera nije utvrđena."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egejsko more · Prijavljena aktivnost turskih UAV-a 20. studenoga",
     "description": "Grčke vlasti prijavile su tri turska UAV-a i tri povrede nacionalnog zračnog prostora 20. studenoga. Zasebne brojke za FIR nisu brojevi incidenata.",
@@ -2939,9 +2948,9 @@
       "Rumunjski predsjednik 19. prosinca pripisao je udare Rusiji, pozivajući se na putanje leta koje nisu objavljene u pregledanim izvorima.",
       "Čelnik rumunjske službe za izvanredne situacije rekao je da je spasilački brod SAR APOLLO prijavio da je dron tijekom akcije spašavanja broda ORIS SOFI pao u more i eksplodirao u blizini. Nije prijavljeno da je SAR APOLLO pogođen. Točna lokacija nije poznata.",
       "Uprava za donji Dunav priopćila je da je njezin tegljač SULINA 2 primio na brod svih 13 preživjelih. Jedan je prebačen na SAR APOLLO radi medicinske skrbi, a ostalih 12 vratilo se tegljačem.",
-      "Tursko udruženje brodovlasnika naknadno je izvijestilo o smrti kapetana Koraya Öztürka. Datum, mjesto i okolnosti pronalaska tijela ostaju nepotvrđeni."
+      "Tursko udruženje brodovlasnika naknadno je izvijestilo o smrti kapetana Koraya Öztürka. Datum, mjesto i okolnosti pronalaska tijela ostaju nepotvrđeni. DHA je izvijestila o njegovu pokopu u Orduu 25. prosinca."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumunjski dužnosnik izvještava o udarima dronovima na još dva broda kod Suline",
@@ -3027,9 +3036,10 @@
     "description": "Finska je 23. prosinca potvrdila ulazak u svoj zračni prostor i obaranje objekta. Vlasti su 25. prosinca procijenile da je objekt vrlo vjerojatno ruski krstareći projektil.",
     "summary": [
       "Zračni objekt ušao je 23. prosinca iz Rusije u finski zračni prostor i oboren je kod Pyhäjärvija. Policija ga je locirala 24. prosinca.",
-      "Finsko predsjedništvo priopćilo je 25. prosinca da je prema istrazi objekt vrlo vjerojatno ruski krstareći projektil te da trenutačno nema osnove pretpostaviti da je Finska namjerno bila cilj."
+      "Finsko predsjedništvo priopćilo je 25. prosinca da je prema istrazi objekt vrlo vjerojatno ruski krstareći projektil te da trenutačno nema osnove pretpostaviti da je Finska namjerno bila cilj.",
+      "Policija u Ouluu 25. prosinca potvrdila je da je objekt učinjen sigurnim; područje je ostalo osigurano."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea primila RO-Alert nakon otkrivanja neidentificiranog cilja u zraku",
@@ -3057,5 +3067,23 @@
       "Ranija medijska izvješća navela su 5 kršenja u FIR-u; prednost ima primarna tablica. Dnevni podaci ne predstavljaju neovisno potvrđene napade."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Ruski krstareći projektil srušio se kod Tarnawa-Kolonije u Poljskoj",
+    "description": "Poljska je potvrdila da je ruski krstareći projektil ušao u njezin zračni prostor i srušio se kod Tarnawa-Kolonije 30. srpnja. Namjera ostaje nepoznata.",
+    "summary": [
+      "Prema zamjeniku ministra obrane, ruski krstareći projektil 30. srpnja ušao je u poljski zračni prostor i srušio se kod Tarnawa-Kolonije. Eksplodirao je pri udaru.",
+      "Ozljede ni materijalna šteta nisu prijavljene. Nije utvrđeno da ga je Poljska oborila ili da je Poljska bila namjerno ciljana."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea primila RO-Alert na božićno jutro nakon neidentificiranog radarskog kontakta",
+    "description": "Dana 25. prosinca prijavljene su dvije poruke upozorenja u Tulcei. Prijavljen je jedan radarski kontakt; identitet drona i ulazak nisu potvrđeni.",
+    "summary": [
+      "Dana 25. prosinca rumunjsko Ministarstvo obrane prijavilo je jedan neidentificirani radarski kontakt blizu Zmijskog otoka. ISU je prijavio dvije poruke RO-Alert u sjevernoj Tulcei.",
+      "Upozorenje je završilo toga jutra. Nije utvrđen zaseban drugi uzrok upozorenja, identitet drona ni potvrđen ulazak u rumunjski zračni prostor. Ovo je jedan odabrani događaj upozorenja."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

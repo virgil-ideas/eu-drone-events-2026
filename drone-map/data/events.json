@@ -10176,20 +10176,22 @@
   },
   {
     "id": "N185",
-    "title": "Mołodycz · preliminarily identified cruise-missile debris",
-    "recordClass": "excluded",
-    "recordType": "excluded_provisional_missile_debris",
+    "title": "Mołodycz · Rudnik nad Sanem · Nowy Lipowiec",
+    "recordClass": "event",
+    "recordType": "reported_cruise_missile_incursion",
     "startDate": "2026-11-20",
     "dateLabel": "20 November 2026",
     "dateBasis": "Date of confirmed Polish airspace breach and debris discovery. Exact fall time not established.",
     "countries": "Poland",
-    "location": "Mołodycz, Jarosław County, southeastern Poland.",
-    "status": "Airspace breach confirmed; preliminary missile-fragment identification; excluded from active drone totals",
-    "categories": "Confirmed multi-object airspace breach; preliminary cruise-missile debris identification; investigation",
-    "category": "recovery",
+    "location": "Mołodycz and Rudnik nad Sanem (Podkarpackie); Nowy Lipowiec (Lubelskie), Poland.",
+    "status": "Confirmed three-object Polish airspace breach; preliminary Russian cruise-missile identification",
+    "categories": "Airspace entry; crashes; debris recovery; investigation; reported explosion at Nowy Lipowiec",
+    "category": "crash",
     "stages": [
-      "recovery",
-      "flight"
+      "crash",
+      "explosion",
+      "flight",
+      "recovery"
     ],
     "positions": [
       {
@@ -10197,20 +10199,32 @@
         "lng": 22.83,
         "precision": "locality",
         "label": "Mołodycz — approximate locality"
+      },
+      {
+        "lat": 50.44,
+        "lng": 22.25,
+        "precision": "locality",
+        "label": "Rudnik nad Sanem — approximate locality"
+      },
+      {
+        "lat": 50.44,
+        "lng": 22.84,
+        "precision": "locality",
+        "label": "Nowy Lipowiec — approximate locality"
       }
     ],
-    "positionNote": "Broad locality reference for debris discovery, not the precise find site or a flight track.",
-    "vehicle": "Lublin prosecutors said on 22 November that preliminary site examinations found Kh-101 cruise-missile fragments at Mołodycz. Laboratory and expert work is underway; no final findings were announced on 24 November.",
+    "positionNote": "Three rounded locality references, not exact fall locations or flight tracks. One episode and three reported objects.",
+    "vehicle": "Lublin prosecutors reported preliminary identification of Russian cruise-missile fragments at all three sites on 22 November. Final laboratory/technical identification remains pending in the reviewed sources.",
     "attribution": "Prime Minister Donald Tusk attributed the three objects to Russia. The intended target and whether the breach was deliberate are not established.",
     "route": "Confirmed entry into Polish airspace as part of the three-object episode. Exact path and launch point unknown.",
-    "circumstances": "Poland confirmed three objects entered its airspace on 20 November. Poland’s National Security Bureau initially assessed the debris as likely from a jet-powered drone. The Lublin District Prosecutor’s Office subsequently reported preliminary identification of Kh-101 cruise-missile debris at Mołodycz, as well as at the two other recovery sites.",
-    "payload": "Not established for the Mołodycz object.",
-    "impact": "The Prime Minister reported no casualties or damage in the broader episode.",
+    "circumstances": "Polish authorities confirmed three objects entered national airspace on 20 November and fell near Mołodycz, Rudnik nad Sanem and Nowy Lipowiec. Initial object assessments differed; prosecutors subsequently identified cruise-missile fragments preliminarily at all three sites.",
+    "payload": "Not independently established.",
+    "impact": "No injuries reported. A fire and explosion were reported near Nowy Lipowiec; no separate casualties or confirmed railway damage reported.",
     "response": "The Lublin prosecutor announced preliminary missile-fragment findings on 22 November. Scene examination at Mołodycz ended on 23 November. On 24 November officials finished cleanup, checked the site for safety and handed it back. On 24 November the prosecutor’s office said that crews had left all three sites and that laboratory and expert analysis was underway. A 23 November written prosecutor summary describes one investigation across the three sites. Poland’s NATO delegation says the emergency North Atlantic Council meeting that day concerned the 20 November missile breach.",
-    "uncertainty": "The findings are preliminary, not final laboratory results. They supersede the earlier drone suspicion for this debris, but do not by themselves establish the identity or count of every object in flight, its precise track, its intent or its intended target.",
-    "deduplication": "This is the existing Mołodycz recovery site within the 20 November breach, not a new occurrence. The page is preserved with its original date and URL, but is not part of active drone totals.",
-    "provenance": "Original Polish official and contemporary accounts retained. Classification updated after reading the Lublin District Prosecutor’s Office statement of 22 November 2026. On-site completion confirmed in the prosecutor’s 23 November update; final identification remains pending.",
-    "classificationNote": "Superseded drone candidate retained as an exclusion/correction. The confirmed airspace breach is not a confirmed drone attack.",
+    "uncertainty": "The prosecutor’s preliminary findings supersede the initial mixed drone and missile assessments. Intent, intended target and exact individual flight tracks are not established.",
+    "deduplication": "One multi-object episode, three reported objects and three locality markers. N187 is the retained companion page for Rudnik nad Sanem, not another counted episode.",
+    "provenance": "Existing primary-source record and 26 December review of BBN, regional governor and Polish Radio prosecutor account.",
+    "classificationNote": "Three crash locality markers for one episode. A reported explosion at Nowy Lipowiec is included as an outcome stage, not as three explosions; no confirmed deliberate attack or shoot-down. Modern cruise missiles count in the register.",
     "sources": [
       "U402",
       "U403",
@@ -10225,10 +10239,11 @@
       "U482",
       "U483",
       "U499",
-      "U500"
+      "U500",
+      "U658",
+      "U659"
     ],
-    "reviewedOn": "2026-11-27",
-    "exclusionReason": "Lublin prosecutors’ preliminary 22 November examination identified Kh-101 cruise-missile fragments at Mołodycz, superseding the earlier drone suspicion. Expert examination is pending; current evidence does not support counting this as a drone event."
+    "reviewedOn": "2026-12-26"
   },
   {
     "id": "N186",
@@ -10278,13 +10293,13 @@
     "id": "N187",
     "title": "Rudnik nad Sanem · preliminarily identified cruise-missile debris",
     "recordClass": "excluded",
-    "recordType": "excluded_provisional_missile_debris",
+    "recordType": "duplicate_cruise_missile_recovery_site",
     "startDate": "2026-11-20",
     "dateLabel": "20 November 2026",
     "dateBasis": "Date of the confirmed Polish airspace breach. The Podkarpackie Provincial Office put the fall at 06:38 CET (05:38 UTC) on 20 November.",
     "countries": "Poland",
     "location": "Rudnik nad Sanem area, Nisko County, southeastern Poland.",
-    "status": "Airspace breach confirmed; preliminary missile-fragment identification; excluded from active drone totals",
+    "status": "Confirmed airspace breach; companion record for N185",
     "categories": "Confirmed multi-object airspace breach; preliminary cruise-missile debris identification; investigation",
     "category": "recovery",
     "stages": [
@@ -10308,9 +10323,9 @@
     "impact": "The Prime Minister reported no casualties or damage in the broader episode.",
     "response": "Prosecutors announced preliminary missile-fragment findings on 22 November, by which time Rudnik scene examination was complete. On 24 November the prosecutor’s office said that crews had left all three sites and that laboratory and expert analysis was underway. A 23 November written prosecutor summary describes one investigation across the three sites. Poland’s NATO delegation says the emergency North Atlantic Council meeting that day concerned the 20 November missile breach.",
     "uncertainty": "The findings are preliminary, not final laboratory results. They supersede the earlier drone suspicion for this debris, but do not by themselves establish the identity or count of every object in flight, its precise track, its intent or its intended target.",
-    "deduplication": "This is the existing Rudnik nad Sanem recovery site within the 20 November breach, not a new occurrence. The page is preserved with its original date and URL, but is not part of active drone totals.",
+    "deduplication": "Non-additive companion to N185. The Rudnik nad Sanem marker appears in N185.",
     "provenance": "Original Polish official and contemporary accounts retained. Classification updated after reading the Lublin District Prosecutor’s Office statement of 22 November 2026.",
-    "classificationNote": "Superseded drone candidate retained as an exclusion/correction. The confirmed airspace breach is not a confirmed drone attack.",
+    "classificationNote": "Excluded from separate counts only to prevent double-counting, not because of missile identification.",
     "sources": [
       "U402",
       "U403",
@@ -10323,10 +10338,12 @@
       "U482",
       "U483",
       "U499",
-      "U500"
+      "U500",
+      "U658",
+      "U659"
     ],
-    "reviewedOn": "2026-11-27",
-    "exclusionReason": "Lublin prosecutors’ preliminary 22 November examination identified Kh-101 cruise-missile fragments at Rudnik nad Sanem, superseding the earlier drone suspicion. Expert examination is pending; current evidence does not support counting this as a drone event."
+    "reviewedOn": "2026-12-26",
+    "exclusionReason": "Rudnik nad Sanem is included as a locality marker within N185, the same confirmed three-object episode. This companion page is retained without a second count."
   },
   {
     "id": "N188",
@@ -13242,8 +13259,8 @@
     "circumstances": "Romania’s defence ministry confirmed that two aerial objects entered national airspace. Its chronology names 14 counties in 13 warning entries, with some warnings limited to parts of counties. That is not a count of separate broadcasts or phones reached.",
     "payload": "Unknown.",
     "impact": "Civil-protection warnings were issued. Residents near a fragment found in Braniștea on 16 December were evacuated as a precaution and later allowed to return, according to the Mehedinți prefect’s account as reported by local media. No damage or injury was established in the sources reviewed. ISU Prahova spokesperson Andreea Ursachi told Euronews România the bangs in and around Ploiești prompted more than 70 calls to 112; crews checked the area, including refineries, and found no emergency.",
-    "response": "The defence ministry said Romanian forces shot down the first object near Cujmir, Mehedinți, on 15 December. The second object disappeared from radar east of Caracal early on 16 December. Reconnaissance was ordered. The 00:34 EET all-clear applied to Brașov, Mureș and Harghita only. The ministry attributed the bangs in Ploiești to Romanian aircraft, not an impact. On 16 December defence specialists recovered a fragment from Romania’s interception in Braniștea, according to the prefect’s account reported by Restart News.",
-    "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent or attribution. The Braniștea fragment was attributed to the Romanian interception, not identified as part of either aerial object. The second object’s fate remains unknown.",
+    "response": "The defence ministry said Romanian forces shot down the first object near Cujmir, Mehedinți, on 15 December. The second object disappeared from radar east of Caracal early on 16 December. Reconnaissance was ordered. The 00:34 EET all-clear applied to Brașov, Mureș and Harghita only. The ministry attributed the bangs in Ploiești to Romanian aircraft, not an impact. On 16 December defence specialists recovered a fragment from Romania’s interception in Braniștea, according to the prefect’s account reported by Restart News. On 25 December authorities reported two fragments discovered at Goanța cemetery in Braniștea commune, possibly linked to the earlier interception. Local reporting said they were removed and danger was ruled out.",
+    "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent or attribution. The Braniștea fragment was attributed to the Romanian interception, not identified as part of either aerial object. The second object’s fate remains unknown. The later Goanța fragments were reported as likely domestic interceptor debris; specialist identification was pending. No additional foreign object or controlled balloon flight established.",
     "deduplication": "One linked civil-protection alert sequence with two reported objects. Do not count as two mapped events or two drone incursions.",
     "provenance": "Romanian defence ministry after-action release No. 413, published 16 December, supersedes earlier reporting on the first object’s outcome. Regional all-clear reported by AGERPRES citing ISU Brașov.",
     "classificationNote": "Purple marks the confirmed shoot-down of one balloon-like object. The RO-Alerts and both objects remain one linked airspace episode. This is not a confirmed drone incursion, drone shoot-down or attack.",
@@ -13257,9 +13274,12 @@
       "U582",
       "U583",
       "U598",
-      "U599"
+      "U599",
+      "U667",
+      "U668",
+      "U669"
     ],
-    "reviewedOn": "2026-12-18"
+    "reviewedOn": "2026-12-26"
   },
   {
     "id": "N255",
@@ -13820,7 +13840,7 @@
     "route": "No verified drone route.",
     "circumstances": "Romania’s deputy transport minister told Reuters that a drone struck the tanker near Sulina. The Naval Authority reported an onboard fire and no cargo. Updated Reuters reporting and the televised government briefing differ on the impact position; the fire and rescue position does not establish where the impact occurred. Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
     "payload": "Unknown; the reported fire does not establish an explosive payload.",
-    "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update. Tulcea’s hospital director identified the person transferred for care as the chief engineer; the exam found no bodily injury. The Turkish Shipowners Association subsequently reported the death of Captain Koray Öztürk in a statement public by 21 December.",
+    "impact": "Fire aboard the ship. Thirteen crew members were rescued, including one transferred for medical care; the captain remained missing at the 18 December ARSVOM update. Tulcea’s hospital director identified the person transferred for care as the chief engineer; the exam found no bodily injury. The Turkish Shipowners Association subsequently reported the death of Captain Koray Öztürk in a statement public by 21 December. DHA reported his funeral and burial in Ordu on 25 December.",
     "response": "The Lower Danube River Administration said its SULINA 2 tug took aboard the 13 rescued sailors in a joint operation with ARSVOM. One transferred to SAR APOLLO for urgent medical assistance, and the other 12 returned to Sulina on the tug. Romanian authorities also searched for the captain. Maritime navigation warning ARN 186/2026 asked passing ships to keep clear of the anchored tanker.",
     "uncertainty": "Drone type and intent are not independently established. The impact jurisdiction remains unresolved. No established link to reported aerial contacts. GMA SULTAN and QUEEN B II were reported struck in a separate episode, N268. The nearby detonation has not been attributed to an operator in the reviewed sources. Panama relayed a preliminary Romanian location report, not independent impact evidence. The ship manager reported the captain missing on 19 December, as quoted by Shipping Telegraph on 21 December. The later Turkish Shipowners Association statement reports his death; the recovery date, location and circumstances remain unverified in named rescue, flag-state or operator statements.",
     "deduplication": "One named tanker occurrence. The fire, official strike report, and search are updates to the same event, not separate rows. The separate reported detonation at sea is recorded with this rescue, without an additional event row.",
@@ -13839,9 +13859,10 @@
       "U626",
       "U627",
       "U628",
-      "U629"
+      "U629",
+      "U664"
     ],
-    "reviewedOn": "2026-12-23",
+    "reviewedOn": "2026-12-26",
     "casualties": true
   },
   {
@@ -14287,7 +14308,7 @@
     "circumstances": "Finnish Defence Forces reported that one object crossed into Finnish airspace from Russia and was shot down.",
     "payload": "Not established.",
     "impact": "No injuries or damage established in the reviewed statements.",
-    "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment. The Border Guard confirmed it opened a pretrial investigation and plans to make debris safe, collect and analyze it. Further communication expected on 28 December or earlier if new information.",
+    "response": "Police and Defence Forces searched for debris overnight. On 24 December Oulu police told Yle they had located the object and secured the area. Removal and identification were not confirmed. Interior Ministry preparedness director told Yle officials considered but did not issue a public danger bulletin after the Defence Forces assessment. The Border Guard confirmed it opened a pretrial investigation and plans to make debris safe, collect and analyze it. Further communication expected on 28 December or earlier if new information. An Oulu Police bulletin on 25 December confirmed the object had been made safe; the area remained secured. Complete removal was not established.",
     "uncertainty": "The 25 December presidential and ministerial committee statement supersedes the earlier unidentified-object assessment. Identification remains an official preliminary assessment; no current basis to assume deliberate targeting of Finland.",
     "deduplication": "One confirmed airspace entry and shoot-down episode, distinct from E010 in Parikkala. Included in the drone register under its cruise-missile scope; no deliberate attack on Finland established.",
     "provenance": "Finnish Defence Forces briefing, police and Border Guard statements of 23–24 December; 25 December Finnish presidency and Nordic-Baltic joint statements directly reviewed.",
@@ -14299,9 +14320,10 @@
       "U642",
       "U643",
       "U656",
-      "U657"
+      "U657",
+      "U663"
     ],
-    "reviewedOn": "2026-12-25"
+    "reviewedOn": "2026-12-26"
   },
   {
     "id": "N278",
@@ -14432,5 +14454,93 @@
       "U573",
       "U654"
     ]
+  },
+  {
+    "id": "N281",
+    "title": "Tarnawa-Kolonia · Russian cruise missile crash",
+    "recordClass": "event",
+    "recordType": "reported_cruise_missile_incursion",
+    "startDate": "2026-07-30",
+    "dateLabel": "30 July 2026",
+    "dateBasis": "Date of confirmed crossing and fall.",
+    "countries": "Poland",
+    "location": "Near Tarnawa-Kolonia, Lubelskie, Poland.",
+    "status": "Confirmed entry and crash; Russian cruise missile according to Polish deputy defence minister",
+    "categories": "Airspace entry; crash; impact explosion; investigation",
+    "category": "explosion",
+    "stages": [
+      "explosion",
+      "crash",
+      "flight",
+      "recovery"
+    ],
+    "positions": [
+      {
+        "lat": 50.85,
+        "lng": 22.65,
+        "precision": "locality",
+        "label": "Tarnawa-Kolonia — approximate locality"
+      }
+    ],
+    "positionNote": "Rounded village reference, not exact impact location or route.",
+    "vehicle": "One Russian cruise missile according to deputy defence minister Cezary Tomczyk.",
+    "attribution": "Polish deputy defence minister identified it as Russian; deliberate targeting and precise launch attribution not independently established.",
+    "route": "Entered Polish airspace during Russian strikes in Ukraine; exact route not independently established.",
+    "circumstances": "The object fell in farmland near Tarnawa-Kolonia. The deputy defence minister confirmed the Russian cruise-missile identification and impact explosion.",
+    "payload": "Not independently established.",
+    "impact": "Crater and debris reported; no injuries or property damage reported.",
+    "response": "Authorities investigated and secured the site. Aircraft response reported; no confirmed Polish shoot-down.",
+    "uncertainty": "Intent and intended target unknown. No second distinct identified crash established.",
+    "deduplication": "One historical crossing and crash, added under clarified cruise-missile inclusion rule; not a separate record for recovery or air response.",
+    "provenance": "Primary BBN statement, named deputy defence minister via Polish Radio and contemporaneous Reuters report reviewed 26 December.",
+    "classificationNote": "Reported impact explosion; not a shoot-down or confirmed deliberate attack on Poland.",
+    "sources": [
+      "U660",
+      "U661",
+      "U662"
+    ],
+    "reviewedOn": "2026-12-26"
+  },
+  {
+    "id": "N282",
+    "title": "Tulcea · Christmas morning RO-Alert",
+    "recordClass": "event",
+    "recordType": "civil_protection_air_alert",
+    "startDate": "2026-12-25",
+    "dateLabel": "25 December 2026",
+    "dateBasis": "Romanian local date of the official warning.",
+    "countries": "Romania",
+    "location": "Northern and eastern Tulcea County warning area; radar contact north of Snake Island.",
+    "status": "Confirmed civil-protection warning; drone identity and Romanian entry unconfirmed",
+    "categories": "Civil-protection alert; unidentified radar contact",
+    "category": "alert",
+    "stages": [
+      "alert"
+    ],
+    "positions": [
+      {
+        "lat": 45.15,
+        "lng": 29.35,
+        "precision": "region",
+        "label": "Tulcea warning area — broad reference"
+      }
+    ],
+    "positionNote": "Broad warning-area reference, not radar contact positions or entry points.",
+    "vehicle": "One unidentified radar contact; object type unconfirmed.",
+    "attribution": "Operator, origin, intent and target unknown.",
+    "route": "No crossing or route established.",
+    "circumstances": "MApN reported one unidentified radar contact north of Snake Island and a warning for eastern Tulcea County. ISU reported two warning messages received in northern Tulcea.",
+    "payload": "Unknown.",
+    "impact": "Public warning; no damage, injury or debris established in the cited statements.",
+    "response": "MApN reported issuance at 06:06 EET and alert ending at 09:29 EET. ISU reported receipt of two warning messages at 06:07 and 08:11 EET.",
+    "uncertainty": "No second distinct trigger, confirmed drone identity, Romanian entry, fighter launch, engagement or damage established. End of alert does not establish separate all-clear broadcast.",
+    "deduplication": "One selected alert episode, distinct from N279; two messages do not establish two incursions.",
+    "provenance": "MApN and ISU accounts quoted by News.ro; MApN end-of-alert update quoted by Mediafax; full reports read.",
+    "classificationNote": "Alert only; no confirmed drone or national-airspace entry.",
+    "sources": [
+      "U665",
+      "U666"
+    ],
+    "reviewedOn": "2026-12-26"
   }
 ]

@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Trei rachete de croazieră rusești, raportate ca intrând în Polonia pe 20 noiembrie",
+    "description": "Polonia a confirmat trei pătrunderi în spațiul aerian și căderi. Procurorii au identificat preliminar fragmente de rachete de croazieră rusești în toate cele trei locuri.",
+    "summary": [
+      "Pe 20 noiembrie, Polonia a confirmat că trei obiecte au intrat în spațiul său aerian și au căzut lângă Mołodycz, Rudnik nad Sanem și Nowy Lipowiec.",
+      "Pe 22 noiembrie, procurorii au identificat preliminar fragmente de rachete de croazieră rusești în toate cele trei locuri. Nu au fost raportați răniți; lângă Nowy Lipowiec au fost raportate o explozie și un incendiu. Cele trei locuri formează un singur episod cartografiat. Intenția rămâne nestabilită."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Marea Egee · Activitate a UAV-urilor turcești raportată la 20 noiembrie",
     "description": "Autoritățile grecești au raportat trei UAV-uri turcești și trei încălcări ale spațiului aerian național la 20 noiembrie. Cifrele separate pentru FIR nu sunt numere de incidente.",
@@ -2939,9 +2948,9 @@
       "Pe 19 decembrie, președintele României a atribuit loviturile Rusiei, invocând traiectorii de zbor care nu au fost publicate în sursele consultate.",
       "Șeful Departamentului pentru Situații de Urgență a declarat că nava de salvare SAR APOLLO a raportat că o dronă a căzut în mare și a explodat în apropiere în timpul operațiunii de salvare a navei ORIS SOFI. Nu s-a raportat că nava SAR APOLLO ar fi fost lovită. Locul exact nu este cunoscut.",
       "Administrația Fluvială a Dunării de Jos a anunțat că remorcherul său SULINA 2 i-a luat la bord pe toți cei 13 supraviețuitori. Unul a fost transferat pe SAR APOLLO pentru îngrijiri medicale; ceilalți 12 s-au întors cu remorcherul.",
-      "Asociația armatorilor turci a anunțat ulterior decesul comandantului Koray Öztürk. Data, locul și circumstanțele recuperării trupului rămân neconfirmate."
+      "Asociația armatorilor turci a anunțat ulterior decesul comandantului Koray Öztürk. Data, locul și circumstanțele recuperării trupului rămân neconfirmate. DHA a relatat despre înmormântarea sa la Ordu pe 25 decembrie."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Oficial român raportează lovituri cu drone asupra altor două nave lângă Sulina",
@@ -3027,9 +3036,10 @@
     "description": "La 23 decembrie Finlanda a confirmat o intrare în spațiul său aerian și doborârea obiectului. La 25 decembrie autoritățile au apreciat că obiectul era foarte probabil o rachetă de croazieră rusească.",
     "summary": [
       "La 23 decembrie un obiect aerian a intrat în spațiul aerian finlandez dinspre Rusia și a fost doborât în apropiere de Pyhäjärvi. Poliția l-a localizat la 24 decembrie.",
-      "La 25 decembrie președinția Finlandei a declarat că, potrivit anchetei, obiectul era foarte probabil o rachetă de croazieră rusească și că nu există deocamdată temei pentru a presupune că Finlanda a fost vizată în mod deliberat."
+      "La 25 decembrie președinția Finlandei a declarat că, potrivit anchetei, obiectul era foarte probabil o rachetă de croazieră rusească și că nu există deocamdată temei pentru a presupune că Finlanda a fost vizată în mod deliberat.",
+      "Pe 25 decembrie, poliția din Oulu a confirmat că obiectul a fost securizat; zona a rămas izolată."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea a primit un mesaj RO-Alert după detectarea unei ținte aeriene neidentificate",
@@ -3057,5 +3067,23 @@
       "Presa a raportat inițial 5 abateri în FIR; tabelul primar are prioritate. Cifrele zilnice nu reprezintă atacuri confirmate independent."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "O rachetă de croazieră rusească s-a prăbușit lângă Tarnawa-Kolonia, în Polonia",
+    "description": "Polonia a confirmat că o rachetă de croazieră rusească a intrat în spațiul său aerian și s-a prăbușit lângă Tarnawa-Kolonia pe 30 iulie. Intenția rămâne necunoscută.",
+    "summary": [
+      "Pe 30 iulie, o rachetă de croazieră rusească a intrat în spațiul aerian polonez și s-a prăbușit lângă Tarnawa-Kolonia, potrivit ministrului adjunct al apărării. A explodat la impact.",
+      "Nu au fost raportați răniți sau pagube materiale. Nu s-a stabilit că Polonia a doborât racheta sau că Polonia a fost vizată în mod deliberat."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea primește RO-Alert în dimineața de Crăciun după un contact radar neidentificat",
+    "description": "Pe 25 decembrie, Tulcea a primit, potrivit relatărilor, două mesaje de avertizare. A fost raportat un contact radar; identificarea unei drone și pătrunderea în spațiul aerian nu sunt confirmate.",
+    "summary": [
+      "Pe 25 decembrie, Ministerul Apărării Naționale a raportat un contact radar neidentificat în apropierea Insulei Șerpilor. ISU a raportat două mesaje RO-Alert în nordul județului Tulcea.",
+      "Alerta a încetat în acea dimineață. Nu s-au stabilit un al doilea declanșator distinct, identificarea unei drone sau pătrunderea confirmată în spațiul aerian românesc. Este un singur episod de avertizare selectat."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

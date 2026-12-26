@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Tre russiske krydsermissiler meldes at være trængt ind i Polen 20. november",
+    "description": "Polen bekræftede tre indtrængninger i luftrummet og tre nedfald. Anklagemyndigheden identificerede foreløbigt rester af russiske krydsermissiler på alle tre steder.",
+    "summary": [
+      "Den 20. november bekræftede Polen, at tre objekter var trængt ind i landets luftrum og faldet ned nær Mołodycz, Rudnik nad Sanem og Nowy Lipowiec.",
+      "Den 22. november identificerede anklagemyndigheden foreløbigt rester af russiske krydsermissiler på alle tre steder. Der blev ikke meldt om personskader; der blev meldt om en eksplosion og brand nær Nowy Lipowiec. De tre steder udgør én kortlagt hændelse. Hensigten er ikke fastslået."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Det Ægæiske Hav · Rapporteret tyrkisk UAV-aktivitet den 20. november",
     "description": "Græske myndigheder rapporterede tre tyrkiske UAV’er og tre krænkelser af nationalt luftrum den 20. november. Særskilte FIR-tal er ikke optællinger af hændelser.",
@@ -2939,9 +2948,9 @@
       "Den 19. december tilskrev Rumæniens præsident angrebene Rusland med henvisning til flyvespor, som ikke var offentliggjort i de gennemgåede kilder.",
       "Chefen for det rumænske beredskab oplyste, at redningsskibet SAR APOLLO meldte, at en drone faldt i havet og eksploderede i nærheden under redningsaktionen ved ORIS SOFI. Der blev ikke meldt om nogen træffer på SAR APOLLO. Det nøjagtige sted er ukendt.",
       "Nedre Donaus flodadministration oplyste, at dens slæbebåd SULINA 2 tog alle 13 overlevende om bord. Én blev overført til SAR APOLLO for at få lægehjælp; de øvrige 12 vendte tilbage med slæbebåden.",
-      "Den tyrkiske rederiforening meldte efterfølgende om kaptajn Koray Öztürks død. Datoen, stedet og omstændighederne for bjærgningen er fortsat ubekræftede."
+      "Den tyrkiske rederiforening meldte efterfølgende om kaptajn Koray Öztürks død. Datoen, stedet og omstændighederne for bjærgningen er fortsat ubekræftede. DHA meldte om hans begravelse i Ordu den 25. december."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumænsk embedsmand melder om droneangreb på yderligere to skibe nær Sulina",
@@ -3027,9 +3036,10 @@
     "description": "Den 23. december bekræftede Finland en indtrængen i luftrummet og en nedskydning. Den 25. december vurderede myndighederne, at objektet meget sandsynligt var et russisk krydsermissil.",
     "summary": [
       "Den 23. december trængte et luftbårent objekt ind i finsk luftrum fra Rusland og blev skudt ned nær Pyhäjärvi. Politiet lokaliserede det den 24. december.",
-      "Den 25. december oplyste Finlands præsidentkontor, at undersøgelsen vurderede objektet som meget sandsynligt et russisk krydsermissil, og at der foreløbig ikke var grundlag for at antage, at Finland bevidst var målet."
+      "Den 25. december oplyste Finlands præsidentkontor, at undersøgelsen vurderede objektet som meget sandsynligt et russisk krydsermissil, og at der foreløbig ikke var grundlag for at antage, at Finland bevidst var målet.",
+      "Den 25. december bekræftede politiet i Oulu, at objektet var gjort ufarligt; området forblev afspærret."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea modtager RO-Alert efter detektion af uidentificeret luftmål",
@@ -3057,5 +3067,23 @@
       "Tidligere medieomtale angav 5 FIR-overtrædelser; den primære tabel har forrang. Dagens tal er ikke uafhængigt bekræftede angreb."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Russisk krydsermissil styrter ned nær Tarnawa-Kolonia i Polen",
+    "description": "Polen bekræftede, at et russisk krydsermissil var trængt ind i landets luftrum og styrtet ned nær Tarnawa-Kolonia den 30. juli. Hensigten er fortsat ukendt.",
+    "summary": [
+      "Den 30. juli trængte et russisk krydsermissil ifølge viceforsvarsministeren ind i polsk luftrum og styrtede ned nær Tarnawa-Kolonia. Det eksploderede ved nedslaget.",
+      "Der blev ikke meldt om personskader eller materielle skader. Det er ikke fastslået, at Polen skød det ned, eller at Polen bevidst var målet."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea modtager RO-Alert julemorgen efter uidentificeret radarkontakt",
+    "description": "Den 25. december blev der meldt om to advarselsbeskeder i Tulcea. Én radarkontakt blev meldt; droneidentitet og indtrængning er ubekræftede.",
+    "summary": [
+      "Den 25. december meldte Rumæniens forsvarsministerium om én uidentificeret radarkontakt nær Slangeøen. ISU meldte om to RO-Alert-beskeder i det nordlige Tulcea.",
+      "Advarslen ophørte samme morgen. En særskilt anden udløsende årsag, droneidentifikation eller bekræftet indtrængning i rumænsk luftrum er ikke fastslået. Dette er én udvalgt advarselshændelse."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

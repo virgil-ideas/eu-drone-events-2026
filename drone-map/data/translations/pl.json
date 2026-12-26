@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Zgłoszono wtargnięcie trzech rosyjskich pocisków manewrujących do Polski 20 listopada",
+    "description": "Polska potwierdziła trzy naruszenia przestrzeni powietrznej i upadki obiektów. Prokuratorzy wstępnie zidentyfikowali szczątki rosyjskich pocisków manewrujących we wszystkich trzech miejscach.",
+    "summary": [
+      "20 listopada Polska potwierdziła, że trzy obiekty wleciały w jej przestrzeń powietrzną i spadły w pobliżu Mołodycza, Rudnika nad Sanem i Nowego Lipowca.",
+      "22 listopada prokuratorzy wstępnie zidentyfikowali szczątki rosyjskich pocisków manewrujących we wszystkich trzech miejscach. Nie zgłoszono obrażeń; w pobliżu Nowego Lipowca zgłoszono wybuch i pożar. Trzy miejsca stanowią jeden epizod na mapie. Zamiar pozostaje nieustalony."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Morze Egejskie · zgłoszona aktywność tureckich BSP 20 listopada",
     "description": "Greckie władze zgłosiły trzy tureckie BSP i trzy naruszenia krajowej przestrzeni powietrznej 20 listopada. Odrębne dane o FIR nie są liczbą incydentów.",
@@ -2939,9 +2948,9 @@
       "19 grudnia prezydent Rumunii przypisał ataki Rosji, powołując się na trajektorie lotu, których nie ujawniono w sprawdzonych źródłach.",
       "Szef rumuńskich służb ratunkowych powiedział, że statek ratowniczy SAR APOLLO zgłosił, iż podczas akcji ratunkowej ORIS SOFI dron wpadł do morza i eksplodował w pobliżu. Nie zgłoszono trafienia SAR APOLLO. Dokładne miejsce nie jest znane.",
       "Zarząd Dolnego Dunaju poinformował, że jego holownik SULINA 2 podjął na pokład wszystkich 13 ocalałych. Jednego przeniesiono na SAR APOLLO w celu udzielenia pomocy medycznej; pozostałych 12 wróciło holownikiem.",
-      "Tureckie stowarzyszenie armatorów poinformowało następnie o śmierci kapitana Koraya Öztürka. Data, miejsce i okoliczności odnalezienia ciała pozostają niezweryfikowane."
+      "Tureckie stowarzyszenie armatorów poinformowało następnie o śmierci kapitana Koraya Öztürka. Data, miejsce i okoliczności odnalezienia ciała pozostają niezweryfikowane. DHA poinformowała o jego pogrzebie w Ordu 25 grudnia."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumuński przedstawiciel informuje o uderzeniach dronów w dwa kolejne statki koło Suliny",
@@ -3027,9 +3036,10 @@
     "description": "23 grudnia Finlandia potwierdziła wtargnięcie w swoją przestrzeń powietrzną i zestrzelenie obiektu. 25 grudnia władze oceniły, że był to z dużym prawdopodobieństwem rosyjski pocisk manewrujący.",
     "summary": [
       "23 grudnia obiekt powietrzny wleciał z Rosji w fińską przestrzeń powietrzną i został zestrzelony w pobliżu Pyhäjärvi. Policja zlokalizowała go 24 grudnia.",
-      "25 grudnia kancelaria prezydenta Finlandii poinformowała, że według śledztwa był to z dużym prawdopodobieństwem rosyjski pocisk manewrujący, a obecnie brak podstaw do przyjęcia, że Finlandia była celowo atakowana."
+      "25 grudnia kancelaria prezydenta Finlandii poinformowała, że według śledztwa był to z dużym prawdopodobieństwem rosyjski pocisk manewrujący, a obecnie brak podstaw do przyjęcia, że Finlandia była celowo atakowana.",
+      "25 grudnia policja w Oulu potwierdziła, że obiekt został zabezpieczony; teren pozostał odgrodzony."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcza otrzymuje RO-Alert po wykryciu niezidentyfikowanego celu powietrznego",
@@ -3057,5 +3067,23 @@
       "Wcześniejsze doniesienia prasowe podawały 5 naruszeń FIR; pierwszeństwo ma tabela źródłowa. Dane dzienne nie są niezależnie potwierdzonymi atakami."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Rosyjski pocisk manewrujący spadł w pobliżu Tarnawy-Kolonii w Polsce",
+    "description": "Polska potwierdziła, że rosyjski pocisk manewrujący wleciał w jej przestrzeń powietrzną i spadł w pobliżu Tarnawy-Kolonii 30 lipca. Zamiar pozostaje nieznany.",
+    "summary": [
+      "30 lipca rosyjski pocisk manewrujący wleciał w polską przestrzeń powietrzną i spadł w pobliżu Tarnawy-Kolonii, według wiceministra obrony. Eksplodował przy uderzeniu.",
+      "Nie zgłoszono obrażeń ani szkód materialnych. Nie ustalono, by pocisk został zestrzelony przez Polskę ani by Polska była celowo atakowana."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea otrzymuje RO-Alert w pierwszy dzień świąt po niezidentyfikowanym kontakcie radarowym",
+    "description": "25 grudnia Tulcea otrzymała dwa zgłoszone komunikaty ostrzegawcze. Zgłoszono jeden kontakt radarowy; identyfikacja drona i wtargnięcie nie zostały potwierdzone.",
+    "summary": [
+      "25 grudnia rumuńskie ministerstwo obrony zgłosiło jeden niezidentyfikowany kontakt radarowy w pobliżu Wyspy Węży. ISU poinformował o dwóch komunikatach RO-Alert na północy okręgu Tulcea.",
+      "Alarm zakończył się tego ranka. Nie ustalono odrębnej drugiej przyczyny ostrzeżenia, identyfikacji drona ani potwierdzonego naruszenia rumuńskiej przestrzeni powietrznej. To jeden wybrany epizod ostrzegawczy."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

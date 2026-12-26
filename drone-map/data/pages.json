@@ -2441,15 +2441,13 @@
   },
   "N185": {
     "slug": "2026-11-20-molodycz-likely-drone-debris-poland",
-    "headline": "Mołodycz: prosecutors preliminarily identify cruise-missile debris",
-    "description": "Preliminary missile findings supersede earlier drone suspicions from the 20 November Polish airspace breach. Laboratory and expert analysis is underway.",
+    "headline": "Three Russian cruise missiles reported entering Poland on 20 November",
+    "description": "Poland confirmed three airspace entries and falls. Prosecutors preliminarily identified Russian cruise-missile debris at all three sites.",
     "summary": [
-      "Poland confirmed that three objects entered its airspace on 20 November. Poland’s National Security Bureau initially assessed the debris as likely from a jet-powered drone. The separate airspace breach is a confirmed occurrence, not proof that a drone was among the objects.",
-      "On 22 November, the Lublin District Prosecutor’s Office said preliminary specialist examinations found Kh-101 cruise-missile fragments at Nowy Lipowiec, Rudnik nad Sanem and Mołodycz. Mołodycz scene examination ended on 23 November. The site was cleared, checked for safety and handed back on 24 November. On 24 November the prosecutor’s office said that crews had left all three sites and that laboratory and expert analysis was underway.",
-      "This page keeps the original date and URL to document the correction. The record is excluded from active drone totals because the latest evidence does not support the earlier drone assessment. The intended target and whether the border crossing was deliberate remain unestablished.",
-      "The Lublin prosecutor’s 23 November written summary describes one investigation across all three sites, with laboratory and expert work pending. Poland’s NATO delegation says the emergency meeting that day concerned the 20 November missile breach, not the separate drone entry on 23 November."
+      "On 20 November Poland confirmed three objects entered its airspace and fell near Mołodycz, Rudnik nad Sanem and Nowy Lipowiec.",
+      "On 22 November prosecutors preliminarily identified Russian cruise-missile debris at all three sites. No injuries were reported; an explosion and fire were reported near Nowy Lipowiec. The three sites form one mapped episode. Intent remains unestablished."
     ],
-    "basis": "94ab193433d755d7"
+    "basis": "e4792d2da8eca93d"
   },
   "N186": {
     "slug": "2026-11-20-aegean-reported-turkish-uav-activity-greece",
@@ -2463,15 +2461,13 @@
   },
   "N187": {
     "slug": "2026-11-20-rudnik-nad-sanem-disputed-object-poland",
-    "headline": "Rudnik nad Sanem: prosecutors preliminarily identify cruise-missile debris",
-    "description": "Preliminary missile findings supersede earlier drone suspicions from the 20 November Polish airspace breach. Laboratory and expert analysis is underway.",
+    "headline": "Rudnik nad Sanem: one of three cruise-missile recovery sites",
+    "description": "The 20 November Rudnik nad Sanem site is included in the combined Polish episode N185, not counted separately.",
     "summary": [
-      "Poland confirmed that three objects entered its airspace on 20 November. The National Security Bureau initially assessed a probable missile; the provincial governor later described an unmanned aircraft. The separate airspace breach is a confirmed occurrence, not proof that a drone was among the objects. The Podkarpackie Provincial Office reported the Rudnik fall at 06:38 local time.",
-      "On 22 November, the Lublin District Prosecutor’s Office said preliminary specialist examinations found Kh-101 cruise-missile fragments at Nowy Lipowiec, Rudnik nad Sanem and Mołodycz. The Rudnik scene examination was already complete by 22 November. On 24 November the prosecutor’s office said that crews had left all three sites and that laboratory and expert analysis was underway.",
-      "This page keeps the original date and URL to document the correction. The record is excluded from active drone totals because the latest evidence does not support the earlier drone assessment. The intended target and whether the border crossing was deliberate remain unestablished.",
-      "The Lublin prosecutor’s 23 November written summary describes one investigation across all three sites, with laboratory and expert work pending. Poland’s NATO delegation says the emergency meeting that day concerned the 20 November missile breach, not the separate drone entry on 23 November."
+      "Poland confirmed three objects entered its airspace on 20 November. Prosecutors preliminarily identified cruise-missile debris at Rudnik nad Sanem and the other two sites on 22 November.",
+      "The Rudnik site is mapped as part of N185, with Mołodycz and Nowy Lipowiec. This stable companion page does not add a second record."
     ],
-    "basis": "9b18bdf69dabcbc5"
+    "basis": "027500d99f8553fd"
   },
   "N188": {
     "slug": "2026-11-21-sparta-ii-reported-drone-strike-gulf-of-finland",
@@ -3117,7 +3113,7 @@
     "summary": [
       "Romania’s defence ministry says one balloon-like object was shot down and the second disappeared from radar. Neither was confirmed as a drone."
     ],
-    "basis": "e0a5050023256041"
+    "basis": "abf05b18ff7561a6"
   },
   "N255": {
     "slug": "2026-12-15-reported-aegean-uav-activity-greece",
@@ -3237,9 +3233,9 @@
       "On 19 December, Romania’s president attributed the strikes to Russia, citing flight tracks not made public in the sources reviewed.",
       "Romania’s emergency chief said the rescue ship SAR APOLLO reported a drone falling into the sea and exploding nearby during the ORIS SOFI rescue. No hit on SAR APOLLO was reported. The exact location is unknown.",
       "The Lower Danube River Administration said its tug SULINA 2 took aboard all 13 survivors. One was transferred to SAR APOLLO for medical care; the other 12 returned on the tug.",
-      "The Turkish Shipowners Association subsequently reported Captain Koray Öztürk’s death. The date, location and circumstances of recovery remain unverified."
+      "The Turkish Shipowners Association subsequently reported Captain Koray Öztürk’s death. The date, location and circumstances of recovery remain unverified. DHA reported his burial in Ordu on 25 December."
     ],
-    "basis": "a25fe62b54896557"
+    "basis": "d324ac4d7c75b723"
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
@@ -3331,12 +3327,13 @@
   },
   "N277": {
     "slug": "2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland",
-    "basis": "83fa7a47517d9ada",
+    "basis": "67e042b1f7a03c1f",
     "headline": "Finland shoots down likely Russian cruise missile",
     "description": "On 23 December Finland confirmed an airspace entry and shoot-down. On 25 December authorities assessed the object as very likely a Russian cruise missile.",
     "summary": [
       "On 23 December an aerial object entered Finnish airspace from Russia and was shot down near Pyhäjärvi. Police located it on 24 December.",
-      "On 25 December Finland’s presidency said the investigation assessed it as very likely a Russian cruise missile, with no current basis to assume deliberate targeting of Finland."
+      "On 25 December Finland’s presidency said the investigation assessed it as very likely a Russian cruise missile, with no current basis to assume deliberate targeting of Finland.",
+      "On 25 December Oulu Police confirmed that the object had been made safe; the area remained secured."
     ]
   },
   "N278": {
@@ -3368,5 +3365,25 @@
       "The Greek military’s daily table lists 4 UAVs, 1 claimed national-airspace violation and 6 separate Athens FIR infringements on 23 December. No engagement was listed.",
       "Earlier press coverage gave 5 FIR infringements; the primary table takes precedence. Daily figures are not independently confirmed attacks."
     ]
+  },
+  "N281": {
+    "slug": "2026-07-30-tarnawa-kolonia-russian-cruise-missile-poland",
+    "headline": "Russian cruise missile crashes near Tarnawa-Kolonia in Poland",
+    "description": "Poland confirmed a Russian cruise missile entered its airspace and crashed near Tarnawa-Kolonia on 30 July. Intent remains unknown.",
+    "summary": [
+      "On 30 July a Russian cruise missile entered Polish airspace and crashed near Tarnawa-Kolonia, according to the deputy defence minister. It exploded on impact.",
+      "No injuries or property damage were reported. No Polish shoot-down or deliberate targeting of Poland has been established."
+    ],
+    "basis": "69ebec80a161b028"
+  },
+  "N282": {
+    "slug": "2026-12-25-tulcea-christmas-ro-alert-romania",
+    "headline": "Tulcea receives Christmas morning RO-Alert after unidentified radar contact",
+    "description": "On 25 December Tulcea received two reported warning messages. One radar contact was reported; drone identity and entry are unconfirmed.",
+    "summary": [
+      "On 25 December Romania’s Defence Ministry reported one unidentified radar contact near Snake Island. ISU reported two RO-Alert messages in northern Tulcea.",
+      "The alert ended that morning. No separate second trigger, drone identification or confirmed Romanian airspace entry was established. This is one selected warning episode."
+    ],
+    "basis": "6b9c9d6af29a482e"
   }
 }

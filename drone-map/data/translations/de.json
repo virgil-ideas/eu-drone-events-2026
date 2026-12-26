@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Drei russische Marschflugkörper sollen am 20. November in Polen eingedrungen sein",
+    "description": "Polen bestätigte drei Luftraumeintritte und Abstürze. Die Staatsanwaltschaft identifizierte vorläufig Trümmer russischer Marschflugkörper an allen drei Orten.",
+    "summary": [
+      "Am 20. November bestätigte Polen, dass drei Objekte in seinen Luftraum eingedrungen und nahe Mołodycz, Rudnik nad Sanem und Nowy Lipowiec abgestürzt waren.",
+      "Am 22. November identifizierte die Staatsanwaltschaft vorläufig an allen drei Orten Trümmer russischer Marschflugkörper. Es wurden keine Verletzten gemeldet; nahe Nowy Lipowiec wurden eine Explosion und ein Brand gemeldet. Die drei Fundorte bilden einen kartierten Vorfall. Die Absicht ist nicht geklärt."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Ägäis · Gemeldete türkische UAV-Aktivität am 20. November",
     "description": "Griechische Behörden meldeten am 20. November drei türkische UAVs und drei Verletzungen des nationalen Luftraums. Gesonderte FIR-Zahlen sind keine Vorfallzahlen.",
@@ -2939,9 +2948,9 @@
       "Am 19. Dezember schrieb Rumäniens Präsident die Angriffe Russland zu und verwies auf Flugspuren, die in den geprüften Quellen nicht veröffentlicht wurden.",
       "Der Leiter des rumänischen Katastrophenschutzes erklärte, das Rettungsschiff SAR APOLLO habe während des Rettungseinsatzes für die ORIS SOFI gemeldet, dass eine Drohne ins Meer gestürzt und in der Nähe explodiert sei. Ein Treffer auf der SAR APOLLO wurde nicht gemeldet. Der genaue Ort ist unbekannt.",
       "Die Verwaltung der Unteren Donau teilte mit, dass ihr Schlepper SULINA 2 alle 13 Überlebenden an Bord nahm. Einer wurde zur medizinischen Versorgung auf die SAR APOLLO gebracht; die anderen 12 kehrten mit dem Schlepper zurück.",
-      "Der türkische Reederverband meldete später den Tod von Kapitän Koray Öztürk. Datum, Ort und Umstände der Bergung sind weiterhin nicht verifiziert."
+      "Der türkische Reederverband meldete später den Tod von Kapitän Koray Öztürk. Datum, Ort und Umstände der Bergung sind weiterhin nicht verifiziert. DHA berichtete über seine Beisetzung in Ordu am 25. Dezember."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumänischer Amtsträger meldet Drohnentreffer auf zwei weitere Schiffe bei Sulina",
@@ -3027,9 +3036,10 @@
     "description": "Am 23. Dezember bestätigte Finnland einen Luftraumeintritt und Abschuss. Am 25. Dezember stuften die Behörden das Objekt als sehr wahrscheinlich russischen Marschflugkörper ein.",
     "summary": [
       "Am 23. Dezember drang ein Flugobjekt aus Russland in den finnischen Luftraum ein und wurde nahe Pyhäjärvi abgeschossen. Die Polizei lokalisierte es am 24. Dezember.",
-      "Am 25. Dezember teilte das finnische Präsidialamt mit, dass das Objekt laut Untersuchung sehr wahrscheinlich ein russischer Marschflugkörper war. Derzeit gebe es keine Grundlage für die Annahme, Finnland sei absichtlich angezielt worden."
+      "Am 25. Dezember teilte das finnische Präsidialamt mit, dass das Objekt laut Untersuchung sehr wahrscheinlich ein russischer Marschflugkörper war. Derzeit gebe es keine Grundlage für die Annahme, Finnland sei absichtlich angezielt worden.",
+      "Am 25. Dezember bestätigte die Polizei in Oulu, dass das Objekt unschädlich gemacht worden war; das Gebiet blieb abgesperrt."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "RO-Alert für Tulcea nach Erfassung eines unidentifizierten Luftziels",
@@ -3057,5 +3067,23 @@
       "Frühere Presseberichte nannten 5 FIR-Verstöße; die Primärtabelle hat Vorrang. Die Tageszahlen sind keine unabhängig bestätigten Angriffe."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Russischer Marschflugkörper stürzt nahe Tarnawa-Kolonia in Polen ab",
+    "description": "Polen bestätigte, dass am 30. Juli ein russischer Marschflugkörper in seinen Luftraum eingedrungen und nahe Tarnawa-Kolonia abgestürzt war. Die Absicht bleibt unbekannt.",
+    "summary": [
+      "Am 30. Juli drang nach Angaben des stellvertretenden Verteidigungsministers ein russischer Marschflugkörper in den polnischen Luftraum ein und stürzte nahe Tarnawa-Kolonia ab. Beim Aufprall explodierte er.",
+      "Es wurden keine Verletzungen oder Sachschäden gemeldet. Ein polnischer Abschuss oder die absichtliche Anvisierung Polens sind nicht nachgewiesen."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea erhält am Weihnachtsmorgen RO-Alert nach nicht identifiziertem Radarkontakt",
+    "description": "Am 25. Dezember wurden zwei Warnmeldungen in Tulcea gemeldet. Ein Radarkontakt wurde gemeldet; Drohnenidentität und Luftraumeintritt sind unbestätigt.",
+    "summary": [
+      "Am 25. Dezember meldete das rumänische Verteidigungsministerium einen nicht identifizierten Radarkontakt nahe der Schlangeninsel. ISU meldete zwei RO-Alert-Nachrichten im Norden von Tulcea.",
+      "Die Warnung endete am selben Morgen. Ein zweiter eigenständiger Auslöser, eine Drohnenidentifikation oder ein bestätigter Eintritt in den rumänischen Luftraum wurden nicht festgestellt. Es handelt sich um einen ausgewählten Warnvorfall."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

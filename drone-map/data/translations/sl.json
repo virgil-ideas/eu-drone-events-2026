@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Poročajo o vstopu treh ruskih manevrirnih raket na Poljsko 20. novembra",
+    "description": "Poljska je potrdila tri vstope v zračni prostor in padce. Tožilci so na vseh treh lokacijah predhodno identificirali ostanke ruskih manevrirnih raket.",
+    "summary": [
+      "20. novembra je Poljska potrdila, da so trije objekti vstopili v njen zračni prostor in padli v bližini krajev Mołodycz, Rudnik nad Sanem in Nowy Lipowiec.",
+      "22. novembra so tožilci na vseh treh lokacijah predhodno identificirali ostanke ruskih manevrirnih raket. O poškodovanih niso poročali; blizu Nowega Lipowca so poročali o eksploziji in požaru. Tri lokacije tvorijo eno epizodo na zemljevidu. Namera ostaja neugotovljena."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egejsko morje · poročana dejavnost turških UAV 20. novembra",
     "description": "Grške oblasti so 20. novembra poročale o treh turških UAV in treh kršitvah državnega zračnega prostora. Ločeni podatki o kršitvah območja FIR niso štetje incidentov.",
@@ -2939,9 +2948,9 @@
       "Romunski predsednik je 19. decembra napade pripisal Rusiji in se skliceval na poti leta, ki v pregledanih virih niso bile objavljene.",
       "Vodja romunskih služb za izredne razmere je povedal, da je reševalna ladja SAR APOLLO poročala, da je med reševanjem ladje ORIS SOFI dron padel v morje in eksplodiral v bližini. Ni bilo poročil, da bi bila ladja SAR APOLLO zadeta. Natančna lokacija ni znana.",
       "Uprava za spodnjo Donavo je sporočila, da je njena vlačilka SULINA 2 sprejela na krov vseh 13 preživelih. Enega so premestili na SAR APOLLO zaradi zdravstvene oskrbe, preostalih 12 pa se je vrnilo z vlačilko.",
-      "Turško združenje ladjarjev je nato sporočilo smrt kapitana Koraya Öztürka. Datum, kraj in okoliščine najdbe trupla še niso preverjeni."
+      "Turško združenje ladjarjev je nato sporočilo smrt kapitana Koraya Öztürka. Datum, kraj in okoliščine najdbe trupla še niso preverjeni. DHA je poročala o njegovem pogrebu v Orduju 25. decembra."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Romunski uradnik poroča o udarih z droni na še dve ladji pri Sulini",
@@ -3027,9 +3036,10 @@
     "description": "Finska je 23. decembra potrdila vstop v svoj zračni prostor in sestrelitev. Oblasti so 25. decembra ocenile, da je bil objekt zelo verjetno ruska manevrirna raketa.",
     "summary": [
       "Zračni objekt je 23. decembra iz Rusije vstopil v finski zračni prostor in bil sestreljen blizu Pyhäjärvija. Policija ga je našla 24. decembra.",
-      "Finsko predsedstvo je 25. decembra sporočilo, da je bil objekt po ugotovitvah preiskave zelo verjetno ruska manevrirna raketa in da trenutno ni podlage za domnevo, da je bila Finska namerno tarča."
+      "Finsko predsedstvo je 25. decembra sporočilo, da je bil objekt po ugotovitvah preiskave zelo verjetno ruska manevrirna raketa in da trenutno ni podlage za domnevo, da je bila Finska namerno tarča.",
+      "25. decembra je policija v Ouluju potrdila, da je bil objekt varno onesposobljen; območje je ostalo zavarovano."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea prejela opozorilo RO-Alert po zaznavi neidentificiranega zračnega cilja",
@@ -3057,5 +3067,23 @@
       "Prejšnja medijska poročila so navajala 5 kršitev FIR; prednost ima primarna preglednica. Dnevni podatki ne predstavljajo neodvisno potrjenih napadov."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Ruska manevrirna raketa padla blizu Tarnawa-Kolonia na Poljskem",
+    "description": "Poljska je potrdila, da je ruska manevrirna raketa vstopila v njen zračni prostor in 30. julija padla blizu Tarnawa-Kolonia. Namera ostaja neznana.",
+    "summary": [
+      "30. julija je po besedah namestnika obrambnega ministra ruska manevrirna raketa vstopila v poljski zračni prostor in padla blizu Tarnawa-Kolonia. Ob udarcu je eksplodirala.",
+      "O poškodovanih ali materialni škodi niso poročali. Ni bilo ugotovljeno, da jo je Poljska sestrelila ali da je bila Poljska namerno tarča."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea na božično jutro prejela RO-Alert po neidentificiranem radarskem stiku",
+    "description": "25. decembra je Tulcea po poročilih prejela dve opozorilni sporočili. Poročali so o enem radarskem stiku; identiteta drona in vstop v zračni prostor nista potrjena.",
+    "summary": [
+      "25. decembra je romunsko obrambno ministrstvo poročalo o enem neidentificiranem radarskem stiku blizu Kačjega otoka. ISU je poročal o dveh sporočilih RO-Alert na severu Tulcee.",
+      "Opozorilo se je končalo tisto jutro. Ločen drugi sprožilec, identifikacija drona ali potrjen vstop v romunski zračni prostor niso bili ugotovljeni. To je ena izbrana opozorilna epizoda."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

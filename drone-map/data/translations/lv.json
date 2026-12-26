@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Ziņots par trīs Krievijas spārnoto raķešu ielidošanu Polijā 20. novembrī",
+    "description": "Polija apstiprināja trīs ielidošanas savā gaisa telpā un nokrišanas gadījumus. Prokurori visās trijās vietās sākotnēji identificēja Krievijas spārnoto raķešu atlūzas.",
+    "summary": [
+      "20. novembrī Polija apstiprināja, ka trīs objekti ielidoja tās gaisa telpā un nokrita netālu no Mołodycz, Rudnik nad Sanem un Nowy Lipowiec.",
+      "22. novembrī prokurori visās trijās vietās sākotnēji identificēja Krievijas spārnoto raķešu atlūzas. Par cietušajiem nav ziņots; pie Nowy Lipowiec ziņots par sprādzienu un ugunsgrēku. Trīs vietas veido vienu kartē attēlotu epizodi. Nodoms nav noskaidrots."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egejas jūra · 20. novembrī ziņots par Turcijas BLA aktivitāti",
     "description": "Grieķijas iestādes 20. novembrī ziņoja par trim Turcijas BLA un trim nacionālās gaisa telpas pārkāpumiem. Atsevišķie FIR skaitļi nav incidentu skaits.",
@@ -2939,9 +2948,9 @@
       "19. decembrī Rumānijas prezidents piedēvēja triecienus Krievijai, atsaucoties uz lidojuma trajektorijām, kas pārbaudītajos avotos netika publiskotas.",
       "Rumānijas ārkārtas situāciju dienesta vadītājs sacīja, ka glābšanas kuģis “SAR APOLLO” ziņojis: kuģa “ORIS SOFI” glābšanas operācijas laikā drons iekritis jūrā un netālu eksplodējis. Nav ziņots par trāpījumu kuģim “SAR APOLLO”. Precīza vieta nav zināma.",
       "Donavas lejteces pārvalde paziņoja, ka tās velkonis “SULINA 2” uzņēma uz klāja visus 13 izglābtos. Vienu pārveda uz “SAR APOLLO”, lai sniegtu medicīnisko palīdzību; pārējie 12 atgriezās ar velkoni.",
-      "Turcijas kuģu īpašnieku asociācija vēlāk paziņoja par kapteiņa Koray Öztürk nāvi. Mirstīgo atlieku atrašanas datums, vieta un apstākļi joprojām nav pārbaudīti."
+      "Turcijas kuģu īpašnieku asociācija vēlāk paziņoja par kapteiņa Koray Öztürk nāvi. Mirstīgo atlieku atrašanas datums, vieta un apstākļi joprojām nav pārbaudīti. DHA ziņoja par viņa apbedīšanu Ordu 25. decembrī."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumānijas amatpersona ziņo par dronu triecieniem vēl diviem kuģiem pie Sulinas",
@@ -3027,9 +3036,10 @@
     "description": "23. decembrī Somija apstiprināja ielidošanu savā gaisa telpā un objekta notriekšanu. 25. decembrī iestādes novērtēja, ka objekts ļoti ticami bija Krievijas spārnotā raķete.",
     "summary": [
       "23. decembrī gaisa objekts no Krievijas ielidoja Somijas gaisa telpā un tika notriekts pie Pyhäjärvi. Policija to atrada 24. decembrī.",
-      "25. decembrī Somijas prezidenta kanceleja paziņoja, ka saskaņā ar izmeklēšanu objekts ļoti ticami bija Krievijas spārnotā raķete un pašlaik nav pamata uzskatīt, ka Somija apzināti izraudzīta par mērķi."
+      "25. decembrī Somijas prezidenta kanceleja paziņoja, ka saskaņā ar izmeklēšanu objekts ļoti ticami bija Krievijas spārnotā raķete un pašlaik nav pamata uzskatīt, ka Somija apzināti izraudzīta par mērķi.",
+      "25. decembrī Oulu policija apstiprināja, ka objekts padarīts nekaitīgs; teritorija palika norobežota."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulčā izsludina RO-Alert pēc neidentificēta gaisa mērķa konstatēšanas",
@@ -3057,5 +3067,23 @@
       "Iepriekšējos preses ziņojumos bija norādīti 5 FIR pārkāpumi; priekšroka dodama pirmavota tabulai. Dienas skaitļi nav neatkarīgi apstiprināti uzbrukumi."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Krievijas spārnotā raķete avarēja pie Tarnawa-Kolonia Polijā",
+    "description": "Polija apstiprināja, ka 30. jūlijā Krievijas spārnotā raķete ielidoja tās gaisa telpā un avarēja pie Tarnawa-Kolonia. Nodoms nav zināms.",
+    "summary": [
+      "30. jūlijā Krievijas spārnotā raķete ielidoja Polijas gaisa telpā un avarēja pie Tarnawa-Kolonia, norādīja aizsardzības ministra vietnieks. Trieciena brīdī tā eksplodēja.",
+      "Par ievainojumiem vai īpašuma bojājumiem nav ziņots. Nav konstatēts, ka Polija raķeti notriekusi vai ka Polija būtu apzināti izraudzīta par mērķi."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea Ziemassvētku rītā saņem RO-Alert pēc neidentificēta radara kontakta",
+    "description": "25. decembrī ziņots par diviem Tulcea saņemtiem brīdinājuma paziņojumiem. Ziņots par vienu radara kontaktu; drona identitāte un ielidošana nav apstiprināti.",
+    "summary": [
+      "25. decembrī Rumānijas Aizsardzības ministrija ziņoja par vienu neidentificētu radara kontaktu pie Čūsku salas. ISU ziņoja par diviem RO-Alert paziņojumiem Tulcea ziemeļos.",
+      "Trauksme beidzās tajā pašā rītā. Nav konstatēts atsevišķs otrs trauksmes iemesls, drona identifikācija vai apstiprināta ielidošana Rumānijas gaisa telpā. Šī ir viena atlasīta brīdinājuma epizode."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

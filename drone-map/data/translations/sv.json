@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Tre ryska kryssningsrobotar uppges ha kommit in i Polen den 20 november",
+    "description": "Polen bekräftade tre inträden i luftrummet och nedslag. Åklagare identifierade preliminärt rester av ryska kryssningsrobotar på alla tre platser.",
+    "summary": [
+      "Den 20 november bekräftade Polen att tre objekt hade kommit in i landets luftrum och fallit ned nära Mołodycz, Rudnik nad Sanem och Nowy Lipowiec.",
+      "Den 22 november identifierade åklagare preliminärt rester av ryska kryssningsrobotar på alla tre platser. Inga personskador rapporterades; en explosion och brand rapporterades nära Nowy Lipowiec. De tre platserna utgör en kartlagd episod. Avsikten är fortfarande inte fastställd."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egeiska havet · Rapporterad turkisk UAV-aktivitet den 20 november",
     "description": "Grekiska myndigheter rapporterade tre turkiska UAV och tre kränkningar av nationellt luftrum den 20 november. Separata FIR-siffror är inte antal incidenter.",
@@ -2939,9 +2948,9 @@
       "Den 19 december tillskrev Rumäniens president Ryssland attackerna och hänvisade till flygspår som inte offentliggjorts i de granskade källorna.",
       "Chefen för Rumäniens räddningstjänst sade att räddningsfartyget SAR APOLLO rapporterade att en drönare föll i havet och exploderade i närheten under räddningsinsatsen för ORIS SOFI. Det finns inga uppgifter om att SAR APOLLO träffades. Den exakta platsen är okänd.",
       "Nedre Donaus flodförvaltning uppgav att dess bogserbåt SULINA 2 tog ombord alla 13 överlevande. En fördes över till SAR APOLLO för vård; de övriga 12 återvände med bogserbåten.",
-      "Turkiska redarföreningen rapporterade därefter att kapten Koray Öztürk avlidit. Datum, plats och omständigheter för bärgningen är fortfarande obekräftade."
+      "Turkiska redarföreningen rapporterade därefter att kapten Koray Öztürk avlidit. Datum, plats och omständigheter för bärgningen är fortfarande obekräftade. DHA rapporterade om hans begravning i Ordu den 25 december."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumänsk tjänsteman rapporterar drönarangrepp mot ytterligare två fartyg nära Sulina",
@@ -3027,9 +3036,10 @@
     "description": "Den 23 december bekräftade Finland ett intrång i sitt luftrum och en nedskjutning. Den 25 december bedömde myndigheterna att objektet mycket sannolikt var en rysk kryssningsrobot.",
     "summary": [
       "Den 23 december kom ett luftburet objekt in i finskt luftrum från Ryssland och sköts ner nära Pyhäjärvi. Polisen lokaliserade det den 24 december.",
-      "Den 25 december uppgav Finlands presidentkansli att objektet enligt utredningen mycket sannolikt var en rysk kryssningsrobot och att det för närvarande inte fanns grund för att anta att Finland avsiktligt varit måltavla."
+      "Den 25 december uppgav Finlands presidentkansli att objektet enligt utredningen mycket sannolikt var en rysk kryssningsrobot och att det för närvarande inte fanns grund för att anta att Finland avsiktligt varit måltavla.",
+      "Den 25 december bekräftade polisen i Uleåborg att objektet hade oskadliggjorts; området förblev avspärrat."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea får RO-Alert efter att ett oidentifierat luftmål upptäckts",
@@ -3057,5 +3067,23 @@
       "Tidigare medierapporter angav 5 FIR-överträdelser; primärtabellen har företräde. Dagens siffror är inte oberoende bekräftade angrepp."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Rysk kryssningsrobot störtade nära Tarnawa-Kolonia i Polen",
+    "description": "Polen bekräftade att en rysk kryssningsrobot hade kommit in i landets luftrum och störtat nära Tarnawa-Kolonia den 30 juli. Avsikten är fortfarande okänd.",
+    "summary": [
+      "Den 30 juli kom en rysk kryssningsrobot in i polskt luftrum och störtade nära Tarnawa-Kolonia, enligt den biträdande försvarsministern. Den exploderade vid nedslaget.",
+      "Inga personskador eller egendomsskador rapporterades. Ingen polsk nedskjutning eller avsiktlig inriktning mot Polen har fastställts."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea fick RO-Alert på juldagens morgon efter oidentifierad radarkontakt",
+    "description": "Den 25 december fick Tulcea enligt rapporter två varningsmeddelanden. En radarkontakt rapporterades; drönaridentitet och inträde är obekräftade.",
+    "summary": [
+      "Den 25 december rapporterade Rumäniens försvarsministerium en oidentifierad radarkontakt nära Ormön. ISU rapporterade två RO-Alert-meddelanden i norra Tulcea.",
+      "Larmet upphörde samma morgon. Ingen separat andra utlösande händelse, drönaridentifikation eller bekräftat inträde i rumänskt luftrum har fastställts. Detta är en utvald varningsepisod."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Kolmen venäläisen risteilyohjuksen ilmoitettiin saapuneen Puolan ilmatilaan 20. marraskuuta",
+    "description": "Puola vahvisti kolmen kohteen saapumisen ilmatilaansa ja putoamisen. Syyttäjät tunnistivat alustavasti venäläisten risteilyohjusten jäänteitä kaikilla kolmella paikalla.",
+    "summary": [
+      "Puola vahvisti 20. marraskuuta, että kolme kohdetta oli saapunut sen ilmatilaan ja pudonnut Mołodyczin, Rudnik nad Sanemin ja Nowy Lipowiecin lähellä.",
+      "Syyttäjät tunnistivat 22. marraskuuta alustavasti venäläisten risteilyohjusten jäänteitä kaikilla kolmella paikalla. Loukkaantumisista ei ilmoitettu; Nowy Lipowiecin lähellä ilmoitettiin räjähdyksestä ja tulipalosta. Kolme paikkaa muodostavat yhden kartoitetun tapahtuman. Tarkoitusta ei ole selvitetty."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egeanmeri · ilmoitettu turkkilaisten UAV:iden toiminta 20. marraskuuta",
     "description": "Kreikan viranomaiset ilmoittivat 20. marraskuuta kolmesta turkkilaisesta UAV:sta ja kolmesta kansallisen ilmatilan loukkauksesta. Erilliset FIR-luvut eivät ole tapausmääriä.",
@@ -2939,9 +2948,9 @@
       "Romanian presidentti katsoi 19. joulukuuta Venäjän olevan iskujen takana ja viittasi lentoratoihin, joita ei julkaistu tarkastelluissa lähteissä.",
       "Romanian pelastustoimen johtajan mukaan pelastusalus SAR APOLLO ilmoitti, että drooni putosi mereen ja räjähti aluksen lähellä ORIS SOFI -aluksen pelastusoperaation aikana. SAR APOLLO -alukseen ei ilmoitettu osumaa. Tarkkaa paikkaa ei tiedetä.",
       "Ala-Tonavan jokihallinnon mukaan sen hinaaja SULINA 2 otti alukselle kaikki 13 selviytynyttä. Yksi siirrettiin SAR APOLLO -alukselle hoitoon, muut 12 palasivat hinaajalla.",
-      "Turkin varustamoyhdistys ilmoitti myöhemmin kapteeni Koray Öztürkin kuolemasta. Ruumiin löytymisen ajankohta, paikka ja olosuhteet ovat edelleen varmistamatta."
+      "Turkin varustamoyhdistys ilmoitti myöhemmin kapteeni Koray Öztürkin kuolemasta. Ruumiin löytymisen ajankohta, paikka ja olosuhteet ovat edelleen varmistamatta. DHA kertoi hänen hautaamisestaan Ordussa 25. joulukuuta."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Romanian viranomainen raportoi drooni-iskuista vielä kahteen alukseen Sulinan lähellä",
@@ -3027,9 +3036,10 @@
     "description": "Suomi vahvisti 23. joulukuuta ilmatilaan saapumisen ja alasampumisen. Viranomaiset arvioivat 25. joulukuuta kohteen erittäin todennäköisesti venäläiseksi risteilyohjukseksi.",
     "summary": [
       "Ilmassa lentänyt kohde saapui 23. joulukuuta Venäjältä Suomen ilmatilaan ja ammuttiin alas Pyhäjärven lähellä. Poliisi paikansi sen 24. joulukuuta.",
-      "Suomen presidentin kanslia kertoi 25. joulukuuta, että tutkinnan mukaan kohde oli erittäin todennäköisesti venäläinen risteilyohjus, eikä toistaiseksi ole perusteita olettaa teon kohdistuneen Suomeen tahallisesti."
+      "Suomen presidentin kanslia kertoi 25. joulukuuta, että tutkinnan mukaan kohde oli erittäin todennäköisesti venäläinen risteilyohjus, eikä toistaiseksi ole perusteita olettaa teon kohdistuneen Suomeen tahallisesti.",
+      "Oulun poliisi vahvisti 25. joulukuuta, että kohde oli tehty vaarattomaksi; alue pysyi eristettynä."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulceassa RO-Alert tunnistamattoman ilmamaalin havaitsemisen jälkeen",
@@ -3057,5 +3067,23 @@
       "Aiemmassa uutisoinnissa ilmoitettiin 5 FIR-rikkomusta; ensisijainen taulukko on määräävä. Päivittäiset luvut eivät ole riippumattomasti vahvistettuja hyökkäyksiä."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Venäläinen risteilyohjus putoaa Puolassa Tarnawa-Kolonian lähellä",
+    "description": "Puola vahvisti, että venäläinen risteilyohjus saapui sen ilmatilaan ja putosi Tarnawa-Kolonian lähellä 30. heinäkuuta. Tarkoitus on tuntematon.",
+    "summary": [
+      "Apulaispuolustusministerin mukaan venäläinen risteilyohjus saapui Puolan ilmatilaan ja putosi Tarnawa-Kolonian lähellä 30. heinäkuuta. Se räjähti maahan osuessaan.",
+      "Loukkaantumisista tai omaisuusvahingoista ei ilmoitettu. Puolan suorittamaa alasampumista tai Puolan tahallista valitsemista kohteeksi ei ole todettu."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea saa jouluaamuna RO-Alert-varoituksen tunnistamattoman tutkahavainnon jälkeen",
+    "description": "Tulceassa ilmoitettiin saadun kaksi varoitusviestiä 25. joulukuuta. Yhdestä tutkahavainnosta ilmoitettiin; kohteen tunnistamisesta drooniksi tai ilmatilaan saapumisesta ei ole vahvistusta.",
+    "summary": [
+      "Romanian puolustusministeriö ilmoitti 25. joulukuuta yhdestä tunnistamattomasta tutkahavainnosta Käärmesaaren lähellä. ISU ilmoitti kahdesta RO-Alert-viestistä Pohjois-Tulceassa.",
+      "Varoitus päättyi samana aamuna. Erillistä toista varoituksen laukaisijaa, drooniksi tunnistamista tai vahvistettua saapumista Romanian ilmatilaan ei todettu. Kyseessä on yksi valikoitu varoitustapahtuma."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

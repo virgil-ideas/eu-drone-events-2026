@@ -186,8 +186,9 @@ test('the reader\u2019s position stays out of the address, storage and requests'
 });
 
 test('a copied link shows what is on screen, in the language of its search', () => {
+  const lastDay = Math.round((Date.parse(cutoff) - Date.parse(START)) / 86400000);
   const context = {window: {DRONE_VIEW: view}, location: {search: ''}, URLSearchParams, viewScope: {codes: {}, start: START, end: cutoff}, lang: 'de',
-    allMode: true, intervalStartDay: 0, intervalEndDay: 357, currentDay: 357, dayToDate: day => new Date(Date.parse(START) + day * 86400000).toISOString().slice(0, 10), dateRange: () => ''};
+    allMode: true, intervalStartDay: 0, intervalEndDay: lastDay, currentDay: lastDay, dayToDate: day => new Date(Date.parse(START) + day * 86400000).toISOString().slice(0, 10), dateRange: () => ''};
   vm.createContext(context);
   vm.runInContext(section('  // The last day on screen', '  // The same filters as a file name') + section('  // A search is written in one language', '  let viewTimer')
     + 'this.link=viewLink;this.end=shownEnd;this.choose=code=>{addressLanguage=code;};', context);

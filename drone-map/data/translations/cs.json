@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Hlášen vstup tří ruských střel s plochou dráhou letu do Polska 20. listopadu",
+    "description": "Polsko potvrdilo vstup tří objektů do svého vzdušného prostoru a jejich pád. Státní zástupci předběžně identifikovali trosky ruských střel s plochou dráhou letu na všech třech místech.",
+    "summary": [
+      "Dne 20. listopadu Polsko potvrdilo, že do jeho vzdušného prostoru vstoupily tři objekty a spadly poblíž Mołodycze, Rudniku nad Sanem a Nowého Lipowce.",
+      "Dne 22. listopadu státní zástupci předběžně identifikovali trosky ruských střel s plochou dráhou letu na všech třech místech. Nebyla hlášena žádná zranění; poblíž Nowého Lipowce byly hlášeny výbuch a požár. Všechna tři místa tvoří jednu mapovanou událost. Úmysl zůstává neprokázaný."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egejské moře · hlášená aktivita tureckých UAV 20. listopadu",
     "description": "Řecké úřady hlásily 20. listopadu tři turecké UAV a tři porušení národního vzdušného prostoru. Samostatné údaje o FIR nejsou počty incidentů.",
@@ -2939,9 +2948,9 @@
       "Rumunský prezident 19. prosince připsal zásahy Rusku a odkázal na letové dráhy, které v prověřených zdrojích nebyly zveřejněny.",
       "Šéf rumunské služby pro mimořádné situace uvedl, že záchranná loď SAR APOLLO během záchranné operace u lodi ORIS SOFI ohlásila, že do moře spadl dron a poblíž explodoval. Zásah lodi SAR APOLLO nebyl hlášen. Přesné místo není známo.",
       "Správa dolního Dunaje uvedla, že její remorkér SULINA 2 vzal na palubu všech 13 přeživších. Jeden byl převezen na SAR APOLLO kvůli lékařské péči, zbývajících 12 se vrátilo remorkérem.",
-      "Turecké sdružení rejdařů následně oznámilo úmrtí kapitána Koraye Öztürka. Datum, místo a okolnosti nalezení těla zůstávají neověřené."
+      "Turecké sdružení rejdařů následně oznámilo úmrtí kapitána Koraye Öztürka. Datum, místo a okolnosti nalezení těla zůstávají neověřené. DHA informovala o jeho pohřbení v Ordu dne 25. prosince."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Rumunský představitel hlásí zásahy dronů do dalších dvou lodí u Suliny",
@@ -3027,9 +3036,10 @@
     "description": "Dne 23. prosince Finsko potvrdilo narušení vzdušného prostoru a sestřelení objektu. Dne 25. prosince úřady vyhodnotily objekt jako velmi pravděpodobně ruskou střelu s plochou dráhou letu.",
     "summary": [
       "Dne 23. prosince vstoupil vzdušný objekt do finského vzdušného prostoru z Ruska a byl sestřelen poblíž Pyhäjärvi. Policie ho nalezla 24. prosince.",
-      "Dne 25. prosince finská prezidentská kancelář uvedla, že podle vyšetřování šlo velmi pravděpodobně o ruskou střelu s plochou dráhou letu a že zatím není důvod předpokládat úmyslné zacílení na Finsko."
+      "Dne 25. prosince finská prezidentská kancelář uvedla, že podle vyšetřování šlo velmi pravděpodobně o ruskou střelu s plochou dráhou letu a že zatím není důvod předpokládat úmyslné zacílení na Finsko.",
+      "Dne 25. prosince policie v Oulu potvrdila, že objekt byl zajištěn tak, aby nepředstavoval nebezpečí; oblast zůstávala zabezpečená."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea obdržela výstrahu RO-Alert po zjištění neidentifikovaného vzdušného cíle",
@@ -3057,5 +3067,23 @@
       "Dřívější zprávy v médiích uváděly 5 porušení FIR; přednost má primární tabulka. Denní údaje nejsou nezávisle potvrzenými útoky."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Ruská střela s plochou dráhou letu spadla u Tarnawy-Kolonie v Polsku",
+    "description": "Polsko potvrdilo, že ruská střela s plochou dráhou letu vstoupila do jeho vzdušného prostoru a 30. července spadla u Tarnawy-Kolonie. Úmysl zůstává neznámý.",
+    "summary": [
+      "Dne 30. července podle náměstka ministra obrany vstoupila ruská střela s plochou dráhou letu do polského vzdušného prostoru a spadla u Tarnawy-Kolonie. Při dopadu explodovala.",
+      "Nebyla hlášena žádná zranění ani majetkové škody. Nebylo prokázáno, že ji Polsko sestřelilo nebo že bylo úmyslným cílem."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea dostává o vánočním ránu varování RO-Alert po neidentifikovaném radarovém kontaktu",
+    "description": "Dne 25. prosince byla v Tulcei hlášena dvě výstražná oznámení. Hlášen byl jeden radarový kontakt; totožnost dronu ani vstup nebyly potvrzeny.",
+    "summary": [
+      "Dne 25. prosince rumunské ministerstvo obrany oznámilo jeden neidentifikovaný radarový kontakt u Hadího ostrova. ISU uvedl dvě zprávy RO-Alert na severu Tulcei.",
+      "Výstraha skončila téhož rána. Nebyl doložen samostatný druhý podnět, identifikace dronu ani potvrzený vstup do rumunského vzdušného prostoru. Jde o jednu vybranou varovnou událost."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

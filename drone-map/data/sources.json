@@ -6099,5 +6099,117 @@
     "url": "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/",
     "dateLabel": "25 December 2026",
     "audit": "Original joint statement directly reviewed 25 December; repeats the very likely Russian cruise missile assessment for 23 December. Not an independent technical identification."
+  },
+  "U658": {
+    "id": "U658",
+    "publisher": "Polish Radio",
+    "title": "Poland finds debris of Russian cruise missiles at all 3 crash sites, prosecutors say",
+    "url": "https://www.polskieradio.pl/395/7784/Artykul/3755804%2Cpoland-finds%C2%A0debris-of-russian%C2%A0cruise-missiles-at-all-3%C2%A0crash-sites%C2%A0prosecutors-say",
+    "dateLabel": "23 November 2026",
+    "audit": "Full article read 26 December; quotes named prosecutor on preliminary identification at all three sites. No injuries reported; fire and explosion reported near Nowy Lipowiec."
+  },
+  "U659": {
+    "id": "U659",
+    "publisher": "Podkarpackie Provincial Office",
+    "title": "Naruszenie polskiej przestrzeni powietrznej. Służby prowadzą działania na terenie Podkarpacia",
+    "url": "https://rzeszow.uw.gov.pl/aktualnosci/naruszenie-polskiej-przestrzeni-powietrznej-sluzby-prowadza-dzialania-na-terenie-podkarpacia",
+    "dateLabel": "20 November 2026",
+    "audit": "Original regional account directly opened; confirms two of the three fall sites and emergency response."
+  },
+  "U660": {
+    "id": "U660",
+    "publisher": "Polish Radio",
+    "title": "Poland confirms Russian cruise missile entered its airspace",
+    "url": "https://www.polskieradio.pl/395/9766/Artykul/3714506%2Cpoland-confirms-russian%C2%A0cruise-missile-entered-its-airspace",
+    "dateLabel": "30 July 2026",
+    "audit": "Full report directly opened 26 December; named deputy defence minister confirms Russian cruise missile entered Poland, crashed and exploded on impact. No injuries/property damage; intent unresolved."
+  },
+  "U661": {
+    "id": "U661",
+    "publisher": "Reuters via MarketScreener",
+    "title": "PM Tusk says Russian missile appears to have come down in eastern Poland",
+    "url": "https://www.marketscreener.com/news/latest/PM-Tusk-says-Russian-missile-appears-to-have-come-down-in-eastern-Poland-10983368/",
+    "dateLabel": "30 July 2026",
+    "audit": "Full report directly opened; prime minister’s earlier assessment, observed crater and debris, no indication Poland was the intended target."
+  },
+  "U662": {
+    "id": "U662",
+    "publisher": "Polish National Security Bureau",
+    "title": "President updated about Polish airspace breach",
+    "url": "https://www.bbn.gov.pl/pl/wydarzenia/10451,Szef-BBN-Prezydent-na-biezaco-otrzymuje-informacje-o-naruszeniu-polskiej-przestr.html",
+    "dateLabel": "30 July 2026",
+    "audit": "Original BBN statement directly read, corroborates date and official airspace breach."
+  },
+  "U663": {
+    "id": "U663",
+    "publisher": "Oulu Police via Yle",
+    "title": "Vaara ohi Keski-Suomessa ja Pohjois-Pohjanmaalla",
+    "url": "https://yle.fi/a/74-20264015",
+    "dateLabel": "25 December 2026",
+    "audit": "Full police all-clear bulletin read: the object was made safe; area remained restricted. No new object or final forensic identification."
+  },
+  "U664": {
+    "id": "U664",
+    "publisher": "Demirören Haber Ajansı (DHA)",
+    "title": "Karadeniz’deki saldırıda ölen gemi kaptanı toprağa verildi",
+    "url": "https://www.dha.com.tr/gundem/karadenizdeki-saldirida-olen-gemi-kaptani-topraga-verildi-3007148",
+    "dateLabel": "25 December 2026",
+    "audit": "Firsthand funeral report confirms captain’s burial in Ordu, corroborating trade body death report; recovery date/location disputed."
+  },
+  "U665": {
+    "id": "U665",
+    "publisher": "News.ro quoting MApN and ISU",
+    "title": "RO-Alert messages in Tulcea after radar contact on Christmas morning",
+    "url": "https://www.news.ro/social/update-mesaje-ro-alert-pentru-zona-de-nord-a-judetului-tulcea-vizand-posibile-incursiuni-de-drone-mapn-contact-radar-detectat-la-aproximativ-35-de-kilometri-nord-de-insula-serpilor-1922402325002026120823087083",
+    "dateLabel": "25 December 2026",
+    "audit": "Full report reviewed. One known MApN radar contact; ISU reports two messages."
+  },
+  "U666": {
+    "id": "U666",
+    "publisher": "Mediafax quoting MApN",
+    "title": "RO-Alert in Tulcea on Christmas morning",
+    "url": "https://www.mediafax.ro/aparare/ro-alert-in-dimineata-de-craciun-in-judetul-tulcea-contact-radar-in-apropiere-de-insula-serpilor-23865504",
+    "dateLabel": "25 December 2026",
+    "audit": "Updated full report attributes 09:29 local end of alert to MApN."
+  },
+  "U667": {
+    "id": "U667",
+    "publisher": "Gândul citing Mehedinți prefecture",
+    "title": "Fragments discovered in Braniștea commune",
+    "url": "https://www.gandul.ro/actualitate/fragmente-de-racheta-gasite-intr-o-comuna-din-mehedinti-ar-proveni-de-la-proiectilul-lansat-de-un-avion-f-16-impotriva-unui-balon-21099167",
+    "dateLabel": "25 December 2026",
+    "audit": "Prefecture account confirms fragments found and recovery operation; possible link to 15 December neutralization, provenance not established."
+  },
+  "U668": {
+    "id": "U668",
+    "publisher": "Radio România",
+    "title": "Mehedinți: fragmente de rachetă descoperite în cimitirul din Braniștea",
+    "url": "https://www.radioromania.ro/Actualitate/mehedinti-fragmente-de-racheta-descoperite-in-cimitirul-din-branistea-id253639.html",
+    "dateLabel": "25 December 2026",
+    "audit": "Reports likely Romanian interceptor debris, specialist identification pending."
+  },
+  "U669": {
+    "id": "U669",
+    "publisher": "Actual Mehedinți",
+    "title": "Misiune încheiată în Goanța",
+    "url": "https://www.actualmehedinti.ro/eveniment/misiune-incheiata-in-goanta-fragmentele-de-racheta-descoperite-in-cimitir-au-fost-ridicate-nu-exista-pericol-pentru-populatie/",
+    "dateLabel": "25 December 2026",
+    "audit": "Reports removal and conclusion of response; no new foreign object established."
+  },
+  "U670": {
+    "id": "U670",
+    "publisher": "Cyprus Broadcasting Corporation (RIK)",
+    "title": "Akrotiri calm; suspicious object likely weather balloon",
+    "url": "https://news.rik.cy/article/2026/12/25/omale-e-katastase-sto-akroteri-pithanon-meteorologiko-mpaloni-to-upopto-antikeimeno/",
+    "dateLabel": "25 December 2026; updated 26 December",
+    "audit": "Full original read; RIK reported likely weather balloon, no indication of hostile object. Not final BFC identification."
+  },
+  "U671": {
+    "id": "U671",
+    "publisher": "KNEWS",
+    "title": "Air raid alert at Akrotiri lifted after unidentified object detected",
+    "url": "https://knews.kathimerini.com.cy/en/news/air-raid-alert-at-akrotiri-lifted-after-unidentified-object-detected-video",
+    "dateLabel": "24 December 2026",
+    "audit": "Full report with BFC and Republic all-clear; no confirmed EU airspace entry."
   }
 }

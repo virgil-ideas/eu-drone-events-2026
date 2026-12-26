@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Segnalato l’ingresso di tre missili da crociera russi in Polonia il 20 novembre",
+    "description": "La Polonia ha confermato tre ingressi nello spazio aereo e tre cadute. I procuratori hanno identificato preliminarmente detriti di missili da crociera russi in tutti e tre i siti.",
+    "summary": [
+      "Il 20 novembre la Polonia ha confermato che tre oggetti sono entrati nel suo spazio aereo e sono caduti vicino a Mołodycz, Rudnik nad Sanem e Nowy Lipowiec.",
+      "Il 22 novembre i procuratori hanno identificato preliminarmente detriti di missili da crociera russi in tutti e tre i siti. Non sono stati segnalati feriti; sono stati segnalati un’esplosione e un incendio vicino a Nowy Lipowiec. I tre siti costituiscono un unico episodio mappato. L’intento non è stato accertato."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Egeo · Attività di UAV turchi segnalata il 20 novembre",
     "description": "Le autorità greche hanno segnalato tre UAV turchi e tre violazioni dello spazio aereo nazionale il 20 novembre. I distinti dati sulla FIR non sono conteggi di incidenti.",
@@ -2939,9 +2948,9 @@
       "Il 19 dicembre il presidente romeno ha attribuito gli attacchi alla Russia, citando traiettorie di volo non rese pubbliche nelle fonti consultate.",
       "Il responsabile rumeno per le emergenze ha riferito che, durante le operazioni di soccorso all’ORIS SOFI, la nave SAR APOLLO ha segnalato che un drone era caduto in mare ed era esploso nelle vicinanze. Non risulta segnalato alcun impatto sulla SAR APOLLO. Il luogo esatto non è noto.",
       "L’Amministrazione fluviale del Basso Danubio ha riferito che il suo rimorchiatore SULINA 2 ha preso a bordo tutti e 13 i superstiti. Uno è stato trasferito sulla SAR APOLLO per ricevere cure mediche; gli altri 12 sono rientrati sul rimorchiatore.",
-      "L'associazione degli armatori turchi ha successivamente riferito la morte del comandante Koray Öztürk. La data, il luogo e le circostanze del recupero della salma restano non verificati."
+      "L'associazione degli armatori turchi ha successivamente riferito la morte del comandante Koray Öztürk. La data, il luogo e le circostanze del recupero della salma restano non verificati. DHA ha riferito della sua sepoltura a Ordu il 25 dicembre."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Un funzionario romeno riferisce di attacchi con droni contro altre due navi presso Sulina",
@@ -3027,9 +3036,10 @@
     "description": "Il 23 dicembre la Finlandia ha confermato un ingresso nel suo spazio aereo e un abbattimento. Il 25 dicembre le autorità hanno valutato l’oggetto come molto probabilmente un missile da crociera russo.",
     "summary": [
       "Il 23 dicembre un oggetto aereo è entrato nello spazio aereo finlandese dalla Russia ed è stato abbattuto vicino a Pyhäjärvi. La polizia lo ha localizzato il 24 dicembre.",
-      "Il 25 dicembre la presidenza finlandese ha dichiarato che, secondo l’indagine, si trattava molto probabilmente di un missile da crociera russo e che al momento non vi erano elementi per ritenere che la Finlandia fosse stata deliberatamente presa di mira."
+      "Il 25 dicembre la presidenza finlandese ha dichiarato che, secondo l’indagine, si trattava molto probabilmente di un missile da crociera russo e che al momento non vi erano elementi per ritenere che la Finlandia fosse stata deliberatamente presa di mira.",
+      "Il 25 dicembre la polizia di Oulu ha confermato che l’oggetto era stato messo in sicurezza; l’area è rimasta isolata."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea riceve un RO-Alert dopo il rilevamento di un bersaglio aereo non identificato",
@@ -3057,5 +3067,23 @@
       "La stampa aveva precedentemente riportato 5 infrazioni della FIR; prevalgono i dati della fonte primaria. I dati giornalieri non rappresentano attacchi confermati in modo indipendente."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Un missile da crociera russo precipita vicino a Tarnawa-Kolonia, in Polonia",
+    "description": "La Polonia ha confermato che un missile da crociera russo ha fatto ingresso nel suo spazio aereo ed è precipitato vicino a Tarnawa-Kolonia il 30 luglio. L’intento rimane sconosciuto.",
+    "summary": [
+      "Il 30 luglio un missile da crociera russo è entrato nello spazio aereo polacco ed è precipitato vicino a Tarnawa-Kolonia, secondo il viceministro della Difesa. È esploso all’impatto.",
+      "Non sono stati segnalati feriti o danni materiali. Non sono stati accertati né un abbattimento da parte della Polonia né un attacco deliberatamente diretto contro la Polonia."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea riceve un RO-Alert la mattina di Natale dopo un contatto radar non identificato",
+    "description": "Il 25 dicembre sono stati segnalati due messaggi di allerta ricevuti a Tulcea. È stato segnalato un contatto radar; l’identificazione come drone e l’ingresso non sono confermati.",
+    "summary": [
+      "Il 25 dicembre il ministero della Difesa romeno ha segnalato un contatto radar non identificato vicino all’Isola dei Serpenti. L’ISU ha segnalato due messaggi RO-Alert nel nord di Tulcea.",
+      "L’allerta è terminata quella mattina. Non sono stati accertati un secondo evento scatenante distinto, l’identificazione come drone o un ingresso confermato nello spazio aereo romeno. Si tratta di un unico episodio di allerta selezionato."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

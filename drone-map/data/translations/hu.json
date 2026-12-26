@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "November 20-án három orosz cirkálórakéta lengyelországi behatolásáról számoltak be",
+    "description": "Lengyelország megerősítette a légtérbe történt három behatolást és a három becsapódást. Az ügyészség előzetesen mindhárom helyszínen orosz cirkálórakéták maradványait azonosította.",
+    "summary": [
+      "November 20-án Lengyelország megerősítette, hogy három objektum belépett a légterébe, és Mołodycz, Rudnik nad Sanem, valamint Nowy Lipowiec közelében zuhant le.",
+      "November 22-én az ügyészség előzetesen mindhárom helyszínen orosz cirkálórakéták maradványait azonosította. Sérülésekről nem érkezett jelentés; Nowy Lipowiec közelében robbanást és tüzet jelentettek. A három helyszín egyetlen térképezett eseményhez tartozik. A szándék nem tisztázott."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Égei-tenger · Jelentett török UAV-tevékenység november 20-án",
     "description": "A görög hatóságok november 20-ra három török UAV-t és három nemzeti légtérsértést jelentettek. A külön FIR-adatok nem incidensszámok.",
@@ -2939,9 +2948,9 @@
       "December 19-én Románia elnöke Oroszországnak tulajdonította a támadásokat, olyan repülési pályákra hivatkozva, amelyeket az áttekintett forrásokban nem hoztak nyilvánosságra.",
       "A román katasztrófavédelem vezetője szerint a SAR APOLLO mentőhajó arról számolt be, hogy az ORIS SOFI mentése közben egy drón a tengerbe zuhant és a közelben felrobbant. Nem érkezett jelentés arról, hogy a SAR APOLLO találatot kapott volna. A pontos helyszín nem ismert.",
       "Az Alsó-Duna Hajózási Igazgatósága közölte, hogy SULINA 2 nevű vontatója mind a 13 túlélőt a fedélzetére vette. Egyiküket orvosi ellátásra a SAR APOLLO fedélzetére vitték, a másik 12 a vontatóval tért vissza.",
-      "A török hajótulajdonosok szövetsége később Koray Öztürk kapitány haláláról számolt be. A holttest megtalálásának ideje, helye és körülményei továbbra sem igazoltak."
+      "A török hajótulajdonosok szövetsége később Koray Öztürk kapitány haláláról számolt be. A holttest megtalálásának ideje, helye és körülményei továbbra sem igazoltak. A DHA beszámolója szerint december 25-én Orduban temették el."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Román tisztviselő két további hajó elleni dróncsapásról számolt be Sulinánál",
@@ -3027,9 +3036,10 @@
     "description": "December 23-án Finnország megerősítette a légterébe történt belépést és a lelövést. December 25-én a hatóságok megállapítása szerint az objektum nagyon valószínűleg orosz cirkálórakéta volt.",
     "summary": [
       "December 23-án egy légi objektum Oroszország felől belépett a finn légtérbe, és Pyhäjärvi közelében lelőtték. A rendőrség december 24-én megtalálta.",
-      "December 25-én a finn elnöki hivatal közölte, hogy a vizsgálat szerint az objektum nagyon valószínűleg orosz cirkálórakéta volt, és jelenleg nincs alap azt feltételezni, hogy szándékosan Finnországot célozta."
+      "December 25-én a finn elnöki hivatal közölte, hogy a vizsgálat szerint az objektum nagyon valószínűleg orosz cirkálórakéta volt, és jelenleg nincs alap azt feltételezni, hogy szándékosan Finnországot célozta.",
+      "December 25-én az oului rendőrség megerősítette, hogy az objektumot biztonságossá tették; a terület továbbra is le volt zárva."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea RO-Alert figyelmeztetést kapott egy azonosítatlan légi cél észlelése után",
@@ -3057,5 +3067,23 @@
       "Korábbi sajtóbeszámolók 5 FIR-szabálysértést közöltek; az elsődleges táblázat élvez elsőbbséget. A napi adatok nem függetlenül megerősített támadások."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Orosz cirkálórakéta zuhant le a lengyel Tarnawa-Kolonia közelében",
+    "description": "Lengyelország megerősítette, hogy július 30-án egy orosz cirkálórakéta belépett a légterébe, és Tarnawa-Kolonia közelében lezuhant. A szándék ismeretlen.",
+    "summary": [
+      "Július 30-án egy orosz cirkálórakéta belépett a lengyel légtérbe, és Tarnawa-Kolonia közelében lezuhant a védelmi miniszterhelyettes szerint. Becsapódáskor felrobbant.",
+      "Sérülésekről vagy anyagi kárról nem érkezett jelentés. Nem állapították meg, hogy Lengyelország lőtte volna le, vagy hogy Lengyelország szándékos célpont lett volna."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea karácsony reggelén RO-Alert üzenetet kapott azonosítatlan radarkontaktus után",
+    "description": "December 25-én két jelentett figyelmeztető üzenet érkezett Tulceába. Egy radarkontaktust jelentettek; a drónazonosság és a belépés nem megerősített.",
+    "summary": [
+      "December 25-én a román védelmi minisztérium egy azonosítatlan radarkontaktusról számolt be a Kígyó-sziget közelében. Az ISU két RO-Alert üzenetről számolt be Tulcea északi részén.",
+      "A riasztás aznap reggel véget ért. Nem állapítottak meg külön második kiváltó eseményt, drónazonosítást vagy megerősített belépést a román légtérbe. Ez egyetlen kiválasztott figyelmeztetési esemény."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }

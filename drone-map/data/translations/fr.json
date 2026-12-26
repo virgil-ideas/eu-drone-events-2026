@@ -2246,6 +2246,15 @@
     ],
     "basis": "9348fe0fa7d38f26"
   },
+  "N185": {
+    "headline": "Trois missiles de croisière russes signalés dans l’espace aérien polonais le 20 novembre",
+    "description": "La Pologne a confirmé trois entrées dans son espace aérien et trois chutes. Le parquet a identifié à titre préliminaire des débris de missiles de croisière russes sur les trois sites.",
+    "summary": [
+      "Le 20 novembre, la Pologne a confirmé l’entrée de trois objets dans son espace aérien et leur chute près de Mołodycz, Rudnik nad Sanem et Nowy Lipowiec.",
+      "Le 22 novembre, le parquet a identifié à titre préliminaire des débris de missiles de croisière russes sur les trois sites. Aucun blessé n’a été signalé ; une explosion et un incendie ont été signalés près de Nowy Lipowiec. Les trois sites constituent un seul épisode cartographié. L’intention reste indéterminée."
+    ],
+    "basis": "22dec6a8a8d1e056"
+  },
   "N186": {
     "headline": "Mer Égée · Activité d’UAV turcs signalée le 20 novembre",
     "description": "Les autorités grecques ont signalé trois UAV turcs et trois violations de l’espace aérien national le 20 novembre. Les chiffres distincts relatifs à la FIR ne sont pas des décomptes d’incidents.",
@@ -2939,9 +2948,9 @@
       "Le 19 décembre, le président roumain a attribué les frappes à la Russie, en citant des trajectoires de vol non rendues publiques dans les sources consultées.",
       "Selon le responsable roumain des situations d’urgence, le navire de sauvetage SAR APOLLO a signalé qu’un drone était tombé en mer et avait explosé à proximité pendant l’opération de sauvetage de l’ORIS SOFI. Aucun impact sur le SAR APOLLO n’a été signalé. Le lieu exact est inconnu.",
       "L’Administration fluviale du Bas-Danube a indiqué que son remorqueur SULINA 2 avait recueilli les 13 survivants. L’un a été transféré sur le SAR APOLLO pour recevoir des soins ; les 12 autres sont revenus à bord du remorqueur.",
-      "L'association turque des armateurs a ensuite annoncé le décès du capitaine Koray Öztürk. La date, le lieu et les circonstances de la récupération du corps restent non vérifiés."
+      "L'association turque des armateurs a ensuite annoncé le décès du capitaine Koray Öztürk. La date, le lieu et les circonstances de la récupération du corps restent non vérifiés. DHA a rapporté son inhumation à Ordu le 25 décembre."
     ],
-    "basis": "7047042caa03f48e"
+    "basis": "ce13a69eca1e1791"
   },
   "N268": {
     "headline": "Un responsable roumain signale des frappes de drones contre deux autres navires près de Sulina",
@@ -3027,9 +3036,10 @@
     "description": "Le 23 décembre, la Finlande a confirmé une entrée dans son espace aérien et un abattage. Le 25 décembre, les autorités ont estimé que l’objet était très probablement un missile de croisière russe.",
     "summary": [
       "Le 23 décembre, un objet aérien est entré dans l’espace aérien finlandais depuis la Russie et a été abattu près de Pyhäjärvi. La police l’a localisé le 24 décembre.",
-      "Le 25 décembre, la présidence finlandaise a indiqué que, selon l’enquête, il s’agissait très probablement d’un missile de croisière russe et que rien ne permettait à ce stade de supposer que la Finlande avait été délibérément visée."
+      "Le 25 décembre, la présidence finlandaise a indiqué que, selon l’enquête, il s’agissait très probablement d’un missile de croisière russe et que rien ne permettait à ce stade de supposer que la Finlande avait été délibérément visée.",
+      "Le 25 décembre, la police d’Oulu a confirmé que l’objet avait été sécurisé ; la zone restait bouclée."
     ],
-    "basis": "ef3cdad57be6f99e"
+    "basis": "886f2d365f00a294"
   },
   "N278": {
     "headline": "Tulcea reçoit une alerte RO-Alert après la détection d’une cible aérienne non identifiée",
@@ -3057,5 +3067,23 @@
       "Les précédents articles de presse faisaient état de 5 infractions FIR ; le tableau primaire prévaut. Les chiffres journaliers ne sont pas des attaques confirmées de manière indépendante."
     ],
     "basis": "494f98434725b237"
+  },
+  "N281": {
+    "headline": "Un missile de croisière russe s’écrase près de Tarnawa-Kolonia en Pologne",
+    "description": "La Pologne a confirmé qu’un missile de croisière russe est entré dans son espace aérien et s’est écrasé près de Tarnawa-Kolonia le 30 juillet. L’intention reste inconnue.",
+    "summary": [
+      "Le 30 juillet, un missile de croisière russe est entré dans l’espace aérien polonais et s’est écrasé près de Tarnawa-Kolonia, selon le vice-ministre de la Défense. Il a explosé à l’impact.",
+      "Aucun blessé ni dégât matériel n’a été signalé. Rien n’établit un abattage par la Pologne ni un ciblage délibéré du pays."
+    ],
+    "basis": "4119fdbe269a4595"
+  },
+  "N282": {
+    "headline": "Tulcea reçoit une RO-Alert le matin de Noël après un contact radar non identifié",
+    "description": "Le 25 décembre, deux messages d’alerte ont été signalés à Tulcea. Un contact radar a été signalé ; l’identification comme drone et l’entrée restent non confirmées.",
+    "summary": [
+      "Le 25 décembre, le ministère roumain de la Défense a signalé un contact radar non identifié près de l’île des Serpents. L’ISU a signalé deux messages RO-Alert dans le nord de Tulcea.",
+      "L’alerte a pris fin ce matin-là. Aucun deuxième déclencheur distinct, aucune identification comme drone ni aucune entrée confirmée dans l’espace aérien roumain n’ont été établis. Il s’agit d’un seul épisode d’alerte sélectionné."
+    ],
+    "basis": "e6c65581022d71b6"
   }
 }
