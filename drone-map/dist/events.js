@@ -14013,16 +14013,16 @@ window.DRONE_DATA = {
     },
     {
       "id": "N254",
-      "title": "Romania · RO-Alerts after two unidentified aerial objects",
+      "title": "Romania · two balloon-like objects enter airspace",
       "recordClass": "event",
-      "recordType": "civil_protection_air_alert",
+      "recordType": "reported_balloon_incursion",
       "startDate": "2026-12-15",
       "dateLabel": "15 December 2026",
       "dateBasis": "The episode began on 15 December in Romanian local time and continued after midnight. The 22:09 EET Suceava warning is not the time of airspace entry.",
       "countries": "Romania",
       "location": "Cujmir area, Mehedinți County, for the confirmed shoot-down; authorities issued warnings in several counties.",
-      "status": "Confirmed Romanian airspace incident and civil-protection alerts; neither object confirmed as a drone",
-      "categories": "Civil-protection alerts; airspace entry by two objects; one balloon-like object shot down",
+      "status": "Confirmed Romanian airspace entry by two balloon-like objects; one shot down",
+      "categories": "Balloon-like object incursions; public warnings; one confirmed shoot-down",
       "category": "shotdown",
       "stages": [
         "shotdown",
@@ -14038,18 +14038,18 @@ window.DRONE_DATA = {
         }
       ],
       "positionNote": "Approximate locality reference near the reported shoot-down; not a precise interception point, debris location or flight path.",
-      "vehicle": "Pilots identified the first object as a high-altitude balloon-like device. The ministry described the second object as similar. Neither was confirmed as a drone and their purpose was not established.",
-      "attribution": "Origin, operator, intended target and intent not established. Initial detection in Ukrainian airspace does not establish origin.",
+      "vehicle": "Pilots identified the first object as a high-altitude aerostatic device; the ministry described the second as similar. Active guidance and exact type are unconfirmed.",
+      "attribution": "Belarusian launch origin alleged by unnamed defence-ministry sources in Adevărul (21 December). The defence minister declined to confirm or deny Belarusian or Polish origin on 16 December. Operator, payload, purpose and intent remain unknown.",
       "route": "No independently established flight path. MApN first reported the initial object in Ukrainian airspace and subsequently reported monitoring it over Romania. The ministry confirmed a second object entered Romanian airspace.",
       "circumstances": "Romania’s defence ministry confirmed that two aerial objects entered national airspace. Its chronology names 14 counties in 13 warning entries, with some warnings limited to parts of counties. That is not a count of separate broadcasts or phones reached.",
       "payload": "Unknown.",
       "impact": "Civil-protection warnings were issued. Residents near a fragment found in Braniștea on 16 December were evacuated as a precaution and later allowed to return, according to the Mehedinți prefect’s account as reported by local media. No damage or injury was established in the sources reviewed. ISU Prahova spokesperson Andreea Ursachi told Euronews România the bangs in and around Ploiești prompted more than 70 calls to 112; crews checked the area, including refineries, and found no emergency.",
       "response": "The defence ministry said Romanian forces shot down the first object near Cujmir, Mehedinți, on 15 December. The second object disappeared from radar east of Caracal early on 16 December. Reconnaissance was ordered. The 00:34 EET all-clear applied to Brașov, Mureș and Harghita only. The ministry attributed the bangs in Ploiești to Romanian aircraft, not an impact. On 16 December defence specialists recovered a fragment from Romania’s interception in Braniștea, according to the prefect’s account reported by Restart News. On 25 December authorities reported two fragments discovered at Goanța cemetery in Braniștea commune, possibly linked to the earlier interception. Local reporting said they were removed and danger was ruled out.",
-      "uncertainty": "The RO-Alerts establish a public warning, not object identity. No confirmed drone, hostile intent or attribution. The Braniștea fragment was attributed to the Romanian interception, not identified as part of either aerial object. The second object’s fate remains unknown. The later Goanța fragments were reported as likely domestic interceptor debris; specialist identification was pending. No additional foreign object or controlled balloon flight established.",
-      "deduplication": "One linked civil-protection alert sequence with two reported objects. Do not count as two mapped events or two drone incursions.",
+      "uncertainty": "RO-Alerts establish a public warning; primary ministry reporting confirms the airspace entries and one shoot-down. The exact balloon types, launch origin, payload, guidance and purposes are not established. No confirmed hostile intent. The Braniștea and later Goanța fragments were reported as possible domestic interceptor debris, not established as parts of either balloon. The second object’s fate remains unknown.",
+      "deduplication": "One linked airspace episode involving two objects; no second mapped record or separate debris incident.",
       "provenance": "Romanian defence ministry after-action release No. 413, published 16 December, supersedes earlier reporting on the first object’s outcome. Regional all-clear reported by AGERPRES citing ISU Brașov.",
-      "classificationNote": "Purple marks the confirmed shoot-down of one balloon-like object. The RO-Alerts and both objects remain one linked airspace episode. This is not a confirmed drone incursion, drone shoot-down or attack.",
-      "sourceReferences": "[U587][U587]; [U588][U588]; [U589][U589]; [U590][U590]; [U578][U578]; [U579][U579]; [U582][U582]; [U583][U583]; [U598][U598]; [U599][U599]; [U667][U667]; [U668][U668]; [U669][U669]",
+      "classificationNote": "Qualifies under the register’s inclusion of cross-border balloons, irrespective of active guidance. Purple marks one confirmed shoot-down, not hostile attribution or proof of a military attack.",
+      "sourceReferences": "[U587][U587]; [U588][U588]; [U589][U589]; [U590][U590]; [U578][U578]; [U579][U579]; [U582][U582]; [U583][U583]; [U598][U598]; [U599][U599]; [U667][U667]; [U668][U668]; [U669][U669]; [U672][U672]; [U673][U673]",
       "sources": [
         "U587",
         "U588",
@@ -14063,7 +14063,9 @@ window.DRONE_DATA = {
         "U599",
         "U667",
         "U668",
-        "U669"
+        "U669",
+        "U672",
+        "U673"
       ],
       "page": "events/2026-12-15-ro-alert-unidentified-aerial-objects-romania/"
     },
@@ -14499,6 +14501,51 @@ window.DRONE_DATA = {
         "U573"
       ],
       "page": "events/2026-12-19-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N283",
+      "title": "Kaunas Airport · cross-border smuggling balloons",
+      "recordClass": "event",
+      "recordType": "cross_border_balloon_smuggling",
+      "startDate": "2026-12-19",
+      "dateLabel": "19 December 2026",
+      "dateBasis": "VST statement dated 19 December describes the incident that night, in Lithuanian local time.",
+      "countries": "Lithuania",
+      "location": "Kaunas Airport area; Lithuanian land",
+      "status": "Officially reported smuggling-balloon incident with Belarusian origin attributed by Lithuanian crisis-management chief",
+      "categories": "Cross-border balloon entry; cargo recovery; reported aircraft contact",
+      "category": "recovery",
+      "stages": [
+        "recovery",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 54.96,
+          "lng": 24.08,
+          "precision": "locality",
+          "label": "Kaunas Airport area"
+        }
+      ],
+      "positionNote": "Rounded airport reference, not exact aircraft or cargo location.",
+      "vehicle": "Two balloons carrying cigarette cargo; precise construction and active guidance not established.",
+      "attribution": "Vilmantas Vitkauskas, head of Lithuania’s National Crisis Management Centre, attributed the balloons to Belarus. Smuggling linked to recovered cargo; specific operators and state or military involvement not established.",
+      "route": "Reported cross-border origin; no independently established route.",
+      "circumstances": "Lithuanian Public Security Service officers reported that cargo carried by two balloons came into contact with a parked passenger aircraft. Ryanair said contact was unclear and inspection found no evidence of impact or damage.",
+      "payload": "About 3,000 packs of cigarettes; authorities reported no explosives or other dangerous material found in the recovered cargo.",
+      "impact": "No aircraft damage established. Reuters quotes the crisis-management chief saying another aircraft was told to delay landing; the initial VST statement said flights were not stopped.",
+      "response": "Authorities secured the area, inspected and seized cargo; the aircraft was inspected and cleared for flight.",
+      "uncertainty": "Contact reported by officers but disputed as unconfirmed by Ryanair. Exact route, individual operators, active guidance and any state involvement unknown. No military attack established.",
+      "deduplication": "One airport occurrence involving two balloons. VSAT’s separate six shipments on 19 December explicitly exclude the airport cargo; those remain non-additive context until individual occurrences can be sourced.",
+      "provenance": "Original VST statement and updated Reuters reporting read 26 December; newly in scope under the expanded balloon inclusion rule.",
+      "classificationNote": "Recovery and flight in a criminal smuggling case. No damaging strike or confirmed military attack. One site marker, not two.",
+      "sourceReferences": "[U674][U674]; [U675][U675]; [U621][U621]",
+      "sources": [
+        "U674",
+        "U675",
+        "U621"
+      ],
+      "page": "events/2026-12-19-kaunas-airport-smuggling-balloons-lithuania/"
     },
     {
       "id": "N275",
@@ -15190,6 +15237,20 @@ window.DRONE_DATA = {
         "U653",
         "U670",
         "U671"
+      ]
+    },
+    {
+      "id": "NA015",
+      "dateLabel": "19–20 December 2026; year-to-date snapshot",
+      "countries": "Lithuania; Poland (aggregate only)",
+      "status": "Non-additive VSAT balloon-smuggling context",
+      "vehicle": "VSAT reported 6 separate balloon cargo seizures in Lithuania on 19 December, excluding the Kaunas Airport cargo; 213 balloon cargo seizures in 2026 to date, 635 in 2025 and 226 in 2024. VSAT also reported 226 such cargo seizures in Poland in 2026 to date.",
+      "attribution": "Lithuanian State Border Guard Service, cigarette cargo transported from Belarus. No military involvement or active guidance established.",
+      "uncertainty": "Cargo seizures are not necessarily unique aircraft, distinct crossings or military incidents. The six cases lack individually specified places in the release. Poland tally is a separate aggregate.",
+      "deduplication": "Do not sum aggregate counts into mapped totals. Kaunas is N283, explicitly separate from the six shipments; the 79 smuggling drones series NA011 is retained separately.",
+      "sourceReferences": "[U621][U621]",
+      "sources": [
+        "U621"
       ]
     }
   ],
@@ -21005,7 +21066,7 @@ window.DRONE_DATA = {
       "title": "20 December release updates cumulative drone-smuggling totals",
       "url": "https://vsat.lrv.lt/lt/naujienos/sestadieni-perimti-6-is-baltarusijos-balionais-skraidinti-tukstantiniai-kontrabandos-kroviniai-maV/",
       "dateLabel": "20 December 2026",
-      "audit": "Release principally covers balloon cargo. It separately reports 79 smuggling drones brought down in 2026 to date, 59 in 2025 and 54 in 2024. Cumulative totals do not identify additional dated individual incidents."
+      "audit": "Release principally covers balloon cargo. It separately reports 79 smuggling drones brought down in 2026 to date, 59 in 2025 and 54 in 2024. Cumulative totals do not identify additional dated individual incidents. VSAT separately reports 213 balloon cargo seizures in 2026 to date, including six non-Kaunas shipments on 19 December, and 635 in 2025, 226 in 2024. The airport shipment is explicitly excluded from the six. The release gives no individual locations for the six."
     },
     "U622": {
       "id": "U622",
@@ -21406,6 +21467,38 @@ window.DRONE_DATA = {
       "url": "https://knews.kathimerini.com.cy/en/news/air-raid-alert-at-akrotiri-lifted-after-unidentified-object-detected-video",
       "dateLabel": "24 December 2026",
       "audit": "Full report with BFC and Republic all-clear; no confirmed EU airspace entry."
+    },
+    "U672": {
+      "id": "U672",
+      "publisher": "Adevărul",
+      "title": "Ministry sources allege Belarusian origin of two Romanian balloons",
+      "url": "https://adevarul.ro/stiri-interne/evenimente/cele-doua-baloane-care-au-intrat-in-spatiul-aerian-2580892.html",
+      "dateLabel": "2026-12-21",
+      "audit": "21 December account cites unnamed defence ministry sources; alleged Belarusian launch origin, type and surveillance purpose unresolved. Not a named official confirmation."
+    },
+    "U673": {
+      "id": "U673",
+      "publisher": "AGERPRES",
+      "title": "Defence minister confirms first balloon shot down, declines to confirm origin",
+      "url": "https://agerpres.ro/politic/2026/12/16/radu-oprea-spune-ca-unul-dintre-baloanele-care-au-intrat-in-spatiul-national-a-fost-doborat--1622988",
+      "dateLabel": "2026-12-16",
+      "audit": "Named minister confirms shoot-down and explicitly neither confirms nor denies Polish or Belarusian origin."
+    },
+    "U674": {
+      "id": "U674",
+      "publisher": "Lithuanian Public Security Service (VST)",
+      "title": "Public Security Service responds to Kaunas Airport balloon cargo incident",
+      "url": "https://vstarnyba.lrv.lt/lt/naujienos/viesojo-saugumo-tarnybos-pareigunai-reagavo-i-incidenta-kauno-oro-uoste-9CW/",
+      "dateLabel": "2026-12-19",
+      "audit": "Original authority statement: officers reported cargo carried by two balloons contacting a parked passenger aircraft; about 3,000 packs of cigarettes, no damage or dangerous materials found."
+    },
+    "U675": {
+      "id": "U675",
+      "publisher": "Reuters via AOL",
+      "title": "Kaunas Airport smuggling balloons; government and airline accounts",
+      "url": "https://www.aol.com/articles/cigarette-smuggling-balloons-strike-parked-110136000.html",
+      "dateLabel": "2026-12-19",
+      "audit": "Updated Reuters report quotes the national crisis management chief on Belarusian origin and delayed landing; Ryanair said contact was unclear and inspection found no impact or damage."
     }
   },
   "sourceGroups": {

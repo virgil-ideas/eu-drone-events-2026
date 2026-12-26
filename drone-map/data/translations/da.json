@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumænien udsendte RO-Alert efter to uidentificerede luftobjekter",
-    "description": "Rumæniens forsvarsministerium oplyser, at den ene ballonlignende genstand blev skudt ned, og at den anden forsvandt fra radaren. Ingen af dem er bekræftet som en drone.",
+    "headline": "To ballonlignende objekter trænger ind i rumænsk luftrum; ét skudt ned",
+    "description": "Den 15. december bekræftede Rumænien to indtrængninger i luftrummet af ballonlignende objekter og én nedskydning. Hviderussisk oprindelse er påstået; operatør, last, aktiv styring og formål er ubekræftede.",
     "summary": [
-      "Rumæniens forsvarsministerium oplyser, at den ene ballonlignende genstand blev skudt ned, og at den anden forsvandt fra radaren. Ingen af dem er bekræftet som en drone."
+      "Den 15. december bekræftede Rumænien to indtrængninger i luftrummet af ballonlignende objekter og én nedskydning. Hviderussisk oprindelse er påstået; operatør, last, aktiv styring og formål er ubekræftede."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Det Ægæiske Hav · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Advarslen ophørte samme morgen. En særskilt anden udløsende årsag, droneidentifikation eller bekræftet indtrængning i rumænsk luftrum er ikke fastslået. Dette er én udvalgt advarselshændelse."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Smuglerballoner når Kaunas lufthavn",
+    "description": "Den 19. december tilskrev litauiske myndigheder to cigaretbærende balloner i Kaunas lufthavn Hviderusland. Kontakt med et fly er omstridt; ingen skade, aktiv styring eller militær medvirken er påvist.",
+    "summary": [
+      "Den 19. december tilskrev litauiske myndigheder to cigaretbærende balloner i Kaunas lufthavn Hviderusland. Kontakt med et fly er omstridt; ingen skade, aktiv styring eller militær medvirken er påvist."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

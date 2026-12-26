@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "D’eisigh an Rómáin rabhaidh RO-Alert tar éis dhá réad aeir neamhaitheanta a bhrath",
-    "description": "Deir Aireacht Cosanta na Rómáine gur lámhachadh anuas réad a bhí cosúil le balún agus gur imigh an dara réad den radar. Níor deimhníodh gur drón a bhí i gceachtar acu.",
+    "headline": "Dhá réad cosúil le balúin isteach in aerspás na Rómáine; scaoileadh ceann amháin anuas",
+    "description": "Ar an 15 Nollaig, dheimhnigh an Rómáin dhá iontráil in aerspás ag réada cosúil le balúin agus scaoileadh ceann amháin anuas. Líomhnaítear gur ón mBealarúis a tháinig siad; níl an t-oibreoir, an pálasta, an treorú gníomhach ná an cuspóir deimhnithe.",
     "summary": [
-      "Deir Aireacht Cosanta na Rómáine gur lámhachadh anuas réad a bhí cosúil le balún agus gur imigh an dara réad den radar. Níor deimhníodh gur drón a bhí i gceachtar acu."
+      "Ar an 15 Nollaig, dheimhnigh an Rómáin dhá iontráil in aerspás ag réada cosúil le balúin agus scaoileadh ceann amháin anuas. Líomhnaítear gur ón mBealarúis a tháinig siad; níl an t-oibreoir, an pálasta, an treorú gníomhach ná an cuspóir deimhnithe."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "An Mhuir Aeigéach · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Tháinig deireadh leis an bhfoláireamh an mhaidin sin. Níor suíodh dara cúis ar leith don fholáireamh, aitheantas dróin ná iontráil dheimhnithe in aerspás na Rómáine. Is teagmhas rabhaidh roghnaithe amháin é seo."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Balúin smuigléireachta sroichte ag aerfort Kaunas",
+    "description": "Ar an 19 Nollaig, chuir údaráis na Liotuáine dhá bhalún a bhí ag iompar toitíní in aerfort Kaunas i leith na Bealarúise. Tá teagmháil le haerárthach faoi dhíospóid; níor bunaíodh damáiste, treorú gníomhach ná rannpháirtíocht mhíleata.",
+    "summary": [
+      "Ar an 19 Nollaig, chuir údaráis na Liotuáine dhá bhalún a bhí ag iompar toitíní in aerfort Kaunas i leith na Bealarúise. Tá teagmháil le haerárthach faoi dhíospóid; níor bunaíodh damáiste, treorú gníomhach ná rannpháirtíocht mhíleata."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

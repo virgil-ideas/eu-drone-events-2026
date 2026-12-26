@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Roemenië gaf RO-Alerts uit na waarneming van twee ongeïdentificeerde objecten in de lucht",
-    "description": "Volgens het Roemeense ministerie van Defensie is een ballonachtig object neergeschoten en verdween het tweede van de radar. Van geen van beide is bevestigd dat het een drone was.",
+    "headline": "Twee ballonachtige objecten dringen Roemeens luchtruim binnen; één neergeschoten",
+    "description": "Op 15 december bevestigde Roemenië twee binnendringingen van ballonachtige objecten en één neerschieting. Een Belarussische herkomst wordt beweerd; operator, lading, actieve besturing en doel zijn onbevestigd.",
     "summary": [
-      "Volgens het Roemeense ministerie van Defensie is een ballonachtig object neergeschoten en verdween het tweede van de radar. Van geen van beide is bevestigd dat het een drone was."
+      "Op 15 december bevestigde Roemenië twee binnendringingen van ballonachtige objecten en één neerschieting. Een Belarussische herkomst wordt beweerd; operator, lading, actieve besturing en doel zijn onbevestigd."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egeïsche Zee · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Het alarm eindigde die ochtend. Een afzonderlijke tweede aanleiding, drone-identificatie of bevestigde binnendringing van het Roemeense luchtruim is niet vastgesteld. Dit is één geselecteerde waarschuwingsepisode."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Smokkelballonnen bereiken de luchthaven van Kaunas",
+    "description": "Op 19 december schreven Litouwse autoriteiten twee sigarettendragende ballonnen op de luchthaven van Kaunas toe aan Belarus. Contact met een vliegtuig is betwist; schade, actieve besturing of militaire betrokkenheid zijn niet vastgesteld.",
+    "summary": [
+      "Op 19 december schreven Litouwse autoriteiten twee sigarettendragende ballonnen op de luchthaven van Kaunas toe aan Belarus. Contact met een vliegtuig is betwist; schade, actieve besturing of militaire betrokkenheid zijn niet vastgesteld."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

@@ -23,7 +23,7 @@
   'register.eyebrow': 'NOTIKUMU REĢISTRS',
   'register.headline1': 'Gads gaisā.',
   'register.headline2': 'Un piekrastē.',
-  'register.intro': 'No ārvalstīm ES valstīs nonākušie droni: ielidojumi, notriekšana, avārijas un atlūzas, arī tie, kuru operators nav zināms. Parastie dronu novērojumi, piemēram, vairums traucējumu lidostās, nav iekļauti.',
+  'register.intro': 'No ārvalstīm ES valstīs nonākušie droni: ielidojumi, notriekšana, avārijas un atlūzas, arī tie, kuru operators nav zināms. Parastie dronu novērojumi, piemēram, vairums traucējumu lidostās, nav iekļauti. Reģistrā iekļautas arī mūsdienu spārnotās raķetes un pārrobežu baloni, tostarp kontrabandas baloni.',
   'stats.records': 'ieraksti',
   'stats.countries': 'ES valstis',
   'stats.cutoff': 'datu aptveres beigas',

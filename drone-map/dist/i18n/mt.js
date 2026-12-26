@@ -22,7 +22,7 @@
   'register.eyebrow': 'IR-REĠISTRU TAL-AVVENIMENTI',
   'register.headline1': 'Sena fl-arja.',
   'register.headline2': 'U tul il-kosta.',
-  'register.intro': 'Drones li waslu f’pajjiżi tal-UE minn barra: inkursjonijiet, twaqqigħ, waqgħat u fdalijiet, inklużi dawk b’operatur mhux magħruf. L-osservazzjonijiet ordinarji ta’ drones, bħall-biċċa l-kbira tat-tfixkil fl-ajruporti, mhumiex inklużi.',
+  'register.intro': 'Drones li waslu f’pajjiżi tal-UE minn barra: inkursjonijiet, twaqqigħ, waqgħat u fdalijiet, inklużi dawk b’operatur mhux magħruf. L-osservazzjonijiet ordinarji ta’ drones, bħall-biċċa l-kbira tat-tfixkil fl-ajruporti, mhumiex inklużi. Ir-reġistru jinkludi wkoll missili tal-kruċiera moderni u blalen transfruntiera, inklużi dawk tal-kuntrabandu.',
   'stats.records': 'rekords',
   'stats.countries': 'pajjiżi tal-UE',
   'stats.cutoff': 'tmiem il-kopertura',

@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "La Romania ha emesso avvisi RO-Alert dopo il rilevamento di due oggetti aerei non identificati",
-    "description": "Il ministero della Difesa romeno riferisce che un oggetto simile a un pallone è stato abbattuto e il secondo è scomparso dai radar. Nessuno dei due è stato confermato come drone.",
+    "headline": "Due oggetti simili a palloni entrano nello spazio aereo romeno; uno abbattuto",
+    "description": "Il 15 dicembre la Romania ha confermato due incursioni aeree di oggetti simili a palloni e un abbattimento. Si ipotizza un’origine bielorussa; operatore, carico, guida attiva e scopo non sono confermati.",
     "summary": [
-      "Il ministero della Difesa romeno riferisce che un oggetto simile a un pallone è stato abbattuto e il secondo è scomparso dai radar. Nessuno dei due è stato confermato come drone."
+      "Il 15 dicembre la Romania ha confermato due incursioni aeree di oggetti simili a palloni e un abbattimento. Si ipotizza un’origine bielorussa; operatore, carico, guida attiva e scopo non sono confermati."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egeo · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "L’allerta è terminata quella mattina. Non sono stati accertati un secondo evento scatenante distinto, l’identificazione come drone o un ingresso confermato nello spazio aereo romeno. Si tratta di un unico episodio di allerta selezionato."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Palloni di contrabbando raggiungono l’aeroporto di Kaunas",
+    "description": "Il 19 dicembre le autorità lituane hanno attribuito alla Bielorussia due palloni con sigarette all’aeroporto di Kaunas. Il contatto con un aereo è contestato; non sono accertati danni, guida attiva o coinvolgimento militare.",
+    "summary": [
+      "Il 19 dicembre le autorità lituane hanno attribuito alla Bielorussia due palloni con sigarette all’aeroporto di Kaunas. Il contatto con un aereo è contestato; non sono accertati danni, guida attiva o coinvolgimento militare."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

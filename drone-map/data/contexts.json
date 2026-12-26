@@ -336,5 +336,19 @@
       "U671"
     ],
     "reviewedOn": "2026-12-26"
+  },
+  {
+    "id": "NA015",
+    "dateLabel": "19–20 December 2026; year-to-date snapshot",
+    "countries": "Lithuania; Poland (aggregate only)",
+    "status": "Non-additive VSAT balloon-smuggling context",
+    "vehicle": "VSAT reported 6 separate balloon cargo seizures in Lithuania on 19 December, excluding the Kaunas Airport cargo; 213 balloon cargo seizures in 2026 to date, 635 in 2025 and 226 in 2024. VSAT also reported 226 such cargo seizures in Poland in 2026 to date.",
+    "attribution": "Lithuanian State Border Guard Service, cigarette cargo transported from Belarus. No military involvement or active guidance established.",
+    "uncertainty": "Cargo seizures are not necessarily unique aircraft, distinct crossings or military incidents. The six cases lack individually specified places in the release. Poland tally is a separate aggregate.",
+    "deduplication": "Do not sum aggregate counts into mapped totals. Kaunas is N283, explicitly separate from the six shipments; the 79 smuggling drones series NA011 is retained separately.",
+    "sources": [
+      "U621"
+    ],
+    "reviewedOn": "2026-12-26"
   }
 ]

@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumeenia andis kahe tuvastamata õhuobjekti tõttu RO-Alerti hoiatused",
-    "description": "Rumeenia kaitseministeeriumi teatel tulistati üks õhupalli meenutav objekt alla ja teine kadus radarilt. Kummagi puhul ei kinnitatud, et tegu oli drooniga.",
+    "headline": "Kaks õhupallitaolist objekti sisenesid Rumeenia õhuruumi; üks tulistati alla",
+    "description": "15. detsembril kinnitas Rumeenia kahe õhupallitaolise objekti sisenemist õhuruumi ja ühe allatulistamist. Väidetakse Valgevene päritolu; operaator, last, aktiivne juhtimine ja eesmärk pole kinnitatud.",
     "summary": [
-      "Rumeenia kaitseministeeriumi teatel tulistati üks õhupalli meenutav objekt alla ja teine kadus radarilt. Kummagi puhul ei kinnitatud, et tegu oli drooniga."
+      "15. detsembril kinnitas Rumeenia kahe õhupallitaolise objekti sisenemist õhuruumi ja ühe allatulistamist. Väidetakse Valgevene päritolu; operaator, last, aktiivne juhtimine ja eesmärk pole kinnitatud."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egeuse meri · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Hoiatus lõppes samal hommikul. Eraldi teist käivitavat sündmust, drooni tuvastamist ega kinnitatud sisenemist Rumeenia õhuruumi ei tuvastatud. See on üks valitud hoiatusjuhtum."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Salakaubaveo õhupallid jõudsid Kaunase lennujaama",
+    "description": "19. detsembril seostasid Leedu ametivõimud Kaunase lennujaamas kaks sigarette kandnud õhupalli Valgevenega. Kokkupuude lennukiga on vaidlustatud; kahjustusi, aktiivset juhtimist ega sõjalist osalust pole tuvastatud.",
+    "summary": [
+      "19. detsembril seostasid Leedu ametivõimud Kaunase lennujaamas kaks sigarette kandnud õhupalli Valgevenega. Kokkupuude lennukiga on vaidlustatud; kahjustusi, aktiivset juhtimist ega sõjalist osalust pole tuvastatud."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

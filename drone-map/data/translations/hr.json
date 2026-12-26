@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumunjska je izdala upozorenja RO-Alert nakon otkrivanja dvaju neidentificiranih zračnih objekata",
-    "description": "Rumunjsko ministarstvo obrane navodi da je jedan objekt nalik balonu oboren, a drugi je nestao s radara. Nije potvrđeno da je ijedan bio dron.",
+    "headline": "Dva objekta nalik balonima ušla u rumunjski zračni prostor; jedan oboren",
+    "description": "Rumunjska je 15. prosinca potvrdila dva ulaska objekata nalik balonima u zračni prostor i jedno obaranje. Navodi se bjelorusko podrijetlo; operater, teret, aktivno navođenje i svrha nisu potvrđeni.",
     "summary": [
-      "Rumunjsko ministarstvo obrane navodi da je jedan objekt nalik balonu oboren, a drugi je nestao s radara. Nije potvrđeno da je ijedan bio dron."
+      "Rumunjska je 15. prosinca potvrdila dva ulaska objekata nalik balonima u zračni prostor i jedno obaranje. Navodi se bjelorusko podrijetlo; operater, teret, aktivno navođenje i svrha nisu potvrđeni."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egejsko more · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Upozorenje je završilo toga jutra. Nije utvrđen zaseban drugi uzrok upozorenja, identitet drona ni potvrđen ulazak u rumunjski zračni prostor. Ovo je jedan odabrani događaj upozorenja."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Krijumčarski baloni stigli do zračne luke Kaunas",
+    "description": "Litavske vlasti 19. prosinca pripisale su Bjelorusiji dva balona s cigaretama u zračnoj luci Kaunas. Dodir sa zrakoplovom je sporan; nisu utvrđeni šteta, aktivno navođenje ni vojno sudjelovanje.",
+    "summary": [
+      "Litavske vlasti 19. prosinca pripisale su Bjelorusiji dva balona s cigaretama u zračnoj luci Kaunas. Dodir sa zrakoplovom je sporan; nisu utvrđeni šteta, aktivno navođenje ni vojno sudjelovanje."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

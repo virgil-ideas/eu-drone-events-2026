@@ -3108,12 +3108,12 @@
   },
   "N254": {
     "slug": "2026-12-15-ro-alert-unidentified-aerial-objects-romania",
-    "headline": "Romania issues RO-Alerts after two unidentified aerial objects",
-    "description": "Romania’s defence ministry says one balloon-like object was shot down and the second disappeared from radar. Neither was confirmed as a drone.",
+    "headline": "Two balloon-like objects enter Romanian airspace; one shot down",
+    "description": "On 15 December, Romania confirmed two balloon-like airspace incursions and one shoot-down. Belarusian origin is alleged; operator, payload, active guidance and purpose are unconfirmed.",
     "summary": [
-      "Romania’s defence ministry says one balloon-like object was shot down and the second disappeared from radar. Neither was confirmed as a drone."
+      "On 15 December, Romania confirmed two balloon-like airspace incursions and one shoot-down. Belarusian origin is alleged; operator, payload, active guidance and purpose are unconfirmed."
     ],
-    "basis": "abf05b18ff7561a6"
+    "basis": "6631dde57f7694db"
   },
   "N255": {
     "slug": "2026-12-15-reported-aegean-uav-activity-greece",
@@ -3385,5 +3385,14 @@
       "The alert ended that morning. No separate second trigger, drone identification or confirmed Romanian airspace entry was established. This is one selected warning episode."
     ],
     "basis": "6b9c9d6af29a482e"
+  },
+  "N283": {
+    "slug": "2026-12-19-kaunas-airport-smuggling-balloons-lithuania",
+    "headline": "Smuggling balloons reach Kaunas Airport",
+    "description": "On 19 December, Lithuanian officials attributed two cigarette-carrying balloons at Kaunas Airport to Belarus. Aircraft contact is disputed; no damage, active guidance or military involvement established.",
+    "summary": [
+      "On 19 December, Lithuanian officials attributed two cigarette-carrying balloons at Kaunas Airport to Belarus. Aircraft contact is disputed; no damage, active guidance or military involvement established."
+    ],
+    "basis": "eeb2482c7f240a5a"
   }
 }

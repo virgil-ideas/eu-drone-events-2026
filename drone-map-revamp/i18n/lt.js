@@ -23,7 +23,7 @@
   'register.eyebrow': 'ĮVYKIŲ REGISTRAS',
   'register.headline1': 'Metai ore.',
   'register.headline2': 'Ir pakrantėse.',
-  'register.intro': 'Iš užsienio į ES šalis patekę dronai: įskridimai, numušimai, sudužimai ir nuolaužos, taip pat tie, kurių operatorius nežinomas. Įprasti dronų pastebėjimai, pavyzdžiui, dauguma sutrikimų oro uostuose, neįtraukti.',
+  'register.intro': 'Iš užsienio į ES šalis patekę dronai: įskridimai, numušimai, sudužimai ir nuolaužos, taip pat tie, kurių operatorius nežinomas. Įprasti dronų pastebėjimai, pavyzdžiui, dauguma sutrikimų oro uostuose, neįtraukti. Registre taip pat įtrauktos šiuolaikinės sparnuotosios raketos ir sieną kertantys balionai, įskaitant kontrabandinius.',
   'stats.records': 'įrašai',
   'stats.countries': 'ES šalys',
   'stats.cutoff': 'duomenų aprėpties pabaiga',

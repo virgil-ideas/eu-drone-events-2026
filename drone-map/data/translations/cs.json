@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumunsko vydalo varování RO-Alert po zjištění dvou neidentifikovaných vzdušných objektů",
-    "description": "Rumunské ministerstvo obrany uvedlo, že jeden objekt připomínající balon byl sestřelen a druhý zmizel z radaru. U žádného se nepotvrdilo, že šlo o dron.",
+    "headline": "Dva objekty podobné balónům vnikly do rumunského vzdušného prostoru; jeden sestřelen",
+    "description": "Dne 15. prosince Rumunsko potvrdilo dva průniky objektů podobných balónům do svého vzdušného prostoru a jeden sestřel. Údajný běloruský původ, provozovatel, náklad, aktivní řízení ani účel nejsou potvrzeny.",
     "summary": [
-      "Rumunské ministerstvo obrany uvedlo, že jeden objekt připomínající balon byl sestřelen a druhý zmizel z radaru. U žádného se nepotvrdilo, že šlo o dron."
+      "Dne 15. prosince Rumunsko potvrdilo dva průniky objektů podobných balónům do svého vzdušného prostoru a jeden sestřel. Údajný běloruský původ, provozovatel, náklad, aktivní řízení ani účel nejsou potvrzeny."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egejské moře · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Výstraha skončila téhož rána. Nebyl doložen samostatný druhý podnět, identifikace dronu ani potvrzený vstup do rumunského vzdušného prostoru. Jde o jednu vybranou varovnou událost."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Pašerácké balóny dosáhly letiště Kaunas",
+    "description": "Dne 19. prosince litevské úřady přisoudily Bělorusku dva balóny s cigaretami na letišti Kaunas. Kontakt s letadlem je sporný; škody, aktivní řízení ani vojenská účast nebyly prokázány.",
+    "summary": [
+      "Dne 19. prosince litevské úřady přisoudily Bělorusku dva balóny s cigaretami na letišti Kaunas. Kontakt s letadlem je sporný; škody, aktivní řízení ani vojenská účast nebyly prokázány."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

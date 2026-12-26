@@ -22,7 +22,7 @@
   'register.eyebrow': 'O REGISTO DE OCORRÊNCIAS',
   'register.headline1': 'Um ano no ar.',
   'register.headline2': 'E ao longo da costa.',
-  'register.intro': 'Drones que chegaram a países da UE vindos do estrangeiro: incursões, abates, quedas e destroços, incluindo aqueles cujo operador é desconhecido. Os simples avistamentos de drones, como a maioria das perturbações em aeroportos, não estão incluídos.',
+  'register.intro': 'Drones que chegaram a países da UE vindos do estrangeiro: incursões, abates, quedas e destroços, incluindo aqueles cujo operador é desconhecido. Os simples avistamentos de drones, como a maioria das perturbações em aeroportos, não estão incluídos. O registo inclui também mísseis de cruzeiro modernos e balões transfronteiriços, incluindo balões de contrabando.',
   'stats.records': 'registos',
   'stats.countries': 'países da UE',
   'stats.cutoff': 'fim da cobertura',

@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Romunija je po zaznavi dveh neznanih zračnih objektov izdala opozorila RO-Alert",
-    "description": "Romunsko obrambno ministrstvo je sporočilo, da so en predmet, podoben balonu, sestrelili, drugi pa je izginil z radarja. Ni potrjeno, da je bil kateri od njiju dron.",
+    "headline": "Dva balonom podobna predmeta vstopila v romunski zračni prostor; eden sestreljen",
+    "description": "Romunija je 15. decembra potrdila dva vstopa balonom podobnih predmetov v zračni prostor in eno sestrelitev. Domnevno izvirata iz Belorusije; upravljavec, tovor, aktivno vodenje in namen niso potrjeni.",
     "summary": [
-      "Romunsko obrambno ministrstvo je sporočilo, da so en predmet, podoben balonu, sestrelili, drugi pa je izginil z radarja. Ni potrjeno, da je bil kateri od njiju dron."
+      "Romunija je 15. decembra potrdila dva vstopa balonom podobnih predmetov v zračni prostor in eno sestrelitev. Domnevno izvirata iz Belorusije; upravljavec, tovor, aktivno vodenje in namen niso potrjeni."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egejsko morje · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Opozorilo se je končalo tisto jutro. Ločen drugi sprožilec, identifikacija drona ali potrjen vstop v romunski zračni prostor niso bili ugotovljeni. To je ena izbrana opozorilna epizoda."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Tihotapski baloni dosegli letališče Kaunas",
+    "description": "Litovske oblasti so 19. decembra dva balona s cigaretami na letališču Kaunas pripisale Belorusiji. Stik z letalom je sporen; škoda, aktivno vodenje in vojaška vpletenost niso ugotovljeni.",
+    "summary": [
+      "Litovske oblasti so 19. decembra dva balona s cigaretami na letališču Kaunas pripisale Belorusiji. Stik z letalom je sporen; škoda, aktivno vodenje in vojaška vpletenost niso ugotovljeni."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

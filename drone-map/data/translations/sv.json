@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumänien utfärdade RO-Alert-varningar efter att två oidentifierade luftobjekt upptäckts",
-    "description": "Rumäniens försvarsministerium uppger att ett ballongliknande föremål sköts ned och att det andra försvann från radarn. Inget av föremålen har bekräftats vara en drönare.",
+    "headline": "Två ballongliknande föremål kom in i rumänskt luftrum; ett sköts ned",
+    "description": "Den 15 december bekräftade Rumänien två intrång i luftrummet av ballongliknande föremål och en nedskjutning. Belarusiskt ursprung påstås; operatör, last, aktiv styrning och syfte är obekräftade.",
     "summary": [
-      "Rumäniens försvarsministerium uppger att ett ballongliknande föremål sköts ned och att det andra försvann från radarn. Inget av föremålen har bekräftats vara en drönare."
+      "Den 15 december bekräftade Rumänien två intrång i luftrummet av ballongliknande föremål och en nedskjutning. Belarusiskt ursprung påstås; operatör, last, aktiv styrning och syfte är obekräftade."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egeiska havet · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Larmet upphörde samma morgon. Ingen separat andra utlösande händelse, drönaridentifikation eller bekräftat inträde i rumänskt luftrum har fastställts. Detta är en utvald varningsepisod."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Smuggelballonger når Kaunas flygplats",
+    "description": "Den 19 december tillskrev litauiska myndigheter två cigarettlastade ballonger på Kaunas flygplats Belarus. Kontakt med ett flygplan är omtvistad; skada, aktiv styrning eller militär inblandning har inte fastställts.",
+    "summary": [
+      "Den 19 december tillskrev litauiska myndigheter två cigarettlastade ballonger på Kaunas flygplats Belarus. Kontakt med ett flygplan är omtvistad; skada, aktiv styrning eller militär inblandning har inte fastställts."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "La Roumanie a émis des alertes RO-Alert après la détection de deux objets aériens non identifiés",
-    "description": "Le ministère roumain de la Défense indique qu’un objet ressemblant à un ballon a été abattu et que le second a disparu des radars. Aucun des deux n’a été identifié avec certitude comme un drone.",
+    "headline": "Deux objets semblables à des ballons entrent dans l’espace aérien roumain ; l’un est abattu",
+    "description": "Le 15 décembre, la Roumanie a confirmé deux incursions d’objets semblables à des ballons et un abattage. Une origine biélorusse est alléguée ; opérateur, charge, guidage actif et objectif restent non confirmés.",
     "summary": [
-      "Le ministère roumain de la Défense indique qu’un objet ressemblant à un ballon a été abattu et que le second a disparu des radars. Aucun des deux n’a été identifié avec certitude comme un drone."
+      "Le 15 décembre, la Roumanie a confirmé deux incursions d’objets semblables à des ballons et un abattage. Une origine biélorusse est alléguée ; opérateur, charge, guidage actif et objectif restent non confirmés."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Égée · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "L’alerte a pris fin ce matin-là. Aucun deuxième déclencheur distinct, aucune identification comme drone ni aucune entrée confirmée dans l’espace aérien roumain n’ont été établis. Il s’agit d’un seul épisode d’alerte sélectionné."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Des ballons de contrebande atteignent l’aéroport de Kaunas",
+    "description": "Le 19 décembre, les autorités lituaniennes ont attribué à la Biélorussie deux ballons transportant des cigarettes à l’aéroport de Kaunas. Le contact avec un avion est contesté ; aucun dommage, guidage actif ni implication militaire n’a été établi.",
+    "summary": [
+      "Le 19 décembre, les autorités lituaniennes ont attribué à la Biélorussie deux ballons transportant des cigarettes à l’aéroport de Kaunas. Le contact avec un avion est contesté ; aucun dommage, guidage actif ni implication militaire n’a été établi."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

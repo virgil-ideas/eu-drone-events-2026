@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumunija paskelbė RO-Alert perspėjimus aptikusi du neatpažintus oro objektus",
-    "description": "Rumunijos gynybos ministerijos teigimu, vienas į balioną panašus objektas buvo numuštas, o antrasis dingo iš radarų. Nepatvirtinta, kad kuris nors iš jų buvo dronas.",
+    "headline": "Du į balionus panašūs objektai pateko į Rumunijos oro erdvę; vienas numuštas",
+    "description": "Gruodžio 15 d. Rumunija patvirtino du į balionus panašių objektų įskridimus į oro erdvę ir vieno numušimą. Teigiama, kad jie kilę iš Baltarusijos; operatorius, krovinys, aktyvus valdymas ir paskirtis nepatvirtinti.",
     "summary": [
-      "Rumunijos gynybos ministerijos teigimu, vienas į balioną panašus objektas buvo numuštas, o antrasis dingo iš radarų. Nepatvirtinta, kad kuris nors iš jų buvo dronas."
+      "Gruodžio 15 d. Rumunija patvirtino du į balionus panašių objektų įskridimus į oro erdvę ir vieno numušimą. Teigiama, kad jie kilę iš Baltarusijos; operatorius, krovinys, aktyvus valdymas ir paskirtis nepatvirtinti."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egėjo jūra · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Įspėjimas baigėsi tą rytą. Nenustatyta atskiro antro įspėjimo pagrindo, drono tapatybės ar patvirtinto patekimo į Rumunijos oro erdvę. Tai vienas atrinktas įspėjimo epizodas."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Kontrabandiniai balionai pasiekė Kauno oro uostą",
+    "description": "Gruodžio 19 d. Lietuvos pareigūnai du cigaretes gabenusius balionus Kauno oro uoste susiejo su Baltarusija. Kontaktas su orlaiviu ginčijamas; žala, aktyvus valdymas ir karinis dalyvavimas nenustatyti.",
+    "summary": [
+      "Gruodžio 19 d. Lietuvos pareigūnai du cigaretes gabenusius balionus Kauno oro uoste susiejo su Baltarusija. Kontaktas su orlaiviu ginčijamas; žala, aktyvus valdymas ir karinis dalyvavimas nenustatyti."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

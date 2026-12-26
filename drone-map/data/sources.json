@@ -5810,7 +5810,7 @@
     "title": "20 December release updates cumulative drone-smuggling totals",
     "url": "https://vsat.lrv.lt/lt/naujienos/sestadieni-perimti-6-is-baltarusijos-balionais-skraidinti-tukstantiniai-kontrabandos-kroviniai-maV/",
     "dateLabel": "20 December 2026",
-    "audit": "Release principally covers balloon cargo. It separately reports 79 smuggling drones brought down in 2026 to date, 59 in 2025 and 54 in 2024. Cumulative totals do not identify additional dated individual incidents."
+    "audit": "Release principally covers balloon cargo. It separately reports 79 smuggling drones brought down in 2026 to date, 59 in 2025 and 54 in 2024. Cumulative totals do not identify additional dated individual incidents. VSAT separately reports 213 balloon cargo seizures in 2026 to date, including six non-Kaunas shipments on 19 December, and 635 in 2025, 226 in 2024. The airport shipment is explicitly excluded from the six. The release gives no individual locations for the six."
   },
   "U622": {
     "id": "U622",
@@ -6211,5 +6211,37 @@
     "url": "https://knews.kathimerini.com.cy/en/news/air-raid-alert-at-akrotiri-lifted-after-unidentified-object-detected-video",
     "dateLabel": "24 December 2026",
     "audit": "Full report with BFC and Republic all-clear; no confirmed EU airspace entry."
+  },
+  "U672": {
+    "id": "U672",
+    "publisher": "Adevărul",
+    "title": "Ministry sources allege Belarusian origin of two Romanian balloons",
+    "url": "https://adevarul.ro/stiri-interne/evenimente/cele-doua-baloane-care-au-intrat-in-spatiul-aerian-2580892.html",
+    "dateLabel": "2026-12-21",
+    "audit": "21 December account cites unnamed defence ministry sources; alleged Belarusian launch origin, type and surveillance purpose unresolved. Not a named official confirmation."
+  },
+  "U673": {
+    "id": "U673",
+    "publisher": "AGERPRES",
+    "title": "Defence minister confirms first balloon shot down, declines to confirm origin",
+    "url": "https://agerpres.ro/politic/2026/12/16/radu-oprea-spune-ca-unul-dintre-baloanele-care-au-intrat-in-spatiul-national-a-fost-doborat--1622988",
+    "dateLabel": "2026-12-16",
+    "audit": "Named minister confirms shoot-down and explicitly neither confirms nor denies Polish or Belarusian origin."
+  },
+  "U674": {
+    "id": "U674",
+    "publisher": "Lithuanian Public Security Service (VST)",
+    "title": "Public Security Service responds to Kaunas Airport balloon cargo incident",
+    "url": "https://vstarnyba.lrv.lt/lt/naujienos/viesojo-saugumo-tarnybos-pareigunai-reagavo-i-incidenta-kauno-oro-uoste-9CW/",
+    "dateLabel": "2026-12-19",
+    "audit": "Original authority statement: officers reported cargo carried by two balloons contacting a parked passenger aircraft; about 3,000 packs of cigarettes, no damage or dangerous materials found."
+  },
+  "U675": {
+    "id": "U675",
+    "publisher": "Reuters via AOL",
+    "title": "Kaunas Airport smuggling balloons; government and airline accounts",
+    "url": "https://www.aol.com/articles/cigarette-smuggling-balloons-strike-parked-110136000.html",
+    "dateLabel": "2026-12-19",
+    "audit": "Updated Reuters report quotes the national crisis management chief on Belarusian origin and delayed landing; Ryanair said contact was unclear and inspection found no impact or damage."
   }
 }

@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumānija izplatīja RO-Alert brīdinājumus pēc divu neidentificētu gaisa objektu konstatēšanas",
-    "description": "Rumānijas Aizsardzības ministrija ziņo, ka viens balonam līdzīgs objekts tika notriekts, bet otrs pazuda no radara. Nav apstiprināts, ka kāds no tiem būtu drons.",
+    "headline": "Divi baloniem līdzīgi objekti ielidoja Rumānijas gaisa telpā; viens notriekts",
+    "description": "15. decembrī Rumānija apstiprināja divu baloniem līdzīgu objektu ielidošanu gaisa telpā un viena notriekšanu. Tiek apgalvota Baltkrievijas izcelsme; operators, krava, aktīva vadība un mērķis nav apstiprināti.",
     "summary": [
-      "Rumānijas Aizsardzības ministrija ziņo, ka viens balonam līdzīgs objekts tika notriekts, bet otrs pazuda no radara. Nav apstiprināts, ka kāds no tiem būtu drons."
+      "15. decembrī Rumānija apstiprināja divu baloniem līdzīgu objektu ielidošanu gaisa telpā un viena notriekšanu. Tiek apgalvota Baltkrievijas izcelsme; operators, krava, aktīva vadība un mērķis nav apstiprināti."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egejas jūra · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Trauksme beidzās tajā pašā rītā. Nav konstatēts atsevišķs otrs trauksmes iemesls, drona identifikācija vai apstiprināta ielidošana Rumānijas gaisa telpā. Šī ir viena atlasīta brīdinājuma epizode."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Kontrabandas baloni sasniedza Kauņas lidostu",
+    "description": "19. decembrī Lietuvas amatpersonas divus cigaretes pārvadājošus balonus Kauņas lidostā saistīja ar Baltkrieviju. Saskare ar lidaparātu ir apstrīdēta; bojājumi, aktīva vadība un militāra iesaiste nav konstatēti.",
+    "summary": [
+      "19. decembrī Lietuvas amatpersonas divus cigaretes pārvadājošus balonus Kauņas lidostā saistīja ar Baltkrieviju. Saskare ar lidaparātu ir apstrīdēta; bojājumi, aktīva vadība un militāra iesaiste nav konstatēti."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

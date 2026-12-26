@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Rumänien löste nach zwei nicht identifizierten Flugobjekten RO-Alerts aus",
-    "description": "Laut dem rumänischen Verteidigungsministerium wurde ein ballonähnliches Objekt abgeschossen; das zweite verschwand vom Radar. Keines der beiden wurde als Drohne bestätigt.",
+    "headline": "Zwei ballonartige Objekte dringen in rumänischen Luftraum ein; eines abgeschossen",
+    "description": "Am 15. Dezember bestätigte Rumänien zwei Luftraumeindringungen ballonartiger Objekte und einen Abschuss. Eine belarussische Herkunft wird behauptet; Betreiber, Nutzlast, aktive Steuerung und Zweck sind unbestätigt.",
     "summary": [
-      "Laut dem rumänischen Verteidigungsministerium wurde ein ballonähnliches Objekt abgeschossen; das zweite verschwand vom Radar. Keines der beiden wurde als Drohne bestätigt."
+      "Am 15. Dezember bestätigte Rumänien zwei Luftraumeindringungen ballonartiger Objekte und einen Abschuss. Eine belarussische Herkunft wird behauptet; Betreiber, Nutzlast, aktive Steuerung und Zweck sind unbestätigt."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Ägäis · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Die Warnung endete am selben Morgen. Ein zweiter eigenständiger Auslöser, eine Drohnenidentifikation oder ein bestätigter Eintritt in den rumänischen Luftraum wurden nicht festgestellt. Es handelt sich um einen ausgewählten Warnvorfall."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Schmuggelballons erreichen den Flughafen Kaunas",
+    "description": "Am 19. Dezember ordneten litauische Behörden zwei Zigaretten transportierende Ballons am Flughafen Kaunas Belarus zu. Der Kontakt mit einem Flugzeug ist umstritten; Schäden, aktive Steuerung oder militärische Beteiligung sind nicht nachgewiesen.",
+    "summary": [
+      "Am 19. Dezember ordneten litauische Behörden zwei Zigaretten transportierende Ballons am Flughafen Kaunas Belarus zu. Der Kontakt mit einem Flugzeug ist umstritten; Schäden, aktive Steuerung oder militärische Beteiligung sind nicht nachgewiesen."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

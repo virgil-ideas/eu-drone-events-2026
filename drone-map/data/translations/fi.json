@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Romania antoi RO-Alert-varoituksia kahden tunnistamattoman ilmakohteen vuoksi",
-    "description": "Romanian puolustusministeriön mukaan yksi ilmapalloa muistuttanut kohde ammuttiin alas ja toinen katosi tutkasta. Kumpaakaan ei vahvistettu drooniksi.",
+    "headline": "Kaksi ilmapallon kaltaista kohdetta saapui Romanian ilmatilaan; toinen ammuttiin alas",
+    "description": "Romania vahvisti 15. joulukuuta kaksi ilmapallon kaltaisen kohteen ilmatilaan saapumista ja yhden alasampumisen. Valko-Venäjän alkuperää väitetään; käyttäjää, kuormaa, aktiivista ohjausta ja tarkoitusta ei ole vahvistettu.",
     "summary": [
-      "Romanian puolustusministeriön mukaan yksi ilmapalloa muistuttanut kohde ammuttiin alas ja toinen katosi tutkasta. Kumpaakaan ei vahvistettu drooniksi."
+      "Romania vahvisti 15. joulukuuta kaksi ilmapallon kaltaisen kohteen ilmatilaan saapumista ja yhden alasampumisen. Valko-Venäjän alkuperää väitetään; käyttäjää, kuormaa, aktiivista ohjausta ja tarkoitusta ei ole vahvistettu."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egeanmeri · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Varoitus päättyi samana aamuna. Erillistä toista varoituksen laukaisijaa, drooniksi tunnistamista tai vahvistettua saapumista Romanian ilmatilaan ei todettu. Kyseessä on yksi valikoitu varoitustapahtuma."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Salakuljetusilmapallot saapuivat Kaunasin lentoasemalle",
+    "description": "Liettuan viranomaiset ilmoittivat 19. joulukuuta kahden savukkeita kuljettaneen ilmapallon Kaunasin lentoasemalla olevan peräisin Valko-Venäjältä. Kosketus lentokoneeseen on kiistanalainen; vaurioita, aktiivista ohjausta tai sotilaallista osallisuutta ei ole todettu.",
+    "summary": [
+      "Liettuan viranomaiset ilmoittivat 19. joulukuuta kahden savukkeita kuljettaneen ilmapallon Kaunasin lentoasemalla olevan peräisin Valko-Venäjältä. Kosketus lentokoneeseen on kiistanalainen; vaurioita, aktiivista ohjausta tai sotilaallista osallisuutta ei ole todettu."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

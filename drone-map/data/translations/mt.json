@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Ir-Rumanija ħarġet twissijiet RO-Alert wara li nstabu żewġ oġġetti fl-ajru mhux identifikati",
-    "description": "Il-Ministeru tad-Difiża tar-Rumanija qal li oġġett li jixbah bużżieqa twaqqa’ u li t-tieni oġġett għeb mir-radar. Ma ġiex ikkonfermat li xi wieħed minnhom kien dron.",
+    "headline": "Żewġ oġġetti bħal blalen jidħlu fl-ispazju tal-ajru Rumen; wieħed twaqqa’",
+    "description": "Fil-15 ta’ Diċembru, ir-Rumanija kkonfermat żewġ inkursjonijiet ta’ oġġetti bħal blalen fl-ispazju tal-ajru u twaqqigħ wieħed. Qed tiġi allegata oriġini mill-Belarussja; l-operatur, it-tagħbija, il-gwida attiva u l-iskop għadhom mhux ikkonfermati.",
     "summary": [
-      "Il-Ministeru tad-Difiża tar-Rumanija qal li oġġett li jixbah bużżieqa twaqqa’ u li t-tieni oġġett għeb mir-radar. Ma ġiex ikkonfermat li xi wieħed minnhom kien dron."
+      "Fil-15 ta’ Diċembru, ir-Rumanija kkonfermat żewġ inkursjonijiet ta’ oġġetti bħal blalen fl-ispazju tal-ajru u twaqqigħ wieħed. Qed tiġi allegata oriġini mill-Belarussja; l-operatur, it-tagħbija, il-gwida attiva u l-iskop għadhom mhux ikkonfermati."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Il-Baħar Eġew · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "It-twissija ntemmet dakinhar filgħodu. Ma ġiet stabbilita ebda tieni kawża separata għat-twissija, identifikazzjoni bħala drone jew dħul ikkonfermat fl-ispazju tal-ajru Rumen. Dan huwa episodju wieħed magħżul ta’ twissija."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Blalen tal-kuntrabandu jaslu fl-ajruport ta’ Kaunas",
+    "description": "Fid-19 ta’ Diċembru, l-awtoritajiet Litwani attribwew żewġ blalen li ġarrew sigaretti fl-ajruport ta’ Kaunas lill-Belarussja. Il-kuntatt ma’ ajruplan huwa kkontestat; ma ġewx stabbiliti ħsara, gwida attiva jew involviment militari.",
+    "summary": [
+      "Fid-19 ta’ Diċembru, l-awtoritajiet Litwani attribwew żewġ blalen li ġarrew sigaretti fl-ajruport ta’ Kaunas lill-Belarussja. Il-kuntatt ma’ ajruplan huwa kkontestat; ma ġewx stabbiliti ħsara, gwida attiva jew involviment militari."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

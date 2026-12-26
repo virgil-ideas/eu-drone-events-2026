@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "Románia RO-Alert riasztásokat adott ki két azonosítatlan légi objektum miatt",
-    "description": "A román védelmi minisztérium szerint az egyik ballonszerű objektumot lelőtték, a másik eltűnt a radarról. Egyikről sem erősítették meg, hogy drón volt.",
+    "headline": "Két ballonszerű objektum lépett be a román légtérbe; egyet lelőttek",
+    "description": "December 15-én Románia megerősítette két ballonszerű objektum légtérbe lépését és egy lelövését. Belárusz eredetet állítanak; az üzemeltető, a teher, az aktív irányítás és a cél nem megerősített.",
     "summary": [
-      "A román védelmi minisztérium szerint az egyik ballonszerű objektumot lelőtték, a másik eltűnt a radarról. Egyikről sem erősítették meg, hogy drón volt."
+      "December 15-én Románia megerősítette két ballonszerű objektum légtérbe lépését és egy lelövését. Belárusz eredetet állítanak; az üzemeltető, a teher, az aktív irányítás és a cél nem megerősített."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Égei-tenger · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "A riasztás aznap reggel véget ért. Nem állapítottak meg külön második kiváltó eseményt, drónazonosítást vagy megerősített belépést a román légtérbe. Ez egyetlen kiválasztott figyelmeztetési esemény."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Csempészballonok érték el Kaunas repülőterét",
+    "description": "December 19-én a litván hatóságok két cigarettát szállító ballont Kaunas repülőterén Beláruszhoz kötöttek. A repülőgéppel való érintkezés vitatott; kárt, aktív irányítást vagy katonai részvételt nem állapítottak meg.",
+    "summary": [
+      "December 19-én a litván hatóságok két cigarettát szállító ballont Kaunas repülőterén Beláruszhoz kötöttek. A repülőgéppel való érintkezés vitatott; kárt, aktív irányítást vagy katonai részvételt nem állapítottak meg."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

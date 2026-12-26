@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "România a emis mesaje RO-Alert după detectarea a două obiecte aeriene neidentificate",
-    "description": "Ministerul Apărării Naționale a anunțat că un obiect asemănător unui balon a fost doborât, iar al doilea a dispărut de pe radar. Nu s-a confirmat că vreunul dintre ele era o dronă.",
+    "headline": "Două obiecte asemănătoare baloanelor intră în spațiul aerian românesc; unul doborât",
+    "description": "La 15 decembrie, România a confirmat două incursiuni ale unor obiecte asemănătoare baloanelor și o doborâre. Originea din Belarus este vehiculată; operatorul, încărcătura, ghidarea activă și scopul rămân neconfirmate.",
     "summary": [
-      "Ministerul Apărării Naționale a anunțat că un obiect asemănător unui balon a fost doborât, iar al doilea a dispărut de pe radar. Nu s-a confirmat că vreunul dintre ele era o dronă."
+      "La 15 decembrie, România a confirmat două incursiuni ale unor obiecte asemănătoare baloanelor și o doborâre. Originea din Belarus este vehiculată; operatorul, încărcătura, ghidarea activă și scopul rămân neconfirmate."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Marea Egee · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "Alerta a încetat în acea dimineață. Nu s-au stabilit un al doilea declanșator distinct, identificarea unei drone sau pătrunderea confirmată în spațiul aerian românesc. Este un singur episod de avertizare selectat."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Baloane de contrabandă ajung la aeroportul Kaunas",
+    "description": "La 19 decembrie, autoritățile lituaniene au atribuit Belarusului două baloane cu țigări ajunse la aeroportul Kaunas. Contactul cu o aeronavă este contestat; nu s-au stabilit avarii, ghidare activă sau implicare militară.",
+    "summary": [
+      "La 19 decembrie, autoritățile lituaniene au atribuit Belarusului două baloane cu țigări ajunse la aeroportul Kaunas. Contactul cu o aeronavă este contestat; nu s-au stabilit avarii, ghidare activă sau implicare militară."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

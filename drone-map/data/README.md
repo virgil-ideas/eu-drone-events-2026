@@ -46,6 +46,8 @@ offshore incidents.
 
 For this register, modern cruise missiles are included in the drone reporting scope and totals. Apply the same verified incursion rule to them, including when not deliberately aimed at an EU location. Preserve the precise cruise-missile identification and strength of the evidence. The Pyhäjärvi shoot-down (N277) is included on this basis. A recovery alone does not establish a qualifying incursion.
 
+Cross-border balloon incursions and balloon-smuggling incidents also fall within the register’s drone reporting scope and mapped totals even without proven active guidance. Preserve balloon identity, unknown or alleged origin, payload, purpose, criminal versus military context, and confirmed outcome. Do not equate balloons with powered UAVs or confirmed attacks, or count ordinary lawful domestic balloon activity. Report individual dated and locatable cases separately; aggregate shipment tallies remain non-additive. The Romanian episode N254 and Kaunas airport episode N283 qualify under this rule.
+
 ## Make an update
 
 1. Read the existing event and its source reports. A follow-up, recovery or disposal

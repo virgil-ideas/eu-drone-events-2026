@@ -22,7 +22,7 @@
   'register.eyebrow': 'REGISTER DOGODKOV',
   'register.headline1': 'Leto v zraku.',
   'register.headline2': 'In ob obali.',
-  'register.intro': 'Droni, ki so iz tujine prispeli v države EU: vdori, sestrelitve, strmoglavljenja in razbitine, tudi tisti z neznanim upravljavcem. Običajna opažanja dronov, kot je večina motenj na letališčih, niso vključena.',
+  'register.intro': 'Droni, ki so iz tujine prispeli v države EU: vdori, sestrelitve, strmoglavljenja in razbitine, tudi tisti z neznanim upravljavcem. Običajna opažanja dronov, kot je večina motenj na letališčih, niso vključena. Register vključuje tudi sodobne manevrirne rakete in čezmejne balone, vključno s tihotapskimi.',
   'stats.records': 'zapisov',
   'stats.countries': 'držav EU',
   'stats.cutoff': 'konec zajema',

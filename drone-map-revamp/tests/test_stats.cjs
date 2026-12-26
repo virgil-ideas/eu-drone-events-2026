@@ -72,8 +72,16 @@ test('the note on unconfirmed drones counts candidates and warnings, whatever be
   const figures = stats.keyFigures(sample, '2026-01-03');
   assert.equal(figures.unconfirmed, 3);
   assert.equal(figures.monthUnconfirmed, 3);
-  // The register's own case: a drone shot down on a day of warnings, never identified.
-  assert.ok(stats.droneUnconfirmed(events.find(event => event.id === 'N254')));
+  // Balloons are in the register's confirmed-incursion scope when entry is verified;
+  // the Romanian balloon episode is not an alert-only record.
+  const balloon = events.find(event => event.id === 'N254');
+  assert.equal(balloon.recordType, 'reported_balloon_incursion');
+  assert.ok(balloon.stages.includes('alert'));
+  assert.ok(balloon.stages.includes('shotdown'));
+  assert.ok(!stats.droneUnconfirmed(balloon));
+  const smuggling = events.find(event => event.id === 'N283');
+  assert.equal(smuggling.recordType, 'cross_border_balloon_smuggling');
+  assert.ok(!stats.droneUnconfirmed(smuggling));
 });
 
 test('no percentage is quoted on fewer than ten earlier records', () => {

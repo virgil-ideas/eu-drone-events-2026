@@ -2836,12 +2836,12 @@
     "basis": "532596dacb3f86b7"
   },
   "N254": {
-    "headline": "A Roménia emitiu avisos RO-Alert após detetar dois objetos aéreos não identificados",
-    "description": "O Ministério da Defesa da Roménia afirma que um objeto semelhante a um balão foi abatido e que o segundo desapareceu do radar. Não se confirmou que algum deles fosse um drone.",
+    "headline": "Dois objetos semelhantes a balões entram no espaço aéreo romeno; um abatido",
+    "description": "Em 15 de dezembro, a Roménia confirmou duas incursões aéreas de objetos semelhantes a balões e um abate. Alega-se origem bielorrussa; operador, carga, guiamento ativo e finalidade não foram confirmados.",
     "summary": [
-      "O Ministério da Defesa da Roménia afirma que um objeto semelhante a um balão foi abatido e que o segundo desapareceu do radar. Não se confirmou que algum deles fosse um drone."
+      "Em 15 de dezembro, a Roménia confirmou duas incursões aéreas de objetos semelhantes a balões e um abate. Alega-se origem bielorrussa; operador, carga, guiamento ativo e finalidade não foram confirmados."
     ],
-    "basis": "b6adb051aaa29bcc"
+    "basis": "8ed5d3491a25ffa0"
   },
   "N255": {
     "headline": "Egeu · UAV · 2026-12-15",
@@ -3085,5 +3085,13 @@
       "O alerta terminou nessa manhã. Não foi estabelecido um segundo motivo distinto, a identificação de um drone nem a entrada confirmada no espaço aéreo romeno. Trata-se de um único episódio de alerta selecionado."
     ],
     "basis": "e6c65581022d71b6"
+  },
+  "N283": {
+    "headline": "Balões de contrabando chegam ao aeroporto de Kaunas",
+    "description": "Em 19 de dezembro, as autoridades lituanas atribuíram à Bielorrússia dois balões com cigarros no aeroporto de Kaunas. O contacto com uma aeronave é contestado; não foram estabelecidos danos, guiamento ativo ou participação militar.",
+    "summary": [
+      "Em 19 de dezembro, as autoridades lituanas atribuíram à Bielorrússia dois balões com cigarros no aeroporto de Kaunas. O contacto com uma aeronave é contestado; não foram estabelecidos danos, guiamento ativo ou participação militar."
+    ],
+    "basis": "116fc2647f70f111"
   }
 }

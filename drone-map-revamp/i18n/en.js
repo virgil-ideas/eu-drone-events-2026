@@ -25,7 +25,7 @@
   'register.eyebrow': 'THE EVENT REGISTER',
   'register.headline1': 'A year in the air.',
   'register.headline2': 'And along the coast.',
-  'register.intro': 'Drones that reached EU countries from abroad: incursions, shoot-downs, crashes and wreckage, including ones whose operator is unknown. Ordinary drone sightings, like most airport disruptions, are not included.',
+  'register.intro': 'Drones that reached EU countries from abroad: incursions, shoot-downs, crashes and wreckage, including ones whose operator is unknown. Ordinary drone sightings, like most airport disruptions, are not included. The register also includes modern cruise missiles and cross-border balloons, including smuggling balloons.',
   'stats.records': 'records',
   'stats.countries': 'EU countries',
   'stats.cutoff': 'coverage cutoff',
