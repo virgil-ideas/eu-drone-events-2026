@@ -14588,5 +14588,47 @@
       "U621"
     ],
     "reviewedOn": "2026-12-26"
+  },
+  {
+    "id": "N284",
+    "title": "Porvoo · Suspected Russian crewed-aircraft incursion",
+    "recordClass": "candidate",
+    "recordType": "suspected_crewed_military_aircraft_incursion",
+    "startDate": "2026-12-25",
+    "dateLabel": "25 December 2026",
+    "dateBasis": "Occurrence dated 25 December by Finnish authorities; Border Guard update published 26 December.",
+    "countries": "Finland",
+    "location": "Gulf of Finland off Porvoo; suspected Finnish national airspace",
+    "status": "Officially reported suspected territorial violation; Border Guard investigation open",
+    "categories": "Suspected airspace entry by foreign military aircraft; investigation",
+    "category": "flight",
+    "stages": [
+      "flight"
+    ],
+    "positions": [
+      {
+        "lat": 60.3,
+        "lng": 25.65,
+        "precision": "region",
+        "label": "Porvoo coast — approximate regional reference"
+      }
+    ],
+    "positionNote": "Broad coastal regional reference, not an exact crossing point or route.",
+    "vehicle": "One crewed Russian military transport aircraft, identified by Finnish Border Guard as an AN-124; not a drone or cruise missile.",
+    "attribution": "Finnish Border Guard identifies the aircraft as belonging to Russia’s armed forces. Intent and purpose of the suspected entry remain unestablished.",
+    "route": "Exact crossing and route have not been independently established.",
+    "circumstances": "Finnish authorities reported a suspected airspace violation off Porvoo on 25 December. The Border Guard subsequently identified the aircraft as a Russian military transport and opened an investigation.",
+    "payload": "Not reported.",
+    "impact": "No damage or injury established in the reviewed accounts.",
+    "response": "The Finnish Border Guard is investigating the suspected violation; Finnish Defence Forces confirmed to media that aircraft flights were connected to the case.",
+    "uncertainty": "Suspected airspace violation, not a final investigation finding; no confirmed deliberate targeting or attack. This is a crewed aircraft.",
+    "deduplication": "One separate suspected episode, not the 23 December cruise-missile shoot-down N277 or the September Pellinki recovery E055.",
+    "provenance": "Finnish Border Guard statement reviewed 26 December; STT reporting directly read and checked. Included under the expanded register scope for foreign military aircraft incursions.",
+    "classificationNote": "Provisional flight record in the broader register. Counted in mapped records, not as a confirmed drone incursion or attack.",
+    "sources": [
+      "U676",
+      "U677"
+    ],
+    "reviewedOn": "2026-12-26"
   }
 ]

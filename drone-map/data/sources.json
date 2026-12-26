@@ -6243,5 +6243,21 @@
     "url": "https://www.aol.com/articles/cigarette-smuggling-balloons-strike-parked-110136000.html",
     "dateLabel": "2026-12-19",
     "audit": "Updated Reuters report quotes the national crisis management chief on Belarusian origin and delayed landing; Ryanair said contact was unclear and inspection found no impact or damage."
+  },
+  "U676": {
+    "id": "U676",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "The Border Guard has launched an investigation into a suspected territorial violation in the Gulf of Finland",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-border-guard-has-launched-an-investigation-into-a-suspected-territorial-violation-in-the-gulf-of-finland.html",
+    "dateLabel": "2026-12-26",
+    "audit": "Official Border Guard release identifies a Russian military transport aircraft and a suspected violation off Porvoo on 25 December; investigation remains open. This is a crewed aircraft, not a UAV."
+  },
+  "U677": {
+    "id": "U677",
+    "publisher": "STT via Kaleva",
+    "title": "Jälleen alueloukkaus – Venäjän asevoimien lentokone lensi Porvoon edustalla joulupäivän iltana",
+    "url": "https://www.kaleva.fi/jalleen-alueloukkaus-venajan-asevoimien-lentokone/13826217",
+    "dateLabel": "2026-12-25; updated 2026-12-26",
+    "audit": "Full article directly read; quotes Defence Minister and Coast Guard, which confirmed one Russian aircraft and an open investigation. Distinguishes the case from the 23 December missile interception."
   }
 }

@@ -22,7 +22,7 @@
   'register.eyebrow': 'REGISTRUL EVENIMENTELOR',
   'register.headline1': 'Un an în aer.',
   'register.headline2': 'Și de-a lungul coastei.',
-  'register.intro': 'Drone ajunse din străinătate în țări din UE: incursiuni, doborâri, prăbușiri și resturi, inclusiv cele cu operator necunoscut. Simplele observări de drone, precum majoritatea perturbărilor din aeroporturi, nu sunt incluse. Registrul include și rachetele de croazieră moderne și baloanele transfrontaliere, inclusiv cele de contrabandă.',
+  'register.intro': 'Drone ajunse din străinătate în țări din UE: incursiuni, doborâri, prăbușiri și resturi, inclusiv cele cu operator necunoscut. Simplele observări de drone, precum majoritatea perturbărilor din aeroporturi, nu sunt incluse. Registrul include și rachetele de croazieră moderne și baloanele transfrontaliere, inclusiv cele de contrabandă. Registrul include și incursiunile aeronavelor militare străine, inclusiv ale celor cu echipaj.',
   'stats.records': 'înregistrări',
   'stats.countries': 'țări din UE',
   'stats.cutoff': 'limita acoperirii',

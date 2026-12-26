@@ -23,7 +23,7 @@
   'register.eyebrow': 'TAPAHTUMAREKISTERI',
   'register.headline1': 'Vuosi ilmassa.',
   'register.headline2': 'Ja rannikolla.',
-  'register.intro': 'Ulkomailta EU-maihin tulleet droonit: tunkeutumiset, alasampumiset, putoamiset ja hylyt, myös ne, joiden operaattori on tuntematon. Tavallisia droonihavaintoja, kuten useimpia lentoasemien häiriöitä, ei ole mukana. Rekisteri sisältää myös nykyaikaiset risteilyohjukset ja rajat ylittävät ilmapallot, myös salakuljetusilmapallot.',
+  'register.intro': 'Ulkomailta EU-maihin tulleet droonit: tunkeutumiset, alasampumiset, putoamiset ja hylyt, myös ne, joiden operaattori on tuntematon. Tavallisia droonihavaintoja, kuten useimpia lentoasemien häiriöitä, ei ole mukana. Rekisteri sisältää myös nykyaikaiset risteilyohjukset ja rajat ylittävät ilmapallot, myös salakuljetusilmapallot. Rekisteriin sisältyvät myös ulkomaisten sotilasilma-alusten, mukaan lukien miehitettyjen ilma-alusten, ilmatilaloukkaukset.',
   'stats.records': 'merkintää',
   'stats.countries': 'EU-maata',
   'stats.cutoff': 'aineiston rajapäivä',

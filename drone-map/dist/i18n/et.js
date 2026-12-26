@@ -22,7 +22,7 @@
   'register.eyebrow': 'SÜNDMUSTE REGISTER',
   'register.headline1': 'Aasta õhus.',
   'register.headline2': 'Ja piki rannikut.',
-  'register.intro': 'Välismaalt ELi riikidesse jõudnud droonid: sissetungid, allatulistamised, allakukkumised ja rusud, sealhulgas need, mille käitaja on teadmata. Tavalised droonivaatlused, nagu enamik lennujaamade tööhäireid, ei ole kaasatud. Register hõlmab ka tänapäevaseid tiibrakette ja piiriüleseid õhupalle, sealhulgas salakaubaveo õhupalle.',
+  'register.intro': 'Välismaalt ELi riikidesse jõudnud droonid: sissetungid, allatulistamised, allakukkumised ja rusud, sealhulgas need, mille käitaja on teadmata. Tavalised droonivaatlused, nagu enamik lennujaamade tööhäireid, ei ole kaasatud. Register hõlmab ka tänapäevaseid tiibrakette ja piiriüleseid õhupalle, sealhulgas salakaubaveo õhupalle. Register hõlmab ka välisriikide sõjalennukite, sealhulgas mehitatud lennukite õhuruumi rikkumisi.',
   'stats.records': 'kirjet',
   'stats.countries': 'ELi riiki',
   'stats.cutoff': 'andmed kuni',

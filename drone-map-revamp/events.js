@@ -14863,6 +14863,49 @@ window.DRONE_DATA = {
         "U666"
       ],
       "page": "events/2026-12-25-tulcea-christmas-ro-alert-romania/"
+    },
+    {
+      "id": "N284",
+      "title": "Porvoo · Suspected Russian crewed-aircraft incursion",
+      "recordClass": "candidate",
+      "recordType": "suspected_crewed_military_aircraft_incursion",
+      "startDate": "2026-12-25",
+      "dateLabel": "25 December 2026",
+      "dateBasis": "Occurrence dated 25 December by Finnish authorities; Border Guard update published 26 December.",
+      "countries": "Finland",
+      "location": "Gulf of Finland off Porvoo; suspected Finnish national airspace",
+      "status": "Officially reported suspected territorial violation; Border Guard investigation open",
+      "categories": "Suspected airspace entry by foreign military aircraft; investigation",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 60.3,
+          "lng": 25.65,
+          "precision": "region",
+          "label": "Porvoo coast — approximate regional reference"
+        }
+      ],
+      "positionNote": "Broad coastal regional reference, not an exact crossing point or route.",
+      "vehicle": "One crewed Russian military transport aircraft, identified by Finnish Border Guard as an AN-124; not a drone or cruise missile.",
+      "attribution": "Finnish Border Guard identifies the aircraft as belonging to Russia’s armed forces. Intent and purpose of the suspected entry remain unestablished.",
+      "route": "Exact crossing and route have not been independently established.",
+      "circumstances": "Finnish authorities reported a suspected airspace violation off Porvoo on 25 December. The Border Guard subsequently identified the aircraft as a Russian military transport and opened an investigation.",
+      "payload": "Not reported.",
+      "impact": "No damage or injury established in the reviewed accounts.",
+      "response": "The Finnish Border Guard is investigating the suspected violation; Finnish Defence Forces confirmed to media that aircraft flights were connected to the case.",
+      "uncertainty": "Suspected airspace violation, not a final investigation finding; no confirmed deliberate targeting or attack. This is a crewed aircraft.",
+      "deduplication": "One separate suspected episode, not the 23 December cruise-missile shoot-down N277 or the September Pellinki recovery E055.",
+      "provenance": "Finnish Border Guard statement reviewed 26 December; STT reporting directly read and checked. Included under the expanded register scope for foreign military aircraft incursions.",
+      "classificationNote": "Provisional flight record in the broader register. Counted in mapped records, not as a confirmed drone incursion or attack.",
+      "sourceReferences": "[U676][U676]; [U677][U677]",
+      "sources": [
+        "U676",
+        "U677"
+      ],
+      "page": "events/2026-12-25-porvoo-suspected-russian-military-aircraft-incursion-finland/"
     }
   ],
   "excluded": [
@@ -21499,6 +21542,22 @@ window.DRONE_DATA = {
       "url": "https://www.aol.com/articles/cigarette-smuggling-balloons-strike-parked-110136000.html",
       "dateLabel": "2026-12-19",
       "audit": "Updated Reuters report quotes the national crisis management chief on Belarusian origin and delayed landing; Ryanair said contact was unclear and inspection found no impact or damage."
+    },
+    "U676": {
+      "id": "U676",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "The Border Guard has launched an investigation into a suspected territorial violation in the Gulf of Finland",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-border-guard-has-launched-an-investigation-into-a-suspected-territorial-violation-in-the-gulf-of-finland.html",
+      "dateLabel": "2026-12-26",
+      "audit": "Official Border Guard release identifies a Russian military transport aircraft and a suspected violation off Porvoo on 25 December; investigation remains open. This is a crewed aircraft, not a UAV."
+    },
+    "U677": {
+      "id": "U677",
+      "publisher": "STT via Kaleva",
+      "title": "Jälleen alueloukkaus – Venäjän asevoimien lentokone lensi Porvoon edustalla joulupäivän iltana",
+      "url": "https://www.kaleva.fi/jalleen-alueloukkaus-venajan-asevoimien-lentokone/13826217",
+      "dateLabel": "2026-12-25; updated 2026-12-26",
+      "audit": "Full article directly read; quotes Defence Minister and Coast Guard, which confirmed one Russian aircraft and an open investigation. Distinguishes the case from the 23 December missile interception."
     }
   },
   "sourceGroups": {

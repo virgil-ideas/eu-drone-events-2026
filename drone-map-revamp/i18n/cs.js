@@ -23,7 +23,7 @@
   'register.eyebrow': 'REGISTR UDÁLOSTÍ',
   'register.headline1': 'Rok ve vzduchu.',
   'register.headline2': 'A podél pobřeží.',
-  'register.intro': 'Drony, které se do zemí EU dostaly ze zahraničí: vniknutí, sestřelení, pády a trosky, včetně těch s neznámým provozovatelem. Běžná pozorování dronů, jako většina narušení provozu na letištích, zahrnuta nejsou. Registr zahrnuje také moderní střely s plochou dráhou letu a přeshraniční balóny včetně pašeráckých.',
+  'register.intro': 'Drony, které se do zemí EU dostaly ze zahraničí: vniknutí, sestřelení, pády a trosky, včetně těch s neznámým provozovatelem. Běžná pozorování dronů, jako většina narušení provozu na letištích, zahrnuta nejsou. Registr zahrnuje také moderní střely s plochou dráhou letu a přeshraniční balóny včetně pašeráckých. Registr zahrnuje také narušení vzdušného prostoru zahraničními vojenskými letadly, včetně letadel s posádkou.',
   'stats.records': 'záznamy',
   'stats.countries': 'země EU',
   'stats.cutoff': 'uzávěrka dat',

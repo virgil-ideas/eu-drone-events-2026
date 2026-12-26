@@ -22,7 +22,7 @@
   'register.eyebrow': 'REGISTAR DOGAĐAJA',
   'register.headline1': 'Godina u zraku.',
   'register.headline2': 'I duž obale.',
-  'register.intro': 'Dronovi koji su iz inozemstva dospjeli u zemlje EU-a: upadi, obaranja, padovi i olupine, uključujući one nepoznatog operatera. Obična opažanja dronova, poput većine poremećaja u zračnim lukama, nisu uključena. Registar obuhvaća i moderne krstareće rakete te prekogranične balone, uključujući krijumčarske balone.',
+  'register.intro': 'Dronovi koji su iz inozemstva dospjeli u zemlje EU-a: upadi, obaranja, padovi i olupine, uključujući one nepoznatog operatera. Obična opažanja dronova, poput većine poremećaja u zračnim lukama, nisu uključena. Registar obuhvaća i moderne krstareće rakete te prekogranične balone, uključujući krijumčarske balone. Registar uključuje i povrede zračnog prostora stranim vojnim zrakoplovima, uključujući one s posadom.',
   'stats.records': 'zapisa',
   'stats.countries': 'zemalja EU-a',
   'stats.cutoff': 'kraj obuhvata',

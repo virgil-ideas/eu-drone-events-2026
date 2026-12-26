@@ -23,7 +23,7 @@
   'register.eyebrow': 'CLÁR NA dTEAGMHAS',
   'register.headline1': 'Bliain san aer.',
   'register.headline2': 'Agus feadh an chósta.',
-  'register.intro': 'Dróin a shroich tíortha AE ó thar lear: iontrálacha, scaoileadh anuas, tuairteálacha agus smionagar, lena n-áirítear cinn nach eol a n-oibreoir. Ní áirítear gnáthradhairc ar dhróin, amhail an chuid is mó den chur isteach ar aerfoirt. Áirítear sa chlár freisin diúracáin chúrsála nua-aimseartha agus balúin trasteorann, lena n-áirítear balúin smuigléireachta.',
+  'register.intro': 'Dróin a shroich tíortha AE ó thar lear: iontrálacha, scaoileadh anuas, tuairteálacha agus smionagar, lena n-áirítear cinn nach eol a n-oibreoir. Ní áirítear gnáthradhairc ar dhróin, amhail an chuid is mó den chur isteach ar aerfoirt. Áirítear sa chlár freisin diúracáin chúrsála nua-aimseartha agus balúin trasteorann, lena n-áirítear balúin smuigléireachta. Áirítear sa chlár freisin sáruithe aerspáis ag aerárthaí míleata eachtracha, lena n-áirítear aerárthaí le criú.',
   'stats.records': 'taifid',
   'stats.countries': 'tíortha AE',
   'stats.cutoff': 'deireadh an chlúdaigh',

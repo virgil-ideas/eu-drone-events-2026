@@ -23,7 +23,7 @@
   'register.eyebrow': 'LE REGISTRE DES ÉVÉNEMENTS',
   'register.headline1': 'Une année dans les airs.',
   'register.headline2': 'Et le long des côtes.',
-  'register.intro': 'Drones arrivés de l’étranger dans des pays de l’UE : incursions, abattages, écrasements et débris, y compris ceux dont l’opérateur est inconnu. Les simples observations de drones, comme la plupart des perturbations dans les aéroports, ne sont pas incluses. Le registre inclut aussi les missiles de croisière modernes et les ballons transfrontaliers, y compris les ballons de contrebande.',
+  'register.intro': 'Drones arrivés de l’étranger dans des pays de l’UE : incursions, abattages, écrasements et débris, y compris ceux dont l’opérateur est inconnu. Les simples observations de drones, comme la plupart des perturbations dans les aéroports, ne sont pas incluses. Le registre inclut aussi les missiles de croisière modernes et les ballons transfrontaliers, y compris les ballons de contrebande. Le registre inclut aussi les incursions d’aéronefs militaires étrangers, y compris les appareils avec équipage.',
   'stats.records': 'fiches',
   'stats.countries': 'pays de l’UE',
   'stats.cutoff': 'fin de la couverture',

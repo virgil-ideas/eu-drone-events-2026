@@ -23,7 +23,7 @@
   'register.eyebrow': 'EL REGISTRO DE SUCESOS',
   'register.headline1': 'Un año en el aire.',
   'register.headline2': 'Y a lo largo de la costa.',
-  'register.intro': 'Drones que llegaron a países de la UE desde el extranjero: incursiones, derribos, caídas y restos, incluidos aquellos cuyo operador se desconoce. Los simples avistamientos de drones, como la mayoría de las interrupciones en aeropuertos, no están incluidos. El registro también incluye misiles de crucero modernos y globos transfronterizos, incluidos los de contrabando.',
+  'register.intro': 'Drones que llegaron a países de la UE desde el extranjero: incursiones, derribos, caídas y restos, incluidos aquellos cuyo operador se desconoce. Los simples avistamientos de drones, como la mayoría de las interrupciones en aeropuertos, no están incluidos. El registro también incluye misiles de crucero modernos y globos transfronterizos, incluidos los de contrabando. El registro también incluye incursiones de aeronaves militares extranjeras, incluidas las tripuladas.',
   'stats.records': 'registros',
   'stats.countries': 'países de la UE',
   'stats.cutoff': 'fin de la cobertura',

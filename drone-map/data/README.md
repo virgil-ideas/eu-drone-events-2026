@@ -48,6 +48,8 @@ For this register, modern cruise missiles are included in the drone reporting sc
 
 Cross-border balloon incursions and balloon-smuggling incidents also fall within the register’s drone reporting scope and mapped totals even without proven active guidance. Preserve balloon identity, unknown or alleged origin, payload, purpose, criminal versus military context, and confirmed outcome. Do not equate balloons with powered UAVs or confirmed attacks, or count ordinary lawful domestic balloon activity. Report individual dated and locatable cases separately; aggregate shipment tallies remain non-additive. The Romanian episode N254 and Kaunas airport episode N283 qualify under this rule.
 
+Foreign military aircraft incursions into EU national airspace also fall within the expanded register scope, including crewed aircraft. Retain the exact aircraft identity and certainty of entry: official suspected violations are candidates until confirmed. These are mapped incident records, not a count of drones or attacks. Routine lawful military flights, international-airspace interceptions alone and unrelated exercises do not qualify. N284 (Porvoo) is a crewed-aircraft candidate. Earlier coverage under the narrower criteria is not exhaustive for this expanded scope.
+
 ## Make an update
 
 1. Read the existing event and its source reports. A follow-up, recovery or disposal

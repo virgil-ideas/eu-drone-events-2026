@@ -22,7 +22,7 @@
   'register.eyebrow': 'IL REGISTRO DEGLI EVENTI',
   'register.headline1': 'Un anno nei cieli.',
   'register.headline2': 'E lungo le coste.',
-  'register.intro': 'Droni giunti nei paesi dell’UE dall’estero: incursioni, abbattimenti, schianti e rottami, compresi quelli di cui non si conosce l’operatore. I semplici avvistamenti di droni, come la maggior parte dei disagi negli aeroporti, non sono inclusi. Il registro include anche i moderni missili da crociera e i palloni transfrontalieri, compresi quelli del contrabbando.',
+  'register.intro': 'Droni giunti nei paesi dell’UE dall’estero: incursioni, abbattimenti, schianti e rottami, compresi quelli di cui non si conosce l’operatore. I semplici avvistamenti di droni, come la maggior parte dei disagi negli aeroporti, non sono inclusi. Il registro include anche i moderni missili da crociera e i palloni transfrontalieri, compresi quelli del contrabbando. Il registro include anche le incursioni di aeromobili militari stranieri, compresi quelli con equipaggio.',
   'stats.records': 'schede',
   'stats.countries': 'paesi dell’UE',
   'stats.cutoff': 'fine della copertura',
