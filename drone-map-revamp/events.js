@@ -1,6 +1,51 @@
 window.DRONE_DATA = {
   "events": [
     {
+      "id": "N294",
+      "title": "Podlaskie · balloon entries and cigarette cargo finds",
+      "recordClass": "event",
+      "recordType": "cross_border_balloon_smuggling",
+      "startDate": "2026-01-16",
+      "dateLabel": "2026-01-16–2026-01-17",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Poland",
+      "location": "Podlaskie region, Białystok and Wierzchłowce reported cargo finds",
+      "status": "Confirmed entries and balloon cargo discoveries",
+      "categories": "Confirmed entries and balloon cargo discoveries",
+      "category": "recovery",
+      "stages": [
+        "recovery",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 53.15,
+          "lng": 23.2,
+          "precision": "region",
+          "label": "Podlaskie regional reference"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "Dozens of objects reported; two identified balloon finds with cigarette cargo.",
+      "attribution": "Authorities reported entry from Belarus direction; specific operators and military involvement unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Police reported two balloon finds linked to cigarette cargo after overnight entries.",
+      "payload": "Cigarettes in two confirmed finds.",
+      "impact": "No damage or casualties established.",
+      "response": "Police investigation; diplomatic summons followed.",
+      "uncertainty": "Not all objects identified as balloons; no exact count of distinct balloons or independently verified crossing routes.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U696][U696]; [U697][U697]",
+      "sources": [
+        "U696",
+        "U697"
+      ],
+      "endDate": "2026-01-17",
+      "page": "events/2026-01-16-podlaskie-balloon-smuggling-entries-poland/"
+    },
+    {
       "id": "N171",
       "title": "Tănăsoaia · possible aerial-vehicle fragments recovered",
       "recordClass": "candidate",
@@ -175,6 +220,93 @@ window.DRONE_DATA = {
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-01-28-small-drone-falls-przasnysz-military-base-poland/"
+    },
+    {
+      "id": "N293",
+      "title": "Podlaskie · cross-border balloon entries",
+      "recordClass": "event",
+      "recordType": "cross_border_balloon_smuggling",
+      "startDate": "2026-01-28",
+      "dateLabel": "2026-01-28–2026-01-29",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Poland",
+      "location": "Northeastern Poland, Podlaskie",
+      "status": "Confirmed entry, some objects identified as smuggling balloons",
+      "categories": "Confirmed entry, some objects identified as smuggling balloons",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 53.2,
+          "lng": 23.25,
+          "precision": "region",
+          "label": "Podlaskie regional reference"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "Unspecified objects; first identified as smuggling balloons.",
+      "attribution": "Polish authorities report entry from Belarus; specific operators unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities reported overnight entry; identified objects were smuggling balloons.",
+      "payload": "Not established.",
+      "impact": "Civil flight restrictions in part of Podlaskie.",
+      "response": "Authorities monitored the incident and imposed restrictions.",
+      "uncertainty": "Exact number, full object identity, intent and state involvement not established.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U694][U694]; [U695][U695]",
+      "sources": [
+        "U694",
+        "U695"
+      ],
+      "endDate": "2026-01-29",
+      "page": "events/2026-01-28-podlaskie-balloon-entries-poland/"
+    },
+    {
+      "id": "N292",
+      "title": "Vilnius Airport · balloons from Belarus",
+      "recordClass": "event",
+      "recordType": "cross_border_balloon_smuggling",
+      "startDate": "2026-02-17",
+      "dateLabel": "2026-02-17",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Lithuania",
+      "location": "Vilnius Airport; civil aviation restriction area",
+      "status": "Reported cross-border balloon entry",
+      "categories": "Reported cross-border balloon entry",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 54.64,
+          "lng": 25.28,
+          "precision": "region",
+          "label": "Vilnius Airport response area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "Weather balloons; number and payload not confirmed.",
+      "attribution": "Airport operator reported balloons from Belarus.",
+      "route": "No independently established route.",
+      "circumstances": "Balloons entered Lithuanian airspace, prompting airport restriction.",
+      "payload": "Not established.",
+      "impact": "75-minute airport restriction reported.",
+      "response": "Flight operations resumed.",
+      "uncertainty": "Individual operators, purpose and military involvement unestablished.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U692][U692]; [U693][U693]",
+      "sources": [
+        "U692",
+        "U693"
+      ],
+      "page": "events/2026-02-17-vilnius-airport-balloon-incursion-lithuania/"
     },
     {
       "id": "N217",
@@ -435,6 +567,48 @@ window.DRONE_DATA = {
       "recordClass": "event",
       "sourceFile": "eu_foreign_drone_events_2026_consolidated.md",
       "page": "events/2026-03-12-military-drone-found-konin-mine-poland/"
+    },
+    {
+      "id": "N287",
+      "title": "Vaindloo · Russian military aircraft incursion",
+      "recordClass": "event",
+      "recordType": "reported_crewed_military_aircraft_incursion",
+      "startDate": "2026-03-18",
+      "dateLabel": "2026-03-18",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Estonia",
+      "location": "Vaindloo area, Estonian national airspace",
+      "status": "Confirmed foreign military aircraft entry",
+      "categories": "Confirmed foreign military aircraft entry",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 59.82,
+          "lng": 26.35,
+          "precision": "region",
+          "label": "Vaindloo area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One crewed Russian military fighter aircraft.",
+      "attribution": "Estonian MFA identifies Russian military aircraft.",
+      "route": "No independently established route.",
+      "circumstances": "Estonian MFA confirmed unauthorized entry on 18 March.",
+      "payload": "Not established.",
+      "impact": "No damage reported; ministry said no threat to Estonia’s security.",
+      "response": "NATO air-policing response; diplomatic protest the following day.",
+      "uncertainty": "Purpose and deliberate targeting not established.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U685][U685]",
+      "sources": [
+        "U685"
+      ],
+      "page": "events/2026-03-18-vaindloo-russian-military-aircraft-incursion-estonia/"
     },
     {
       "id": "E005",
@@ -2095,6 +2269,49 @@ window.DRONE_DATA = {
         "U492"
       ],
       "page": "events/2026-05-27-svencionys-cross-border-drone-smuggling-lithuania/"
+    },
+    {
+      "id": "N288",
+      "title": "Inkoo–Raasepori · Russian state aircraft incursion",
+      "recordClass": "event",
+      "recordType": "reported_crewed_military_aircraft_incursion",
+      "startDate": "2026-05-27",
+      "dateLabel": "2026-05-27",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Finland",
+      "location": "Inkoo–Raasepori area, Finnish airspace",
+      "status": "Confirmed entry in completed preliminary investigation",
+      "categories": "Confirmed entry in completed preliminary investigation",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 59.95,
+          "lng": 23.85,
+          "precision": "region",
+          "label": "Inkoo–Raasepori coastal area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One crewed Russian state aircraft; initially identified as military by Defence Ministry.",
+      "attribution": "Finnish Border Guard identifies Russian state aircraft.",
+      "route": "No independently established route.",
+      "circumstances": "Border Guard confirmed national-airspace entry following preliminary investigation.",
+      "payload": "Not established.",
+      "impact": "No reported damage.",
+      "response": "Investigation completed; prosecutor outcome not located.",
+      "uncertainty": "Weather may have contributed according to investigators; intent not established.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U686][U686]; [U687][U687]",
+      "sources": [
+        "U686",
+        "U687"
+      ],
+      "page": "events/2026-05-27-inkoo-raasepori-russian-state-aircraft-incursion-finland/"
     },
     {
       "id": "E028",
@@ -4353,6 +4570,48 @@ window.DRONE_DATA = {
         "U575"
       ],
       "page": "events/2026-08-20-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N289",
+      "title": "Utö · suspected Russian military aircraft incursion",
+      "recordClass": "candidate",
+      "recordType": "suspected_crewed_military_aircraft_incursion",
+      "startDate": "2026-08-20",
+      "dateLabel": "2026-08-20",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Finland",
+      "location": "Western Gulf of Finland, Utö region",
+      "status": "Officially suspected territorial violation",
+      "categories": "Officially suspected territorial violation",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 59.78,
+          "lng": 21.35,
+          "precision": "region",
+          "label": "Utö region"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One crewed Russian reconnaissance aircraft.",
+      "attribution": "Finnish Border Guard identifies Russian military aircraft.",
+      "route": "No independently established route.",
+      "circumstances": "Border Guard announced investigation of suspected entry on 20 August.",
+      "payload": "Not established.",
+      "impact": "No damage or injury established.",
+      "response": "Inquiry opened.",
+      "uncertainty": "No final determination of entry or intent located.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "Candidate; evidentiary limitations retained.",
+      "sourceReferences": "[U688][U688]",
+      "sources": [
+        "U688"
+      ],
+      "page": "events/2026-08-20-uto-suspected-russian-military-aircraft-incursion-finland/"
     },
     {
       "id": "N252",
@@ -7107,6 +7366,50 @@ window.DRONE_DATA = {
       "page": "events/2026-09-21-smuggling-drone-burns-antaniskes-lithuania/"
     },
     {
+      "id": "N291",
+      "title": "Vilnius Airport · smuggling balloon disruption",
+      "recordClass": "event",
+      "recordType": "cross_border_balloon_smuggling",
+      "startDate": "2026-09-21",
+      "dateLabel": "2026-09-21–2026-09-22",
+      "dateBasis": "Overnight occurrence as described in 22 September reports and 23 September MFA statement.",
+      "countries": "Lithuania",
+      "location": "Vilnius Airport; civil aviation restriction area",
+      "status": "Officially reported cross-border balloon entry",
+      "categories": "Officially reported cross-border balloon entry",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 54.64,
+          "lng": 25.28,
+          "precision": "region",
+          "label": "Vilnius Airport response area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "Cross-border smuggling balloons; number and control unestablished.",
+      "attribution": "Lithuanian MFA attributed cross-border balloon operation to Belarus direction; individual operators and state involvement not established.",
+      "route": "No independently established route.",
+      "circumstances": "Lithuanian MFA lodged protest after overnight smuggling balloon-related restrictions.",
+      "payload": "Not established.",
+      "impact": "Airport operator reported 17 flights and about 3,182 passengers affected.",
+      "response": "Temporary flight restrictions, diversions, delays and cancellations.",
+      "uncertainty": "Airport anchor is response locality, not crossing; no military involvement established.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U690][U690]; [U691][U691]",
+      "sources": [
+        "U690",
+        "U691"
+      ],
+      "endDate": "2026-09-22",
+      "page": "events/2026-09-21-vilnius-airport-balloon-incursion-lithuania/"
+    },
+    {
       "provenance": "Added and reviewed 2026-10-21 against matching published accounts in OnAlert and Parapolitika. Original GEETHA bulletin not retrieved directly.",
       "id": "N103",
       "title": "Northeastern / southeastern Aegean · Greek-reported Turkish UAVs",
@@ -7197,6 +7500,49 @@ window.DRONE_DATA = {
         "U115"
       ],
       "page": "events/2026-09-23-turkish-uav-activity-aegean-greece/"
+    },
+    {
+      "id": "N295",
+      "title": "Braniewo · Russian military helicopter incursion",
+      "recordClass": "event",
+      "recordType": "reported_crewed_military_aircraft_incursion",
+      "startDate": "2026-09-23",
+      "dateLabel": "2026-09-23",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Poland",
+      "location": "Braniewo region, Polish national airspace",
+      "status": "Confirmed foreign military aircraft entry",
+      "categories": "Confirmed foreign military aircraft entry",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 54.38,
+          "lng": 19.85,
+          "precision": "region",
+          "label": "Braniewo regional reference"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One crewed Russian military helicopter.",
+      "attribution": "Polish Armed Forces Operational Command identifies Russian military helicopter.",
+      "route": "No independently established route.",
+      "circumstances": "Polish military and Border Guard confirmed entry near Braniewo.",
+      "payload": "Not established.",
+      "impact": "No damage or injury established.",
+      "response": "Military aircraft response.",
+      "uncertainty": "Purpose and hostile intent not established; separate from international-airspace interception the previous day.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U700][U700]; [U701][U701]",
+      "sources": [
+        "U700",
+        "U701"
+      ],
+      "page": "events/2026-09-23-braniewo-russian-military-helicopter-incursion-poland/"
     },
     {
       "id": "E059",
@@ -12490,6 +12836,49 @@ window.DRONE_DATA = {
       "page": "events/2026-11-21-reported-turkish-uav-activity-aegean-greece/"
     },
     {
+      "id": "N290",
+      "title": "Loviisa · Russian military helicopter entry",
+      "recordClass": "event",
+      "recordType": "reported_crewed_military_aircraft_incursion",
+      "startDate": "2026-11-21",
+      "dateLabel": "2026-11-21",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Finland",
+      "location": "Loviisa area, Finnish airspace",
+      "status": "Observed entry; suspected legal violation",
+      "categories": "Observed entry; suspected legal violation",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 60.33,
+          "lng": 26.3,
+          "precision": "region",
+          "label": "Loviisa coastal region"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One crewed Russian military helicopter.",
+      "attribution": "Finnish Border Guard identifies Russian military helicopter.",
+      "route": "No independently established route.",
+      "circumstances": "Border Guard reported a Russian military helicopter observed in Finnish airspace near SPARTA II.",
+      "payload": "Not established.",
+      "impact": "No new damage or casualties established.",
+      "response": "Preliminary investigation completed; investigator recommended closure, prosecutor decision not located.",
+      "uncertainty": "Purpose and responsible individual unknown; legal violation remained suspected. Related maritime event N188 is distinct; no new ship strike.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U689][U689]; [U568][U568]",
+      "sources": [
+        "U689",
+        "U568"
+      ],
+      "page": "events/2026-11-21-loviisa-russian-military-helicopter-entry-finland/"
+    },
+    {
       "id": "N190",
       "title": "Northern and eastern Tulcea · overnight RO-Alert",
       "recordClass": "event",
@@ -14822,6 +15211,48 @@ window.DRONE_DATA = {
       "page": "events/2026-12-24-tulcea-ro-alert-two-unidentified-radar-contacts-romania/"
     },
     {
+      "id": "N296",
+      "title": "Vilnius Airport · suspected smuggling balloon activity",
+      "recordClass": "candidate",
+      "recordType": "suspected_cross_border_balloon_smuggling",
+      "startDate": "2026-12-24",
+      "dateLabel": "2026-12-24",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Lithuania",
+      "location": "Lithuanian airspace; Vilnius Airport response reference",
+      "status": "Suspected cross-border balloon activity; precaution",
+      "categories": "Suspected cross-border balloon activity; precaution",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 54.64,
+          "lng": 25.28,
+          "precision": "region",
+          "label": "Vilnius Airport response area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "Four characteristic radar returns, not four confirmed balloons; six boxes recovered.",
+      "attribution": "NKVC reports apparent smuggling-balloon activity; individual crossing and operators unconfirmed.",
+      "route": "No independently established route.",
+      "circumstances": "NKVC spokesman reported balloon-like radar returns and recovered boxes.",
+      "payload": "Not established.",
+      "impact": "Riga–Vilnius flight briefly waited to land; no airport suspension.",
+      "response": "Authorities investigated returns and recovered boxes.",
+      "uncertainty": "No confirmed individual balloon crossing, number, operator, military involvement or established link between each return and recovered box.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited reports reviewed 27 December 2026; historical cases reviewed under the expanded scope.",
+      "classificationNote": "Candidate; evidentiary limitations retained.",
+      "sourceReferences": "[U702][U702]",
+      "sources": [
+        "U702"
+      ],
+      "page": "events/2026-12-24-vilnius-suspected-balloon-activity-lithuania/"
+    },
+    {
       "id": "N282",
       "title": "Tulcea · Christmas morning RO-Alert",
       "recordClass": "event",
@@ -14895,17 +15326,109 @@ window.DRONE_DATA = {
       "circumstances": "Finnish authorities reported a suspected airspace violation off Porvoo on 25 December. The Border Guard subsequently identified the aircraft as a Russian military transport and opened an investigation.",
       "payload": "Not reported.",
       "impact": "No damage or injury established in the reviewed accounts.",
-      "response": "The Finnish Border Guard is investigating the suspected violation; Finnish Defence Forces confirmed to media that aircraft flights were connected to the case.",
+      "response": "The Finnish Border Guard is investigating the suspected violation; Finnish Defence Forces confirmed to media that aircraft flights were connected to the case. Foreign Ministry summoned Russia’s ambassador, according to Yle’s report of ministry communications.",
       "uncertainty": "Suspected airspace violation, not a final investigation finding; no confirmed deliberate targeting or attack. This is a crewed aircraft.",
       "deduplication": "One separate suspected episode, not the 23 December cruise-missile shoot-down N277 or the September Pellinki recovery E055.",
       "provenance": "Finnish Border Guard statement reviewed 26 December; STT reporting directly read and checked. Included under the expanded register scope for foreign military aircraft incursions.",
       "classificationNote": "Provisional flight record in the broader register. Counted in mapped records, not as a confirmed drone incursion or attack.",
-      "sourceReferences": "[U676][U676]; [U677][U677]",
+      "sourceReferences": "[U676][U676]; [U677][U677]; [U705][U705]; [U706][U706]",
       "sources": [
         "U676",
-        "U677"
+        "U677",
+        "U705",
+        "U706"
       ],
       "page": "events/2026-12-25-porvoo-suspected-russian-military-aircraft-incursion-finland/"
+    },
+    {
+      "id": "N285",
+      "title": "Miętkie-Kolonia · drone incursion and crash",
+      "recordClass": "event",
+      "recordType": "reported_foreign_drone_incursion",
+      "startDate": "2026-12-26",
+      "dateLabel": "2026-12-26",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Poland",
+      "location": "Miętkie-Kolonia area, Lubelskie; Polish land",
+      "status": "Confirmed airspace entry and reported crash; likely Russian",
+      "categories": "Confirmed airspace entry and reported crash; likely Russian",
+      "category": "crash",
+      "stages": [
+        "crash",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 50.65,
+          "lng": 23.8,
+          "precision": "region",
+          "label": "Hrubieszów district — broad reference"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One drone; type/model unconfirmed.",
+      "attribution": "Polish defence minister and prime minister assess the drone as likely Russian; military initially described it as Russian.",
+      "route": "No independently established route.",
+      "circumstances": "Polish authorities confirmed the entry and later located the fallen drone away from buildings. Preliminary cause assessment remains unverified.",
+      "payload": "Not established.",
+      "impact": "No injuries reported; military initially reported no damage, but local resident claims leave damage extent unresolved.",
+      "response": "Military and police secured the scene; prosecutor opened an investigation. Later warnings did not establish further entry.",
+      "uncertainty": "No confirmed Polish shoot-down, explosive payload, deliberate targeting, final forensic identification or removal.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited official statements and reporting reviewed 27 December 2026.",
+      "classificationNote": "One mapped occurrence, not a confirmed attack.",
+      "sourceReferences": "[U678][U678]; [U679][U679]; [U680][U680]; [U681][U681]",
+      "sources": [
+        "U678",
+        "U679",
+        "U680",
+        "U681"
+      ],
+      "page": "events/2026-12-26-mietkie-kolonia-drone-crash-poland/"
+    },
+    {
+      "id": "N286",
+      "title": "Tulcea · RO-Alert after radar contact",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-26",
+      "dateLabel": "2026-12-26",
+      "dateBasis": "Occurrence date as reported by the cited authorities.",
+      "countries": "Romania",
+      "location": "Northern and eastern Tulcea County warning area",
+      "status": "Confirmed warning; drone identity and entry unconfirmed",
+      "categories": "Confirmed warning; drone identity and entry unconfirmed",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.15,
+          "lng": 29.35,
+          "precision": "region",
+          "label": "Tulcea warning area — broad reference"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not precise location or flight path.",
+      "vehicle": "One unidentified radar contact; object type unconfirmed.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Defence Ministry reported one unidentified radar contact near Snake Island and a military aircraft response.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed damage or casualties.",
+      "response": "RO-Alert issued 18:55 EET per MApN; ISU reported receipt at 18:56. Silent all-clear at 20:40 per ISU relay; no emergency calls reported.",
+      "uncertainty": "No independently established Romanian airspace entry, drone identity, engagement or recovery.",
+      "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
+      "provenance": "Cited official statements and reporting reviewed 27 December 2026.",
+      "classificationNote": "Selected warning only; no confirmed airspace entry.",
+      "sourceReferences": "[U682][U682]; [U683][U683]; [U684][U684]",
+      "sources": [
+        "U682",
+        "U683",
+        "U684"
+      ],
+      "page": "events/2026-12-26-tulcea-ro-alert-unidentified-radar-contact-romania/"
     }
   ],
   "excluded": [
@@ -15271,29 +15794,46 @@ window.DRONE_DATA = {
       "countries": "Cyprus (UK Sovereign Base Areas; no EU incursion established)",
       "status": "Non-additive precautionary warning context",
       "vehicle": "Unidentified object; RIK later reported that it was likely a weather balloon, not a final BFC identification.",
-      "attribution": "British Forces Cyprus confirmed a warning at Akrotiri after detecting an unidentified object, subsequently no longer considered a threat to the base. Republic of Cyprus spokesperson said no threat to the Republic. The alert was lifted; no new EU incursion established.",
+      "attribution": "British Forces Cyprus confirmed a warning at Akrotiri after detecting an unidentified object, subsequently no longer considered a threat to the base. Republic of Cyprus spokesperson said no threat to the Republic. The alert was lifted; no new EU incursion established. Cyprus Defence Minister Vasilis Palmas said on 26 December that the object was most likely a weather balloon far from Cyprus and that Republic authorities had also been on readiness.",
       "uncertainty": "Object type, origin and location not established; no confirmed incursion into EU national airspace. Dhekelia personnel also alerted, not another occurrence.",
       "deduplication": "One UK base warning, separate from NA013 technical accident; not a mapped incursion or attack.",
-      "sourceReferences": "[U652][U652]; [U653][U653]; [U670][U670]; [U671][U671]",
+      "sourceReferences": "[U652][U652]; [U653][U653]; [U670][U670]; [U671][U671]; [U703][U703]",
       "sources": [
         "U652",
         "U653",
         "U670",
-        "U671"
+        "U671",
+        "U703"
       ]
     },
     {
       "id": "NA015",
-      "dateLabel": "19–20 December 2026; year-to-date snapshot",
+      "dateLabel": "19–23 December 2026; year-to-date snapshots",
       "countries": "Lithuania; Poland (aggregate only)",
       "status": "Non-additive VSAT balloon-smuggling context",
-      "vehicle": "VSAT reported 6 separate balloon cargo seizures in Lithuania on 19 December, excluding the Kaunas Airport cargo; 213 balloon cargo seizures in 2026 to date, 635 in 2025 and 226 in 2024. VSAT also reported 226 such cargo seizures in Poland in 2026 to date.",
+      "vehicle": "VSAT reported 6 separate balloon cargo seizures in Lithuania on 19 December, excluding the Kaunas Airport cargo; 213 balloon cargo seizures in 2026 to date, 635 in 2025 and 226 in 2024. VSAT also reported 226 such cargo seizures in Poland in 2026 to date. The 23 December VSAT release updates the Lithuanian 2026 tally to 217 cargo shipments and 85 associated suspects.",
       "attribution": "Lithuanian State Border Guard Service, cigarette cargo transported from Belarus. No military involvement or active guidance established.",
       "uncertainty": "Cargo seizures are not necessarily unique aircraft, distinct crossings or military incidents. The six cases lack individually specified places in the release. Poland tally is a separate aggregate.",
       "deduplication": "Do not sum aggregate counts into mapped totals. Kaunas is N283, explicitly separate from the six shipments; the 79 smuggling drones series NA011 is retained separately.",
-      "sourceReferences": "[U621][U621]",
+      "sourceReferences": "[U621][U621]; [U704][U704]",
       "sources": [
-        "U621"
+        "U621",
+        "U704"
+      ]
+    },
+    {
+      "id": "NA016",
+      "dateLabel": "May 2025–April 2026; indictment announced 22 December 2026",
+      "countries": "Poland",
+      "status": "Non-additive criminal investigation aggregate",
+      "vehicle": "Prosecutors allege use of 160 meteorological balloons and at least 240,000 cigarette packs.",
+      "attribution": "Regional Prosecutor Office in Lublin alleges a smuggling network based on its investigation.",
+      "uncertainty": "Charges, not convictions; no individually dated crossing list, national total, or military link.",
+      "deduplication": "Aggregate only. Do not add 160 to mapped records; covers two calendar years and one alleged network.",
+      "sourceReferences": "[U698][U698]; [U699][U699]",
+      "sources": [
+        "U698",
+        "U699"
       ]
     }
   ],
@@ -21558,6 +22098,238 @@ window.DRONE_DATA = {
       "url": "https://www.kaleva.fi/jalleen-alueloukkaus-venajan-asevoimien-lentokone/13826217",
       "dateLabel": "2026-12-25; updated 2026-12-26",
       "audit": "Full article directly read; quotes Defence Minister and Coast Guard, which confirmed one Russian aircraft and an open investigation. Distinguishes the case from the 23 December missile interception."
+    },
+    "U678": {
+      "id": "U678",
+      "publisher": "Polish Radio 24",
+      "title": "Defence minister confirms drone found in Lubelskie",
+      "url": "https://polskieradio24.pl/polska/odnaleziono-drona-ktory-wlecial-do-polski-szef-mon-ujawnia-szczegoly",
+      "dateLabel": "2026-12-26",
+      "audit": "Full report quotes defence minister on the crash and likely Russian origin; later warnings are separate response context."
+    },
+    "U679": {
+      "id": "U679",
+      "publisher": "Reuters",
+      "title": "Poland says Russian drone crashed on its territory",
+      "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+      "dateLabel": "2026-12-26",
+      "audit": "Reports official crash confirmation and initial military no-injury/no-damage account."
+    },
+    "U680": {
+      "id": "U680",
+      "publisher": "RMF24 / PAP",
+      "title": "Prosecutor investigates crash near Miętkie-Kolonia",
+      "url": "https://www.rmf24.pl/regiony/lublin/news-upadek-drona-w-rejonie-wsi-mietkie-kolonia-prokuratura-rozpo,nIdn,1031811",
+      "dateLabel": "2026-12-26",
+      "audit": "Named military prosecutor confirms investigation and scene security; inspection pending."
+    },
+    "U681": {
+      "id": "U681",
+      "publisher": "Radio Lublin",
+      "title": "Local accounts and official investigation update",
+      "url": "https://radio.lublin.pl/2026/12/mieszkaniec-o-upadku-drona-pod-hrubieszowem-nie-wiedzialem-co-sie-dzieje/amp/",
+      "dateLabel": "2026-12-26; updated 2026-12-27",
+      "audit": "Reports local damage claims and quotes the authorities; spokesperson says the later warning did not involve another Polish entry."
+    },
+    "U682": {
+      "id": "U682",
+      "publisher": "Romanian Defence Ministry via AGERPRES",
+      "title": "Communicat de presă — Ministerul Apărării",
+      "url": "https://agerpres.ro/comunicate/2026/12/26/comunicat-de-presa---ministerul-apararii--1625599",
+      "dateLabel": "2026-12-26",
+      "audit": "Original ministry statement describes unidentified radar contact, aircraft response and public warning."
+    },
+    "U683": {
+      "id": "U683",
+      "publisher": "ISU Tulcea via AGERPRES",
+      "title": "Communicat de presă — ISU Tulcea",
+      "url": "https://agerpres.ro/comunicate/2026/12/26/comunicat-de-presa---isu-tulcea--1625598",
+      "dateLabel": "2026-12-26",
+      "audit": "Original emergency inspectorate statement confirms warning receipt."
+    },
+    "U684": {
+      "id": "U684",
+      "publisher": "Ziarul Amprenta",
+      "title": "RO-Alert in northern and eastern Tulcea",
+      "url": "https://ziarulamprenta.ro/stirile-zilei/ro-alert-in-nordul-si-estul-judetului-tulcea-posibile-incursiuni-de-drone-in-a-doua-zi-de-craciun/614631/",
+      "dateLabel": "2026-12-26",
+      "audit": "Quotes ISU all-clear and no emergency calls; no drone identification or entry established."
+    },
+    "U685": {
+      "id": "U685",
+      "publisher": "Estonian Ministry of Foreign Affairs",
+      "title": "Russian Federation fighter aircraft violated Estonian airspace",
+      "url": "https://vm.ee/en/news/foreign-minister-tsahkna-fighter-aircraft-russian-federation-violated-estonian-airspace",
+      "dateLabel": "2026-03-19",
+      "audit": "Original MFA statement confirms one Russian military aircraft entered Estonia on 18 March; diplomatic protest."
+    },
+    "U686": {
+      "id": "U686",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "Preliminary investigation of suspected territorial violation completed",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/suomenlahden-merivartioston-esitutkinta-epaillysta-alueloukkauksesta-on-valmistunut.html",
+      "dateLabel": "2026-06-09",
+      "audit": "Official completed investigation confirms Russian state-aircraft entry; weather may have contributed."
+    },
+    "U687": {
+      "id": "U687",
+      "publisher": "Yle",
+      "title": "Suspected Russian military aircraft violation",
+      "url": "https://yle.fi/a/74-20228311",
+      "dateLabel": "2026-05-27",
+      "audit": "Initial Finnish Defence Ministry report described military aircraft; later Border Guard finding says state aircraft."
+    },
+    "U688": {
+      "id": "U688",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "Suspected airspace violation in western Gulf of Finland",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/epailty-ilmatilaloukkaus-lantisella-suomenlahdella.html",
+      "dateLabel": "2026-08-21",
+      "audit": "Official suspected entry by Russian reconnaissance aircraft on 20 August; inquiry opened."
+    },
+    "U689": {
+      "id": "U689",
+      "publisher": "Finnish Defence Ministry",
+      "title": "Russian helicopter suspected of violating Finnish airspace",
+      "url": "https://valtioneuvosto.fi/-/236553176/venalaisen-helikopterin-epaillaan-loukanneen-suomen-ilmatilaa",
+      "dateLabel": "2026-11-21",
+      "audit": "Initial ministry statement reports suspected violation."
+    },
+    "U690": {
+      "id": "U690",
+      "publisher": "Lithuanian Ministry of Foreign Affairs",
+      "title": "Protest note to Belarus over airspace violation and civil aviation danger",
+      "url": "https://www.urm.lt/naujienos/141/lietuva-iteike-protesto-nota-baltarusijai-del-oro-erdves-pazeidimo-ir-gresmes-civilinei-aviacijai:46506",
+      "dateLabel": "2026-09-23",
+      "audit": "Original MFA expressly reports cross-border smuggling-balloon incursion and flight restrictions."
+    },
+    "U691": {
+      "id": "U691",
+      "publisher": "ELTA / TV3",
+      "title": "Vilnius Airport restrictions affected 17 flights",
+      "url": "https://www.tv3.lt/naujiena/lietuva/paaiskejo-kiek-keleiviu-buvo-paveikti-del-ribojimu-vilniaus-oro-uoste-n1553253",
+      "dateLabel": "2026-09-22",
+      "audit": "Full airport operator relay reports 17 affected flights and approximately 3,182 passengers."
+    },
+    "U692": {
+      "id": "U692",
+      "publisher": "Reuters",
+      "title": "Vilnius Airport closed due to weather balloons from Belarus",
+      "url": "https://www.reuters.com/business/aerospace-defense/vilnius-airport-closed-due-weather-balloons-belarus-lithuania-crisis-management-2026-02-17/",
+      "dateLabel": "2026-02-17",
+      "audit": "Airport operator confirms balloons from Belarus and restriction."
+    },
+    "U693": {
+      "id": "U693",
+      "publisher": "ELTA / TV3",
+      "title": "Vilnius airport operation resumed",
+      "url": "https://www.tv3.lt/naujiena/lietuva/vilniaus-oro-uosto-veikla-atnaujinta-n1495647",
+      "dateLabel": "2026-02-17",
+      "audit": "Operator confirms 75 minute restriction and actual resumption."
+    },
+    "U694": {
+      "id": "U694",
+      "publisher": "Polish Radio",
+      "title": "Smuggling balloons enter Polish airspace from Belarus",
+      "url": "https://www.polskieradio.pl/395/7784/Artykul/3640789,update-smuggling-balloons-enter-polish-airspace-from-belarus",
+      "dateLabel": "2026-01-29",
+      "audit": "Authority statements confirm entry and initial identification of some objects as smuggling balloons."
+    },
+    "U695": {
+      "id": "U695",
+      "publisher": "Radio Białystok",
+      "title": "Balloon entry and civil restrictions in northeastern Poland",
+      "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/257783",
+      "dateLabel": "2026-01-29",
+      "audit": "Authority reporting describes entry and restrictions; object count not established."
+    },
+    "U696": {
+      "id": "U696",
+      "publisher": "Polish Radio",
+      "title": "Polish security services track Belarusian balloons after cigarette-smuggling finds",
+      "url": "https://www.polskieradio.pl/395/7786/Artykul/3635252,update-polish-security-services-track-belarusian-balloons-after-cigarette-smuggling-finds",
+      "dateLabel": "2026-01-17",
+      "audit": "BBN and police account of entries and two cigarette cargo finds; not all objects identified."
+    },
+    "U697": {
+      "id": "U697",
+      "publisher": "Polish Radio",
+      "title": "Poland summons Belarusian diplomat over cigarette-smuggling balloons",
+      "url": "https://www.polskieradio.pl/395/7786/artykul/3637373,poland-summons-belarusian-diplomat-over-cigarettesmuggling-balloons",
+      "dateLabel": "2026-01-19",
+      "audit": "Follow-up on same episode, cargo and diplomatic response."
+    },
+    "U698": {
+      "id": "U698",
+      "publisher": "Regional Prosecutor Office in Lublin",
+      "title": "Indictment concerning cigarette smuggling by meteorological balloons",
+      "url": "https://www.gov.pl/web/pr-lublin/komunikat-rzecznika-prasowego-prokuratury-regionalnej-w-lublinie-w-sprawie-skierowania-aktu-oskarzenia-dot-zorganizowanej-grupy-przestepczej-zajmujacej-sie-przemytem-papierosow-przy-uzyciu-balonow-meteorologicznych",
+      "dateLabel": "2026-12-22",
+      "audit": "Official indexed indictment: alleged 160 balloons and at least 240,000 packs across one network; full details corroborated by Radio Lublin."
+    },
+    "U699": {
+      "id": "U699",
+      "publisher": "Radio Lublin",
+      "title": "Four defendants in balloon-smuggling indictment",
+      "url": "https://radio.lublin.pl/2026/12/przemycali-papierosy-balonami-czworka-trafi-na-lawe-oskarzonych/",
+      "dateLabel": "2026-12-23",
+      "audit": "Full article gives May 2025–April 2026 period; allegations, not conviction."
+    },
+    "U700": {
+      "id": "U700",
+      "publisher": "Polish Radio",
+      "title": "Russian military helicopter briefly breaches Polish airspace",
+      "url": "https://www.polskieradio.pl/395/7784/Artykul/3734923,russian-military-helicopter-briefly-breaches-polish-airspace-army",
+      "dateLabel": "2026-09-23",
+      "audit": "Quotes Operational Command on confirmed national-airspace entry."
+    },
+    "U701": {
+      "id": "U701",
+      "publisher": "PAP via dlapilota",
+      "title": "Russian helicopter violated Polish airspace in Braniewo region",
+      "url": "https://dlapilota.pl/wiadomosci/dorsz-rosyjski-smiglowiec-naruszyl-polska-przestrzen-powietrzna-w-regionie-braniewa-1",
+      "dateLabel": "2026-09-23",
+      "audit": "Named authorities confirm entry; response and preliminary assessment, not a proven attack."
+    },
+    "U702": {
+      "id": "U702",
+      "publisher": "LRT / BNS",
+      "title": "Four balloon-like radar returns on Christmas Eve",
+      "url": "https://archyvai.lrt.lt/naujienos/lietuvoje/2/3155042/kuciu-vakara-lietuvos-oro-erdveje-fiksuotos-keturios-kontrabandiniu-balionu-atzymos",
+      "dateLabel": "2026-12-25",
+      "audit": "Named NKVC spokesman describes returns characteristic of smuggling balloons, package finds and a brief landing wait; crossing unconfirmed."
+    },
+    "U703": {
+      "id": "U703",
+      "publisher": "RIK / CNA",
+      "title": "Defence Minister Palmas: likely meteorological balloon",
+      "url": "https://news.rik.cy/article/2026/12/26/palmas-se-upsele-etoimoteta-e-kupriake-demokratia-pithanotata-meteorologiko-mpaloni-to-antikeimeno/",
+      "dateLabel": "2026-12-26",
+      "audit": "Named Defence Minister assessed object as likely weather balloon far from Cyprus; no confirmed entry, Republic authorities were on readiness."
+    },
+    "U704": {
+      "id": "U704",
+      "publisher": "Lithuanian State Border Guard Service",
+      "title": "Three suspects detained in balloon smuggling investigation",
+      "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciai-sulaike-dar-tris-su-kontrabanda-balionais-susijusius-asmenis-bei-30-tukst-pakeliu-baltarusisku-rukalu-foto-2J9/",
+      "dateLabel": "2026-12-23",
+      "audit": "Original release reports 217 balloon cargo shipments and 85 associated suspects in 2026; enforcement on 22 December does not establish another crossing."
+    },
+    "U705": {
+      "id": "U705",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "Rajavartiolaitos on aloittanut tutkinnan epäillystä alueloukkauksesta Suomenlahdella",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-on-aloittanut-tutkinnan-epaillysta-alueloukkauksesta-suomenlahdella.html",
+      "dateLabel": "2026-12-26",
+      "audit": "Finnish-language original confirms suspected violation, investigation open."
+    },
+    "U706": {
+      "id": "U706",
+      "publisher": "Yle",
+      "title": "Finnish ministry summons Russian ambassador",
+      "url": "https://yle.fi/a/74-20263911/64-3-316524",
+      "dateLabel": "2026-12-26",
+      "audit": "Quotes ministry communication about diplomatic summons following Porvoo suspected entry; separate N277 inquiry remains open."
     }
   },
   "sourceGroups": {
@@ -21736,7 +22508,7 @@ window.DRONE_DATA = {
       }
     ]
   },
-  "cutoff": "2026-12-25",
+  "cutoff": "2026-12-26",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

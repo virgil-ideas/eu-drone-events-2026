@@ -6259,5 +6259,237 @@
     "url": "https://www.kaleva.fi/jalleen-alueloukkaus-venajan-asevoimien-lentokone/13826217",
     "dateLabel": "2026-12-25; updated 2026-12-26",
     "audit": "Full article directly read; quotes Defence Minister and Coast Guard, which confirmed one Russian aircraft and an open investigation. Distinguishes the case from the 23 December missile interception."
+  },
+  "U678": {
+    "id": "U678",
+    "publisher": "Polish Radio 24",
+    "title": "Defence minister confirms drone found in Lubelskie",
+    "url": "https://polskieradio24.pl/polska/odnaleziono-drona-ktory-wlecial-do-polski-szef-mon-ujawnia-szczegoly",
+    "dateLabel": "2026-12-26",
+    "audit": "Full report quotes defence minister on the crash and likely Russian origin; later warnings are separate response context."
+  },
+  "U679": {
+    "id": "U679",
+    "publisher": "Reuters",
+    "title": "Poland says Russian drone crashed on its territory",
+    "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+    "dateLabel": "2026-12-26",
+    "audit": "Reports official crash confirmation and initial military no-injury/no-damage account."
+  },
+  "U680": {
+    "id": "U680",
+    "publisher": "RMF24 / PAP",
+    "title": "Prosecutor investigates crash near Miętkie-Kolonia",
+    "url": "https://www.rmf24.pl/regiony/lublin/news-upadek-drona-w-rejonie-wsi-mietkie-kolonia-prokuratura-rozpo,nIdn,1031811",
+    "dateLabel": "2026-12-26",
+    "audit": "Named military prosecutor confirms investigation and scene security; inspection pending."
+  },
+  "U681": {
+    "id": "U681",
+    "publisher": "Radio Lublin",
+    "title": "Local accounts and official investigation update",
+    "url": "https://radio.lublin.pl/2026/12/mieszkaniec-o-upadku-drona-pod-hrubieszowem-nie-wiedzialem-co-sie-dzieje/amp/",
+    "dateLabel": "2026-12-26; updated 2026-12-27",
+    "audit": "Reports local damage claims and quotes the authorities; spokesperson says the later warning did not involve another Polish entry."
+  },
+  "U682": {
+    "id": "U682",
+    "publisher": "Romanian Defence Ministry via AGERPRES",
+    "title": "Communicat de presă — Ministerul Apărării",
+    "url": "https://agerpres.ro/comunicate/2026/12/26/comunicat-de-presa---ministerul-apararii--1625599",
+    "dateLabel": "2026-12-26",
+    "audit": "Original ministry statement describes unidentified radar contact, aircraft response and public warning."
+  },
+  "U683": {
+    "id": "U683",
+    "publisher": "ISU Tulcea via AGERPRES",
+    "title": "Communicat de presă — ISU Tulcea",
+    "url": "https://agerpres.ro/comunicate/2026/12/26/comunicat-de-presa---isu-tulcea--1625598",
+    "dateLabel": "2026-12-26",
+    "audit": "Original emergency inspectorate statement confirms warning receipt."
+  },
+  "U684": {
+    "id": "U684",
+    "publisher": "Ziarul Amprenta",
+    "title": "RO-Alert in northern and eastern Tulcea",
+    "url": "https://ziarulamprenta.ro/stirile-zilei/ro-alert-in-nordul-si-estul-judetului-tulcea-posibile-incursiuni-de-drone-in-a-doua-zi-de-craciun/614631/",
+    "dateLabel": "2026-12-26",
+    "audit": "Quotes ISU all-clear and no emergency calls; no drone identification or entry established."
+  },
+  "U685": {
+    "id": "U685",
+    "publisher": "Estonian Ministry of Foreign Affairs",
+    "title": "Russian Federation fighter aircraft violated Estonian airspace",
+    "url": "https://vm.ee/en/news/foreign-minister-tsahkna-fighter-aircraft-russian-federation-violated-estonian-airspace",
+    "dateLabel": "2026-03-19",
+    "audit": "Original MFA statement confirms one Russian military aircraft entered Estonia on 18 March; diplomatic protest."
+  },
+  "U686": {
+    "id": "U686",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "Preliminary investigation of suspected territorial violation completed",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/suomenlahden-merivartioston-esitutkinta-epaillysta-alueloukkauksesta-on-valmistunut.html",
+    "dateLabel": "2026-06-09",
+    "audit": "Official completed investigation confirms Russian state-aircraft entry; weather may have contributed."
+  },
+  "U687": {
+    "id": "U687",
+    "publisher": "Yle",
+    "title": "Suspected Russian military aircraft violation",
+    "url": "https://yle.fi/a/74-20228311",
+    "dateLabel": "2026-05-27",
+    "audit": "Initial Finnish Defence Ministry report described military aircraft; later Border Guard finding says state aircraft."
+  },
+  "U688": {
+    "id": "U688",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "Suspected airspace violation in western Gulf of Finland",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/epailty-ilmatilaloukkaus-lantisella-suomenlahdella.html",
+    "dateLabel": "2026-08-21",
+    "audit": "Official suspected entry by Russian reconnaissance aircraft on 20 August; inquiry opened."
+  },
+  "U689": {
+    "id": "U689",
+    "publisher": "Finnish Defence Ministry",
+    "title": "Russian helicopter suspected of violating Finnish airspace",
+    "url": "https://valtioneuvosto.fi/-/236553176/venalaisen-helikopterin-epaillaan-loukanneen-suomen-ilmatilaa",
+    "dateLabel": "2026-11-21",
+    "audit": "Initial ministry statement reports suspected violation."
+  },
+  "U690": {
+    "id": "U690",
+    "publisher": "Lithuanian Ministry of Foreign Affairs",
+    "title": "Protest note to Belarus over airspace violation and civil aviation danger",
+    "url": "https://www.urm.lt/naujienos/141/lietuva-iteike-protesto-nota-baltarusijai-del-oro-erdves-pazeidimo-ir-gresmes-civilinei-aviacijai:46506",
+    "dateLabel": "2026-09-23",
+    "audit": "Original MFA expressly reports cross-border smuggling-balloon incursion and flight restrictions."
+  },
+  "U691": {
+    "id": "U691",
+    "publisher": "ELTA / TV3",
+    "title": "Vilnius Airport restrictions affected 17 flights",
+    "url": "https://www.tv3.lt/naujiena/lietuva/paaiskejo-kiek-keleiviu-buvo-paveikti-del-ribojimu-vilniaus-oro-uoste-n1553253",
+    "dateLabel": "2026-09-22",
+    "audit": "Full airport operator relay reports 17 affected flights and approximately 3,182 passengers."
+  },
+  "U692": {
+    "id": "U692",
+    "publisher": "Reuters",
+    "title": "Vilnius Airport closed due to weather balloons from Belarus",
+    "url": "https://www.reuters.com/business/aerospace-defense/vilnius-airport-closed-due-weather-balloons-belarus-lithuania-crisis-management-2026-02-17/",
+    "dateLabel": "2026-02-17",
+    "audit": "Airport operator confirms balloons from Belarus and restriction."
+  },
+  "U693": {
+    "id": "U693",
+    "publisher": "ELTA / TV3",
+    "title": "Vilnius airport operation resumed",
+    "url": "https://www.tv3.lt/naujiena/lietuva/vilniaus-oro-uosto-veikla-atnaujinta-n1495647",
+    "dateLabel": "2026-02-17",
+    "audit": "Operator confirms 75 minute restriction and actual resumption."
+  },
+  "U694": {
+    "id": "U694",
+    "publisher": "Polish Radio",
+    "title": "Smuggling balloons enter Polish airspace from Belarus",
+    "url": "https://www.polskieradio.pl/395/7784/Artykul/3640789,update-smuggling-balloons-enter-polish-airspace-from-belarus",
+    "dateLabel": "2026-01-29",
+    "audit": "Authority statements confirm entry and initial identification of some objects as smuggling balloons."
+  },
+  "U695": {
+    "id": "U695",
+    "publisher": "Radio Białystok",
+    "title": "Balloon entry and civil restrictions in northeastern Poland",
+    "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/257783",
+    "dateLabel": "2026-01-29",
+    "audit": "Authority reporting describes entry and restrictions; object count not established."
+  },
+  "U696": {
+    "id": "U696",
+    "publisher": "Polish Radio",
+    "title": "Polish security services track Belarusian balloons after cigarette-smuggling finds",
+    "url": "https://www.polskieradio.pl/395/7786/Artykul/3635252,update-polish-security-services-track-belarusian-balloons-after-cigarette-smuggling-finds",
+    "dateLabel": "2026-01-17",
+    "audit": "BBN and police account of entries and two cigarette cargo finds; not all objects identified."
+  },
+  "U697": {
+    "id": "U697",
+    "publisher": "Polish Radio",
+    "title": "Poland summons Belarusian diplomat over cigarette-smuggling balloons",
+    "url": "https://www.polskieradio.pl/395/7786/artykul/3637373,poland-summons-belarusian-diplomat-over-cigarettesmuggling-balloons",
+    "dateLabel": "2026-01-19",
+    "audit": "Follow-up on same episode, cargo and diplomatic response."
+  },
+  "U698": {
+    "id": "U698",
+    "publisher": "Regional Prosecutor Office in Lublin",
+    "title": "Indictment concerning cigarette smuggling by meteorological balloons",
+    "url": "https://www.gov.pl/web/pr-lublin/komunikat-rzecznika-prasowego-prokuratury-regionalnej-w-lublinie-w-sprawie-skierowania-aktu-oskarzenia-dot-zorganizowanej-grupy-przestepczej-zajmujacej-sie-przemytem-papierosow-przy-uzyciu-balonow-meteorologicznych",
+    "dateLabel": "2026-12-22",
+    "audit": "Official indexed indictment: alleged 160 balloons and at least 240,000 packs across one network; full details corroborated by Radio Lublin."
+  },
+  "U699": {
+    "id": "U699",
+    "publisher": "Radio Lublin",
+    "title": "Four defendants in balloon-smuggling indictment",
+    "url": "https://radio.lublin.pl/2026/12/przemycali-papierosy-balonami-czworka-trafi-na-lawe-oskarzonych/",
+    "dateLabel": "2026-12-23",
+    "audit": "Full article gives May 2025–April 2026 period; allegations, not conviction."
+  },
+  "U700": {
+    "id": "U700",
+    "publisher": "Polish Radio",
+    "title": "Russian military helicopter briefly breaches Polish airspace",
+    "url": "https://www.polskieradio.pl/395/7784/Artykul/3734923,russian-military-helicopter-briefly-breaches-polish-airspace-army",
+    "dateLabel": "2026-09-23",
+    "audit": "Quotes Operational Command on confirmed national-airspace entry."
+  },
+  "U701": {
+    "id": "U701",
+    "publisher": "PAP via dlapilota",
+    "title": "Russian helicopter violated Polish airspace in Braniewo region",
+    "url": "https://dlapilota.pl/wiadomosci/dorsz-rosyjski-smiglowiec-naruszyl-polska-przestrzen-powietrzna-w-regionie-braniewa-1",
+    "dateLabel": "2026-09-23",
+    "audit": "Named authorities confirm entry; response and preliminary assessment, not a proven attack."
+  },
+  "U702": {
+    "id": "U702",
+    "publisher": "LRT / BNS",
+    "title": "Four balloon-like radar returns on Christmas Eve",
+    "url": "https://archyvai.lrt.lt/naujienos/lietuvoje/2/3155042/kuciu-vakara-lietuvos-oro-erdveje-fiksuotos-keturios-kontrabandiniu-balionu-atzymos",
+    "dateLabel": "2026-12-25",
+    "audit": "Named NKVC spokesman describes returns characteristic of smuggling balloons, package finds and a brief landing wait; crossing unconfirmed."
+  },
+  "U703": {
+    "id": "U703",
+    "publisher": "RIK / CNA",
+    "title": "Defence Minister Palmas: likely meteorological balloon",
+    "url": "https://news.rik.cy/article/2026/12/26/palmas-se-upsele-etoimoteta-e-kupriake-demokratia-pithanotata-meteorologiko-mpaloni-to-antikeimeno/",
+    "dateLabel": "2026-12-26",
+    "audit": "Named Defence Minister assessed object as likely weather balloon far from Cyprus; no confirmed entry, Republic authorities were on readiness."
+  },
+  "U704": {
+    "id": "U704",
+    "publisher": "Lithuanian State Border Guard Service",
+    "title": "Three suspects detained in balloon smuggling investigation",
+    "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciai-sulaike-dar-tris-su-kontrabanda-balionais-susijusius-asmenis-bei-30-tukst-pakeliu-baltarusisku-rukalu-foto-2J9/",
+    "dateLabel": "2026-12-23",
+    "audit": "Original release reports 217 balloon cargo shipments and 85 associated suspects in 2026; enforcement on 22 December does not establish another crossing."
+  },
+  "U705": {
+    "id": "U705",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "Rajavartiolaitos on aloittanut tutkinnan epäillystä alueloukkauksesta Suomenlahdella",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/rajavartiolaitos-on-aloittanut-tutkinnan-epaillysta-alueloukkauksesta-suomenlahdella.html",
+    "dateLabel": "2026-12-26",
+    "audit": "Finnish-language original confirms suspected violation, investigation open."
+  },
+  "U706": {
+    "id": "U706",
+    "publisher": "Yle",
+    "title": "Finnish ministry summons Russian ambassador",
+    "url": "https://yle.fi/a/74-20263911/64-3-316524",
+    "dateLabel": "2026-12-26",
+    "audit": "Quotes ministry communication about diplomatic summons following Porvoo suspected entry; separate N277 inquiry remains open."
   }
 }

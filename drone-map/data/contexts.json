@@ -326,29 +326,46 @@
     "countries": "Cyprus (UK Sovereign Base Areas; no EU incursion established)",
     "status": "Non-additive precautionary warning context",
     "vehicle": "Unidentified object; RIK later reported that it was likely a weather balloon, not a final BFC identification.",
-    "attribution": "British Forces Cyprus confirmed a warning at Akrotiri after detecting an unidentified object, subsequently no longer considered a threat to the base. Republic of Cyprus spokesperson said no threat to the Republic. The alert was lifted; no new EU incursion established.",
+    "attribution": "British Forces Cyprus confirmed a warning at Akrotiri after detecting an unidentified object, subsequently no longer considered a threat to the base. Republic of Cyprus spokesperson said no threat to the Republic. The alert was lifted; no new EU incursion established. Cyprus Defence Minister Vasilis Palmas said on 26 December that the object was most likely a weather balloon far from Cyprus and that Republic authorities had also been on readiness.",
     "uncertainty": "Object type, origin and location not established; no confirmed incursion into EU national airspace. Dhekelia personnel also alerted, not another occurrence.",
     "deduplication": "One UK base warning, separate from NA013 technical accident; not a mapped incursion or attack.",
     "sources": [
       "U652",
       "U653",
       "U670",
-      "U671"
+      "U671",
+      "U703"
     ],
-    "reviewedOn": "2026-12-26"
+    "reviewedOn": "2026-12-27"
   },
   {
     "id": "NA015",
-    "dateLabel": "19–20 December 2026; year-to-date snapshot",
+    "dateLabel": "19–23 December 2026; year-to-date snapshots",
     "countries": "Lithuania; Poland (aggregate only)",
     "status": "Non-additive VSAT balloon-smuggling context",
-    "vehicle": "VSAT reported 6 separate balloon cargo seizures in Lithuania on 19 December, excluding the Kaunas Airport cargo; 213 balloon cargo seizures in 2026 to date, 635 in 2025 and 226 in 2024. VSAT also reported 226 such cargo seizures in Poland in 2026 to date.",
+    "vehicle": "VSAT reported 6 separate balloon cargo seizures in Lithuania on 19 December, excluding the Kaunas Airport cargo; 213 balloon cargo seizures in 2026 to date, 635 in 2025 and 226 in 2024. VSAT also reported 226 such cargo seizures in Poland in 2026 to date. The 23 December VSAT release updates the Lithuanian 2026 tally to 217 cargo shipments and 85 associated suspects.",
     "attribution": "Lithuanian State Border Guard Service, cigarette cargo transported from Belarus. No military involvement or active guidance established.",
     "uncertainty": "Cargo seizures are not necessarily unique aircraft, distinct crossings or military incidents. The six cases lack individually specified places in the release. Poland tally is a separate aggregate.",
     "deduplication": "Do not sum aggregate counts into mapped totals. Kaunas is N283, explicitly separate from the six shipments; the 79 smuggling drones series NA011 is retained separately.",
     "sources": [
-      "U621"
+      "U621",
+      "U704"
     ],
-    "reviewedOn": "2026-12-26"
+    "reviewedOn": "2026-12-27"
+  },
+  {
+    "id": "NA016",
+    "dateLabel": "May 2025–April 2026; indictment announced 22 December 2026",
+    "countries": "Poland",
+    "status": "Non-additive criminal investigation aggregate",
+    "vehicle": "Prosecutors allege use of 160 meteorological balloons and at least 240,000 cigarette packs.",
+    "attribution": "Regional Prosecutor Office in Lublin alleges a smuggling network based on its investigation.",
+    "uncertainty": "Charges, not convictions; no individually dated crossing list, national total, or military link.",
+    "deduplication": "Aggregate only. Do not add 160 to mapped records; covers two calendar years and one alleged network.",
+    "sources": [
+      "U698",
+      "U699"
+    ],
+    "reviewedOn": "2026-12-27"
   }
 ]

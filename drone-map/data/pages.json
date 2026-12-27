@@ -3402,6 +3402,114 @@
     "summary": [
       "Finland is investigating a suspected entry by one crewed Russian military transport aircraft on 25 December. No attack confirmed."
     ],
-    "basis": "7d59a714457e6557"
+    "basis": "7b929bc18a19973f"
+  },
+  "N285": {
+    "slug": "2026-12-26-mietkie-kolonia-drone-crash-poland",
+    "headline": "Drone enters Poland and crashes near Miętkie-Kolonia",
+    "description": "Poland confirmed a drone entry and crash on 26 December. Ministers assessed it as likely Russian. No injuries reported; investigation ongoing.",
+    "summary": [
+      "Poland confirmed a drone entry and crash on 26 December. Ministers assessed it as likely Russian. No injuries reported; investigation ongoing."
+    ],
+    "basis": "9ae0fde6af6327f3"
+  },
+  "N286": {
+    "slug": "2026-12-26-tulcea-ro-alert-unidentified-radar-contact-romania",
+    "headline": "Tulcea receives another RO-Alert on 26 December",
+    "description": "Romania issued a warning after an unidentified radar contact near Snake Island. The all-clear followed that evening; no confirmed drone or entry.",
+    "summary": [
+      "Romania issued a warning after an unidentified radar contact near Snake Island. The all-clear followed that evening; no confirmed drone or entry."
+    ],
+    "basis": "935c80663f1b0d88"
+  },
+  "N287": {
+    "slug": "2026-03-18-vaindloo-russian-military-aircraft-incursion-estonia",
+    "headline": "Russian military aircraft enters Estonian airspace",
+    "description": "Estonia confirmed an unauthorized Russian military aircraft entry near Vaindloo on 18 March. A diplomatic protest followed; no attack established.",
+    "summary": [
+      "Estonia confirmed an unauthorized Russian military aircraft entry near Vaindloo on 18 March. A diplomatic protest followed; no attack established."
+    ],
+    "basis": "79283fa13bf0e724"
+  },
+  "N288": {
+    "slug": "2026-05-27-inkoo-raasepori-russian-state-aircraft-incursion-finland",
+    "headline": "Russian state aircraft entered Finnish airspace in May",
+    "description": "Finland’s Border Guard confirmed the 27 May entry of a Russian state aircraft. Weather may have contributed; deliberate targeting is unestablished.",
+    "summary": [
+      "Finland’s Border Guard confirmed the 27 May entry of a Russian state aircraft. Weather may have contributed; deliberate targeting is unestablished."
+    ],
+    "basis": "4ef1c4bc822a39cf"
+  },
+  "N289": {
+    "slug": "2026-08-20-uto-suspected-russian-military-aircraft-incursion-finland",
+    "headline": "Finland investigated suspected military aircraft incursion near Utö",
+    "description": "Finland reported a suspected Russian military aircraft entry on 20 August. The final investigation finding and intent remain unestablished.",
+    "summary": [
+      "Finland reported a suspected Russian military aircraft entry on 20 August. The final investigation finding and intent remain unestablished."
+    ],
+    "basis": "7709707687e70f7e"
+  },
+  "N290": {
+    "slug": "2026-11-21-loviisa-russian-military-helicopter-entry-finland",
+    "headline": "Russian military helicopter observed in Finnish airspace",
+    "description": "Finland reported a Russian military helicopter in its airspace on 21 November. A suspected violation was investigated; purpose remains unknown.",
+    "summary": [
+      "Finland reported a Russian military helicopter in its airspace on 21 November. A suspected violation was investigated; purpose remains unknown."
+    ],
+    "basis": "f4c2ddb28e304a8d"
+  },
+  "N291": {
+    "slug": "2026-09-21-vilnius-airport-balloon-incursion-lithuania",
+    "headline": "Smuggling balloons disrupt Vilnius Airport",
+    "description": "Lithuania confirmed cross-border smuggling balloons on 21–22 September. Airport operator reported 17 flights affected; no military attack established.",
+    "summary": [
+      "Lithuania confirmed cross-border smuggling balloons on 21–22 September. Airport operator reported 17 flights affected; no military attack established."
+    ],
+    "basis": "0ad91be43229cc8e"
+  },
+  "N292": {
+    "slug": "2026-02-17-vilnius-airport-balloon-incursion-lithuania",
+    "headline": "Balloons from Belarus disrupt Vilnius Airport",
+    "description": "Vilnius Airport reported balloons from Belarus entering Lithuanian airspace on 17 February. Flights were restricted for 75 minutes.",
+    "summary": [
+      "Vilnius Airport reported balloons from Belarus entering Lithuanian airspace on 17 February. Flights were restricted for 75 minutes."
+    ],
+    "basis": "35ee30e12920da3d"
+  },
+  "N293": {
+    "slug": "2026-01-28-podlaskie-balloon-entries-poland",
+    "headline": "Smuggling balloons enter Poland from Belarus",
+    "description": "Poland confirmed overnight entries on 28–29 January. Some objects were identified as smuggling balloons; the total and operators were unconfirmed.",
+    "summary": [
+      "Poland confirmed overnight entries on 28–29 January. Some objects were identified as smuggling balloons; the total and operators were unconfirmed."
+    ],
+    "basis": "645631aaded7ef28"
+  },
+  "N294": {
+    "slug": "2026-01-16-podlaskie-balloon-smuggling-entries-poland",
+    "headline": "Poland reports balloon entries and cigarette finds",
+    "description": "Poland reported entries from Belarus on 16–17 January and two balloon cargo finds. No military attack or exact balloon count established.",
+    "summary": [
+      "Poland reported entries from Belarus on 16–17 January and two balloon cargo finds. No military attack or exact balloon count established."
+    ],
+    "basis": "510a0640873a541e"
+  },
+  "N295": {
+    "slug": "2026-09-23-braniewo-russian-military-helicopter-incursion-poland",
+    "headline": "Russian military helicopter enters Polish airspace",
+    "description": "Poland confirmed a Russian military helicopter entry near Braniewo on 23 September. A military response followed; no attack established.",
+    "summary": [
+      "Poland confirmed a Russian military helicopter entry near Braniewo on 23 September. A military response followed; no attack established."
+    ],
+    "basis": "577d79ddeb5098c5"
+  },
+  "N296": {
+    "slug": "2026-12-24-vilnius-suspected-balloon-activity-lithuania",
+    "headline": "Suspected balloon activity delays arrival at Vilnius",
+    "description": "Lithuanian officials reported balloon-like radar returns on 24 December. One arrival briefly waited to land; foreign entry remains unconfirmed.",
+    "summary": [
+      "Lithuanian officials reported balloon-like radar returns on 24 December. One arrival briefly waited to land; foreign entry remains unconfirmed."
+    ],
+    "basis": "30fa88fbe19ce297"
   }
 }
