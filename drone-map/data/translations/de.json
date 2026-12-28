@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finnland schießt mutmaßlich russischen Marschflugkörper ab",
-    "description": "Am 23. Dezember bestätigte Finnland einen Luftraumeintritt und Abschuss. Am 25. Dezember stuften die Behörden das Objekt als sehr wahrscheinlich russischen Marschflugkörper ein.",
+    "headline": "Finnland identifiziert abgeschossenen russischen Marschflugkörper",
+    "description": "Finnland identifizierte das am 23. Dezember abgeschossene Objekt als russischen Marschflugkörper. Die geborgenen Teile wurden abtransportiert; die Absicht bleibt unbekannt.",
     "summary": [
-      "Am 23. Dezember drang ein Flugobjekt aus Russland in den finnischen Luftraum ein und wurde nahe Pyhäjärvi abgeschossen. Die Polizei lokalisierte es am 24. Dezember.",
-      "Am 25. Dezember teilte das finnische Präsidialamt mit, dass das Objekt laut Untersuchung sehr wahrscheinlich ein russischer Marschflugkörper war. Derzeit gebe es keine Grundlage für die Annahme, Finnland sei absichtlich angezielt worden.",
-      "Am 25. Dezember bestätigte die Polizei in Oulu, dass das Objekt unschädlich gemacht worden war; das Gebiet blieb abgesperrt."
+      "Finnland identifizierte das am 23. Dezember abgeschossene Objekt als russischen Marschflugkörper. Die geborgenen Teile wurden abtransportiert; die Absicht bleibt unbekannt."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "RO-Alert für Tulcea nach Erfassung eines unidentifizierten Luftziels",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Drohne dringt in Polen ein und stürzt bei Miętkie-Kolonia ab",
-    "description": "Polen bestätigte am 26. Dezember den Einflug und Absturz einer Drohne. Minister halten sie für wahrscheinlich russisch. Keine Verletzten gemeldet; Ermittlungen laufen.",
+    "headline": "Drohnenabsturz beschädigt Fenster auf drei polnischen Höfen",
+    "description": "Polen bestätigte einen Drohnenabsturz am 26. Dezember. Die Staatsanwaltschaft berichtet von Fensterschäden auf drei Höfen und Hinweisen auf eine Explosion; keine Verletzten.",
     "summary": [
-      "Polen bestätigte am 26. Dezember den Einflug und Absturz einer Drohne. Minister halten sie für wahrscheinlich russisch. Keine Verletzten gemeldet; Ermittlungen laufen."
+      "Polen bestätigte einen Drohnenabsturz am 26. Dezember. Die Staatsanwaltschaft berichtet von Fensterschäden auf drei Höfen und Hinweisen auf eine Explosion; keine Verletzten."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea erhält am 26. Dezember erneut eine RO-Alert-Warnung",
@@ -3197,5 +3195,85 @@
       "Litauische Behörden meldeten am 24. Dezember ballonähnliche Radarsignale. Ein ankommender Flug musste kurz auf die Landung warten; ein Einflug aus dem Ausland bleibt unbestätigt."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea erhält am 27. Dezember erste Warnung",
+    "description": "Rumänien gab die erste Warnung für Tulcea am 27. Dezember nach einem Radarkontakt nahe Periprava aus. Ob es sich um eine Drohne handelte und ob das Objekt in den rumänischen Luftraum eindrang, bleibt unbestätigt.",
+    "summary": [
+      "Rumänien gab die erste Warnung für Tulcea am 27. Dezember nach einem Radarkontakt nahe Periprava aus. Ob es sich um eine Drohne handelte und ob das Objekt in den rumänischen Luftraum eindrang, bleibt unbestätigt."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea erhält am 27. Dezember zweite Warnung",
+    "description": "Rumänien gab die zweite Warnung für Tulcea am 27. Dezember nach einem Radarkontakt nahe Vâlcove aus. Ob es sich um eine Drohne handelte und ob das Objekt in den rumänischen Luftraum eindrang, bleibt unbestätigt.",
+    "summary": [
+      "Rumänien gab die zweite Warnung für Tulcea am 27. Dezember nach einem Radarkontakt nahe Vâlcove aus. Ob es sich um eine Drohne handelte und ob das Objekt in den rumänischen Luftraum eindrang, bleibt unbestätigt."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea erhält am 27. Dezember dritte Warnung",
+    "description": "Rumänien gab die dritte Warnung für Tulcea am 27. Dezember nach einem Radarkontakt nahe Vâlcove aus. Ob es sich um eine Drohne handelte und ob das Objekt in den rumänischen Luftraum eindrang, bleibt unbestätigt.",
+    "summary": [
+      "Rumänien gab die dritte Warnung für Tulcea am 27. Dezember nach einem Radarkontakt nahe Vâlcove aus. Ob es sich um eine Drohne handelte und ob das Objekt in den rumänischen Luftraum eindrang, bleibt unbestätigt."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polen warnt vor Luftgefahr; Flugverkehr in Lublin unterbrochen",
+    "description": "Polen rief am 27. Dezember dazu auf, Schutz zu suchen, und unterbrach kurzzeitig den Betrieb am Flughafen Lublin. Ein neuer Eintritt in den polnischen Luftraum wurde nicht festgestellt.",
+    "summary": [
+      "Polen rief am 27. Dezember dazu auf, Schutz zu suchen, und unterbrach kurzzeitig den Betrieb am Flughafen Lublin. Ein neuer Eintritt in den polnischen Luftraum wurde nicht festgestellt."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Lettland ermittelt wegen grenzüberschreitenden Ballonschmuggels",
+    "description": "Die lettische Polizei brachte das Eindringen von Ballons mit einem Einsatz am 20. Februar in der Gemeinde Malta in Verbindung. Der Fall wurde im Juni der Staatsanwaltschaft übergeben.",
+    "summary": [
+      "Die lettische Polizei brachte das Eindringen von Ballons mit einem Einsatz am 20. Februar in der Gemeinde Malta in Verbindung. Der Fall wurde im Juni der Staatsanwaltschaft übergeben."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Eindringende Ballons führen zu drei Sperrungen des Flughafens Vilnius",
+    "description": "Litauen bestätigte am 27.–28. Januar das Eindringen von Ballons aus Belarus. Der Flughafen Vilnius wurde dreimal geschlossen; landesweit bargen die Behörden acht Ballons.",
+    "summary": [
+      "Litauen bestätigte am 27.–28. Januar das Eindringen von Ballons aus Belarus. Der Flughafen Vilnius wurde dreimal geschlossen; landesweit bargen die Behörden acht Ballons."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Litauen birgt mit Belarus in Verbindung stehende Ballonfracht",
+    "description": "Litauische Grenzschützer meldeten Wetterballons und bargen am 30. November nahe Mackiškės 9.000 Zigarettenpackungen.",
+    "summary": [
+      "Litauische Grenzschützer meldeten Wetterballons und bargen am 30. November nahe Mackiškės 9.000 Zigarettenpackungen."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Griechenland meldet sieben Luftraumverletzungen durch türkisches Flugzeug",
+    "description": "Griechenland meldete am 12. November sieben Verletzungen des nationalen Luftraums durch ein bemanntes türkisches Militärflugzeug. Zwei Verstöße im Fluginformationsgebiet (FIR) wurden gesondert gemeldet.",
+    "summary": [
+      "Griechenland meldete am 12. November sieben Verletzungen des nationalen Luftraums durch ein bemanntes türkisches Militärflugzeug. Zwei Verstöße im Fluginformationsgebiet (FIR) wurden gesondert gemeldet."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Griechenland meldet fünf Luftraumverletzungen durch zwei Hubschrauber",
+    "description": "Griechenland meldete am 30. November fünf Verletzungen des nationalen Luftraums durch zwei türkische Militärhubschrauber sowie zwei gesonderte Verstöße im Fluginformationsgebiet (FIR).",
+    "summary": [
+      "Griechenland meldete am 30. November fünf Verletzungen des nationalen Luftraums durch zwei türkische Militärhubschrauber sowie zwei gesonderte Verstöße im Fluginformationsgebiet (FIR)."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Griechenland meldet zwei Luftraumverletzungen durch einen Hubschrauber",
+    "description": "Griechenland meldete am 1. Dezember zwei Verletzungen des nationalen Luftraums durch einen türkischen Militärhubschrauber sowie einen gesonderten Verstoß im Fluginformationsgebiet (FIR).",
+    "summary": [
+      "Griechenland meldete am 1. Dezember zwei Verletzungen des nationalen Luftraums durch einen türkischen Militärhubschrauber sowie einen gesonderten Verstoß im Fluginformationsgebiet (FIR)."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

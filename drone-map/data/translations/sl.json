@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finska sestrelila verjetno rusko manevrirno raketo",
-    "description": "Finska je 23. decembra potrdila vstop v svoj zračni prostor in sestrelitev. Oblasti so 25. decembra ocenile, da je bil objekt zelo verjetno ruska manevrirna raketa.",
+    "headline": "Finska identificirala sestreljeno rusko manevrirno raketo",
+    "description": "Finska je predmet, sestreljen 23. decembra, identificirala kot rusko manevrirno raketo. Najdene dele so odstranili; namen ostaja neznan.",
     "summary": [
-      "Zračni objekt je 23. decembra iz Rusije vstopil v finski zračni prostor in bil sestreljen blizu Pyhäjärvija. Policija ga je našla 24. decembra.",
-      "Finsko predsedstvo je 25. decembra sporočilo, da je bil objekt po ugotovitvah preiskave zelo verjetno ruska manevrirna raketa in da trenutno ni podlage za domnevo, da je bila Finska namerno tarča.",
-      "25. decembra je policija v Ouluju potrdila, da je bil objekt varno onesposobljen; območje je ostalo zavarovano."
+      "Finska je predmet, sestreljen 23. decembra, identificirala kot rusko manevrirno raketo. Najdene dele so odstranili; namen ostaja neznan."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea prejela opozorilo RO-Alert po zaznavi neidentificiranega zračnega cilja",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Dron vstopil na Poljsko in strmoglavil pri Miętkie-Kolonia",
-    "description": "Poljska je potrdila vstop in strmoglavljenje drona 26. decembra. Ministri so ocenili, da je verjetno ruski. O poškodbah ni poročil; preiskava poteka.",
+    "headline": "Padec drona poškodoval okna na treh poljskih kmetijah",
+    "description": "Poljska je potrdila padec drona 26. decembra. Tožilci poročajo o poškodovanih oknih na treh kmetijah in dokazih o eksploziji; poškodovanih ni bilo.",
     "summary": [
-      "Poljska je potrdila vstop in strmoglavljenje drona 26. decembra. Ministri so ocenili, da je verjetno ruski. O poškodbah ni poročil; preiskava poteka."
+      "Poljska je potrdila padec drona 26. decembra. Tožilci poročajo o poškodovanih oknih na treh kmetijah in dokazih o eksploziji; poškodovanih ni bilo."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea prejela novo opozorilo RO-Alert 26. decembra",
@@ -3197,5 +3195,85 @@
       "Litovske oblasti so 24. decembra poročale o radarskih odbojih, podobnih balonom. En prihajajoči let je krajši čas čakal na pristanek; vstop iz tujine ni potrjen."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea prejme prvo opozorilo 27. decembra",
+    "description": "Romunija je 27. decembra izdala prvo opozorilo za Tulceo po radarskem stiku v bližini Periprave. Nista potrjena niti identiteta drona niti vstop v romunski zračni prostor.",
+    "summary": [
+      "Romunija je 27. decembra izdala prvo opozorilo za Tulceo po radarskem stiku v bližini Periprave. Nista potrjena niti identiteta drona niti vstop v romunski zračni prostor."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea prejme drugo opozorilo 27. decembra",
+    "description": "Romunija je 27. decembra izdala drugo opozorilo za Tulceo po radarskem stiku v bližini kraja Vâlcove. Nista potrjena niti identiteta drona niti vstop v romunski zračni prostor.",
+    "summary": [
+      "Romunija je 27. decembra izdala drugo opozorilo za Tulceo po radarskem stiku v bližini kraja Vâlcove. Nista potrjena niti identiteta drona niti vstop v romunski zračni prostor."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea prejme tretje opozorilo 27. decembra",
+    "description": "Romunija je 27. decembra izdala tretje opozorilo za Tulceo po radarskem stiku v bližini kraja Vâlcove. Nista potrjena niti identiteta drona niti vstop v romunski zračni prostor.",
+    "summary": [
+      "Romunija je 27. decembra izdala tretje opozorilo za Tulceo po radarskem stiku v bližini kraja Vâlcove. Nista potrjena niti identiteta drona niti vstop v romunski zračni prostor."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Poljska izda opozorilo pred nevarnostjo iz zraka; leti v Lublinu začasno ustavljeni",
+    "description": "Poljska je 27. decembra izdala opozorilo za umik v zaklonišče in začasno ustavila delovanje letališča Lublin. Nov vstop v poljski zračni prostor ni bil ugotovljen.",
+    "summary": [
+      "Poljska je 27. decembra izdala opozorilo za umik v zaklonišče in začasno ustavila delovanje letališča Lublin. Nov vstop v poljski zračni prostor ni bil ugotovljen."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Latvija preiskuje čezmejno tihotapljenje z baloni",
+    "description": "Latvijska policija je vstope balonov povezala s policijsko akcijo 20. februarja v občini Malta. Zadeva je bila junija predana tožilstvu.",
+    "summary": [
+      "Latvijska policija je vstope balonov povezala s policijsko akcijo 20. februarja v občini Malta. Zadeva je bila junija predana tožilstvu."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Vstopi balonov trikrat zaprli letališče Vilna",
+    "description": "Litva je potrdila vstope balonov iz Belorusije 27.–28. januarja. Letališče Vilna je bilo trikrat zaprto; oblasti so po državi našle osem balonov.",
+    "summary": [
+      "Litva je potrdila vstope balonov iz Belorusije 27.–28. januarja. Letališče Vilna je bilo trikrat zaprto; oblasti so po državi našle osem balonov."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Litva našla balonski tovor, povezan z Belorusijo",
+    "description": "Litovski mejni policisti so poročali o meteoroloških balonih in 30. novembra v bližini kraja Mackiškės našli 9.000 zavojčkov cigaret.",
+    "summary": [
+      "Litovski mejni policisti so poročali o meteoroloških balonih in 30. novembra v bližini kraja Mackiškės našli 9.000 zavojčkov cigaret."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grčija poroča o sedmih kršitvah zračnega prostora turškega letala",
+    "description": "Grčija je poročala o sedmih kršitvah nacionalnega zračnega prostora 12. novembra, ki jih je izvedlo turško vojaško letalo s posadko. Ločeno je poročala o dveh kršitvah pravil FIR.",
+    "summary": [
+      "Grčija je poročala o sedmih kršitvah nacionalnega zračnega prostora 12. novembra, ki jih je izvedlo turško vojaško letalo s posadko. Ločeno je poročala o dveh kršitvah pravil FIR."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grčija poroča o petih kršitvah zračnega prostora dveh helikopterjev",
+    "description": "Grčija je poročala o petih kršitvah nacionalnega zračnega prostora dveh turških vojaških helikopterjev 30. novembra in dveh ločenih kršitvah pravil FIR.",
+    "summary": [
+      "Grčija je poročala o petih kršitvah nacionalnega zračnega prostora dveh turških vojaških helikopterjev 30. novembra in dveh ločenih kršitvah pravil FIR."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grčija poroča o dveh kršitvah zračnega prostora helikopterja",
+    "description": "Grčija je poročala o dveh kršitvah nacionalnega zračnega prostora turškega vojaškega helikopterja 1. decembra in eni ločeni kršitvi pravil FIR.",
+    "summary": [
+      "Grčija je poročala o dveh kršitvah nacionalnega zračnega prostora turškega vojaškega helikopterja 1. decembra in eni ločeni kršitvi pravil FIR."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

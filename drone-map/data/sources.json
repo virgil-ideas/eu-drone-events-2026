@@ -6491,5 +6491,149 @@
     "url": "https://yle.fi/a/74-20263911/64-3-316524",
     "dateLabel": "2026-12-26",
     "audit": "Quotes ministry communication about diplomatic summons following Porvoo suspected entry; separate N277 inquiry remains open."
+  },
+  "U707": {
+    "id": "U707",
+    "publisher": "HotNews",
+    "title": "Three RO-Alert warnings in Tulcea on 27 December",
+    "url": "https://hotnews.ro/bubuituri-puternice-in-vrancea-mapn-spune-ca-a-ridicat-doua-avioane-f-16-dupa-o-tinta-detectata-langa-romania-2442895",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read ministry relays: Periprava first warning and closure; distinct later Vâlcove contacts. Not independent detection."
+  },
+  "U708": {
+    "id": "U708",
+    "publisher": "Libertatea",
+    "title": "Two afternoon RO-Alert warnings in northern Tulcea",
+    "url": "https://www.libertatea.ro/stiri/mesaj-ro-alert-in-judetul-tulcea-pentru-o-posibila-incursiune-de-drone-doua-avioane-f-16-au-decolat-de-la-fetesti-bngcttq",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read MApN updates; second warning ended before the new third warning. Same ministry statement group."
+  },
+  "U709": {
+    "id": "U709",
+    "publisher": "Ora de Tulcea",
+    "title": "Three distinct warnings in Tulcea on Sunday",
+    "url": "https://oradetulcea.ro/27/12/2026/ro-alert-in-tulcea-contact-radar-langa-periprava-doua-f-16-au-decolat-de-la-fetesti/",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read MApN relays; third warning distinct after second closure, no third closure established."
+  },
+  "U710": {
+    "id": "U710",
+    "publisher": "Radio Lublin",
+    "title": "Two warning windows and Lublin Airport temporary suspension",
+    "url": "https://radio.lublin.pl/2026/12/rosyjski-atak-powietrzny-na-ukrainie-alert-dla-czesci-lubelskiego-i-podkarpackiego/",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read live report, quotes named military spokesperson on no observed Polish airspace breach during warning; PAŻP confirmed temporary airport suspension and resumption."
+  },
+  "U711": {
+    "id": "U711",
+    "publisher": "RMF24",
+    "title": "RCB cancels second warning in Lubelskie and Podkarpackie",
+    "url": "https://www.rmf24.pl/fakty/polska/news-rcb-odwolalo-alert-dla-czesci-podkarpacia-i-lubelszczyzny,nIdn,1031862",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read report quotes RCB and military; earlier readiness warning cancelled, later shelter warning cancelled separately."
+  },
+  "U712": {
+    "id": "U712",
+    "publisher": "Yle",
+    "title": "Police start further investigation of downed missile",
+    "url": "https://yle.fi/a/74-20263911/64-3-316670",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read KRP relay confirming identification through joint scene examination; destination not established."
+  },
+  "U713": {
+    "id": "U713",
+    "publisher": "Lentoposti",
+    "title": "Further investigation of Russian cruise missile",
+    "url": "https://www.lentoposti.fi/uutiset/suomessa_pudotetun_ven_l_isen_h_101_risteilyohjuksen_tarkempi_tekninen_tutkinta_aloitettu",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read KRP statement relay confirms recovered parts removed 26 December, cordon lifted 27 December. No final investigation finding on intent."
+  },
+  "U714": {
+    "id": "U714",
+    "publisher": "Yle",
+    "title": "Oulu Police warn against handling missile fragments",
+    "url": "https://yle.fi/a/74-20263911/64-3-316677",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read later police notice: possible remaining fragments, avoid handling. Not complete clearance."
+  },
+  "U715": {
+    "id": "U715",
+    "publisher": "Radio Lublin",
+    "title": "Prosecutor: drone investigation and scene work completed",
+    "url": "https://radio.lublin.pl/2026/12/upadek-drona-w-powiecie-hrubieszowskim-na-miejscu-pracuje-prokuratura-aktualizacja/amp/",
+    "dateLabel": "2026-12-27",
+    "audit": "Directly read prosecutor account: site work completed, recovered debris secured, likely Russian armed drone, evidence of explosive detonation, window damage at three farm properties."
+  },
+  "U716": {
+    "id": "U716",
+    "publisher": "Radio Lublin",
+    "title": "Prosecutor reports window damage at three farms",
+    "url": "https://radio.lublin.pl/2026/12/dron-pod-hrubieszowem-wojewoda-niewielkie-uszkodzenia-dwoch-budynkow/",
+    "dateLabel": "2026-12-27",
+    "audit": "Named prosecutor reports window damage at three farm properties, no injuries; earlier governor count refers to buildings, not additional properties."
+  },
+  "U717": {
+    "id": "U717",
+    "publisher": "Latvian State Police",
+    "title": "Police complete investigation of cross-border cigarette smuggling by weather balloons",
+    "url": "https://www.vp.gov.lv/lv/jaunums/valsts-policija-latgale-pabeigusi-izmeklesanu-kriminalprocesa-par-cigaresu-kontrabandu-ar-meteorologiskajam-zondem",
+    "dateLabel": "2026-06-09",
+    "audit": "Official investigation links balloon entries into Latvian territory to 20 February enforcement; prosecution referral, not convictions."
+  },
+  "U718": {
+    "id": "U718",
+    "publisher": "Latvian State Police",
+    "title": "Police detain balloon-smuggling suspects in Latgale",
+    "url": "https://www.vp.gov.lv/lv/jaunums/policija-latgale-aiztur-latvijas-un-lietuvas-pilsonus-par-cigaresu-kontrabandu-ar-meteorologiskajam-zondem",
+    "dateLabel": "2026-02-27",
+    "audit": "Original enforcement statement; case linked to Malta parish. Date is enforcement date, not established flight date."
+  },
+  "U719": {
+    "id": "U719",
+    "publisher": "Lithuanian MFA",
+    "title": "Lithuania protests balloon incursions from Belarus",
+    "url": "https://www.urm.lt/naujienos/141/lietuva-pareiske-griezta-protesta-baltarusijai:45509",
+    "dateLabel": "2026-01-28",
+    "audit": "Original MFA statement confirms entries from Belarus and three airport closures."
+  },
+  "U720": {
+    "id": "U720",
+    "publisher": "Lithuanian Interior Ministry",
+    "title": "Eight balloons with contraband recovered, four individuals detained",
+    "url": "https://vrm.lrv.lt/lt/naujienos/po-paskutines-hibridines-atakos-perimti-8-balionai-su-kontrabandiniais-kroviniais-ir-sulaikyti-4-asmenys-RPsv/",
+    "dateLabel": "2026-01-28–29",
+    "audit": "Original reports eight recovered balloons and three closures, 42 candidate radar observations; affected flight and passenger totals differ from MFA."
+  },
+  "U721": {
+    "id": "U721",
+    "publisher": "Lithuanian State Border Guard Service",
+    "title": "Weather balloon cargo recovered near Mackiškės",
+    "url": "https://vsat.lrv.lt/lt/naujienos/pasienieciai-aptiko-meteorologiniais-balionais-is-baltarusijos-atskraidinta-9-tukst-pakeliu-cigareciu-krovini-foto-HMv/",
+    "dateLabel": "2026-12-01",
+    "audit": "Original official statement attributes cargo to Belarus; descent observed 30 November, six bundles recovered. No separate confirmed crossing count."
+  },
+  "U722": {
+    "id": "U722",
+    "publisher": "OnAlert",
+    "title": "Greece reports seven violations by Turkish aircraft",
+    "url": "https://www.onalert.gr/ellinotourkika/emploki-me-oplismena-tourkika-f-16-sto-aigaio-7-paraviaseis-apo-cn-235/833222/",
+    "dateLabel": "2026-11-12",
+    "audit": "Directly read dated relay of GEETHA bulletin; Greek-reported national violations and separate Athens FIR infringements; primary archive unavailable."
+  },
+  "U723": {
+    "id": "U723",
+    "publisher": "Veteranos",
+    "title": "Greece reports five violations by two helicopters",
+    "url": "https://veteranos.gr/tourkikes-paraviaseis-sto-aigaio-dyo-elikoptera-paraviasan-5-fores-ton-elliniko-enaerio-choro/",
+    "dateLabel": "2026-11-30",
+    "audit": "Directly read dated relay of GEETHA bulletin; Greek-reported national violations and separate Athens FIR infringements; primary archive unavailable."
+  },
+  "U724": {
+    "id": "U724",
+    "publisher": "Veteranos",
+    "title": "Greece reports two violations by a helicopter",
+    "url": "https://veteranos.gr/tourkikes-paraviaseis-sto-aigaio-nea-kinitopoiisi-gia-tourkiko-elikoptero-sto-kentriko-aigaio/",
+    "dateLabel": "2026-12-01",
+    "audit": "Directly read dated relay of GEETHA bulletin; Greek-reported national violations and separate Athens FIR infringements; primary archive unavailable."
   }
 }

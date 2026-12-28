@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlanda doboară o probabilă rachetă de croazieră rusească",
-    "description": "La 23 decembrie Finlanda a confirmat o intrare în spațiul său aerian și doborârea obiectului. La 25 decembrie autoritățile au apreciat că obiectul era foarte probabil o rachetă de croazieră rusească.",
+    "headline": "Finlanda identifică racheta de croazieră rusească doborâtă",
+    "description": "Finlanda a identificat obiectul doborât pe 23 decembrie drept o rachetă de croazieră rusească. Componentele recuperate au fost ridicate; intenția rămâne necunoscută.",
     "summary": [
-      "La 23 decembrie un obiect aerian a intrat în spațiul aerian finlandez dinspre Rusia și a fost doborât în apropiere de Pyhäjärvi. Poliția l-a localizat la 24 decembrie.",
-      "La 25 decembrie președinția Finlandei a declarat că, potrivit anchetei, obiectul era foarte probabil o rachetă de croazieră rusească și că nu există deocamdată temei pentru a presupune că Finlanda a fost vizată în mod deliberat.",
-      "Pe 25 decembrie, poliția din Oulu a confirmat că obiectul a fost securizat; zona a rămas izolată."
+      "Finlanda a identificat obiectul doborât pe 23 decembrie drept o rachetă de croazieră rusească. Componentele recuperate au fost ridicate; intenția rămâne necunoscută."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea a primit un mesaj RO-Alert după detectarea unei ținte aeriene neidentificate",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "O dronă a intrat în Polonia și s-a prăbușit lângă Miętkie-Kolonia",
-    "description": "Polonia a confirmat intrarea și prăbușirea unei drone pe 26 decembrie. Miniștrii au apreciat că era probabil rusească. Nu au fost raportate răniți; ancheta continuă.",
+    "headline": "Prăbușirea unei drone sparge geamuri la trei ferme poloneze",
+    "description": "Polonia a confirmat prăbușirea unei drone pe 26 decembrie. Procurorii raportează geamuri avariate la trei ferme și indicii ale unei explozii; fără răniți.",
     "summary": [
-      "Polonia a confirmat intrarea și prăbușirea unei drone pe 26 decembrie. Miniștrii au apreciat că era probabil rusească. Nu au fost raportate răniți; ancheta continuă."
+      "Polonia a confirmat prăbușirea unei drone pe 26 decembrie. Procurorii raportează geamuri avariate la trei ferme și indicii ale unei explozii; fără răniți."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea primește încă un RO-Alert pe 26 decembrie",
@@ -3197,5 +3195,85 @@
       "Oficialii lituanieni au raportat contacte radar caracteristice baloanelor pe 24 decembrie. Un zbor a așteptat puțin să aterizeze; intrarea din străinătate rămâne neconfirmată."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea primește prima alertă din 27 decembrie",
+    "description": "România a emis prima alertă pentru Tulcea din 27 decembrie după un contact radar lângă Periprava. Identitatea de dronă și intrarea în România rămân neconfirmate.",
+    "summary": [
+      "România a emis prima alertă pentru Tulcea din 27 decembrie după un contact radar lângă Periprava. Identitatea de dronă și intrarea în România rămân neconfirmate."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea primește a doua alertă din 27 decembrie",
+    "description": "România a emis a doua alertă pentru Tulcea din 27 decembrie după un contact radar lângă Vâlcove. Identitatea de dronă și intrarea în România rămân neconfirmate.",
+    "summary": [
+      "România a emis a doua alertă pentru Tulcea din 27 decembrie după un contact radar lângă Vâlcove. Identitatea de dronă și intrarea în România rămân neconfirmate."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea primește a treia alertă din 27 decembrie",
+    "description": "România a emis a treia alertă pentru Tulcea din 27 decembrie după un contact radar lângă Vâlcove. Identitatea de dronă și intrarea în România rămân neconfirmate.",
+    "summary": [
+      "România a emis a treia alertă pentru Tulcea din 27 decembrie după un contact radar lângă Vâlcove. Identitatea de dronă și intrarea în România rămân neconfirmate."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polonia emite alertă aeriană; zborurile la Lublin sunt suspendate",
+    "description": "Polonia a emis o alertă de adăpostire pe 27 decembrie și a suspendat temporar operațiunile aeroportului Lublin. Nu s-a stabilit o nouă intrare în spațiul aerian polonez.",
+    "summary": [
+      "Polonia a emis o alertă de adăpostire pe 27 decembrie și a suspendat temporar operațiunile aeroportului Lublin. Nu s-a stabilit o nouă intrare în spațiul aerian polonez."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Letonia investighează contrabanda transfrontalieră cu baloane",
+    "description": "Poliția letonă a asociat intrările baloanelor cu intervenția din 20 februarie în parohia Malta. Dosarul a fost transmis procurorilor în iunie.",
+    "summary": [
+      "Poliția letonă a asociat intrările baloanelor cu intervenția din 20 februarie în parohia Malta. Dosarul a fost transmis procurorilor în iunie."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Intrările baloanelor închid de trei ori aeroportul Vilnius",
+    "description": "Lituania a confirmat intrări ale baloanelor din Belarus pe 27–28 ianuarie. Aeroportul Vilnius s-a închis de trei ori; autoritățile au recuperat opt baloane la nivel național.",
+    "summary": [
+      "Lituania a confirmat intrări ale baloanelor din Belarus pe 27–28 ianuarie. Aeroportul Vilnius s-a închis de trei ori; autoritățile au recuperat opt baloane la nivel național."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Lituania recuperează încărcătură de baloane asociată Belarusului",
+    "description": "Grănicerii lituanieni au raportat baloane meteorologice și au recuperat 9.000 de pachete de țigări pe 30 noiembrie lângă Mackiškės.",
+    "summary": [
+      "Grănicerii lituanieni au raportat baloane meteorologice și au recuperat 9.000 de pachete de țigări pe 30 noiembrie lângă Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grecia raportează șapte încălcări de către o aeronavă turcă",
+    "description": "Grecia a raportat șapte încălcări ale spațiului aerian național de către o aeronavă militară turcă cu echipaj pe 12 noiembrie. Două încălcări FIR au fost raportate separat.",
+    "summary": [
+      "Grecia a raportat șapte încălcări ale spațiului aerian național de către o aeronavă militară turcă cu echipaj pe 12 noiembrie. Două încălcări FIR au fost raportate separat."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grecia raportează cinci încălcări de către două elicoptere",
+    "description": "Grecia a raportat cinci încălcări ale spațiului aerian național de către două elicoptere militare turcești pe 30 noiembrie și două încălcări FIR separate.",
+    "summary": [
+      "Grecia a raportat cinci încălcări ale spațiului aerian național de către două elicoptere militare turcești pe 30 noiembrie și două încălcări FIR separate."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grecia raportează două încălcări de către un elicopter",
+    "description": "Grecia a raportat două încălcări ale spațiului aerian național de către un elicopter militar turcesc pe 1 decembrie și o încălcare FIR separată.",
+    "summary": [
+      "Grecia a raportat două încălcări ale spațiului aerian național de către un elicopter militar turcesc pe 1 decembrie și o încălcare FIR separată."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

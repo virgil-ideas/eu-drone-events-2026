@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finland haalt vermoedelijk Russische kruisraket neer",
-    "description": "Op 23 december bevestigde Finland een binnendringing van zijn luchtruim en het neerhalen van het object. Op 25 december oordeelden de autoriteiten dat het zeer waarschijnlijk een Russische kruisraket was.",
+    "headline": "Finland identificeert neergehaalde Russische kruisraket",
+    "description": "Finland heeft het op 23 december neergehaalde object geïdentificeerd als een Russische kruisraket. Geborgen onderdelen zijn afgevoerd; de intentie blijft onbekend.",
     "summary": [
-      "Op 23 december drong een vliegend object vanuit Rusland het Finse luchtruim binnen en werd het nabij Pyhäjärvi neergehaald. De politie lokaliseerde het op 24 december.",
-      "Op 25 december meldde het Finse presidentschap dat het object volgens het onderzoek zeer waarschijnlijk een Russische kruisraket was en dat er op dat moment geen grond was om aan te nemen dat Finland bewust het doelwit was.",
-      "Op 25 december bevestigde de politie van Oulu dat het object veilig was gemaakt; het gebied bleef afgezet."
+      "Finland heeft het op 23 december neergehaalde object geïdentificeerd als een Russische kruisraket. Geborgen onderdelen zijn afgevoerd; de intentie blijft onbekend."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea ontvangt RO-Alert na detectie van ongeïdentificeerd luchtdoel",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Drone vliegt Polen binnen en stort neer bij Miętkie-Kolonia",
-    "description": "Polen bevestigde op 26 december de binnenkomst en crash van een drone. Ministers achten die waarschijnlijk Russisch. Geen gewonden gemeld; onderzoek loopt.",
+    "headline": "Dronecrash beschadigt ramen op drie Poolse boerderijen",
+    "description": "Polen bevestigde een dronecrash op 26 december. Het openbaar ministerie meldt raamschade op drie boerderijen en aanwijzingen voor een explosie; geen gewonden.",
     "summary": [
-      "Polen bevestigde op 26 december de binnenkomst en crash van een drone. Ministers achten die waarschijnlijk Russisch. Geen gewonden gemeld; onderzoek loopt."
+      "Polen bevestigde een dronecrash op 26 december. Het openbaar ministerie meldt raamschade op drie boerderijen en aanwijzingen voor een explosie; geen gewonden."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea ontvangt opnieuw een RO-Alert op 26 december",
@@ -3197,5 +3195,85 @@
       "Litouwse functionarissen meldden op 24 december ballonachtige radarecho’s. Eén aankomende vlucht moest kort wachten op de landing; binnenkomst vanuit het buitenland blijft onbevestigd."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea krijgt op 27 december eerste waarschuwing",
+    "description": "Roemenië gaf op 27 december de eerste waarschuwing voor Tulcea af na een radarcontact bij Periprava. Of het om een drone ging en of deze het Roemeense luchtruim binnendrong, blijft onbevestigd.",
+    "summary": [
+      "Roemenië gaf op 27 december de eerste waarschuwing voor Tulcea af na een radarcontact bij Periprava. Of het om een drone ging en of deze het Roemeense luchtruim binnendrong, blijft onbevestigd."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea krijgt op 27 december tweede waarschuwing",
+    "description": "Roemenië gaf op 27 december de tweede waarschuwing voor Tulcea af na een radarcontact bij Vâlcove. Of het om een drone ging en of deze het Roemeense luchtruim binnendrong, blijft onbevestigd.",
+    "summary": [
+      "Roemenië gaf op 27 december de tweede waarschuwing voor Tulcea af na een radarcontact bij Vâlcove. Of het om een drone ging en of deze het Roemeense luchtruim binnendrong, blijft onbevestigd."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea krijgt op 27 december derde waarschuwing",
+    "description": "Roemenië gaf op 27 december de derde waarschuwing voor Tulcea af na een radarcontact bij Vâlcove. Of het om een drone ging en of deze het Roemeense luchtruim binnendrong, blijft onbevestigd.",
+    "summary": [
+      "Roemenië gaf op 27 december de derde waarschuwing voor Tulcea af na een radarcontact bij Vâlcove. Of het om een drone ging en of deze het Roemeense luchtruim binnendrong, blijft onbevestigd."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polen waarschuwt voor luchtgevaar; vliegverkeer Lublin stilgelegd",
+    "description": "Polen riep op 27 december op om te schuilen en legde de activiteiten op de luchthaven van Lublin korte tijd stil. Een nieuwe binnenkomst in het Poolse luchtruim is niet vastgesteld.",
+    "summary": [
+      "Polen riep op 27 december op om te schuilen en legde de activiteiten op de luchthaven van Lublin korte tijd stil. Een nieuwe binnenkomst in het Poolse luchtruim is niet vastgesteld."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Letland onderzoekt grensoverschrijdende smokkel met ballonnen",
+    "description": "De Letse politie bracht binnenkomende ballonnen in verband met een handhavingsactie op 20 februari in de gemeente Malta. De zaak is in juni doorverwezen naar het openbaar ministerie.",
+    "summary": [
+      "De Letse politie bracht binnenkomende ballonnen in verband met een handhavingsactie op 20 februari in de gemeente Malta. De zaak is in juni doorverwezen naar het openbaar ministerie."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Binnenkomende ballonnen sluiten luchthaven Vilnius driemaal",
+    "description": "Litouwen bevestigde dat op 27–28 januari ballonnen vanuit Belarus waren binnengekomen. De luchthaven van Vilnius sloot drie keer; de autoriteiten borgen acht ballonnen in het hele land.",
+    "summary": [
+      "Litouwen bevestigde dat op 27–28 januari ballonnen vanuit Belarus waren binnengekomen. De luchthaven van Vilnius sloot drie keer; de autoriteiten borgen acht ballonnen in het hele land."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Litouwen bergt ballonlading met link naar Belarus",
+    "description": "Litouwse grenswachten meldden weerballonnen en borgen op 30 november 9.000 pakjes sigaretten bij Mackiškės.",
+    "summary": [
+      "Litouwse grenswachten meldden weerballonnen en borgen op 30 november 9.000 pakjes sigaretten bij Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Griekenland meldt zeven schendingen door Turks vliegtuig",
+    "description": "Griekenland meldde op 12 november zeven schendingen van het nationale luchtruim door een bemand Turks militair vliegtuig. Twee afzonderlijke inbreuken in het vluchtinformatiegebied (FIR) werden gemeld.",
+    "summary": [
+      "Griekenland meldde op 12 november zeven schendingen van het nationale luchtruim door een bemand Turks militair vliegtuig. Twee afzonderlijke inbreuken in het vluchtinformatiegebied (FIR) werden gemeld."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Griekenland meldt vijf schendingen door twee helikopters",
+    "description": "Griekenland meldde op 30 november vijf schendingen van het nationale luchtruim door twee Turkse militaire helikopters en twee afzonderlijke inbreuken in het vluchtinformatiegebied (FIR).",
+    "summary": [
+      "Griekenland meldde op 30 november vijf schendingen van het nationale luchtruim door twee Turkse militaire helikopters en twee afzonderlijke inbreuken in het vluchtinformatiegebied (FIR)."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Griekenland meldt twee schendingen door een helikopter",
+    "description": "Griekenland meldde op 1 december twee schendingen van het nationale luchtruim door een Turkse militaire helikopter en één afzonderlijke inbreuk in het vluchtinformatiegebied (FIR).",
+    "summary": [
+      "Griekenland meldde op 1 december twee schendingen van het nationale luchtruim door een Turkse militaire helikopter en één afzonderlijke inbreuk in het vluchtinformatiegebied (FIR)."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

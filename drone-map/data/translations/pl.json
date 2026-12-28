@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlandia zestrzeliła prawdopodobnie rosyjski pocisk manewrujący",
-    "description": "23 grudnia Finlandia potwierdziła wtargnięcie w swoją przestrzeń powietrzną i zestrzelenie obiektu. 25 grudnia władze oceniły, że był to z dużym prawdopodobieństwem rosyjski pocisk manewrujący.",
+    "headline": "Finlandia zidentyfikowała zestrzelony rosyjski pocisk manewrujący",
+    "description": "Finlandia zidentyfikowała obiekt zestrzelony 23 grudnia jako rosyjski pocisk manewrujący. Odnalezione części usunięto; zamiar pozostaje nieznany.",
     "summary": [
-      "23 grudnia obiekt powietrzny wleciał z Rosji w fińską przestrzeń powietrzną i został zestrzelony w pobliżu Pyhäjärvi. Policja zlokalizowała go 24 grudnia.",
-      "25 grudnia kancelaria prezydenta Finlandii poinformowała, że według śledztwa był to z dużym prawdopodobieństwem rosyjski pocisk manewrujący, a obecnie brak podstaw do przyjęcia, że Finlandia była celowo atakowana.",
-      "25 grudnia policja w Oulu potwierdziła, że obiekt został zabezpieczony; teren pozostał odgrodzony."
+      "Finlandia zidentyfikowała obiekt zestrzelony 23 grudnia jako rosyjski pocisk manewrujący. Odnalezione części usunięto; zamiar pozostaje nieznany."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcza otrzymuje RO-Alert po wykryciu niezidentyfikowanego celu powietrznego",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Dron wleciał do Polski i spadł w pobliżu Miętkiego-Kolonii",
-    "description": "Polska potwierdziła wlot i upadek drona 26 grudnia. Ministrowie ocenili go jako prawdopodobnie rosyjski. Nie zgłoszono rannych; trwa dochodzenie.",
+    "headline": "Upadek drona uszkodził okna w trzech polskich gospodarstwach",
+    "description": "Polska potwierdziła upadek drona 26 grudnia. Prokuratura informuje o uszkodzeniach okien w trzech gospodarstwach i śladach wybuchu; brak rannych.",
     "summary": [
-      "Polska potwierdziła wlot i upadek drona 26 grudnia. Ministrowie ocenili go jako prawdopodobnie rosyjski. Nie zgłoszono rannych; trwa dochodzenie."
+      "Polska potwierdziła upadek drona 26 grudnia. Prokuratura informuje o uszkodzeniach okien w trzech gospodarstwach i śladach wybuchu; brak rannych."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcza otrzymała kolejny RO-Alert 26 grudnia",
@@ -3197,5 +3195,85 @@
       "Litewscy urzędnicy poinformowali o wskazaniach radarowych przypominających balony 24 grudnia. Jeden samolot krótko czekał na lądowanie; wlot z zagranicy niepotwierdzony."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea otrzymała pierwsze ostrzeżenie 27 grudnia",
+    "description": "Rumunia wydała pierwsze ostrzeżenie w Tulczy 27 grudnia po kontakcie radarowym w pobliżu Peripravy. Tożsamość drona i wlot do rumuńskiej przestrzeni powietrznej pozostają niepotwierdzone.",
+    "summary": [
+      "Rumunia wydała pierwsze ostrzeżenie w Tulczy 27 grudnia po kontakcie radarowym w pobliżu Peripravy. Tożsamość drona i wlot do rumuńskiej przestrzeni powietrznej pozostają niepotwierdzone."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea otrzymała drugie ostrzeżenie 27 grudnia",
+    "description": "Rumunia wydała drugie ostrzeżenie w Tulczy 27 grudnia po kontakcie radarowym w pobliżu Vâlcove. Tożsamość drona i wlot do rumuńskiej przestrzeni powietrznej pozostają niepotwierdzone.",
+    "summary": [
+      "Rumunia wydała drugie ostrzeżenie w Tulczy 27 grudnia po kontakcie radarowym w pobliżu Vâlcove. Tożsamość drona i wlot do rumuńskiej przestrzeni powietrznej pozostają niepotwierdzone."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea otrzymała trzecie ostrzeżenie 27 grudnia",
+    "description": "Rumunia wydała trzecie ostrzeżenie w Tulczy 27 grudnia po kontakcie radarowym w pobliżu Vâlcove. Tożsamość drona i wlot do rumuńskiej przestrzeni powietrznej pozostają niepotwierdzone.",
+    "summary": [
+      "Rumunia wydała trzecie ostrzeżenie w Tulczy 27 grudnia po kontakcie radarowym w pobliżu Vâlcove. Tożsamość drona i wlot do rumuńskiej przestrzeni powietrznej pozostają niepotwierdzone."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polska wydała ostrzeżenie przed zagrożeniem z powietrza; wstrzymano loty w Lublinie",
+    "description": "Polska 27 grudnia wydała ostrzeżenie z zaleceniem schronienia i na krótko wstrzymała działalność lotniska w Lublinie. Nie stwierdzono nowego wlotu do polskiej przestrzeni powietrznej.",
+    "summary": [
+      "Polska 27 grudnia wydała ostrzeżenie z zaleceniem schronienia i na krótko wstrzymała działalność lotniska w Lublinie. Nie stwierdzono nowego wlotu do polskiej przestrzeni powietrznej."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Łotwa bada sprawę transgranicznego przemytu balonami",
+    "description": "Łotewska policja powiązała wloty balonów z działaniami służb 20 lutego w gminie Malta. Sprawa została przekazana prokuraturze w czerwcu.",
+    "summary": [
+      "Łotewska policja powiązała wloty balonów z działaniami służb 20 lutego w gminie Malta. Sprawa została przekazana prokuraturze w czerwcu."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Wloty balonów trzykrotnie doprowadziły do zamknięcia lotniska w Wilnie",
+    "description": "Litwa potwierdziła wloty balonów z Białorusi 27–28 stycznia. Lotnisko w Wilnie zamknięto trzykrotnie; służby odzyskały osiem balonów w skali kraju.",
+    "summary": [
+      "Litwa potwierdziła wloty balonów z Białorusi 27–28 stycznia. Lotnisko w Wilnie zamknięto trzykrotnie; służby odzyskały osiem balonów w skali kraju."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Litwa odzyskała ładunek balonów powiązany z Białorusią",
+    "description": "Litewska straż graniczna poinformowała o balonach meteorologicznych i odzyskaniu 9 000 paczek papierosów 30 listopada w pobliżu Mackiškės.",
+    "summary": [
+      "Litewska straż graniczna poinformowała o balonach meteorologicznych i odzyskaniu 9 000 paczek papierosów 30 listopada w pobliżu Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grecja informuje o siedmiu naruszeniach przez turecki samolot",
+    "description": "Grecja poinformowała o siedmiu naruszeniach krajowej przestrzeni powietrznej przez turecki załogowy samolot wojskowy 12 listopada. Odrębnie zgłoszono dwa naruszenia przepisów FIR.",
+    "summary": [
+      "Grecja poinformowała o siedmiu naruszeniach krajowej przestrzeni powietrznej przez turecki załogowy samolot wojskowy 12 listopada. Odrębnie zgłoszono dwa naruszenia przepisów FIR."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grecja informuje o pięciu naruszeniach przez dwa śmigłowce",
+    "description": "Grecja poinformowała o pięciu naruszeniach krajowej przestrzeni powietrznej przez dwa tureckie śmigłowce wojskowe 30 listopada oraz o dwóch odrębnych naruszeniach przepisów FIR.",
+    "summary": [
+      "Grecja poinformowała o pięciu naruszeniach krajowej przestrzeni powietrznej przez dwa tureckie śmigłowce wojskowe 30 listopada oraz o dwóch odrębnych naruszeniach przepisów FIR."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grecja informuje o dwóch naruszeniach przez śmigłowiec",
+    "description": "Grecja poinformowała o dwóch naruszeniach krajowej przestrzeni powietrznej przez turecki śmigłowiec wojskowy 1 grudnia oraz o jednym odrębnym naruszeniu przepisów FIR.",
+    "summary": [
+      "Grecja poinformowała o dwóch naruszeniach krajowej przestrzeni powietrznej przez turecki śmigłowiec wojskowy 1 grudnia oraz o jednym odrębnym naruszeniu przepisów FIR."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

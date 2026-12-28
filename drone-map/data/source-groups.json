@@ -174,6 +174,44 @@
           "U658"
         ]
       }
+    ],
+    "N297": [
+      {
+        "statement": "MApN: distinct unidentified contact and corresponding Tulcea public warning on 27 December",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-27",
+        "original": null,
+        "sources": [
+          "U707",
+          "U709"
+        ]
+      }
+    ],
+    "N298": [
+      {
+        "statement": "MApN: distinct unidentified contact and corresponding Tulcea public warning on 27 December",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-27",
+        "original": null,
+        "sources": [
+          "U707",
+          "U708",
+          "U709"
+        ]
+      }
+    ],
+    "N299": [
+      {
+        "statement": "MApN: distinct unidentified contact and corresponding Tulcea public warning on 27 December",
+        "issuer": "Romanian Defence Ministry",
+        "date": "2026-12-27",
+        "original": null,
+        "sources": [
+          "U707",
+          "U708",
+          "U709"
+        ]
+      }
     ]
   }
 }

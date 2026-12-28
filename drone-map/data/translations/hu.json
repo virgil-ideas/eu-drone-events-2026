@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finnország lelőtt egy valószínűleg orosz cirkálórakétát",
-    "description": "December 23-án Finnország megerősítette a légterébe történt belépést és a lelövést. December 25-én a hatóságok megállapítása szerint az objektum nagyon valószínűleg orosz cirkálórakéta volt.",
+    "headline": "Finnország azonosította a lelőtt orosz robotrepülőgépet",
+    "description": "Finnország a december 23-án lelőtt objektumot orosz robotrepülőgépként azonosította. A megtalált alkatrészeket elszállították; a szándék továbbra is ismeretlen.",
     "summary": [
-      "December 23-án egy légi objektum Oroszország felől belépett a finn légtérbe, és Pyhäjärvi közelében lelőtték. A rendőrség december 24-én megtalálta.",
-      "December 25-én a finn elnöki hivatal közölte, hogy a vizsgálat szerint az objektum nagyon valószínűleg orosz cirkálórakéta volt, és jelenleg nincs alap azt feltételezni, hogy szándékosan Finnországot célozta.",
-      "December 25-én az oului rendőrség megerősítette, hogy az objektumot biztonságossá tették; a terület továbbra is le volt zárva."
+      "Finnország a december 23-án lelőtt objektumot orosz robotrepülőgépként azonosította. A megtalált alkatrészeket elszállították; a szándék továbbra is ismeretlen."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea RO-Alert figyelmeztetést kapott egy azonosítatlan légi cél észlelése után",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Drón lépett be Lengyelországba és lezuhant Miętkie-Kolonia közelében",
-    "description": "Lengyelország megerősítette a drón december 26-i belépését és lezuhanását. A miniszterek valószínűleg orosznak ítélték. Sérülést nem jelentettek; a vizsgálat folyamatban van.",
+    "headline": "Egy drón becsapódása három lengyel gazdaság ablakait rongálta meg",
+    "description": "Lengyelország megerősítette a december 26-i drónbecsapódást. Az ügyészség három gazdaság ablakainak sérüléséről és robbanás nyomairól számolt be; sérülés nem történt.",
     "summary": [
-      "Lengyelország megerősítette a drón december 26-i belépését és lezuhanását. A miniszterek valószínűleg orosznak ítélték. Sérülést nem jelentettek; a vizsgálat folyamatban van."
+      "Lengyelország megerősítette a december 26-i drónbecsapódást. Az ügyészség három gazdaság ablakainak sérüléséről és robbanás nyomairól számolt be; sérülés nem történt."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea újabb RO-Alert riasztást kapott december 26-án",
@@ -3197,5 +3195,85 @@
       "A litván hatóságok december 24-én ballonokra jellemző radarjelekről számoltak be. Egy érkező járat rövid ideig várt a leszállásra; a külföldről történő belépés nem megerősített."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea megkapta a december 27-i első riasztást",
+    "description": "Románia Periprava közelében észlelt radarjel után kiadta a december 27-i első tulceai riasztást. A drón azonosítása és román légtérbe lépése továbbra sem megerősített.",
+    "summary": [
+      "Románia Periprava közelében észlelt radarjel után kiadta a december 27-i első tulceai riasztást. A drón azonosítása és román légtérbe lépése továbbra sem megerősített."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea megkapta a december 27-i második riasztást",
+    "description": "Románia Vâlcove közelében észlelt radarjel után kiadta a december 27-i második tulceai riasztást. A drón azonosítása és román légtérbe lépése továbbra sem megerősített.",
+    "summary": [
+      "Románia Vâlcove közelében észlelt radarjel után kiadta a december 27-i második tulceai riasztást. A drón azonosítása és román légtérbe lépése továbbra sem megerősített."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea megkapta a december 27-i harmadik riasztást",
+    "description": "Románia Vâlcove közelében észlelt radarjel után kiadta a december 27-i harmadik tulceai riasztást. A drón azonosítása és román légtérbe lépése továbbra sem megerősített.",
+    "summary": [
+      "Románia Vâlcove közelében észlelt radarjel után kiadta a december 27-i harmadik tulceai riasztást. A drón azonosítása és román légtérbe lépése továbbra sem megerősített."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Lengyelország légi veszélyre figyelmeztetett; Lublinban szüneteltek a repülések",
+    "description": "Lengyelország december 27-én menedékbe vonulásra szólított fel, és rövid időre felfüggesztette a lublini repülőtér működését. Újabb lengyel légtérbe lépést nem állapítottak meg.",
+    "summary": [
+      "Lengyelország december 27-én menedékbe vonulásra szólított fel, és rövid időre felfüggesztette a lublini repülőtér működését. Újabb lengyel légtérbe lépést nem állapítottak meg."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Lettország határon átnyúló ballonos csempészet ügyében nyomoz",
+    "description": "A lett rendőrség a ballonok belépését összekapcsolta a február 20-i intézkedéssel Malta községben. Az ügyet júniusban átadták az ügyészségnek.",
+    "summary": [
+      "A lett rendőrség a ballonok belépését összekapcsolta a február 20-i intézkedéssel Malta községben. Az ügyet júniusban átadták az ügyészségnek."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Ballonok belépése miatt háromszor zárták le a vilniusi repülőteret",
+    "description": "Litvánia megerősítette a Belaruszból érkező ballonok január 27–28-i belépését. A vilniusi repülőteret háromszor lezárták; országszerte nyolc ballont találtak meg a hatóságok.",
+    "summary": [
+      "Litvánia megerősítette a Belaruszból érkező ballonok január 27–28-i belépését. A vilniusi repülőteret háromszor lezárták; országszerte nyolc ballont találtak meg a hatóságok."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Litvánia Belaruszhoz köthető ballonos rakományt foglalt le",
+    "description": "A litván határőrök meteorológiai ballonokról számoltak be, és november 30-án Mackiškės közelében 9 000 doboz cigarettát foglaltak le.",
+    "summary": [
+      "A litván határőrök meteorológiai ballonokról számoltak be, és november 30-án Mackiškės közelében 9 000 doboz cigarettát foglaltak le."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Görögország hét légtérsértést jelentett egy török repülőgép miatt",
+    "description": "Görögország november 12-én egy személyzettel rendelkező török katonai repülőgép hét nemzeti légtérsértéséről számolt be. Külön két FIR-szabálysértést jelentettek.",
+    "summary": [
+      "Görögország november 12-én egy személyzettel rendelkező török katonai repülőgép hét nemzeti légtérsértéséről számolt be. Külön két FIR-szabálysértést jelentettek."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Görögország öt légtérsértést jelentett két helikopter miatt",
+    "description": "Görögország november 30-án két török katonai helikopter öt nemzeti légtérsértéséről, valamint két különálló FIR-szabálysértésről számolt be.",
+    "summary": [
+      "Görögország november 30-án két török katonai helikopter öt nemzeti légtérsértéséről, valamint két különálló FIR-szabálysértésről számolt be."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Görögország két légtérsértést jelentett egy helikopter miatt",
+    "description": "Görögország december 1-jén egy török katonai helikopter két nemzeti légtérsértéséről, valamint egy különálló FIR-szabálysértésről számolt be.",
+    "summary": [
+      "Görögország december 1-jén egy török katonai helikopter két nemzeti légtérsértéséről, valamint egy különálló FIR-szabálysértésről számolt be."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlândia abate provável míssil de cruzeiro russo",
-    "description": "A 23 de dezembro, a Finlândia confirmou uma entrada no seu espaço aéreo e um abate. A 25 de dezembro, as autoridades avaliaram que o objeto era muito provavelmente um míssil de cruzeiro russo.",
+    "headline": "Finlândia identifica míssil de cruzeiro russo abatido",
+    "description": "A Finlândia identificou o objeto abatido a 23 de dezembro como um míssil de cruzeiro russo. As peças recuperadas foram removidas; a intenção permanece desconhecida.",
     "summary": [
-      "A 23 de dezembro, um objeto aéreo entrou no espaço aéreo finlandês vindo da Rússia e foi abatido perto de Pyhäjärvi. A polícia localizou-o a 24 de dezembro.",
-      "A 25 de dezembro, a presidência finlandesa declarou que, segundo a investigação, o objeto era muito provavelmente um míssil de cruzeiro russo e que, até ao momento, não havia fundamento para supor que a Finlândia tivesse sido deliberadamente visada.",
-      "A 25 de dezembro, a polícia de Oulu confirmou que o objeto tinha sido tornado seguro; a área continuava isolada."
+      "A Finlândia identificou o objeto abatido a 23 de dezembro como um míssil de cruzeiro russo. As peças recuperadas foram removidas; a intenção permanece desconhecida."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea recebe alerta RO-Alert após deteção de alvo aéreo não identificado",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Um drone entra na Polónia e despenha-se perto de Miętkie-Kolonia",
-    "description": "A Polónia confirmou a entrada e a queda de um drone a 26 de dezembro. Os ministros consideraram-no provavelmente russo. Não foram comunicados feridos; investigação em curso.",
+    "headline": "Queda de drone danifica janelas em três explorações agrícolas polacas",
+    "description": "A Polónia confirmou a queda de um drone a 26 de dezembro. Os procuradores relatam danos em janelas de três explorações agrícolas e indícios de uma explosão; não houve feridos.",
     "summary": [
-      "A Polónia confirmou a entrada e a queda de um drone a 26 de dezembro. Os ministros consideraram-no provavelmente russo. Não foram comunicados feridos; investigação em curso."
+      "A Polónia confirmou a queda de um drone a 26 de dezembro. Os procuradores relatam danos em janelas de três explorações agrícolas e indícios de uma explosão; não houve feridos."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea recebe novo alerta RO-Alert a 26 de dezembro",
@@ -3197,5 +3195,85 @@
       "As autoridades lituanas comunicaram ecos de radar compatíveis com balões a 24 de dezembro. Um voo aguardou brevemente para aterrar; a entrada do estrangeiro continua por confirmar."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea recebe o primeiro alerta de 27 de dezembro",
+    "description": "A Roménia emitiu o primeiro alerta de Tulcea de 27 de dezembro após um contacto de radar perto de Periprava. A identidade do drone e a entrada na Roménia não estão confirmadas.",
+    "summary": [
+      "A Roménia emitiu o primeiro alerta de Tulcea de 27 de dezembro após um contacto de radar perto de Periprava. A identidade do drone e a entrada na Roménia não estão confirmadas."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea recebe o segundo alerta de 27 de dezembro",
+    "description": "A Roménia emitiu o segundo alerta de Tulcea de 27 de dezembro após um contacto de radar perto de Vâlcove. A identidade do drone e a entrada na Roménia não estão confirmadas.",
+    "summary": [
+      "A Roménia emitiu o segundo alerta de Tulcea de 27 de dezembro após um contacto de radar perto de Vâlcove. A identidade do drone e a entrada na Roménia não estão confirmadas."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea recebe o terceiro alerta de 27 de dezembro",
+    "description": "A Roménia emitiu o terceiro alerta de Tulcea de 27 de dezembro após um contacto de radar perto de Vâlcove. A identidade do drone e a entrada na Roménia não estão confirmadas.",
+    "summary": [
+      "A Roménia emitiu o terceiro alerta de Tulcea de 27 de dezembro após um contacto de radar perto de Vâlcove. A identidade do drone e a entrada na Roménia não estão confirmadas."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polónia emite alerta aéreo; voos em Lublin suspensos",
+    "description": "A Polónia emitiu um aviso para procurar abrigo a 27 de dezembro e suspendeu brevemente as operações do aeroporto de Lublin. Não foi estabelecida nova entrada no espaço aéreo polaco.",
+    "summary": [
+      "A Polónia emitiu um aviso para procurar abrigo a 27 de dezembro e suspendeu brevemente as operações do aeroporto de Lublin. Não foi estabelecida nova entrada no espaço aéreo polaco."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Letónia investiga contrabando transfronteiriço com balões",
+    "description": "A polícia letã associou entradas de balões a uma operação policial de 20 de fevereiro na freguesia de Malta. O caso foi remetido ao Ministério Público em junho.",
+    "summary": [
+      "A polícia letã associou entradas de balões a uma operação policial de 20 de fevereiro na freguesia de Malta. O caso foi remetido ao Ministério Público em junho."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Entradas de balões fecham três vezes o aeroporto de Vilnius",
+    "description": "A Lituânia confirmou entradas de balões provenientes da Bielorrússia a 27–28 de janeiro. O aeroporto de Vilnius fechou três vezes; as autoridades recuperaram oito balões no país.",
+    "summary": [
+      "A Lituânia confirmou entradas de balões provenientes da Bielorrússia a 27–28 de janeiro. O aeroporto de Vilnius fechou três vezes; as autoridades recuperaram oito balões no país."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Lituânia recupera carga de balões ligada à Bielorrússia",
+    "description": "Os guardas fronteiriços lituanos reportaram balões meteorológicos e recuperaram 9.000 maços de cigarros a 30 de novembro perto de Mackiškės.",
+    "summary": [
+      "Os guardas fronteiriços lituanos reportaram balões meteorológicos e recuperaram 9.000 maços de cigarros a 30 de novembro perto de Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grécia relata sete violações por aeronave turca",
+    "description": "A Grécia relatou sete violações do espaço aéreo nacional por uma aeronave militar turca tripulada a 12 de novembro. Duas infrações FIR foram relatadas separadamente.",
+    "summary": [
+      "A Grécia relatou sete violações do espaço aéreo nacional por uma aeronave militar turca tripulada a 12 de novembro. Duas infrações FIR foram relatadas separadamente."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grécia relata cinco violações por dois helicópteros",
+    "description": "A Grécia relatou cinco violações do espaço aéreo nacional por dois helicópteros militares turcos a 30 de novembro e duas infrações FIR distintas.",
+    "summary": [
+      "A Grécia relatou cinco violações do espaço aéreo nacional por dois helicópteros militares turcos a 30 de novembro e duas infrações FIR distintas."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grécia relata duas violações por um helicóptero",
+    "description": "A Grécia relatou duas violações do espaço aéreo nacional por um helicóptero militar turco a 1 de dezembro e uma infração FIR distinta.",
+    "summary": [
+      "A Grécia relatou duas violações do espaço aéreo nacional por um helicóptero militar turco a 1 de dezembro e uma infração FIR distinta."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

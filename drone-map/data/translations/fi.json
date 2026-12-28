@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Suomi ampui alas todennäköisesti venäläisen risteilyohjuksen",
-    "description": "Suomi vahvisti 23. joulukuuta ilmatilaan saapumisen ja alasampumisen. Viranomaiset arvioivat 25. joulukuuta kohteen erittäin todennäköisesti venäläiseksi risteilyohjukseksi.",
+    "headline": "Suomi tunnisti alas ammutun venäläisen risteilyohjuksen",
+    "description": "Suomi tunnisti 23. joulukuuta alas ammutun kohteen venäläiseksi risteilyohjukseksi. Talteen otetut osat kuljetettiin pois; tarkoitus on edelleen tuntematon.",
     "summary": [
-      "Ilmassa lentänyt kohde saapui 23. joulukuuta Venäjältä Suomen ilmatilaan ja ammuttiin alas Pyhäjärven lähellä. Poliisi paikansi sen 24. joulukuuta.",
-      "Suomen presidentin kanslia kertoi 25. joulukuuta, että tutkinnan mukaan kohde oli erittäin todennäköisesti venäläinen risteilyohjus, eikä toistaiseksi ole perusteita olettaa teon kohdistuneen Suomeen tahallisesti.",
-      "Oulun poliisi vahvisti 25. joulukuuta, että kohde oli tehty vaarattomaksi; alue pysyi eristettynä."
+      "Suomi tunnisti 23. joulukuuta alas ammutun kohteen venäläiseksi risteilyohjukseksi. Talteen otetut osat kuljetettiin pois; tarkoitus on edelleen tuntematon."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulceassa RO-Alert tunnistamattoman ilmamaalin havaitsemisen jälkeen",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Drooni saapui Puolaan ja putosi Miętkie-Kolonian lähellä",
-    "description": "Puola vahvisti droonin tunkeutumisen ilmatilaansa ja putoamisen 26. joulukuuta. Ministerien mukaan drooni oli todennäköisesti venäläinen. Loukkaantumisista ei ole ilmoitettu; tutkinta jatkuu.",
+    "headline": "Droonin putoaminen vaurioitti kolmen puolalaisen maatilan ikkunoita",
+    "description": "Puola vahvisti droonin putoamisen 26. joulukuuta. Syyttäjät kertovat kolmen maatilan ikkunavaurioista ja räjähdykseen viittaavista todisteista; henkilövahinkoja ei ollut.",
     "summary": [
-      "Puola vahvisti droonin tunkeutumisen ilmatilaansa ja putoamisen 26. joulukuuta. Ministerien mukaan drooni oli todennäköisesti venäläinen. Loukkaantumisista ei ole ilmoitettu; tutkinta jatkuu."
+      "Puola vahvisti droonin putoamisen 26. joulukuuta. Syyttäjät kertovat kolmen maatilan ikkunavaurioista ja räjähdykseen viittaavista todisteista; henkilövahinkoja ei ollut."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea sai jälleen RO-Alert-varoituksen 26. joulukuuta",
@@ -3197,5 +3195,85 @@
       "Liettuan viranomaiset ilmoittivat ilmapalloille tyypillisistä tutkahavainnoista 24. joulukuuta. Yksi saapuva lento joutui odottamaan hetken laskeutumislupaa; rajanylitystä ei ole vahvistettu."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulceaan annettiin 27. joulukuuta ensimmäinen varoitus",
+    "description": "Romania antoi 27. joulukuuta ensimmäisen Tulcean varoituksen Peripravan lähellä havaitun tutkakontaktin jälkeen. Drooniksi tunnistamista ja Romanian ilmatilaan saapumista ei ole vahvistettu.",
+    "summary": [
+      "Romania antoi 27. joulukuuta ensimmäisen Tulcean varoituksen Peripravan lähellä havaitun tutkakontaktin jälkeen. Drooniksi tunnistamista ja Romanian ilmatilaan saapumista ei ole vahvistettu."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulceaan annettiin 27. joulukuuta toinen varoitus",
+    "description": "Romania antoi 27. joulukuuta toisen Tulcean varoituksen Vâlcoven lähellä havaitun tutkakontaktin jälkeen. Drooniksi tunnistamista ja Romanian ilmatilaan saapumista ei ole vahvistettu.",
+    "summary": [
+      "Romania antoi 27. joulukuuta toisen Tulcean varoituksen Vâlcoven lähellä havaitun tutkakontaktin jälkeen. Drooniksi tunnistamista ja Romanian ilmatilaan saapumista ei ole vahvistettu."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulceaan annettiin 27. joulukuuta kolmas varoitus",
+    "description": "Romania antoi 27. joulukuuta kolmannen Tulcean varoituksen Vâlcoven lähellä havaitun tutkakontaktin jälkeen. Drooniksi tunnistamista ja Romanian ilmatilaan saapumista ei ole vahvistettu.",
+    "summary": [
+      "Romania antoi 27. joulukuuta kolmannen Tulcean varoituksen Vâlcoven lähellä havaitun tutkakontaktin jälkeen. Drooniksi tunnistamista ja Romanian ilmatilaan saapumista ei ole vahvistettu."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Puola varoittaa ilmavaarasta; Lublinin lennot keskeytetään",
+    "description": "Puola antoi 27. joulukuuta suojautumiskehotuksen ja keskeytti lyhyesti Lublinin lentoaseman toiminnan. Uutta saapumista Puolan ilmatilaan ei todettu.",
+    "summary": [
+      "Puola antoi 27. joulukuuta suojautumiskehotuksen ja keskeytti lyhyesti Lublinin lentoaseman toiminnan. Uutta saapumista Puolan ilmatilaan ei todettu."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Latvia tutkii rajat ylittävää ilmapallosalakuljetusta",
+    "description": "Latvian poliisi yhdisti ilmapallojen saapumiset 20. helmikuuta Maltan kunnanosassa toteutettuun viranomaisoperaatioon. Asia siirrettiin syyttäjille kesäkuussa.",
+    "summary": [
+      "Latvian poliisi yhdisti ilmapallojen saapumiset 20. helmikuuta Maltan kunnanosassa toteutettuun viranomaisoperaatioon. Asia siirrettiin syyttäjille kesäkuussa."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Ilmapallojen saapumiset sulkivat Vilnan lentoaseman kolmesti",
+    "description": "Liettua vahvisti ilmapallojen saapumisen Valko-Venäjältä 27.–28. tammikuuta. Vilnan lentoasema suljettiin kolmesti; viranomaiset ottivat koko maassa talteen kahdeksan ilmapalloa.",
+    "summary": [
+      "Liettua vahvisti ilmapallojen saapumisen Valko-Venäjältä 27.–28. tammikuuta. Vilnan lentoasema suljettiin kolmesti; viranomaiset ottivat koko maassa talteen kahdeksan ilmapalloa."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Liettua otti talteen Valko-Venäjään yhdistetyn ilmapallolastin",
+    "description": "Liettuan rajavartijat ilmoittivat sääpalloista ja ottivat 30. marraskuuta Mackiškėsin lähellä talteen 9 000 savukeaskia.",
+    "summary": [
+      "Liettuan rajavartijat ilmoittivat sääpalloista ja ottivat 30. marraskuuta Mackiškėsin lähellä talteen 9 000 savukeaskia."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Kreikka ilmoittaa turkkilaisen ilma-aluksen seitsemästä ilmatilaloukkauksesta",
+    "description": "Kreikka ilmoitti turkkilaisen miehitetyn sotilasilma-aluksen seitsemästä kansallisen ilmatilan loukkauksesta 12. marraskuuta. Kahdesta FIR-alueen sääntörikkomuksesta ilmoitettiin erikseen.",
+    "summary": [
+      "Kreikka ilmoitti turkkilaisen miehitetyn sotilasilma-aluksen seitsemästä kansallisen ilmatilan loukkauksesta 12. marraskuuta. Kahdesta FIR-alueen sääntörikkomuksesta ilmoitettiin erikseen."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Kreikka ilmoittaa kahden helikopterin viidestä ilmatilaloukkauksesta",
+    "description": "Kreikka ilmoitti kahden turkkilaisen sotilashelikopterin viidestä kansallisen ilmatilan loukkauksesta 30. marraskuuta sekä kahdesta erillisestä FIR-alueen sääntörikkomuksesta.",
+    "summary": [
+      "Kreikka ilmoitti kahden turkkilaisen sotilashelikopterin viidestä kansallisen ilmatilan loukkauksesta 30. marraskuuta sekä kahdesta erillisestä FIR-alueen sääntörikkomuksesta."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Kreikka ilmoittaa helikopterin kahdesta ilmatilaloukkauksesta",
+    "description": "Kreikka ilmoitti turkkilaisen sotilashelikopterin kahdesta kansallisen ilmatilan loukkauksesta 1. joulukuuta sekä yhdestä erillisestä FIR-alueen sääntörikkomuksesta.",
+    "summary": [
+      "Kreikka ilmoitti turkkilaisen sotilashelikopterin kahdesta kansallisen ilmatilan loukkauksesta 1. joulukuuta sekä yhdestä erillisestä FIR-alueen sääntörikkomuksesta."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlandia derriba un probable misil de crucero ruso",
-    "description": "El 23 de diciembre Finlandia confirmó una entrada en su espacio aéreo y un derribo. El 25 de diciembre las autoridades estimaron que el objeto era muy probablemente un misil de crucero ruso.",
+    "headline": "Finlandia identifica el misil de crucero ruso derribado",
+    "description": "Finlandia identificó el objeto derribado el 23 de diciembre como un misil de crucero ruso. Se retiraron las piezas recuperadas; la intención sigue sin conocerse.",
     "summary": [
-      "El 23 de diciembre un objeto aéreo entró en el espacio aéreo finlandés desde Rusia y fue derribado cerca de Pyhäjärvi. La policía lo localizó el 24 de diciembre.",
-      "El 25 de diciembre la presidencia finlandesa señaló que, según la investigación, el objeto era muy probablemente un misil de crucero ruso y que por el momento no había fundamento para suponer que Finlandia hubiera sido un objetivo deliberado.",
-      "El 25 de diciembre la Policía de Oulu confirmó que el objeto se había hecho seguro; la zona seguía acordonada."
+      "Finlandia identificó el objeto derribado el 23 de diciembre como un misil de crucero ruso. Se retiraron las piezas recuperadas; la intención sigue sin conocerse."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea recibe una alerta RO-Alert tras detectarse un objetivo aéreo no identificado",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Un dron entra en Polonia y se estrella cerca de Miętkie-Kolonia",
-    "description": "Polonia confirmó la entrada y caída de un dron el 26 de diciembre. Los ministros lo consideraron probablemente ruso. No se notificaron heridos; investigación en curso.",
+    "headline": "La caída de un dron daña ventanas de tres granjas polacas",
+    "description": "Polonia confirmó la caída de un dron el 26 de diciembre. La fiscalía informa de daños en ventanas de tres granjas y de indicios de una explosión; no hubo heridos.",
     "summary": [
-      "Polonia confirmó la entrada y caída de un dron el 26 de diciembre. Los ministros lo consideraron probablemente ruso. No se notificaron heridos; investigación en curso."
+      "Polonia confirmó la caída de un dron el 26 de diciembre. La fiscalía informa de daños en ventanas de tres granjas y de indicios de una explosión; no hubo heridos."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea recibe otra alerta RO-Alert el 26 de diciembre",
@@ -3197,5 +3195,85 @@
       "Las autoridades lituanas notificaron ecos de radar compatibles con globos el 24 de diciembre. Un vuelo tuvo que esperar brevemente para aterrizar; la entrada desde el extranjero no se ha confirmado."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea recibe la primera alerta del 27 de diciembre",
+    "description": "Rumanía emitió la primera alerta en Tulcea del 27 de diciembre tras un contacto radar cerca de Periprava. La identidad del dron y su entrada en Rumanía siguen sin confirmarse.",
+    "summary": [
+      "Rumanía emitió la primera alerta en Tulcea del 27 de diciembre tras un contacto radar cerca de Periprava. La identidad del dron y su entrada en Rumanía siguen sin confirmarse."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea recibe la segunda alerta del 27 de diciembre",
+    "description": "Rumanía emitió la segunda alerta en Tulcea del 27 de diciembre tras un contacto radar cerca de Vâlcove. La identidad del dron y su entrada en Rumanía siguen sin confirmarse.",
+    "summary": [
+      "Rumanía emitió la segunda alerta en Tulcea del 27 de diciembre tras un contacto radar cerca de Vâlcove. La identidad del dron y su entrada en Rumanía siguen sin confirmarse."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea recibe la tercera alerta del 27 de diciembre",
+    "description": "Rumanía emitió la tercera alerta en Tulcea del 27 de diciembre tras un contacto radar cerca de Vâlcove. La identidad del dron y su entrada en Rumanía siguen sin confirmarse.",
+    "summary": [
+      "Rumanía emitió la tercera alerta en Tulcea del 27 de diciembre tras un contacto radar cerca de Vâlcove. La identidad del dron y su entrada en Rumanía siguen sin confirmarse."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polonia emite una alerta aérea; se suspenden los vuelos en Lublin",
+    "description": "Polonia emitió un aviso para refugiarse el 27 de diciembre y suspendió brevemente las operaciones del aeropuerto de Lublin. No se acreditó una nueva entrada en el espacio aéreo polaco.",
+    "summary": [
+      "Polonia emitió un aviso para refugiarse el 27 de diciembre y suspendió brevemente las operaciones del aeropuerto de Lublin. No se acreditó una nueva entrada en el espacio aéreo polaco."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Letonia investiga el contrabando transfronterizo con globos",
+    "description": "La policía letona vinculó entradas de globos con una operación policial del 20 de febrero en la parroquia de Malta. El caso fue remitido a la fiscalía en junio.",
+    "summary": [
+      "La policía letona vinculó entradas de globos con una operación policial del 20 de febrero en la parroquia de Malta. El caso fue remitido a la fiscalía en junio."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Entradas de globos cierran tres veces el aeropuerto de Vilna",
+    "description": "Lituania confirmó entradas de globos desde Bielorrusia el 27 y 28 de enero. El aeropuerto de Vilna cerró tres veces; las autoridades recuperaron ocho globos en el país.",
+    "summary": [
+      "Lituania confirmó entradas de globos desde Bielorrusia el 27 y 28 de enero. El aeropuerto de Vilna cerró tres veces; las autoridades recuperaron ocho globos en el país."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Lituania recupera carga de globos vinculada a Bielorrusia",
+    "description": "Los guardias fronterizos lituanos informaron de globos meteorológicos y recuperaron 9.000 paquetes de cigarrillos el 30 de noviembre cerca de Mackiškės.",
+    "summary": [
+      "Los guardias fronterizos lituanos informaron de globos meteorológicos y recuperaron 9.000 paquetes de cigarrillos el 30 de noviembre cerca de Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grecia informa de siete violaciones por una aeronave turca",
+    "description": "Grecia informó de siete violaciones de su espacio aéreo nacional por una aeronave militar turca tripulada el 12 de noviembre. Se notificaron dos infracciones de la FIR por separado.",
+    "summary": [
+      "Grecia informó de siete violaciones de su espacio aéreo nacional por una aeronave militar turca tripulada el 12 de noviembre. Se notificaron dos infracciones de la FIR por separado."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grecia informa de cinco violaciones por dos helicópteros",
+    "description": "Grecia informó de cinco violaciones de su espacio aéreo nacional por dos helicópteros militares turcos el 30 de noviembre y de dos infracciones distintas de la FIR.",
+    "summary": [
+      "Grecia informó de cinco violaciones de su espacio aéreo nacional por dos helicópteros militares turcos el 30 de noviembre y de dos infracciones distintas de la FIR."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grecia informa de dos violaciones por un helicóptero",
+    "description": "Grecia informó de dos violaciones de su espacio aéreo nacional por un helicóptero militar turco el 1 de diciembre y de una infracción distinta de la FIR.",
+    "summary": [
+      "Grecia informó de dos violaciones de su espacio aéreo nacional por un helicóptero militar turco el 1 de diciembre y de una infracción distinta de la FIR."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

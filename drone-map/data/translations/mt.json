@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Il-Finlandja twaqqa’ missila tal-kruċiera li x’aktarx hija Russa",
-    "description": "Fit-23 ta’ Diċembru l-Finlandja kkonfermat dħul fl-ispazju tal-ajru tagħha u t-twaqqigħ tal-oġġett. Fil-25 ta’ Diċembru l-awtoritajiet ivvalutaw li l-oġġett kien probabbilment ħafna missila tal-kruċiera Russa.",
+    "headline": "Il-Finlandja tidentifika missila tal-kruċiera Russa li twaqqgħet",
+    "description": "Il-Finlandja identifikat l-oġġett li twaqqa’ fit-23 ta’ Diċembru bħala missila tal-kruċiera Russa. Il-partijiet irkuprati tneħħew; l-intenzjoni għadha mhix magħrufa.",
     "summary": [
-      "Fit-23 ta’ Diċembru oġġett fl-ajru daħal fl-ispazju tal-ajru Finlandiż mir-Russja u twaqqa’ qrib Pyhäjärvi. Il-pulizija sabitu fl-24 ta’ Diċembru.",
-      "Fil-25 ta’ Diċembru l-presidenza Finlandiża qalet li skont l-investigazzjoni l-oġġett kien probabbilment ħafna missila tal-kruċiera Russa, u li bħalissa ma kienx hemm bażi biex wieħed jassumi li l-Finlandja kienet fil-mira intenzjonalment.",
-      "Fil-25 ta’ Diċembru l-Pulizija ta’ Oulu kkonfermat li l-oġġett kien sar sikur; iż-żona baqgħet magħluqa."
+      "Il-Finlandja identifikat l-oġġett li twaqqa’ fit-23 ta’ Diċembru bħala missila tal-kruċiera Russa. Il-partijiet irkuprati tneħħew; l-intenzjoni għadha mhix magħrufa."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea tirċievi RO-Alert wara li nstabet mira tal-ajru mhux identifikata",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Dron daħal fil-Polonja u ġġarraf qrib Miętkie-Kolonia",
-    "description": "Il-Polonja kkonfermat id-dħul u l-waqgħa ta’ dron fis-26 ta’ Diċembru. Il-ministri qiesuh aktarx Russu. Ma ġewx irrappurtati feriti; l-investigazzjoni għadha għaddejja.",
+    "headline": "Waqgħa ta’ dron tagħmel ħsara lit-twieqi ta’ tliet irziezet Pollakki",
+    "description": "Il-Polonja kkonfermat waqgħa ta’ dron fis-26 ta’ Diċembru. Il-prosekuturi jirrappurtaw ħsara fit-twieqi ta’ tliet irziezet u evidenza ta’ splużjoni; ma kien hemm ebda korriment.",
     "summary": [
-      "Il-Polonja kkonfermat id-dħul u l-waqgħa ta’ dron fis-26 ta’ Diċembru. Il-ministri qiesuh aktarx Russu. Ma ġewx irrappurtati feriti; l-investigazzjoni għadha għaddejja."
+      "Il-Polonja kkonfermat waqgħa ta’ dron fis-26 ta’ Diċembru. Il-prosekuturi jirrappurtaw ħsara fit-twieqi ta’ tliet irziezet u evidenza ta’ splużjoni; ma kien hemm ebda korriment."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea rċeviet twissija RO-Alert oħra fis-26 ta’ Diċembru",
@@ -3197,5 +3195,85 @@
       "L-awtoritajiet Litwani rrappurtaw sinjali tar-radar simili għal bżieżaq fl-24 ta’ Diċembru. Titjira li kienet waslet stenniet ftit biex tinżel; id-dħul minn barra l-pajjiż għadu mhux ikkonfermat."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea tirċievi l-ewwel twissija tas-27 ta’ Diċembru",
+    "description": "Ir-Rumanija ħarġet l-ewwel twissija għal Tulcea fis-27 ta’ Diċembru wara kuntatt bir-radar qrib Periprava. L-identità tad-dron u d-dħul fir-Rumanija għadhom mhux ikkonfermati.",
+    "summary": [
+      "Ir-Rumanija ħarġet l-ewwel twissija għal Tulcea fis-27 ta’ Diċembru wara kuntatt bir-radar qrib Periprava. L-identità tad-dron u d-dħul fir-Rumanija għadhom mhux ikkonfermati."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea tirċievi t-tieni twissija tas-27 ta’ Diċembru",
+    "description": "Ir-Rumanija ħarġet it-tieni twissija għal Tulcea fis-27 ta’ Diċembru wara kuntatt bir-radar qrib Vâlcove. L-identità tad-dron u d-dħul fir-Rumanija għadhom mhux ikkonfermati.",
+    "summary": [
+      "Ir-Rumanija ħarġet it-tieni twissija għal Tulcea fis-27 ta’ Diċembru wara kuntatt bir-radar qrib Vâlcove. L-identità tad-dron u d-dħul fir-Rumanija għadhom mhux ikkonfermati."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea tirċievi t-tielet twissija tas-27 ta’ Diċembru",
+    "description": "Ir-Rumanija ħarġet it-tielet twissija għal Tulcea fis-27 ta’ Diċembru wara kuntatt bir-radar qrib Vâlcove. L-identità tad-dron u d-dħul fir-Rumanija għadhom mhux ikkonfermati.",
+    "summary": [
+      "Ir-Rumanija ħarġet it-tielet twissija għal Tulcea fis-27 ta’ Diċembru wara kuntatt bir-radar qrib Vâlcove. L-identità tad-dron u d-dħul fir-Rumanija għadhom mhux ikkonfermati."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Il-Polonja toħroġ twissija ta’ periklu mill-ajru; titjiriet f’Lublin sospiżi",
+    "description": "Il-Polonja ħarġet twissija biex wieħed jistkenn fis-27 ta’ Diċembru u ssospendiet għal ftit l-operazzjonijiet tal-ajruport ta’ Lublin. Ma ġie stabbilit ebda dħul ġdid fl-ispazju tal-ajru Pollakk.",
+    "summary": [
+      "Il-Polonja ħarġet twissija biex wieħed jistkenn fis-27 ta’ Diċembru u ssospendiet għal ftit l-operazzjonijiet tal-ajruport ta’ Lublin. Ma ġie stabbilit ebda dħul ġdid fl-ispazju tal-ajru Pollakk."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Il-Latvja tinvestiga kuntrabandu transfruntier bil-blalen",
+    "description": "Il-pulizija Latvjana rabtet dħul ta’ blalen ma’ operazzjoni tal-infurzar fl-20 ta’ Frar fil-parroċċa ta’ Malta. Il-każ ġie riferut lill-prosekuturi f’Ġunju.",
+    "summary": [
+      "Il-pulizija Latvjana rabtet dħul ta’ blalen ma’ operazzjoni tal-infurzar fl-20 ta’ Frar fil-parroċċa ta’ Malta. Il-każ ġie riferut lill-prosekuturi f’Ġunju."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Dħul ta’ blalen jagħlaq l-ajruport ta’ Vilnius tliet darbiet",
+    "description": "Il-Litwanja kkonfermat dħul ta’ blalen mill-Belarussja fis-27–28 ta’ Jannar. L-ajruport ta’ Vilnius ingħalaq tliet darbiet; l-awtoritajiet irkupraw tmien blalen fil-pajjiż.",
+    "summary": [
+      "Il-Litwanja kkonfermat dħul ta’ blalen mill-Belarussja fis-27–28 ta’ Jannar. L-ajruport ta’ Vilnius ingħalaq tliet darbiet; l-awtoritajiet irkupraw tmien blalen fil-pajjiż."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Il-Litwanja tirkupra tagħbija ta’ blalen marbuta mal-Belarussja",
+    "description": "Il-gwardji tal-fruntiera Litwani rrappurtaw blalen meteoroloġiċi u rkupraw 9,000 pakkett sigaretti fit-30 ta’ Novembru qrib Mackiškės.",
+    "summary": [
+      "Il-gwardji tal-fruntiera Litwani rrappurtaw blalen meteoroloġiċi u rkupraw 9,000 pakkett sigaretti fit-30 ta’ Novembru qrib Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Il-Greċja tirrapporta seba’ ksur minn ajruplan Tork",
+    "description": "Il-Greċja rrappurtat seba’ ksur tal-ispazju tal-ajru nazzjonali minn ajruplan militari Tork bl-ekwipaġġ fit-12 ta’ Novembru. Żewġ ksur tal-FIR ġew irrappurtati separatament.",
+    "summary": [
+      "Il-Greċja rrappurtat seba’ ksur tal-ispazju tal-ajru nazzjonali minn ajruplan militari Tork bl-ekwipaġġ fit-12 ta’ Novembru. Żewġ ksur tal-FIR ġew irrappurtati separatament."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Il-Greċja tirrapporta ħames ksur minn żewġ ħelikopters",
+    "description": "Il-Greċja rrappurtat ħames ksur tal-ispazju tal-ajru nazzjonali minn żewġ ħelikopters militari Torok fit-30 ta’ Novembru, u żewġ ksur separati tal-FIR.",
+    "summary": [
+      "Il-Greċja rrappurtat ħames ksur tal-ispazju tal-ajru nazzjonali minn żewġ ħelikopters militari Torok fit-30 ta’ Novembru, u żewġ ksur separati tal-FIR."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Il-Greċja tirrapporta żewġ ksur minn ħelikopter",
+    "description": "Il-Greċja rrappurtat żewġ ksur tal-ispazju tal-ajru nazzjonali minn ħelikopter militari Tork fl-1 ta’ Diċembru, u ksur separat wieħed tal-FIR.",
+    "summary": [
+      "Il-Greċja rrappurtat żewġ ksur tal-ispazju tal-ajru nazzjonali minn ħelikopter militari Tork fl-1 ta’ Diċembru, u ksur separat wieħed tal-FIR."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

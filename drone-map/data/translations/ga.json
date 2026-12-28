@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Scaoil an Fhionlainn diúracán cúrsála ar dócha gur diúracán Rúiseach é anuas",
-    "description": "An 23 Nollaig, dheimhnigh an Fhionlainn gur tháinig réad isteach ina haerspás agus gur scaoileadh anuas é. An 25 Nollaig, mheas na húdaráis gur dhóichí go mór gur diúracán cúrsála Rúiseach a bhí ann.",
+    "headline": "Aithníonn an Fhionlainn diúracán cúrsála Rúiseach a leagadh",
+    "description": "D’aithin an Fhionlainn an réad a leagadh an 23 Nollaig mar dhiúracán cúrsála Rúiseach. Baineadh na páirteanna a fuarthas; ní fios fós cén rún a bhí leis.",
     "summary": [
-      "An 23 Nollaig, tháinig réad eitilte isteach in aerspás na Fionlainne ón Rúis agus scaoileadh anuas é gar do Pyhäjärvi. D’aimsigh na póilíní é an 24 Nollaig.",
-      "An 25 Nollaig, dúirt uachtaránacht na Fionlainne go raibh sé an-dóchúil, de réir an imscrúdaithe, gur diúracán cúrsála Rúiseach a bhí ann, agus nach raibh aon bhunús ann faoi láthair lena cheapadh gur díríodh ar an bhFionlainn d’aon ghnó.",
-      "An 25 Nollaig dheimhnigh Póilíní Oulu go ndearnadh an réad sábháilte; bhí an ceantar fós faoi gharda."
+      "D’aithin an Fhionlainn an réad a leagadh an 23 Nollaig mar dhiúracán cúrsála Rúiseach. Baineadh na páirteanna a fuarthas; ní fios fós cén rún a bhí leis."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Faigheann Tulcea foláireamh RO-Alert tar éis sprioc aeir neamhaitheanta a bhrath",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Téann drón isteach sa Pholainn agus tuairteálann sé gar do Miętkie-Kolonia",
-    "description": "Dheimhnigh an Pholainn gur tháinig drón isteach agus gur thuairteáil sé an 26 Nollaig. Mheas airí gur dócha gur de bhunadh na Rúise é. Níor tuairiscíodh aon ghortú; tá an t-imscrúdú ar siúl.",
+    "headline": "Déanann titim dróin damáiste d’fhuinneoga ar thrí fheirm Pholannacha",
+    "description": "Dheimhnigh an Pholainn gur thit drón an 26 Nollaig. Tuairiscíonn ionchúisitheoirí damáiste d’fhuinneoga ar thrí fheirm agus fianaise ar phléascadh; níor gortaíodh aon duine.",
     "summary": [
-      "Dheimhnigh an Pholainn gur tháinig drón isteach agus gur thuairteáil sé an 26 Nollaig. Mheas airí gur dócha gur de bhunadh na Rúise é. Níor tuairiscíodh aon ghortú; tá an t-imscrúdú ar siúl."
+      "Dheimhnigh an Pholainn gur thit drón an 26 Nollaig. Tuairiscíonn ionchúisitheoirí damáiste d’fhuinneoga ar thrí fheirm agus fianaise ar phléascadh; níor gortaíodh aon duine."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Faigheann Tulcea rabhadh RO-Alert eile an 26 Nollaig",
@@ -3197,5 +3195,85 @@
       "Thuairiscigh oifigigh na Liotuáine comharthaí radair cosúil le balúin an 24 Nollaig. Bhí ar eitilt amháin fanacht tamall gearr le tuirlingt; níor deimhníodh teacht isteach ón gcoigríoch."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Faigheann Tulcea an chéad rabhadh an 27 Nollaig",
+    "description": "D’eisigh an Rómáin an chéad rabhadh do Tulcea an 27 Nollaig tar éis teagmháil radair in aice le Periprava. Níor deimhníodh céannacht an dróin ná teacht isteach sa Rómáin.",
+    "summary": [
+      "D’eisigh an Rómáin an chéad rabhadh do Tulcea an 27 Nollaig tar éis teagmháil radair in aice le Periprava. Níor deimhníodh céannacht an dróin ná teacht isteach sa Rómáin."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Faigheann Tulcea an dara rabhadh an 27 Nollaig",
+    "description": "D’eisigh an Rómáin an dara rabhadh do Tulcea an 27 Nollaig tar éis teagmháil radair in aice le Vâlcove. Níor deimhníodh céannacht an dróin ná teacht isteach sa Rómáin.",
+    "summary": [
+      "D’eisigh an Rómáin an dara rabhadh do Tulcea an 27 Nollaig tar éis teagmháil radair in aice le Vâlcove. Níor deimhníodh céannacht an dróin ná teacht isteach sa Rómáin."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Faigheann Tulcea an tríú rabhadh an 27 Nollaig",
+    "description": "D’eisigh an Rómáin an tríú rabhadh do Tulcea an 27 Nollaig tar éis teagmháil radair in aice le Vâlcove. Níor deimhníodh céannacht an dróin ná teacht isteach sa Rómáin.",
+    "summary": [
+      "D’eisigh an Rómáin an tríú rabhadh do Tulcea an 27 Nollaig tar éis teagmháil radair in aice le Vâlcove. Níor deimhníodh céannacht an dróin ná teacht isteach sa Rómáin."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Eisíonn an Pholainn rabhadh faoin mbaol ón aer; cuirtear eitiltí Lublin ar fionraí",
+    "description": "D’eisigh an Pholainn rabhadh chun foscadh a lorg an 27 Nollaig agus chuir sí oibríochtaí Aerfort Lublin ar fionraí go gairid. Níor suíodh aon teacht isteach nua in aerspás na Polainne.",
+    "summary": [
+      "D’eisigh an Pholainn rabhadh chun foscadh a lorg an 27 Nollaig agus chuir sí oibríochtaí Aerfort Lublin ar fionraí go gairid. Níor suíodh aon teacht isteach nua in aerspás na Polainne."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Fiosraíonn an Laitvia smuigleáil trasteorann le balúin",
+    "description": "Cheangail póilíní na Laitvia iontrálacha balún le hoibríocht forfheidhmithe an 20 Feabhra i bparóiste Malta. Cuireadh an cás faoi bhráid na n-ionchúisitheoirí i mí an Mheithimh.",
+    "summary": [
+      "Cheangail póilíní na Laitvia iontrálacha balún le hoibríocht forfheidhmithe an 20 Feabhra i bparóiste Malta. Cuireadh an cás faoi bhráid na n-ionchúisitheoirí i mí an Mheithimh."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Dúnann teacht isteach balún Aerfort Vilnius trí huaire",
+    "description": "Dheimhnigh an Liotuáin gur tháinig balúin isteach ón mBealarúis an 27–28 Eanáir. Dúnadh Aerfort Vilnius trí huaire; d’aimsigh na húdaráis ocht mbalún ar fud na tíre.",
+    "summary": [
+      "Dheimhnigh an Liotuáin gur tháinig balúin isteach ón mBealarúis an 27–28 Eanáir. Dúnadh Aerfort Vilnius trí huaire; d’aimsigh na húdaráis ocht mbalún ar fud na tíre."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Aisghabhann an Liotuáin lastas balún a bhaineann leis an mBealarúis",
+    "description": "Thuairiscigh gardaí teorann na Liotuáine balúin aimsire agus d’aisghabh siad 9,000 paicéad toitíní an 30 Samhain in aice le Mackiškės.",
+    "summary": [
+      "Thuairiscigh gardaí teorann na Liotuáine balúin aimsire agus d’aisghabh siad 9,000 paicéad toitíní an 30 Samhain in aice le Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Tuairiscíonn an Ghréig seacht sárú ag aerárthach Turcach",
+    "description": "Thuairiscigh an Ghréig seacht sárú ar an aerspás náisiúnta ag aerárthach míleata Turcach le criú an 12 Samhain. Tuairiscíodh dhá shárú FIR ar leith.",
+    "summary": [
+      "Thuairiscigh an Ghréig seacht sárú ar an aerspás náisiúnta ag aerárthach míleata Turcach le criú an 12 Samhain. Tuairiscíodh dhá shárú FIR ar leith."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Tuairiscíonn an Ghréig cúig shárú ag dhá héileacaptar",
+    "description": "Thuairiscigh an Ghréig cúig shárú ar an aerspás náisiúnta ag dhá héileacaptar míleata Tuirceacha an 30 Samhain, agus dhá shárú FIR ar leith.",
+    "summary": [
+      "Thuairiscigh an Ghréig cúig shárú ar an aerspás náisiúnta ag dhá héileacaptar míleata Tuirceacha an 30 Samhain, agus dhá shárú FIR ar leith."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Tuairiscíonn an Ghréig dhá shárú ag héileacaptar",
+    "description": "Thuairiscigh an Ghréig dhá shárú ar an aerspás náisiúnta ag héileacaptar míleata Turcach an 1 Nollaig, agus sárú FIR amháin ar leith.",
+    "summary": [
+      "Thuairiscigh an Ghréig dhá shárú ar an aerspás náisiúnta ag héileacaptar míleata Turcach an 1 Nollaig, agus sárú FIR amháin ar leith."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

@@ -3327,13 +3327,11 @@
   },
   "N277": {
     "slug": "2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland",
-    "basis": "67e042b1f7a03c1f",
-    "headline": "Finland shoots down likely Russian cruise missile",
-    "description": "On 23 December Finland confirmed an airspace entry and shoot-down. On 25 December authorities assessed the object as very likely a Russian cruise missile.",
+    "basis": "72b5cca708b6833e",
+    "headline": "Finland identifies downed Russian cruise missile",
+    "description": "Finland identified the object shot down on 23 December as a Russian cruise missile. Recovered parts were removed; intent remains unknown.",
     "summary": [
-      "On 23 December an aerial object entered Finnish airspace from Russia and was shot down near Pyhäjärvi. Police located it on 24 December.",
-      "On 25 December Finland’s presidency said the investigation assessed it as very likely a Russian cruise missile, with no current basis to assume deliberate targeting of Finland.",
-      "On 25 December Oulu Police confirmed that the object had been made safe; the area remained secured."
+      "Finland identified the object shot down on 23 December as a Russian cruise missile. Recovered parts were removed; intent remains unknown."
     ]
   },
   "N278": {
@@ -3406,12 +3404,12 @@
   },
   "N285": {
     "slug": "2026-12-26-mietkie-kolonia-drone-crash-poland",
-    "headline": "Drone enters Poland and crashes near Miętkie-Kolonia",
-    "description": "Poland confirmed a drone entry and crash on 26 December. Ministers assessed it as likely Russian. No injuries reported; investigation ongoing.",
+    "headline": "Drone crash damages windows at three Polish farms",
+    "description": "Poland confirmed a drone crash on 26 December. Prosecutors report window damage at three farms and evidence of an explosion; no injuries.",
     "summary": [
-      "Poland confirmed a drone entry and crash on 26 December. Ministers assessed it as likely Russian. No injuries reported; investigation ongoing."
+      "Poland confirmed a drone crash on 26 December. Prosecutors report window damage at three farms and evidence of an explosion; no injuries."
     ],
-    "basis": "9ae0fde6af6327f3"
+    "basis": "77475cfbfe274018"
   },
   "N286": {
     "slug": "2026-12-26-tulcea-ro-alert-unidentified-radar-contact-romania",
@@ -3511,5 +3509,95 @@
       "Lithuanian officials reported balloon-like radar returns on 24 December. One arrival briefly waited to land; foreign entry remains unconfirmed."
     ],
     "basis": "30fa88fbe19ce297"
+  },
+  "N297": {
+    "slug": "2026-12-27-tulcea-first-ro-alert-periprava-romania",
+    "headline": "Tulcea receives first warning on 27 December",
+    "description": "Romania issued the first Tulcea warning of 27 December after a radar contact near Periprava. Drone identity and Romanian entry remain unconfirmed.",
+    "summary": [
+      "Romania issued the first Tulcea warning of 27 December after a radar contact near Periprava. Drone identity and Romanian entry remain unconfirmed."
+    ],
+    "basis": "1e3226d902355530"
+  },
+  "N298": {
+    "slug": "2026-12-27-tulcea-second-ro-alert-valcove-romania",
+    "headline": "Tulcea receives second warning on 27 December",
+    "description": "Romania issued the second Tulcea warning of 27 December after a radar contact near Vâlcove. Drone identity and Romanian entry remain unconfirmed.",
+    "summary": [
+      "Romania issued the second Tulcea warning of 27 December after a radar contact near Vâlcove. Drone identity and Romanian entry remain unconfirmed."
+    ],
+    "basis": "368dbf680a711639"
+  },
+  "N299": {
+    "slug": "2026-12-27-tulcea-third-ro-alert-valcove-romania",
+    "headline": "Tulcea receives third warning on 27 December",
+    "description": "Romania issued the third Tulcea warning of 27 December after a radar contact near Vâlcove. Drone identity and Romanian entry remain unconfirmed.",
+    "summary": [
+      "Romania issued the third Tulcea warning of 27 December after a radar contact near Vâlcove. Drone identity and Romanian entry remain unconfirmed."
+    ],
+    "basis": "6caf5d6ce5f4574c"
+  },
+  "N300": {
+    "slug": "2026-12-27-lubelskie-podkarpackie-air-danger-warning-poland",
+    "headline": "Poland issues air danger warning; Lublin flights paused",
+    "description": "Poland issued a shelter warning on 27 December and briefly suspended Lublin Airport operations. No new Polish airspace entry was established.",
+    "summary": [
+      "Poland issued a shelter warning on 27 December and briefly suspended Lublin Airport operations. No new Polish airspace entry was established."
+    ],
+    "basis": "211e93f80e1b7a7a"
+  },
+  "N301": {
+    "slug": "2026-02-20-malta-parish-balloon-smuggling-latvia",
+    "headline": "Latvia investigates cross-border balloon smuggling",
+    "description": "Latvian police linked balloon entries to 20 February enforcement in Malta parish. The case was referred to prosecutors in June.",
+    "summary": [
+      "Latvian police linked balloon entries to 20 February enforcement in Malta parish. The case was referred to prosecutors in June."
+    ],
+    "basis": "a41d70a06f169d5c"
+  },
+  "N302": {
+    "slug": "2026-01-27-vilnius-airport-balloon-entries-lithuania",
+    "headline": "Balloon entries close Vilnius Airport three times",
+    "description": "Lithuania confirmed balloon entries from Belarus on 27–28 January. Vilnius Airport closed three times; authorities recovered eight balloons nationally.",
+    "summary": [
+      "Lithuania confirmed balloon entries from Belarus on 27–28 January. Vilnius Airport closed three times; authorities recovered eight balloons nationally."
+    ],
+    "basis": "7fb0008bad40b987"
+  },
+  "N303": {
+    "slug": "2026-11-30-mackiskes-balloon-smuggling-lithuania",
+    "headline": "Lithuania recovers Belarus-linked balloon cargo",
+    "description": "Lithuanian border guards reported weather balloons and recovered 9,000 cigarette packs on 30 November near Mackiškės.",
+    "summary": [
+      "Lithuanian border guards reported weather balloons and recovered 9,000 cigarette packs on 30 November near Mackiškės."
+    ],
+    "basis": "7bcbb7e072534d49"
+  },
+  "N304": {
+    "slug": "2026-11-12-northeastern-aegean-crewed-aircraft-greece",
+    "headline": "Greece reports seven violations by Turkish aircraft",
+    "description": "Greece reported seven national-airspace violations by a Turkish crewed military aircraft on 12 November. Two FIR infringements were reported separately.",
+    "summary": [
+      "Greece reported seven national-airspace violations by a Turkish crewed military aircraft on 12 November. Two FIR infringements were reported separately."
+    ],
+    "basis": "575bc1a2c62a2658"
+  },
+  "N305": {
+    "slug": "2026-11-30-central-aegean-helicopters-greece",
+    "headline": "Greece reports five violations by two helicopters",
+    "description": "Greece reported five national-airspace violations by two Turkish military helicopters on 30 November, and two separate FIR infringements.",
+    "summary": [
+      "Greece reported five national-airspace violations by two Turkish military helicopters on 30 November, and two separate FIR infringements."
+    ],
+    "basis": "bfa123d5349c0260"
+  },
+  "N306": {
+    "slug": "2026-12-01-central-aegean-helicopter-greece",
+    "headline": "Greece reports two violations by a helicopter",
+    "description": "Greece reported two national-airspace violations by a Turkish military helicopter on 1 December, and one separate FIR infringement.",
+    "summary": [
+      "Greece reported two national-airspace violations by a Turkish military helicopter on 1 December, and one separate FIR infringement."
+    ],
+    "basis": "51e38879627b5688"
   }
 }

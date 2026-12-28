@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finland skyder sandsynligt russisk krydsermissil ned",
-    "description": "Den 23. december bekræftede Finland en indtrængen i luftrummet og en nedskydning. Den 25. december vurderede myndighederne, at objektet meget sandsynligt var et russisk krydsermissil.",
+    "headline": "Finland identificerer nedskudt russisk krydsermissil",
+    "description": "Finland identificerede objektet, der blev skudt ned 23. december, som et russisk krydsermissil. De bjærgede dele blev fjernet; hensigten er fortsat ukendt.",
     "summary": [
-      "Den 23. december trængte et luftbårent objekt ind i finsk luftrum fra Rusland og blev skudt ned nær Pyhäjärvi. Politiet lokaliserede det den 24. december.",
-      "Den 25. december oplyste Finlands præsidentkontor, at undersøgelsen vurderede objektet som meget sandsynligt et russisk krydsermissil, og at der foreløbig ikke var grundlag for at antage, at Finland bevidst var målet.",
-      "Den 25. december bekræftede politiet i Oulu, at objektet var gjort ufarligt; området forblev afspærret."
+      "Finland identificerede objektet, der blev skudt ned 23. december, som et russisk krydsermissil. De bjærgede dele blev fjernet; hensigten er fortsat ukendt."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea modtager RO-Alert efter detektion af uidentificeret luftmål",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Drone fløj ind i Polen og styrtede ned nær Miętkie-Kolonia",
-    "description": "Polen bekræftede, at en drone fløj ind i landets luftrum og styrtede ned den 26. december. Ministrene vurderede den som sandsynligvis russisk. Ingen tilskadekomne er meldt; undersøgelsen fortsætter.",
+    "headline": "Dronestyrt beskadiger vinduer på tre polske gårde",
+    "description": "Polen bekræftede et dronestyrt 26. december. Anklagemyndigheden rapporterer vinduesskader på tre gårde og tegn på en eksplosion; ingen tilskadekomne.",
     "summary": [
-      "Polen bekræftede, at en drone fløj ind i landets luftrum og styrtede ned den 26. december. Ministrene vurderede den som sandsynligvis russisk. Ingen tilskadekomne er meldt; undersøgelsen fortsætter."
+      "Polen bekræftede et dronestyrt 26. december. Anklagemyndigheden rapporterer vinduesskader på tre gårde og tegn på en eksplosion; ingen tilskadekomne."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea modtog endnu en RO-Alert-advarsel den 26. december",
@@ -3197,5 +3195,85 @@
       "Litauiske myndigheder meldte om ballonlignende radarkontakter den 24. december. Et ankommende fly måtte kortvarigt vente på landingstilladelse; grænseoverskridelse er ubekræftet."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea modtager den første advarsel 27. december",
+    "description": "Rumænien udsendte den første Tulcea-advarsel 27. december efter en radarkontakt nær Periprava. Droneidentitet og indtrængen i Rumænien er fortsat ubekræftet.",
+    "summary": [
+      "Rumænien udsendte den første Tulcea-advarsel 27. december efter en radarkontakt nær Periprava. Droneidentitet og indtrængen i Rumænien er fortsat ubekræftet."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea modtager den anden advarsel 27. december",
+    "description": "Rumænien udsendte den anden Tulcea-advarsel 27. december efter en radarkontakt nær Vâlcove. Droneidentitet og indtrængen i Rumænien er fortsat ubekræftet.",
+    "summary": [
+      "Rumænien udsendte den anden Tulcea-advarsel 27. december efter en radarkontakt nær Vâlcove. Droneidentitet og indtrængen i Rumænien er fortsat ubekræftet."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea modtager den tredje advarsel 27. december",
+    "description": "Rumænien udsendte den tredje Tulcea-advarsel 27. december efter en radarkontakt nær Vâlcove. Droneidentitet og indtrængen i Rumænien er fortsat ubekræftet.",
+    "summary": [
+      "Rumænien udsendte den tredje Tulcea-advarsel 27. december efter en radarkontakt nær Vâlcove. Droneidentitet og indtrængen i Rumænien er fortsat ubekræftet."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polen udsender luftfareadvarsel; flyvninger i Lublin sat på pause",
+    "description": "Polen udsendte en advarsel om at søge ly 27. december og indstillede kortvarigt driften i Lublin Lufthavn. Ingen ny indtrængen i polsk luftrum er fastslået.",
+    "summary": [
+      "Polen udsendte en advarsel om at søge ly 27. december og indstillede kortvarigt driften i Lublin Lufthavn. Ingen ny indtrængen i polsk luftrum er fastslået."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Letland efterforsker grænseoverskridende ballonsmugling",
+    "description": "Letlands politi knyttede ballonindtrængninger til en politiaktion 20. februar i Malta sogn. Sagen blev overdraget til anklagemyndigheden i juni.",
+    "summary": [
+      "Letlands politi knyttede ballonindtrængninger til en politiaktion 20. februar i Malta sogn. Sagen blev overdraget til anklagemyndigheden i juni."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Ballonindtrængninger lukker Vilnius Lufthavn tre gange",
+    "description": "Litauen bekræftede ballonindtrængninger fra Belarus 27.–28. januar. Vilnius Lufthavn lukkede tre gange; myndighederne bjærgede otte balloner på landsplan.",
+    "summary": [
+      "Litauen bekræftede ballonindtrængninger fra Belarus 27.–28. januar. Vilnius Lufthavn lukkede tre gange; myndighederne bjærgede otte balloner på landsplan."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Litauen bjærger ballonlast med forbindelse til Belarus",
+    "description": "Litauiske grænsevagter rapporterede vejrballoner og bjærgede 9.000 cigaretpakker 30. november nær Mackiškės.",
+    "summary": [
+      "Litauiske grænsevagter rapporterede vejrballoner og bjærgede 9.000 cigaretpakker 30. november nær Mackiškės."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grækenland rapporterer syv krænkelser begået af tyrkisk fly",
+    "description": "Grækenland rapporterede syv krænkelser af nationalt luftrum begået af et bemandet tyrkisk militærfly 12. november. To FIR-overtrædelser blev rapporteret særskilt.",
+    "summary": [
+      "Grækenland rapporterede syv krænkelser af nationalt luftrum begået af et bemandet tyrkisk militærfly 12. november. To FIR-overtrædelser blev rapporteret særskilt."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grækenland rapporterer fem krænkelser begået af to helikoptere",
+    "description": "Grækenland rapporterede fem krænkelser af nationalt luftrum begået af to tyrkiske militærhelikoptere 30. november og to særskilte FIR-overtrædelser.",
+    "summary": [
+      "Grækenland rapporterede fem krænkelser af nationalt luftrum begået af to tyrkiske militærhelikoptere 30. november og to særskilte FIR-overtrædelser."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grækenland rapporterer to krænkelser begået af en helikopter",
+    "description": "Grækenland rapporterede to krænkelser af nationalt luftrum begået af en tyrkisk militærhelikopter 1. december og én særskilt FIR-overtrædelse.",
+    "summary": [
+      "Grækenland rapporterede to krænkelser af nationalt luftrum begået af en tyrkisk militærhelikopter 1. december og én særskilt FIR-overtrædelse."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

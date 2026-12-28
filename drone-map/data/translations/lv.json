@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Somija notrieca iespējamu Krievijas spārnoto raķeti",
-    "description": "23. decembrī Somija apstiprināja ielidošanu savā gaisa telpā un objekta notriekšanu. 25. decembrī iestādes novērtēja, ka objekts ļoti ticami bija Krievijas spārnotā raķete.",
+    "headline": "Somija identificē notriekto Krievijas spārnoto raķeti",
+    "description": "Somija identificēja 23. decembrī notriekto objektu kā Krievijas spārnoto raķeti. Atrastās daļas tika aizvestas; nolūks joprojām nav zināms.",
     "summary": [
-      "23. decembrī gaisa objekts no Krievijas ielidoja Somijas gaisa telpā un tika notriekts pie Pyhäjärvi. Policija to atrada 24. decembrī.",
-      "25. decembrī Somijas prezidenta kanceleja paziņoja, ka saskaņā ar izmeklēšanu objekts ļoti ticami bija Krievijas spārnotā raķete un pašlaik nav pamata uzskatīt, ka Somija apzināti izraudzīta par mērķi.",
-      "25. decembrī Oulu policija apstiprināja, ka objekts padarīts nekaitīgs; teritorija palika norobežota."
+      "Somija identificēja 23. decembrī notriekto objektu kā Krievijas spārnoto raķeti. Atrastās daļas tika aizvestas; nolūks joprojām nav zināms."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulčā izsludina RO-Alert pēc neidentificēta gaisa mērķa konstatēšanas",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Drons ielidoja Polijā un avarēja pie Miętkie-Kolonia",
-    "description": "Polija apstiprināja drona ielidošanu un avāriju 26. decembrī. Ministru vērtējumā tas, visticamāk, bija Krievijas drons. Par ievainotajiem nav ziņots; izmeklēšana turpinās.",
+    "headline": "Drona nokrišana sabojā logus trijās Polijas saimniecībās",
+    "description": "Polija apstiprināja drona nokrišanu 26. decembrī. Prokuratūra ziņo par logu bojājumiem trijās saimniecībās un sprādziena pazīmēm; cietušo nav.",
     "summary": [
-      "Polija apstiprināja drona ielidošanu un avāriju 26. decembrī. Ministru vērtējumā tas, visticamāk, bija Krievijas drons. Par ievainotajiem nav ziņots; izmeklēšana turpinās."
+      "Polija apstiprināja drona nokrišanu 26. decembrī. Prokuratūra ziņo par logu bojājumiem trijās saimniecībās un sprādziena pazīmēm; cietušo nav."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulčā 26. decembrī atkārtoti izziņots RO-Alert brīdinājums",
@@ -3197,5 +3195,85 @@
       "Lietuvas amatpersonas 24. decembrī ziņoja par baloniem raksturīgiem radara signāliem. Vienam ielidojošam reisam īsi bija jāgaida nolaišanās atļauja; robežšķērsošana nav apstiprināta."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulča saņem pirmo brīdinājumu 27. decembrī",
+    "description": "Rumānija 27. decembrī izdeva pirmo brīdinājumu Tulčā pēc radara kontakta pie Peripravas. Nav apstiprināts, ka objekts bija drons vai ielidoja Rumānijas gaisa telpā.",
+    "summary": [
+      "Rumānija 27. decembrī izdeva pirmo brīdinājumu Tulčā pēc radara kontakta pie Peripravas. Nav apstiprināts, ka objekts bija drons vai ielidoja Rumānijas gaisa telpā."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulča saņem otro brīdinājumu 27. decembrī",
+    "description": "Rumānija 27. decembrī izdeva otro brīdinājumu Tulčā pēc radara kontakta pie Vâlcove. Nav apstiprināts, ka objekts bija drons vai ielidoja Rumānijas gaisa telpā.",
+    "summary": [
+      "Rumānija 27. decembrī izdeva otro brīdinājumu Tulčā pēc radara kontakta pie Vâlcove. Nav apstiprināts, ka objekts bija drons vai ielidoja Rumānijas gaisa telpā."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulča saņem trešo brīdinājumu 27. decembrī",
+    "description": "Rumānija 27. decembrī izdeva trešo brīdinājumu Tulčā pēc radara kontakta pie Vâlcove. Nav apstiprināts, ka objekts bija drons vai ielidoja Rumānijas gaisa telpā.",
+    "summary": [
+      "Rumānija 27. decembrī izdeva trešo brīdinājumu Tulčā pēc radara kontakta pie Vâlcove. Nav apstiprināts, ka objekts bija drons vai ielidoja Rumānijas gaisa telpā."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Polija brīdina par apdraudējumu no gaisa; aptur lidojumus Ļubļinā",
+    "description": "Polija 27. decembrī izdeva brīdinājumu, aicinot patverties, un uz īsu laiku apturēja Ļubļinas lidostas darbību. Jauna ielidošana Polijas gaisa telpā netika konstatēta.",
+    "summary": [
+      "Polija 27. decembrī izdeva brīdinājumu, aicinot patverties, un uz īsu laiku apturēja Ļubļinas lidostas darbību. Jauna ielidošana Polijas gaisa telpā netika konstatēta."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Latvija izmeklē pārrobežu kontrabandu ar baloniem",
+    "description": "Latvijas policija saistīja balonu ielidošanu ar 20. februārī Maltas pagastā veiktajām tiesībaizsardzības darbībām. Lieta jūnijā tika nodota prokuratūrai.",
+    "summary": [
+      "Latvijas policija saistīja balonu ielidošanu ar 20. februārī Maltas pagastā veiktajām tiesībaizsardzības darbībām. Lieta jūnijā tika nodota prokuratūrai."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Balonu ielidošanas dēļ Viļņas lidostu slēdz trīs reizes",
+    "description": "Lietuva apstiprināja balonu ielidošanu no Baltkrievijas 27.–28. janvārī. Viļņas lidosta tika slēgta trīs reizes; visā valstī iestādes atrada astoņus balonus.",
+    "summary": [
+      "Lietuva apstiprināja balonu ielidošanu no Baltkrievijas 27.–28. janvārī. Viļņas lidosta tika slēgta trīs reizes; visā valstī iestādes atrada astoņus balonus."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Lietuva atrod ar Baltkrieviju saistītu balonu kravu",
+    "description": "Lietuvas robežsargi ziņoja par meteoroloģiskajiem baloniem un 30. novembrī pie Mackiškės atrada 9 000 cigarešu paciņu.",
+    "summary": [
+      "Lietuvas robežsargi ziņoja par meteoroloģiskajiem baloniem un 30. novembrī pie Mackiškės atrada 9 000 cigarešu paciņu."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Grieķija ziņo par septiņiem Turcijas lidaparāta pārkāpumiem",
+    "description": "Grieķija ziņoja, ka 12. novembrī Turcijas pilotēts militārais lidaparāts septiņas reizes pārkāpa valsts gaisa telpu. Atsevišķi ziņots par diviem FIR noteikumu pārkāpumiem.",
+    "summary": [
+      "Grieķija ziņoja, ka 12. novembrī Turcijas pilotēts militārais lidaparāts septiņas reizes pārkāpa valsts gaisa telpu. Atsevišķi ziņots par diviem FIR noteikumu pārkāpumiem."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Grieķija ziņo par pieciem divu helikopteru pārkāpumiem",
+    "description": "Grieķija ziņoja, ka 30. novembrī divi Turcijas militārie helikopteri piecas reizes pārkāpa valsts gaisa telpu, kā arī par diviem atsevišķiem FIR noteikumu pārkāpumiem.",
+    "summary": [
+      "Grieķija ziņoja, ka 30. novembrī divi Turcijas militārie helikopteri piecas reizes pārkāpa valsts gaisa telpu, kā arī par diviem atsevišķiem FIR noteikumu pārkāpumiem."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Grieķija ziņo par diviem helikoptera pārkāpumiem",
+    "description": "Grieķija ziņoja, ka 1. decembrī Turcijas militārais helikopters divas reizes pārkāpa valsts gaisa telpu, kā arī par vienu atsevišķu FIR noteikumu pārkāpumu.",
+    "summary": [
+      "Grieķija ziņoja, ka 1. decembrī Turcijas militārais helikopters divas reizes pārkāpa valsts gaisa telpu, kā arī par vienu atsevišķu FIR noteikumu pārkāpumu."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }

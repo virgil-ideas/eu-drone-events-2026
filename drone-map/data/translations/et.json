@@ -3032,14 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Soome tulistas alla tõenäoliselt Venemaa tiibraketi",
-    "description": "23. detsembril kinnitas Soome õhuruumi sisenemist ja objekti allatulistamist. 25. detsembril hindasid ametivõimud, et tegu oli väga tõenäoliselt Venemaa tiibraketiga.",
+    "headline": "Soome tuvastas alla tulistatud Vene tiibraketi",
+    "description": "Soome tuvastas 23. detsembril alla tulistatud objekti Vene tiibraketina. Leitud osad viidi ära; eesmärk on endiselt teadmata.",
     "summary": [
-      "23. detsembril sisenes lendav objekt Venemaalt Soome õhuruumi ja tulistati alla Pyhäjärvi lähedal. Politsei leidis selle 24. detsembril.",
-      "25. detsembril teatas Soome presidendi kantselei, et uurimise hinnangul oli tegu väga tõenäoliselt Venemaa tiibraketiga ning praegu pole alust eeldada, et Soome oli tahtlik sihtmärk.",
-      "25. detsembril kinnitas Oulu politsei, et objekt oli ohutuks tehtud; ala jäi suletuks."
+      "Soome tuvastas 23. detsembril alla tulistatud objekti Vene tiibraketina. Leitud osad viidi ära; eesmärk on endiselt teadmata."
     ],
-    "basis": "886f2d365f00a294"
+    "basis": "84d3139e683031e6"
   },
   "N278": {
     "headline": "Tulcea sai RO-Alerti pärast tuvastamata õhusihtmärgi avastamist",
@@ -3103,12 +3101,12 @@
     "basis": "a59bec749625ac7b"
   },
   "N285": {
-    "headline": "Droon sisenes Poola õhuruumi ja kukkus alla Miętkie-Kolonia lähedal",
-    "description": "Poola kinnitas drooni sisenemist ja allakukkumist 26. detsembril. Ministrite hinnangul oli see tõenäoliselt Vene droon. Vigastatutest ei teatatud; uurimine jätkub.",
+    "headline": "Drooni allakukkumine kahjustas Poolas kolme talu aknaid",
+    "description": "Poola kinnitas drooni allakukkumist 26. detsembril. Prokuratuuri teatel said kolmes talus aknad kahjustada ja leiti plahvatusele viitavaid tõendeid; vigastatuid ei olnud.",
     "summary": [
-      "Poola kinnitas drooni sisenemist ja allakukkumist 26. detsembril. Ministrite hinnangul oli see tõenäoliselt Vene droon. Vigastatutest ei teatatud; uurimine jätkub."
+      "Poola kinnitas drooni allakukkumist 26. detsembril. Prokuratuuri teatel said kolmes talus aknad kahjustada ja leiti plahvatusele viitavaid tõendeid; vigastatuid ei olnud."
     ],
-    "basis": "18a03bc24b9a28fe"
+    "basis": "a75dfb9bffb540fc"
   },
   "N286": {
     "headline": "Tulcea sai 26. detsembril uue RO-Alerti hoiatuse",
@@ -3197,5 +3195,85 @@
       "Leedu ametnikud teatasid 24. detsembril õhupallidele iseloomulikest radarkontaktidest. Üks saabuv lennuk pidi veidi maandumist ootama; piiriülene sisenemine on kinnitamata."
     ],
     "basis": "4e1ac45daa88f90a"
+  },
+  "N297": {
+    "headline": "Tulcea sai 27. detsembril esimese hoiatuse",
+    "description": "Rumeenia andis 27. detsembril Tulceale esimese hoiatuse pärast radarkontakti tuvastamist Periprava lähedal. Objekti drooniks tuvastamist ega Rumeenia õhuruumi sisenemist pole kinnitatud.",
+    "summary": [
+      "Rumeenia andis 27. detsembril Tulceale esimese hoiatuse pärast radarkontakti tuvastamist Periprava lähedal. Objekti drooniks tuvastamist ega Rumeenia õhuruumi sisenemist pole kinnitatud."
+    ],
+    "basis": "ad834d21901e5026"
+  },
+  "N298": {
+    "headline": "Tulcea sai 27. detsembril teise hoiatuse",
+    "description": "Rumeenia andis 27. detsembril Tulceale teise hoiatuse pärast radarkontakti tuvastamist Vâlcove lähedal. Objekti drooniks tuvastamist ega Rumeenia õhuruumi sisenemist pole kinnitatud.",
+    "summary": [
+      "Rumeenia andis 27. detsembril Tulceale teise hoiatuse pärast radarkontakti tuvastamist Vâlcove lähedal. Objekti drooniks tuvastamist ega Rumeenia õhuruumi sisenemist pole kinnitatud."
+    ],
+    "basis": "de02455100b11385"
+  },
+  "N299": {
+    "headline": "Tulcea sai 27. detsembril kolmanda hoiatuse",
+    "description": "Rumeenia andis 27. detsembril Tulceale kolmanda hoiatuse pärast radarkontakti tuvastamist Vâlcove lähedal. Objekti drooniks tuvastamist ega Rumeenia õhuruumi sisenemist pole kinnitatud.",
+    "summary": [
+      "Rumeenia andis 27. detsembril Tulceale kolmanda hoiatuse pärast radarkontakti tuvastamist Vâlcove lähedal. Objekti drooniks tuvastamist ega Rumeenia õhuruumi sisenemist pole kinnitatud."
+    ],
+    "basis": "1a4208fcb63a8056"
+  },
+  "N300": {
+    "headline": "Poola hoiatab õhuohu eest; Lublini lennud peatatakse",
+    "description": "Poola andis 27. detsembril varjumishoiatuse ja peatas lühikeseks ajaks Lublini lennujaama töö. Uut Poola õhuruumi sisenemist ei tuvastatud.",
+    "summary": [
+      "Poola andis 27. detsembril varjumishoiatuse ja peatas lühikeseks ajaks Lublini lennujaama töö. Uut Poola õhuruumi sisenemist ei tuvastatud."
+    ],
+    "basis": "b326368f55c31b56"
+  },
+  "N301": {
+    "headline": "Läti uurib piiriülest õhupallidega salakaubavedu",
+    "description": "Läti politsei seostas õhupallide sisenemise 20. veebruaril Malta vallas toimunud õiguskaitseoperatsiooniga. Juhtum anti juunis prokuratuurile üle.",
+    "summary": [
+      "Läti politsei seostas õhupallide sisenemise 20. veebruaril Malta vallas toimunud õiguskaitseoperatsiooniga. Juhtum anti juunis prokuratuurile üle."
+    ],
+    "basis": "1755d6467aaf5394"
+  },
+  "N302": {
+    "headline": "Õhupallide sisenemise tõttu suleti Vilniuse lennujaam kolm korda",
+    "description": "Leedu kinnitas 27.–28. jaanuaril õhupallide sisenemist Valgevenest. Vilniuse lennujaam suleti kolm korda; ametivõimud leidsid kogu riigis kaheksa õhupalli.",
+    "summary": [
+      "Leedu kinnitas 27.–28. jaanuaril õhupallide sisenemist Valgevenest. Vilniuse lennujaam suleti kolm korda; ametivõimud leidsid kogu riigis kaheksa õhupalli."
+    ],
+    "basis": "27c0d684bcf6e283"
+  },
+  "N303": {
+    "headline": "Leedu võttis ära Valgevenega seotud õhupallilasti",
+    "description": "Leedu piirivalve teatas meteoroloogilistest õhupallidest ja leidis 30. novembril Mackiškėse lähedalt 9 000 pakki sigarette.",
+    "summary": [
+      "Leedu piirivalve teatas meteoroloogilistest õhupallidest ja leidis 30. novembril Mackiškėse lähedalt 9 000 pakki sigarette."
+    ],
+    "basis": "803a4a580752af09"
+  },
+  "N304": {
+    "headline": "Kreeka teatas Türgi lennuki seitsmest õhuruumirikkumisest",
+    "description": "Kreeka teatas 12. novembril Türgi mehitatud sõjalennuki seitsmest riikliku õhuruumi rikkumisest. Eraldi teatati kahest FIR-i nõuete rikkumisest.",
+    "summary": [
+      "Kreeka teatas 12. novembril Türgi mehitatud sõjalennuki seitsmest riikliku õhuruumi rikkumisest. Eraldi teatati kahest FIR-i nõuete rikkumisest."
+    ],
+    "basis": "77fc81835e2592de"
+  },
+  "N305": {
+    "headline": "Kreeka teatas kahe helikopteri viiest õhuruumirikkumisest",
+    "description": "Kreeka teatas 30. novembril kahe Türgi sõjaväehelikopteri viiest riikliku õhuruumi rikkumisest ja kahest eraldi FIR-i nõuete rikkumisest.",
+    "summary": [
+      "Kreeka teatas 30. novembril kahe Türgi sõjaväehelikopteri viiest riikliku õhuruumi rikkumisest ja kahest eraldi FIR-i nõuete rikkumisest."
+    ],
+    "basis": "62138540df1d0bda"
+  },
+  "N306": {
+    "headline": "Kreeka teatas helikopteri kahest õhuruumirikkumisest",
+    "description": "Kreeka teatas 1. detsembril Türgi sõjaväehelikopteri kahest riikliku õhuruumi rikkumisest ja ühest eraldi FIR-i nõuete rikkumisest.",
+    "summary": [
+      "Kreeka teatas 1. detsembril Türgi sõjaväehelikopteri kahest riikliku õhuruumi rikkumisest ja ühest eraldi FIR-i nõuete rikkumisest."
+    ],
+    "basis": "ff961e680d76e362"
   }
 }
