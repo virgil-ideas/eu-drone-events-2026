@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finsko identifikovalo sestřelenou ruskou střelu s plochou dráhou letu",
-    "description": "Finsko identifikovalo objekt sestřelený 23. prosince jako ruskou střelu s plochou dráhou letu. Nalezené části byly odvezeny; záměr zůstává neznámý.",
+    "headline": "Rusko přiznává vniknutí střely do Finska",
+    "description": "Rusko uznalo, že střela s plochou dráhou letu sestřelená 23. prosince byla ruská, a uvedlo závadu. Finské vyšetřování pokračuje.",
     "summary": [
-      "Finsko identifikovalo objekt sestřelený 23. prosince jako ruskou střelu s plochou dráhou letu. Nalezené části byly odvezeny; záměr zůstává neznámý."
+      "Rusko uznalo, že střela s plochou dráhou letu sestřelená 23. prosince byla ruská, a uvedlo závadu. Finské vyšetřování pokračuje."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea obdržela výstrahu RO-Alert po zjištění neidentifikovaného vzdušného cíle",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Podezření na narušení vzdušného prostoru ruským vojenským letadlem u Porvoo",
-    "description": "Finsko vyšetřuje podezření na vstup jednoho ruského vojenského transportního letadla s posádkou dne 25. prosince. Útok nebyl potvrzen.",
+    "headline": "Rusko přiznává vlet letadla; Finsko vyšetřuje",
+    "description": "Rusko přiznalo vlet pilotovaného letadla. Finsko stále vyšetřuje podezření na narušení u Porvoo 25. prosince; uváděná data se liší.",
     "summary": [
-      "Finsko vyšetřuje podezření na vstup jednoho ruského vojenského transportního letadla s posádkou dne 25. prosince. Útok nebyl potvrzen."
+      "Rusko přiznalo vlet pilotovaného letadla. Finsko stále vyšetřuje podezření na narušení u Porvoo 25. prosince; uváděná data se liší."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Pád dronu poškodil okna tří polských farem",
@@ -3275,5 +3275,101 @@
       "Řecko ohlásilo 1. prosince dvě narušení národního vzdušného prostoru tureckým vojenským vrtulníkem a jedno samostatné porušení pravidel FIR."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polsko vydává varování v Podkarpatsku; lety zastaveny",
+    "description": "Polsko vydalo samostatné regionální varování; letiště Lublin a Rzeszów dočasně zastavila lety. Vlet ze zahraničí nebyl prokázán.",
+    "summary": [
+      "Polsko vydalo samostatné regionální varování; letiště Lublin a Rzeszów dočasně zastavila lety. Vlet ze zahraničí nebyl prokázán."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polsko vydává varování v Lublinsku; lety opět zastaveny",
+    "description": "Polsko vydalo samostatné regionální varování; letiště Lublin a Rzeszów dočasně zastavila lety. Vlet ze zahraničí nebyl prokázán.",
+    "summary": [
+      "Polsko vydalo samostatné regionální varování; letiště Lublin a Rzeszów dočasně zastavila lety. Vlet ze zahraničí nebyl prokázán."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Polsko vydává druhé večerní varování v Lublinsku",
+    "description": "Polsko vydalo další regionální varování po předchozím odvolání. Bylo odvoláno; další zastavení letů ani vlet ze zahraničí nebyly prokázány.",
+    "summary": [
+      "Polsko vydalo další regionální varování po předchozím odvolání. Bylo odvoláno; další zastavení letů ani vlet ze zahraničí nebyly prokázány."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Noční výstraha v Tulcei po neidentifikovaných kontaktech",
+    "description": "Sever Tulcey obdržel noční varování po neidentifikovaných kontaktech v ukrajinském vzdušném prostoru. Vlet do Rumunska nebyl prokázán.",
+    "summary": [
+      "Sever Tulcey obdržel noční varování po neidentifikovaných kontaktech v ukrajinském vzdušném prostoru. Vlet do Rumunska nebyl prokázán."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Ranní výstraha v Tulcei po novém radarovém kontaktu",
+    "description": "Severní a východní Tulcea obdržely samostatné ranní varování po novém radarovém kontaktu. Vlet do Rumunska nebyl prokázán.",
+    "summary": [
+      "Severní a východní Tulcea obdržely samostatné ranní varování po novém radarovém kontaktu. Vlet do Rumunska nebyl prokázán."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Letiště Vilnius omezeno kvůli podezření na balony",
+    "description": "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené.",
+    "summary": [
+      "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Letiště Vilnius omezeno kvůli přeshraničním balonům",
+    "description": "Litva potvrdila přeshraniční aktivitu balonů, která narušila provoz letiště Vilnius. Jednotliví operátoři a vojenský účel nejsou prokázány.",
+    "summary": [
+      "Litva potvrdila přeshraniční aktivitu balonů, která narušila provoz letiště Vilnius. Jednotliví operátoři a vojenský účel nejsou prokázány."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Letiště Vilnius omezeno kvůli podezření na balony",
+    "description": "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené.",
+    "summary": [
+      "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Letiště Vilnius omezeno kvůli podezření na balony",
+    "description": "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené.",
+    "summary": [
+      "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Letiště Vilnius omezeno kvůli podezření na balony",
+    "description": "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené.",
+    "summary": [
+      "Letiště Vilnius omezilo lety kvůli podezření na pašerácké balony. Jednotlivé přeshraniční vniknutí a vojenské zapojení zůstávají nepotvrzené."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Letiště Vilnius omezeno kvůli přeshraničním balonům",
+    "description": "Litva potvrdila přeshraniční aktivitu balonů, která narušila provoz letiště Vilnius. Jednotliví operátoři a vojenský účel nejsou prokázány.",
+    "summary": [
+      "Litva potvrdila přeshraniční aktivitu balonů, která narušila provoz letiště Vilnius. Jednotliví operátoři a vojenský účel nejsou prokázány."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Letiště Vilnius omezeno kvůli přeshraničním balonům",
+    "description": "Litva potvrdila přeshraniční aktivitu balonů, která narušila provoz letiště Vilnius. Jednotliví operátoři a vojenský účel nejsou prokázány.",
+    "summary": [
+      "Litva potvrdila přeshraniční aktivitu balonů, která narušila provoz letiště Vilnius. Jednotliví operátoři a vojenský účel nejsou prokázány."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

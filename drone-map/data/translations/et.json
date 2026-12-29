@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Soome tuvastas alla tulistatud Vene tiibraketi",
-    "description": "Soome tuvastas 23. detsembril alla tulistatud objekti Vene tiibraketina. Leitud osad viidi ära; eesmärk on endiselt teadmata.",
+    "headline": "Venemaa tunnistab raketi sisenemist Soome",
+    "description": "Venemaa tunnistas, et 23. detsembril alla tulistatud tiibrakett oli Vene päritolu, ning väitis riket. Soome uurimine jätkub.",
     "summary": [
-      "Soome tuvastas 23. detsembril alla tulistatud objekti Vene tiibraketina. Leitud osad viidi ära; eesmärk on endiselt teadmata."
+      "Venemaa tunnistas, et 23. detsembril alla tulistatud tiibrakett oli Vene päritolu, ning väitis riket. Soome uurimine jätkub."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea sai RO-Alerti pärast tuvastamata õhusihtmärgi avastamist",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Kahtlustatav Vene sõjalennuki õhuruumi rikkumine Porvoo lähistel",
-    "description": "Soome uurib ühe mehitatud Vene sõjaväe transpordilennuki kahtlustatavat sisenemist 25. detsembril. Rünnakut ei ole kinnitatud.",
+    "headline": "Venemaa tunnistab lennuki sisenemist; Soome uurib",
+    "description": "Venemaa tunnistas mehitatud lennuki sisenemist. Soome uurib jätkuvalt 25. detsembri kahtlustatavat rikkumist Porvoo juures; teatatud kuupäevad erinevad.",
     "summary": [
-      "Soome uurib ühe mehitatud Vene sõjaväe transpordilennuki kahtlustatavat sisenemist 25. detsembril. Rünnakut ei ole kinnitatud."
+      "Venemaa tunnistas mehitatud lennuki sisenemist. Soome uurib jätkuvalt 25. detsembri kahtlustatavat rikkumist Porvoo juures; teatatud kuupäevad erinevad."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Drooni allakukkumine kahjustas Poolas kolme talu aknaid",
@@ -3275,5 +3275,101 @@
       "Kreeka teatas 1. detsembril Türgi sõjaväehelikopteri kahest riikliku õhuruumi rikkumisest ja ühest eraldi FIR-i nõuete rikkumisest."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Poola hoiatab Podkarpackies; lennud peatatud",
+    "description": "Poola andis eraldi piirkondliku hoiatuse; Lublini ja Rzeszówi lennujaamad peatasid ajutiselt lennud. Välisriigist sisenemist ei tuvastatud.",
+    "summary": [
+      "Poola andis eraldi piirkondliku hoiatuse; Lublini ja Rzeszówi lennujaamad peatasid ajutiselt lennud. Välisriigist sisenemist ei tuvastatud."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Poola hoiatab Lubelskies; lennud taas peatatud",
+    "description": "Poola andis eraldi piirkondliku hoiatuse; Lublini ja Rzeszówi lennujaamad peatasid ajutiselt lennud. Välisriigist sisenemist ei tuvastatud.",
+    "summary": [
+      "Poola andis eraldi piirkondliku hoiatuse; Lublini ja Rzeszówi lennujaamad peatasid ajutiselt lennud. Välisriigist sisenemist ei tuvastatud."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Poola annab Lubelskies teise õhtuse hoiatuse",
+    "description": "Poola andis pärast varasema hoiatuse lõpetamist uue piirkondliku hoiatuse. See lõpetati; välisriigist sisenemist ega uut lennuseisakut ei tuvastatud.",
+    "summary": [
+      "Poola andis pärast varasema hoiatuse lõpetamist uue piirkondliku hoiatuse. See lõpetati; välisriigist sisenemist ega uut lennuseisakut ei tuvastatud."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Öine hoiatus Tulceas pärast tuvastamata kontakte",
+    "description": "Tulcea põhjaosa sai öise hoiatuse pärast tuvastamata kontakte Ukraina õhuruumis. Rumeeniasse sisenemist ei tuvastatud.",
+    "summary": [
+      "Tulcea põhjaosa sai öise hoiatuse pärast tuvastamata kontakte Ukraina õhuruumis. Rumeeniasse sisenemist ei tuvastatud."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Hommikune hoiatus Tulceas pärast uut radarikontakti",
+    "description": "Tulcea põhja- ja idaosa said pärast uut radarikontakti eraldi hommikuse hoiatuse. Rumeeniasse sisenemist ei tuvastatud.",
+    "summary": [
+      "Tulcea põhja- ja idaosa said pärast uut radarikontakti eraldi hommikuse hoiatuse. Rumeeniasse sisenemist ei tuvastatud."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Vilniuse lennujaama häirisid arvatavad õhupallid",
+    "description": "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub.",
+    "summary": [
+      "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Vilniuse lennujaama häirisid piiriülesed õhupallid",
+    "description": "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud.",
+    "summary": [
+      "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Vilniuse lennujaama häirisid arvatavad õhupallid",
+    "description": "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub.",
+    "summary": [
+      "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Vilniuse lennujaama häirisid arvatavad õhupallid",
+    "description": "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub.",
+    "summary": [
+      "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Vilniuse lennujaama häirisid arvatavad õhupallid",
+    "description": "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub.",
+    "summary": [
+      "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Vilniuse lennujaama häirisid piiriülesed õhupallid",
+    "description": "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud.",
+    "summary": [
+      "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Vilniuse lennujaama häirisid piiriülesed õhupallid",
+    "description": "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud.",
+    "summary": [
+      "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

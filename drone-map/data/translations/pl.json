@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlandia zidentyfikowała zestrzelony rosyjski pocisk manewrujący",
-    "description": "Finlandia zidentyfikowała obiekt zestrzelony 23 grudnia jako rosyjski pocisk manewrujący. Odnalezione części usunięto; zamiar pozostaje nieznany.",
+    "headline": "Rosja przyznaje wtargnięcie pocisku do Finlandii",
+    "description": "Rosja przyznała, że pocisk manewrujący zestrzelony 23 grudnia był rosyjski, i powołała się na awarię. Fińskie dochodzenie trwa.",
     "summary": [
-      "Finlandia zidentyfikowała obiekt zestrzelony 23 grudnia jako rosyjski pocisk manewrujący. Odnalezione części usunięto; zamiar pozostaje nieznany."
+      "Rosja przyznała, że pocisk manewrujący zestrzelony 23 grudnia był rosyjski, i powołała się na awarię. Fińskie dochodzenie trwa."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcza otrzymuje RO-Alert po wykryciu niezidentyfikowanego celu powietrznego",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Podejrzenie naruszenia przestrzeni powietrznej przez rosyjski samolot wojskowy u wybrzeży Porvoo",
-    "description": "Finlandia bada podejrzenie wlotu jednego rosyjskiego załogowego wojskowego samolotu transportowego 25 grudnia. Nie potwierdzono ataku.",
+    "headline": "Rosja przyznaje wlot samolotu; Finlandia prowadzi dochodzenie",
+    "description": "Rosja przyznała wlot samolotu załogowego. Finlandia nadal bada podejrzenie naruszenia z 25 grudnia w rejonie Porvoo; podawane daty są różne.",
     "summary": [
-      "Finlandia bada podejrzenie wlotu jednego rosyjskiego załogowego wojskowego samolotu transportowego 25 grudnia. Nie potwierdzono ataku."
+      "Rosja przyznała wlot samolotu załogowego. Finlandia nadal bada podejrzenie naruszenia z 25 grudnia w rejonie Porvoo; podawane daty są różne."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Upadek drona uszkodził okna w trzech polskich gospodarstwach",
@@ -3275,5 +3275,101 @@
       "Grecja poinformowała o dwóch naruszeniach krajowej przestrzeni powietrznej przez turecki śmigłowiec wojskowy 1 grudnia oraz o jednym odrębnym naruszeniu przepisów FIR."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Alert na Podkarpaciu; loty wstrzymane",
+    "description": "Polska wydała odrębne ostrzeżenie regionalne; lotniska w Lublinie i Rzeszowie czasowo wstrzymały loty. Nie stwierdzono wlotu z zagranicy.",
+    "summary": [
+      "Polska wydała odrębne ostrzeżenie regionalne; lotniska w Lublinie i Rzeszowie czasowo wstrzymały loty. Nie stwierdzono wlotu z zagranicy."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Alert na Lubelszczyźnie; loty ponownie wstrzymane",
+    "description": "Polska wydała odrębne ostrzeżenie regionalne; lotniska w Lublinie i Rzeszowie czasowo wstrzymały loty. Nie stwierdzono wlotu z zagranicy.",
+    "summary": [
+      "Polska wydała odrębne ostrzeżenie regionalne; lotniska w Lublinie i Rzeszowie czasowo wstrzymały loty. Nie stwierdzono wlotu z zagranicy."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Drugi wieczorny alert na Lubelszczyźnie",
+    "description": "Polska wydała kolejny alert regionalny po odwołaniu poprzedniego. Został odwołany; nie stwierdzono wlotu z zagranicy ani kolejnego wstrzymania lotów.",
+    "summary": [
+      "Polska wydała kolejny alert regionalny po odwołaniu poprzedniego. Został odwołany; nie stwierdzono wlotu z zagranicy ani kolejnego wstrzymania lotów."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Nocny alert w Tulczy po niezidentyfikowanych kontaktach",
+    "description": "Północna część Tulczy otrzymała nocny alert po niezidentyfikowanych kontaktach w ukraińskiej przestrzeni powietrznej. Nie stwierdzono wlotu do Rumunii.",
+    "summary": [
+      "Północna część Tulczy otrzymała nocny alert po niezidentyfikowanych kontaktach w ukraińskiej przestrzeni powietrznej. Nie stwierdzono wlotu do Rumunii."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Poranny alert w Tulczy po nowym kontakcie radarowym",
+    "description": "Północna i wschodnia część Tulczy otrzymały odrębny poranny alert po nowym kontakcie radarowym. Nie stwierdzono wlotu do Rumunii.",
+    "summary": [
+      "Północna i wschodnia część Tulczy otrzymały odrębny poranny alert po nowym kontakcie radarowym. Nie stwierdzono wlotu do Rumunii."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu podejrzanych balonów",
+    "description": "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone.",
+    "summary": [
+      "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu balonów transgranicznych",
+    "description": "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego.",
+    "summary": [
+      "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu podejrzanych balonów",
+    "description": "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone.",
+    "summary": [
+      "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu podejrzanych balonów",
+    "description": "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone.",
+    "summary": [
+      "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu podejrzanych balonów",
+    "description": "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone.",
+    "summary": [
+      "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu balonów transgranicznych",
+    "description": "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego.",
+    "summary": [
+      "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu balonów transgranicznych",
+    "description": "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego.",
+    "summary": [
+      "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

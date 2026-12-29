@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlândia identifica míssil de cruzeiro russo abatido",
-    "description": "A Finlândia identificou o objeto abatido a 23 de dezembro como um míssil de cruzeiro russo. As peças recuperadas foram removidas; a intenção permanece desconhecida.",
+    "headline": "Rússia reconhece incursão do míssil na Finlândia",
+    "description": "A Rússia reconheceu que o míssil de cruzeiro abatido a 23 de dezembro era russo e alegou uma avaria. A investigação finlandesa continua.",
     "summary": [
-      "A Finlândia identificou o objeto abatido a 23 de dezembro como um míssil de cruzeiro russo. As peças recuperadas foram removidas; a intenção permanece desconhecida."
+      "A Rússia reconheceu que o míssil de cruzeiro abatido a 23 de dezembro era russo e alegou uma avaria. A investigação finlandesa continua."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea recebe alerta RO-Alert após deteção de alvo aéreo não identificado",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Suspeita de incursão de aeronave militar russa ao largo de Porvoo",
-    "description": "A Finlândia investiga a suspeita de entrada de uma aeronave de transporte militar russa tripulada em 25 de dezembro. Nenhum ataque confirmado.",
+    "headline": "Rússia reconhece entrada de aeronave; Finlândia investiga",
+    "description": "A Rússia reconheceu a entrada de uma aeronave tripulada. A Finlândia continua a investigar a suspeita de violação em Porvoo a 25 de dezembro; as datas comunicadas divergem.",
     "summary": [
-      "A Finlândia investiga a suspeita de entrada de uma aeronave de transporte militar russa tripulada em 25 de dezembro. Nenhum ataque confirmado."
+      "A Rússia reconheceu a entrada de uma aeronave tripulada. A Finlândia continua a investigar a suspeita de violação em Porvoo a 25 de dezembro; as datas comunicadas divergem."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Queda de drone danifica janelas em três explorações agrícolas polacas",
@@ -3275,5 +3275,101 @@
       "A Grécia relatou duas violações do espaço aéreo nacional por um helicóptero militar turco a 1 de dezembro e uma infração FIR distinta."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Alerta polaco em Podkarpackie; voos suspensos",
+    "description": "A Polónia emitiu um alerta regional distinto; os aeroportos de Lublin e Rzeszów suspenderam temporariamente os voos. Não foi estabelecida entrada estrangeira.",
+    "summary": [
+      "A Polónia emitiu um alerta regional distinto; os aeroportos de Lublin e Rzeszów suspenderam temporariamente os voos. Não foi estabelecida entrada estrangeira."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Alerta polaco em Lubelskie; voos novamente suspensos",
+    "description": "A Polónia emitiu um alerta regional distinto; os aeroportos de Lublin e Rzeszów suspenderam temporariamente os voos. Não foi estabelecida entrada estrangeira.",
+    "summary": [
+      "A Polónia emitiu um alerta regional distinto; os aeroportos de Lublin e Rzeszów suspenderam temporariamente os voos. Não foi estabelecida entrada estrangeira."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Segundo alerta noturno em Lubelskie",
+    "description": "A Polónia emitiu outro alerta regional após o fim do anterior. Foi cancelado; não foi estabelecida entrada estrangeira nem nova suspensão de voos.",
+    "summary": [
+      "A Polónia emitiu outro alerta regional após o fim do anterior. Foi cancelado; não foi estabelecida entrada estrangeira nem nova suspensão de voos."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Alerta noturno em Tulcea após contactos não identificados",
+    "description": "O norte de Tulcea recebeu um alerta noturno após contactos não identificados no espaço aéreo ucraniano. Não foi estabelecida entrada na Roménia.",
+    "summary": [
+      "O norte de Tulcea recebeu um alerta noturno após contactos não identificados no espaço aéreo ucraniano. Não foi estabelecida entrada na Roménia."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Alerta matinal em Tulcea após novo contacto de radar",
+    "description": "O norte e leste de Tulcea receberam um alerta matinal distinto após novo contacto de radar. Não foi estabelecida entrada na Roménia.",
+    "summary": [
+      "O norte e leste de Tulcea receberam um alerta matinal distinto após novo contacto de radar. Não foi estabelecida entrada na Roménia."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Aeroporto de Vílnius perturbado por alegados balões",
+    "description": "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar.",
+    "summary": [
+      "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Aeroporto de Vílnius perturbado por balões transfronteiriços",
+    "description": "A Lituânia confirmou atividade transfronteiriça de balões que perturbou o aeroporto de Vílnius. Operadores individuais e finalidade militar não foram estabelecidos.",
+    "summary": [
+      "A Lituânia confirmou atividade transfronteiriça de balões que perturbou o aeroporto de Vílnius. Operadores individuais e finalidade militar não foram estabelecidos."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Aeroporto de Vílnius perturbado por alegados balões",
+    "description": "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar.",
+    "summary": [
+      "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Aeroporto de Vílnius perturbado por alegados balões",
+    "description": "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar.",
+    "summary": [
+      "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Aeroporto de Vílnius perturbado por alegados balões",
+    "description": "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar.",
+    "summary": [
+      "O aeroporto de Vílnius restringiu voos devido a alegados balões de contrabando. Travessias individuais da fronteira e envolvimento militar continuam por confirmar."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Aeroporto de Vílnius perturbado por balões transfronteiriços",
+    "description": "A Lituânia confirmou atividade transfronteiriça de balões que perturbou o aeroporto de Vílnius. Operadores individuais e finalidade militar não foram estabelecidos.",
+    "summary": [
+      "A Lituânia confirmou atividade transfronteiriça de balões que perturbou o aeroporto de Vílnius. Operadores individuais e finalidade militar não foram estabelecidos."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Aeroporto de Vílnius perturbado por balões transfronteiriços",
+    "description": "A Lituânia confirmou atividade transfronteiriça de balões que perturbou o aeroporto de Vílnius. Operadores individuais e finalidade militar não foram estabelecidos.",
+    "summary": [
+      "A Lituânia confirmou atividade transfronteiriça de balões que perturbou o aeroporto de Vílnius. Operadores individuais e finalidade militar não foram estabelecidos."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

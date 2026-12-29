@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finnland identifiziert abgeschossenen russischen Marschflugkörper",
-    "description": "Finnland identifizierte das am 23. Dezember abgeschossene Objekt als russischen Marschflugkörper. Die geborgenen Teile wurden abtransportiert; die Absicht bleibt unbekannt.",
+    "headline": "Russland räumt Raketeneinflug nach Finnland ein",
+    "description": "Russland räumte ein, dass der am 23. Dezember abgeschossene Marschflugkörper russisch war, und erklärte dies mit einer Fehlfunktion. Finnland ermittelt weiter.",
     "summary": [
-      "Finnland identifizierte das am 23. Dezember abgeschossene Objekt als russischen Marschflugkörper. Die geborgenen Teile wurden abtransportiert; die Absicht bleibt unbekannt."
+      "Russland räumte ein, dass der am 23. Dezember abgeschossene Marschflugkörper russisch war, und erklärte dies mit einer Fehlfunktion. Finnland ermittelt weiter."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "RO-Alert für Tulcea nach Erfassung eines unidentifizierten Luftziels",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Mutmaßliche Luftraumverletzung durch russisches Militärflugzeug vor Porvoo",
-    "description": "Finnland untersucht das mutmaßliche Eindringen eines bemannten russischen Militärtransportflugzeugs am 25. Dezember. Kein Angriff bestätigt.",
+    "headline": "Russland räumt Flugzeugeinflug ein; Finnland ermittelt",
+    "description": "Russland räumte den Einflug eines bemannten Flugzeugs ein. Finnland untersucht weiterhin die mutmaßliche Verletzung bei Porvoo am 25. Dezember; die genannten Daten weichen ab.",
     "summary": [
-      "Finnland untersucht das mutmaßliche Eindringen eines bemannten russischen Militärtransportflugzeugs am 25. Dezember. Kein Angriff bestätigt."
+      "Russland räumte den Einflug eines bemannten Flugzeugs ein. Finnland untersucht weiterhin die mutmaßliche Verletzung bei Porvoo am 25. Dezember; die genannten Daten weichen ab."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Drohnenabsturz beschädigt Fenster auf drei polnischen Höfen",
@@ -3275,5 +3275,101 @@
       "Griechenland meldete am 1. Dezember zwei Verletzungen des nationalen Luftraums durch einen türkischen Militärhubschrauber sowie einen gesonderten Verstoß im Fluginformationsgebiet (FIR)."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polen warnt in Podkarpackie; Flüge ausgesetzt",
+    "description": "Polen gab eine separate regionale Warnung heraus; die Flughäfen Lublin und Rzeszów setzten Flüge vorübergehend aus. Ein Einflug aus dem Ausland ist nicht nachgewiesen.",
+    "summary": [
+      "Polen gab eine separate regionale Warnung heraus; die Flughäfen Lublin und Rzeszów setzten Flüge vorübergehend aus. Ein Einflug aus dem Ausland ist nicht nachgewiesen."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polen warnt in Lubelskie; Flüge erneut ausgesetzt",
+    "description": "Polen gab eine separate regionale Warnung heraus; die Flughäfen Lublin und Rzeszów setzten Flüge vorübergehend aus. Ein Einflug aus dem Ausland ist nicht nachgewiesen.",
+    "summary": [
+      "Polen gab eine separate regionale Warnung heraus; die Flughäfen Lublin und Rzeszów setzten Flüge vorübergehend aus. Ein Einflug aus dem Ausland ist nicht nachgewiesen."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Polen gibt zweite Abendwarnung in Lubelskie heraus",
+    "description": "Polen gab nach der vorherigen Entwarnung erneut eine regionale Warnung heraus. Sie wurde aufgehoben; kein Einflug aus dem Ausland oder weiterer Flugstopp ist nachgewiesen.",
+    "summary": [
+      "Polen gab nach der vorherigen Entwarnung erneut eine regionale Warnung heraus. Sie wurde aufgehoben; kein Einflug aus dem Ausland oder weiterer Flugstopp ist nachgewiesen."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Nachtwarnung in Tulcea nach unidentifizierten Kontakten",
+    "description": "Der Norden von Tulcea erhielt eine Nachtwarnung nach unidentifizierten Kontakten im ukrainischen Luftraum. Ein Einflug nach Rumänien ist nicht nachgewiesen.",
+    "summary": [
+      "Der Norden von Tulcea erhielt eine Nachtwarnung nach unidentifizierten Kontakten im ukrainischen Luftraum. Ein Einflug nach Rumänien ist nicht nachgewiesen."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Morgenwarnung in Tulcea nach neuem Radarkontakt",
+    "description": "Der Norden und Osten von Tulcea erhielten nach einem neuen Radarkontakt eine separate Morgenwarnung. Ein Einflug nach Rumänien ist nicht nachgewiesen.",
+    "summary": [
+      "Der Norden und Osten von Tulcea erhielten nach einem neuen Radarkontakt eine separate Morgenwarnung. Ein Einflug nach Rumänien ist nicht nachgewiesen."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Flughafen Vilnius durch mutmaßliche Ballons beeinträchtigt",
+    "description": "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt.",
+    "summary": [
+      "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Flughafen Vilnius durch grenzüberschreitende Ballons beeinträchtigt",
+    "description": "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt.",
+    "summary": [
+      "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Flughafen Vilnius durch mutmaßliche Ballons beeinträchtigt",
+    "description": "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt.",
+    "summary": [
+      "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Flughafen Vilnius durch mutmaßliche Ballons beeinträchtigt",
+    "description": "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt.",
+    "summary": [
+      "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Flughafen Vilnius durch mutmaßliche Ballons beeinträchtigt",
+    "description": "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt.",
+    "summary": [
+      "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Flughafen Vilnius durch grenzüberschreitende Ballons beeinträchtigt",
+    "description": "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt.",
+    "summary": [
+      "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Flughafen Vilnius durch grenzüberschreitende Ballons beeinträchtigt",
+    "description": "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt.",
+    "summary": [
+      "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

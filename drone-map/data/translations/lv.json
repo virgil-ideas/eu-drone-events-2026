@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Somija identificē notriekto Krievijas spārnoto raķeti",
-    "description": "Somija identificēja 23. decembrī notriekto objektu kā Krievijas spārnoto raķeti. Atrastās daļas tika aizvestas; nolūks joprojām nav zināms.",
+    "headline": "Krievija atzīst raķetes ielidošanu Somijā",
+    "description": "Krievija atzina, ka 23. decembrī notriektā spārnotā raķete bija Krievijas, un norādīja uz kļūmi. Somijas izmeklēšana turpinās.",
     "summary": [
-      "Somija identificēja 23. decembrī notriekto objektu kā Krievijas spārnoto raķeti. Atrastās daļas tika aizvestas; nolūks joprojām nav zināms."
+      "Krievija atzina, ka 23. decembrī notriektā spārnotā raķete bija Krievijas, un norādīja uz kļūmi. Somijas izmeklēšana turpinās."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulčā izsludina RO-Alert pēc neidentificēta gaisa mērķa konstatēšanas",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Iespējams Krievijas militārā lidaparāta iebrukums gaisa telpā pie Porvoo",
-    "description": "Somija izmeklē iespējamu viena Krievijas militārā transporta lidaparāta ar apkalpi ielidošanu 25. decembrī. Uzbrukums nav apstiprināts.",
+    "headline": "Krievija atzīst lidaparāta ielidošanu; Somija izmeklē",
+    "description": "Krievija atzina pilotējama lidaparāta ielidošanu. Somija joprojām izmeklē iespējamo 25. decembra pārkāpumu pie Porvo; ziņotie datumi atšķiras.",
     "summary": [
-      "Somija izmeklē iespējamu viena Krievijas militārā transporta lidaparāta ar apkalpi ielidošanu 25. decembrī. Uzbrukums nav apstiprināts."
+      "Krievija atzina pilotējama lidaparāta ielidošanu. Somija joprojām izmeklē iespējamo 25. decembra pārkāpumu pie Porvo; ziņotie datumi atšķiras."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Drona nokrišana sabojā logus trijās Polijas saimniecībās",
@@ -3275,5 +3275,101 @@
       "Grieķija ziņoja, ka 1. decembrī Turcijas militārais helikopters divas reizes pārkāpa valsts gaisa telpu, kā arī par vienu atsevišķu FIR noteikumu pārkāpumu."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polija brīdina Piekarpatu reģionu; lidojumi apturēti",
+    "description": "Polija izdeva atsevišķu reģionālu brīdinājumu; Ļubļinas un Žešovas lidostas uz laiku apturēja lidojumus. Ārvalstu ielidošana nav konstatēta.",
+    "summary": [
+      "Polija izdeva atsevišķu reģionālu brīdinājumu; Ļubļinas un Žešovas lidostas uz laiku apturēja lidojumus. Ārvalstu ielidošana nav konstatēta."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polija brīdina Ļubļinas reģionu; lidojumi atkal apturēti",
+    "description": "Polija izdeva atsevišķu reģionālu brīdinājumu; Ļubļinas un Žešovas lidostas uz laiku apturēja lidojumus. Ārvalstu ielidošana nav konstatēta.",
+    "summary": [
+      "Polija izdeva atsevišķu reģionālu brīdinājumu; Ļubļinas un Žešovas lidostas uz laiku apturēja lidojumus. Ārvalstu ielidošana nav konstatēta."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Otrais vakara brīdinājums Ļubļinas reģionā",
+    "description": "Polija izdeva jaunu reģionālu brīdinājumu pēc iepriekšējā atcelšanas. Tas tika atcelts; ārvalstu ielidošana vai papildu lidojumu apturēšana nav konstatēta.",
+    "summary": [
+      "Polija izdeva jaunu reģionālu brīdinājumu pēc iepriekšējā atcelšanas. Tas tika atcelts; ārvalstu ielidošana vai papildu lidojumu apturēšana nav konstatēta."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Nakts brīdinājums Tulčā pēc neidentificētiem kontaktiem",
+    "description": "Tulčas ziemeļu daļa saņēma nakts brīdinājumu pēc neidentificētiem kontaktiem Ukrainas gaisa telpā. Ielidošana Rumānijā nav konstatēta.",
+    "summary": [
+      "Tulčas ziemeļu daļa saņēma nakts brīdinājumu pēc neidentificētiem kontaktiem Ukrainas gaisa telpā. Ielidošana Rumānijā nav konstatēta."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Rīta brīdinājums Tulčā pēc jauna radara kontakta",
+    "description": "Tulčas ziemeļu un austrumu daļa saņēma atsevišķu rīta brīdinājumu pēc jauna radara kontakta. Ielidošana Rumānijā nav konstatēta.",
+    "summary": [
+      "Tulčas ziemeļu un austrumu daļa saņēma atsevišķu rīta brīdinājumu pēc jauna radara kontakta. Ielidošana Rumānijā nav konstatēta."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Viļņas lidostā traucējumi iespējamu balonu dēļ",
+    "description": "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti.",
+    "summary": [
+      "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Viļņas lidostā traucējumi pārrobežu balonu dēļ",
+    "description": "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti.",
+    "summary": [
+      "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Viļņas lidostā traucējumi iespējamu balonu dēļ",
+    "description": "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti.",
+    "summary": [
+      "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Viļņas lidostā traucējumi iespējamu balonu dēļ",
+    "description": "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti.",
+    "summary": [
+      "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Viļņas lidostā traucējumi iespējamu balonu dēļ",
+    "description": "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti.",
+    "summary": [
+      "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Viļņas lidostā traucējumi pārrobežu balonu dēļ",
+    "description": "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti.",
+    "summary": [
+      "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Viļņas lidostā traucējumi pārrobežu balonu dēļ",
+    "description": "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti.",
+    "summary": [
+      "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

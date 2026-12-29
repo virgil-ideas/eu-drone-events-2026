@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Suomi tunnisti alas ammutun venäläisen risteilyohjuksen",
-    "description": "Suomi tunnisti 23. joulukuuta alas ammutun kohteen venäläiseksi risteilyohjukseksi. Talteen otetut osat kuljetettiin pois; tarkoitus on edelleen tuntematon.",
+    "headline": "Venäjä myöntää ohjuksen ilmatilaloukkauksen Suomessa",
+    "description": "Venäjä myönsi 23. joulukuuta alas ammutun risteilyohjuksen venäläiseksi ja vetosi tekniseen vikaan. Suomen tutkinta jatkuu.",
     "summary": [
-      "Suomi tunnisti 23. joulukuuta alas ammutun kohteen venäläiseksi risteilyohjukseksi. Talteen otetut osat kuljetettiin pois; tarkoitus on edelleen tuntematon."
+      "Venäjä myönsi 23. joulukuuta alas ammutun risteilyohjuksen venäläiseksi ja vetosi tekniseen vikaan. Suomen tutkinta jatkuu."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulceassa RO-Alert tunnistamattoman ilmamaalin havaitsemisen jälkeen",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Epäilty Venäjän sotilaskoneen alueloukkaus Porvoon edustalla",
-    "description": "Suomi tutkii yhden miehitetyn venäläisen sotilaskuljetuskoneen epäiltyä tunkeutumista 25. joulukuuta. Hyökkäystä ei ole vahvistettu.",
+    "headline": "Venäjä myöntää lentokoneen ilmatilaan tulon; Suomi tutkii",
+    "description": "Venäjä myönsi miehitetyn lentokoneen ilmatilaan tulon. Suomi tutkii yhä epäiltyä 25. joulukuuta tapahtunutta Porvoon loukkausta; ilmoitetut päivämäärät eroavat.",
     "summary": [
-      "Suomi tutkii yhden miehitetyn venäläisen sotilaskuljetuskoneen epäiltyä tunkeutumista 25. joulukuuta. Hyökkäystä ei ole vahvistettu."
+      "Venäjä myönsi miehitetyn lentokoneen ilmatilaan tulon. Suomi tutkii yhä epäiltyä 25. joulukuuta tapahtunutta Porvoon loukkausta; ilmoitetut päivämäärät eroavat."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Droonin putoaminen vaurioitti kolmen puolalaisen maatilan ikkunoita",
@@ -3275,5 +3275,101 @@
       "Kreikka ilmoitti turkkilaisen sotilashelikopterin kahdesta kansallisen ilmatilan loukkauksesta 1. joulukuuta sekä yhdestä erillisestä FIR-alueen sääntörikkomuksesta."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Puola varoittaa Podkarpackiessa; lennot keskeytetty",
+    "description": "Puola antoi erillisen alueellisen varoituksen; Lublinin ja Rzeszówin lentoasemat keskeyttivät lennot hetkellisesti. Ulkomaista ilmatilaan tuloa ei osoitettu.",
+    "summary": [
+      "Puola antoi erillisen alueellisen varoituksen; Lublinin ja Rzeszówin lentoasemat keskeyttivät lennot hetkellisesti. Ulkomaista ilmatilaan tuloa ei osoitettu."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Puola varoittaa Lubelskiessa; lennot jälleen keskeytetty",
+    "description": "Puola antoi erillisen alueellisen varoituksen; Lublinin ja Rzeszówin lentoasemat keskeyttivät lennot hetkellisesti. Ulkomaista ilmatilaan tuloa ei osoitettu.",
+    "summary": [
+      "Puola antoi erillisen alueellisen varoituksen; Lublinin ja Rzeszówin lentoasemat keskeyttivät lennot hetkellisesti. Ulkomaista ilmatilaan tuloa ei osoitettu."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Puola antaa toisen iltavaroituksen Lubelskiessa",
+    "description": "Puola antoi uuden alueellisen varoituksen aiemman päätyttyä. Se peruttiin; ulkomaista ilmatilaan tuloa tai uutta lentojen keskeytystä ei osoitettu.",
+    "summary": [
+      "Puola antoi uuden alueellisen varoituksen aiemman päätyttyä. Se peruttiin; ulkomaista ilmatilaan tuloa tai uutta lentojen keskeytystä ei osoitettu."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Tulcean yövaroitus tunnistamattomien havaintojen jälkeen",
+    "description": "Pohjois-Tulcea sai yövaroituksen Ukrainan ilmatilassa havaittujen tunnistamattomien kohteiden jälkeen. Romanian ilmatilaan tuloa ei osoitettu.",
+    "summary": [
+      "Pohjois-Tulcea sai yövaroituksen Ukrainan ilmatilassa havaittujen tunnistamattomien kohteiden jälkeen. Romanian ilmatilaan tuloa ei osoitettu."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Tulcean aamuvaroitus uuden tutkahavainnon jälkeen",
+    "description": "Pohjois- ja Itä-Tulcea saivat erillisen aamuvaroituksen uuden tutkahavainnon jälkeen. Romanian ilmatilaan tuloa ei osoitettu.",
+    "summary": [
+      "Pohjois- ja Itä-Tulcea saivat erillisen aamuvaroituksen uuden tutkahavainnon jälkeen. Romanian ilmatilaan tuloa ei osoitettu."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Vilnan lentoaseman häiriö epäiltyjen ilmapallojen vuoksi",
+    "description": "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta.",
+    "summary": [
+      "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Vilnan lentoaseman häiriö rajat ylittäneiden ilmapallojen vuoksi",
+    "description": "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu.",
+    "summary": [
+      "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Vilnan lentoaseman häiriö epäiltyjen ilmapallojen vuoksi",
+    "description": "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta.",
+    "summary": [
+      "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Vilnan lentoaseman häiriö epäiltyjen ilmapallojen vuoksi",
+    "description": "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta.",
+    "summary": [
+      "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Vilnan lentoaseman häiriö epäiltyjen ilmapallojen vuoksi",
+    "description": "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta.",
+    "summary": [
+      "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Vilnan lentoaseman häiriö rajat ylittäneiden ilmapallojen vuoksi",
+    "description": "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu.",
+    "summary": [
+      "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Vilnan lentoaseman häiriö rajat ylittäneiden ilmapallojen vuoksi",
+    "description": "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu.",
+    "summary": [
+      "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

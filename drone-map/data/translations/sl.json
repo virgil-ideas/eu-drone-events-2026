@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finska identificirala sestreljeno rusko manevrirno raketo",
-    "description": "Finska je predmet, sestreljen 23. decembra, identificirala kot rusko manevrirno raketo. Najdene dele so odstranili; namen ostaja neznan.",
+    "headline": "Rusija priznava vdor rakete na Finsko",
+    "description": "Rusija je priznala, da je bila manevrirna raketa, sestreljena 23. decembra, ruska, in navedla okvaro. Finska preiskava se nadaljuje.",
     "summary": [
-      "Finska je predmet, sestreljen 23. decembra, identificirala kot rusko manevrirno raketo. Najdene dele so odstranili; namen ostaja neznan."
+      "Rusija je priznala, da je bila manevrirna raketa, sestreljena 23. decembra, ruska, in navedla okvaro. Finska preiskava se nadaljuje."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea prejela opozorilo RO-Alert po zaznavi neidentificiranega zračnega cilja",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Sum kršitve zračnega prostora z ruskim vojaškim letalom pri Porvooju",
-    "description": "Finska preiskuje sum vstopa enega ruskega vojaškega transportnega letala s posadko 25. decembra. Napad ni potrjen.",
+    "headline": "Rusija priznava vstop letala; Finska preiskuje",
+    "description": "Rusija je priznala vstop letala s posadko. Finska še preiskuje domnevno kršitev pri Porvooju 25. decembra; navedeni datumi se razlikujejo.",
     "summary": [
-      "Finska preiskuje sum vstopa enega ruskega vojaškega transportnega letala s posadko 25. decembra. Napad ni potrjen."
+      "Rusija je priznala vstop letala s posadko. Finska še preiskuje domnevno kršitev pri Porvooju 25. decembra; navedeni datumi se razlikujejo."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Padec drona poškodoval okna na treh poljskih kmetijah",
@@ -3275,5 +3275,101 @@
       "Grčija je poročala o dveh kršitvah nacionalnega zračnega prostora turškega vojaškega helikopterja 1. decembra in eni ločeni kršitvi pravil FIR."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Poljska izda opozorilo v Podkarpackem; leti ustavljeni",
+    "description": "Poljska je izdala ločeno regionalno opozorilo; letališči Lublin in Rzeszów sta začasno ustavili lete. Tuj vstop ni bil ugotovljen.",
+    "summary": [
+      "Poljska je izdala ločeno regionalno opozorilo; letališči Lublin in Rzeszów sta začasno ustavili lete. Tuj vstop ni bil ugotovljen."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Poljska izda opozorilo v Lubelskem; leti znova ustavljeni",
+    "description": "Poljska je izdala ločeno regionalno opozorilo; letališči Lublin in Rzeszów sta začasno ustavili lete. Tuj vstop ni bil ugotovljen.",
+    "summary": [
+      "Poljska je izdala ločeno regionalno opozorilo; letališči Lublin in Rzeszów sta začasno ustavili lete. Tuj vstop ni bil ugotovljen."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Drugo večerno opozorilo v Lubelskem",
+    "description": "Poljska je po preklicu prejšnjega izdala novo regionalno opozorilo. Bilo je preklicano; tuj vstop ali dodatna ustavitev letov nista bila ugotovljena.",
+    "summary": [
+      "Poljska je po preklicu prejšnjega izdala novo regionalno opozorilo. Bilo je preklicano; tuj vstop ali dodatna ustavitev letov nista bila ugotovljena."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Nočno opozorilo v Tulcei po neidentificiranih stikih",
+    "description": "Severna Tulcea je prejela nočno opozorilo po neidentificiranih stikih v ukrajinskem zračnem prostoru. Vstop v Romunijo ni bil ugotovljen.",
+    "summary": [
+      "Severna Tulcea je prejela nočno opozorilo po neidentificiranih stikih v ukrajinskem zračnem prostoru. Vstop v Romunijo ni bil ugotovljen."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Jutranje opozorilo v Tulcei po novem radarskem stiku",
+    "description": "Severna in vzhodna Tulcea sta prejeli ločeno jutranje opozorilo po novem radarskem stiku. Vstop v Romunijo ni bil ugotovljen.",
+    "summary": [
+      "Severna in vzhodna Tulcea sta prejeli ločeno jutranje opozorilo po novem radarskem stiku. Vstop v Romunijo ni bil ugotovljen."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Letališče Vilna ovirano zaradi domnevnih balonov",
+    "description": "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni.",
+    "summary": [
+      "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Letališče Vilna ovirano zaradi čezmejnih balonov",
+    "description": "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni.",
+    "summary": [
+      "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Letališče Vilna ovirano zaradi domnevnih balonov",
+    "description": "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni.",
+    "summary": [
+      "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Letališče Vilna ovirano zaradi domnevnih balonov",
+    "description": "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni.",
+    "summary": [
+      "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Letališče Vilna ovirano zaradi domnevnih balonov",
+    "description": "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni.",
+    "summary": [
+      "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Letališče Vilna ovirano zaradi čezmejnih balonov",
+    "description": "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni.",
+    "summary": [
+      "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Letališče Vilna ovirano zaradi čezmejnih balonov",
+    "description": "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni.",
+    "summary": [
+      "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

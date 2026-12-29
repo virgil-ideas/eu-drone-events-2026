@@ -6635,5 +6635,189 @@
     "url": "https://veteranos.gr/tourkikes-paraviaseis-sto-aigaio-nea-kinitopoiisi-gia-tourkiko-elikoptero-sto-kentriko-aigaio/",
     "dateLabel": "2026-12-01",
     "audit": "Directly read dated relay of GEETHA bulletin; Greek-reported national violations and separate Athens FIR infringements; primary archive unavailable."
+  },
+  "U725": {
+    "id": "U725",
+    "publisher": "Polish Government Security Centre (RCB)",
+    "title": "Air danger warnings on 28 December",
+    "url": "https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-2812",
+    "dateLabel": "2026-12-28",
+    "audit": "Direct primary bulletin: three separate warnings and three all-clears."
+  },
+  "U726": {
+    "id": "U726",
+    "publisher": "Official ALARM.SOiA",
+    "title": "Archived civil-protection alert messages",
+    "url": "https://alarm.gov.pl/api/public/alerts",
+    "dateLabel": "2026-12-28",
+    "audit": "Actual CAP messages corroborate separate warning lifecycles; timestamps vary by channel."
+  },
+  "U727": {
+    "id": "U727",
+    "publisher": "Polskie Radio Rzeszów",
+    "title": "Podkarpackie warning and airport operations",
+    "url": "https://radio.rzeszow.pl/386367/alert-rcb-na-podkarpaciu-podniesiono-gotowosc-obrony-powietrznej/",
+    "dateLabel": "2026-12-28",
+    "audit": "Directly read; PAŻP confirms temporary flight suspension at Lublin and Rzeszów and resumption."
+  },
+  "U728": {
+    "id": "U728",
+    "publisher": "Radio Lublin",
+    "title": "Lubelskie warnings and airport operations",
+    "url": "https://radio.lublin.pl/2026/12/oczekuj-dalszych-komunikatow-alert-dla-czesci-wojewodztwa-lubelskiego/",
+    "dateLabel": "2026-12-28",
+    "audit": "Directly read; PAŻP spokesperson confirms flight pauses and later resumption."
+  },
+  "U729": {
+    "id": "U729",
+    "publisher": "Mediafax, relaying MApN",
+    "title": "Two Tulcea air warnings overnight and in the morning",
+    "url": "https://www.mediafax.ro/social/doua-alerte-aeriene-in-tulcea-dupa-detectarea-unor-tinte-radar-in-apropierea-ucrainei-doua-avioane-f-16-au-fost-ridicate-de-la-sol-23866907",
+    "dateLabel": "2026-12-29",
+    "audit": "Directly read ministry-attributed report; two separate triggers and overnight all-clear."
+  },
+  "U730": {
+    "id": "U730",
+    "publisher": "TVR, relaying MApN",
+    "title": "Tulcea warning after radar contacts",
+    "url": "https://tvrinfo.ro/un-nou-contact-radar-detectat-in-apropierea-insulei-serpilor-mesaj-ro-alert-transmis-in-judetul-tulcea/",
+    "dateLabel": "2026-12-29",
+    "audit": "Directly read revised overnight account; earlier indexed version also reports morning warning. Shared ministry provenance."
+  },
+  "U731": {
+    "id": "U731",
+    "publisher": "15min / NKVC",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.15min.lt/verslas/naujiena/transportas/vilniaus-oro-uostas-vel-stabdo-skrydzius-danguje-balionai-is-baltarusijos-667-2641456",
+    "dateLabel": "2026; occurrence 2026-03-14",
+    "audit": "Read report relaying airport/crisis authorities; balloon-like contacts and precautionary restrictions, exact entry unconfirmed."
+  },
+  "U732": {
+    "id": "U732",
+    "publisher": "15min / national crisis centre",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.15min.lt/naujiena/aktualu/lietuvoje/vilniuje-ir-vel-sustabdyti-skrydziai-56-2646562",
+    "dateLabel": "2026; occurrence 2026-03-22",
+    "audit": "Read report relaying airport/crisis authorities; balloon-like contacts and precautionary restrictions, exact entry unconfirmed."
+  },
+  "U733": {
+    "id": "U733",
+    "publisher": "Delfi",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.delfi.lt/en/business/vilnius-airport-airspace-was-closed-twice-on-thursday-and-friday-120229865",
+    "dateLabel": "2026; occurrence 2026-03-26",
+    "audit": "Read report relaying airport/crisis authorities; balloon-like contacts and precautionary restrictions, exact entry unconfirmed."
+  },
+  "U734": {
+    "id": "U734",
+    "publisher": "Delfi (Lithuanian)",
+    "title": "Vilnius Airport flight disruption details",
+    "url": "https://www.delfi.lt/naujienos/lietuvoje/vilniaus-oro-uoste-vel-nesklandumai-del-balionu-120229415",
+    "dateLabel": "2026; occurrence 2026-03-26",
+    "audit": "Airport or agency report; operation and passenger figures, not an object count."
+  },
+  "U735": {
+    "id": "U735",
+    "publisher": "LRT / Lithuanian Airports",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.lrt.lt/naujienos/verslas/4/2884003/antradienio-nakti-buvo-sutrikdyta-vilniaus-oro-uosto-veikla",
+    "dateLabel": "2026; occurrence 2026-03-31",
+    "audit": "Read report relaying airport/crisis authorities; balloon-like contacts and precautionary restrictions, exact entry unconfirmed."
+  },
+  "U736": {
+    "id": "U736",
+    "publisher": "Lithuanian Ministry of Foreign Affairs",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.urm.lt/en/news/928/the-ministry-of-foreign-affairs-lodges-a-strong-protest-to-belarus-over-violations-of-lithuanias-airspace-and-the-increasing-flow-of-irregular-migrants:45823",
+    "dateLabel": "2026; occurrence 2026-04-09",
+    "audit": "Primary MFA statement establishing airspace violations and airport effects."
+  },
+  "U737": {
+    "id": "U737",
+    "publisher": "15min / BNS",
+    "title": "Vilnius Airport flight disruption details",
+    "url": "https://www.15min.lt/verslas/naujiena/transportas/del-kontrabandiniu-balionu-gresmes-ivesti-oro-erdves-ribojimai-virs-vilniaus-oro-uosto-667-2659476",
+    "dateLabel": "2026; occurrence 2026-04-09",
+    "audit": "Airport or agency report; operation and passenger figures, not an object count."
+  },
+  "U738": {
+    "id": "U738",
+    "publisher": "Lithuanian Ministry of Foreign Affairs",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.mfa.lt/naujienos/141/lietuva-pareiske-protesta-baltarusijai-del-oro-erdves-pazeidimo:46008",
+    "dateLabel": "2026; occurrence 2026-05-13",
+    "audit": "Primary MFA statement establishing airspace violations and airport effects."
+  },
+  "U739": {
+    "id": "U739",
+    "publisher": "ELTA / Respublika",
+    "title": "Vilnius Airport flight disruption details",
+    "url": "https://www.respublika.lt/lt/naujienos/lietuva/kitos-lietuvos-zinios/del-kontrabandiniu-balionu-nakti-buvo-uzdarytas-vilniaus-oro-uostas/",
+    "dateLabel": "2026; occurrence 2026-05-13",
+    "audit": "Airport or agency report; operation and passenger figures, not an object count."
+  },
+  "U740": {
+    "id": "U740",
+    "publisher": "Lithuanian Ministry of Foreign Affairs",
+    "title": "Vilnius Airport balloon-related disruption",
+    "url": "https://www.mfa.lt/en/news/928/lithuania-expresses-strong-protest-over-ongoing-airspace-violations-from-belarus-rejects-accusations-by-minsk-that-an-alleged-drone-entering-belarusfrom-lithuania:46165",
+    "dateLabel": "2026; occurrence 2026-06-07",
+    "audit": "Primary MFA statement establishing airspace violations and airport effects."
+  },
+  "U741": {
+    "id": "U741",
+    "publisher": "LRT / BNS",
+    "title": "Vilnius Airport flight disruption details",
+    "url": "https://www.lrt.lt/naujienos/verslas/4/2954005/vilniaus-oro-uoste-vel-buvo-ribojami-skrydziai",
+    "dateLabel": "2026; occurrence 2026-06-07",
+    "audit": "Airport or agency report; operation and passenger figures, not an object count."
+  },
+  "U742": {
+    "id": "U742",
+    "publisher": "Finnish Presidency",
+    "title": "President Stubb in telephone conversation with President Putin",
+    "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+    "dateLabel": "2026-12-28",
+    "audit": "Direct primary release 78/2026: Russia confirmed missile origin and claimed technical malfunction; Finnish inquiry continues."
+  },
+  "U743": {
+    "id": "U743",
+    "publisher": "Yle / Reuters",
+    "title": "Putin acknowledges Russian aircraft in Finnish airspace",
+    "url": "https://yle.fi/a/74-20263911/64-3-316822",
+    "dateLabel": "2026-12-28",
+    "audit": "Directly read Reuters video relay: Russian president acknowledges an aircraft entry; his recollection of date differs from Finnish official account."
+  },
+  "U744": {
+    "id": "U744",
+    "publisher": "Yle, relaying Finnish MFA",
+    "title": "Russian ambassador summoned over suspected Porvoo violation",
+    "url": "https://yle.fi/a/74-20263911/64-3-316755",
+    "dateLabel": "2026-12-28",
+    "audit": "Directly read; MFA sought explanation; Finnish investigation still describes suspected violation."
+  },
+  "U745": {
+    "id": "U745",
+    "publisher": "ImportInfo shipment record extract",
+    "title": "QUEEN B II (IMO 9430090), voyage 507N, Florida arrival",
+    "url": "https://www.importinfo.com/shamar-bananas",
+    "dateLabel": "Accessed 2026-12-28",
+    "audit": "Direct table row WDSB2612135514 shows actual 19 December arrival in Port Manatee, Mexico-origin voyage; commercial manifest reproduction."
+  },
+  "U746": {
+    "id": "U746",
+    "publisher": "EconDB",
+    "title": "QUEEN B II (IMO 9430090) historical port calls",
+    "url": "https://www.econdb.com/maritime/vessels/210296000/QUEEN%20B%20II/",
+    "dateLabel": "Accessed 2026-12-28",
+    "audit": "Directly read port calls in Tampico 13–16 and 23–24 December, corroborating unrelated voyage."
+  },
+  "U747": {
+    "id": "U747",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Drone and sea mine incident dashboard",
+    "url": "https://english.mapn.ro/index.php",
+    "dateLabel": "2026-12-28",
+    "audit": "Direct primary dashboard 139/123/43/7/44/2 for 2026, definitions non-additive."
   }
 }

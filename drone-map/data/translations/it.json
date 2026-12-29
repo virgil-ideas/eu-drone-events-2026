@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "La Finlandia identifica il missile da crociera russo abbattuto",
-    "description": "La Finlandia ha identificato l'oggetto abbattuto il 23 dicembre come un missile da crociera russo. Le parti recuperate sono state rimosse; l'intento resta sconosciuto.",
+    "headline": "La Russia riconosce l’incursione del missile in Finlandia",
+    "description": "La Russia ha riconosciuto che il missile da crociera abbattuto il 23 dicembre era russo e ha invocato un guasto. L’indagine finlandese continua.",
     "summary": [
-      "La Finlandia ha identificato l'oggetto abbattuto il 23 dicembre come un missile da crociera russo. Le parti recuperate sono state rimosse; l'intento resta sconosciuto."
+      "La Russia ha riconosciuto che il missile da crociera abbattuto il 23 dicembre era russo e ha invocato un guasto. L’indagine finlandese continua."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea riceve un RO-Alert dopo il rilevamento di un bersaglio aereo non identificato",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Presunta incursione di un aereo militare russo al largo di Porvoo",
-    "description": "La Finlandia indaga sul presunto ingresso di un aereo da trasporto militare russo con equipaggio il 25 dicembre. Nessun attacco confermato.",
+    "headline": "La Russia riconosce l’ingresso dell’aereo; la Finlandia indaga",
+    "description": "La Russia ha riconosciuto l’ingresso di un aereo con equipaggio. La Finlandia indaga ancora sulla presunta violazione del 25 dicembre a Porvoo; le date riportate differiscono.",
     "summary": [
-      "La Finlandia indaga sul presunto ingresso di un aereo da trasporto militare russo con equipaggio il 25 dicembre. Nessun attacco confermato."
+      "La Russia ha riconosciuto l’ingresso di un aereo con equipaggio. La Finlandia indaga ancora sulla presunta violazione del 25 dicembre a Porvoo; le date riportate differiscono."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "La caduta di un drone danneggia le finestre di tre aziende agricole polacche",
@@ -3275,5 +3275,101 @@
       "La Grecia ha segnalato due violazioni dello spazio aereo nazionale da parte di un elicottero militare turco il 1° dicembre e un'infrazione distinta nella regione informazioni di volo (FIR)."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Allerta polacca in Podkarpackie; voli sospesi",
+    "description": "La Polonia ha emesso un’allerta regionale distinta; gli aeroporti di Lublino e Rzeszów hanno sospeso temporaneamente i voli. Non è stato accertato alcun ingresso straniero.",
+    "summary": [
+      "La Polonia ha emesso un’allerta regionale distinta; gli aeroporti di Lublino e Rzeszów hanno sospeso temporaneamente i voli. Non è stato accertato alcun ingresso straniero."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Allerta polacca in Lubelskie; voli di nuovo sospesi",
+    "description": "La Polonia ha emesso un’allerta regionale distinta; gli aeroporti di Lublino e Rzeszów hanno sospeso temporaneamente i voli. Non è stato accertato alcun ingresso straniero.",
+    "summary": [
+      "La Polonia ha emesso un’allerta regionale distinta; gli aeroporti di Lublino e Rzeszów hanno sospeso temporaneamente i voli. Non è stato accertato alcun ingresso straniero."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Seconda allerta serale in Lubelskie",
+    "description": "La Polonia ha emesso una nuova allerta regionale dopo la cessazione della precedente. È stata revocata; non sono stati accertati ingressi stranieri o ulteriori sospensioni dei voli.",
+    "summary": [
+      "La Polonia ha emesso una nuova allerta regionale dopo la cessazione della precedente. È stata revocata; non sono stati accertati ingressi stranieri o ulteriori sospensioni dei voli."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Allerta notturna a Tulcea dopo contatti non identificati",
+    "description": "Il nord di Tulcea ha ricevuto un’allerta notturna dopo contatti non identificati nello spazio aereo ucraino. Nessun ingresso in Romania accertato.",
+    "summary": [
+      "Il nord di Tulcea ha ricevuto un’allerta notturna dopo contatti non identificati nello spazio aereo ucraino. Nessun ingresso in Romania accertato."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Allerta mattutina a Tulcea dopo un nuovo contatto radar",
+    "description": "Il nord e l’est di Tulcea hanno ricevuto un’allerta mattutina distinta dopo un nuovo contatto radar. Nessun ingresso in Romania accertato.",
+    "summary": [
+      "Il nord e l’est di Tulcea hanno ricevuto un’allerta mattutina distinta dopo un nuovo contatto radar. Nessun ingresso in Romania accertato."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Disagi all’aeroporto di Vilnius per presunti palloni",
+    "description": "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati.",
+    "summary": [
+      "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Disagi all’aeroporto di Vilnius per palloni transfrontalieri",
+    "description": "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati.",
+    "summary": [
+      "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Disagi all’aeroporto di Vilnius per presunti palloni",
+    "description": "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati.",
+    "summary": [
+      "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Disagi all’aeroporto di Vilnius per presunti palloni",
+    "description": "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati.",
+    "summary": [
+      "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Disagi all’aeroporto di Vilnius per presunti palloni",
+    "description": "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati.",
+    "summary": [
+      "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Disagi all’aeroporto di Vilnius per palloni transfrontalieri",
+    "description": "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati.",
+    "summary": [
+      "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Disagi all’aeroporto di Vilnius per palloni transfrontalieri",
+    "description": "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati.",
+    "summary": [
+      "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

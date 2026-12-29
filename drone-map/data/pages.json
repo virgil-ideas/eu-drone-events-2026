@@ -3239,7 +3239,7 @@
   },
   "N268": {
     "slug": "2026-12-18-gma-sultan-queen-b-ii-reported-drone-strikes-sulina",
-    "basis": "e853db5902dfedfb",
+    "basis": "b73124ac2212b217",
     "headline": "Romanian official reports drone strikes on two more ships near Sulina",
     "description": "Romania’s emergency chief said drones struck GMA SULTAN and QUEEN B II near Sulina on 18 December. Romania attributes the strikes to Russia.",
     "summary": [
@@ -3327,12 +3327,12 @@
   },
   "N277": {
     "slug": "2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland",
-    "basis": "72b5cca708b6833e",
-    "headline": "Finland identifies downed Russian cruise missile",
-    "description": "Finland identified the object shot down on 23 December as a Russian cruise missile. Recovered parts were removed; intent remains unknown.",
+    "headline": "Russia acknowledges Finnish missile incursion",
+    "description": "Russia acknowledged the cruise missile shot down on 23 December and claimed a malfunction. Finland’s investigation continues.",
     "summary": [
-      "Finland identified the object shot down on 23 December as a Russian cruise missile. Recovered parts were removed; intent remains unknown."
-    ]
+      "Russia acknowledged the cruise missile shot down on 23 December and claimed a malfunction. Finland’s investigation continues."
+    ],
+    "basis": "4a515f9411ff123c"
   },
   "N278": {
     "slug": "2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania",
@@ -3395,12 +3395,12 @@
   },
   "N284": {
     "slug": "2026-12-25-porvoo-suspected-russian-military-aircraft-incursion-finland",
-    "headline": "Suspected Russian military aircraft incursion off Porvoo",
-    "description": "Finland is investigating a suspected entry by one crewed Russian military transport aircraft on 25 December. No attack confirmed.",
+    "headline": "Russia acknowledges aircraft entry; Finland investigates",
+    "description": "Russia acknowledged a crewed aircraft entry. Finland is still investigating the suspected 25 December Porvoo violation; the reported dates differ.",
     "summary": [
-      "Finland is investigating a suspected entry by one crewed Russian military transport aircraft on 25 December. No attack confirmed."
+      "Russia acknowledged a crewed aircraft entry. Finland is still investigating the suspected 25 December Porvoo violation; the reported dates differ."
     ],
-    "basis": "7b929bc18a19973f"
+    "basis": "189cdf95c1b0d638"
   },
   "N285": {
     "slug": "2026-12-26-mietkie-kolonia-drone-crash-poland",
@@ -3599,5 +3599,113 @@
       "Greece reported two national-airspace violations by a Turkish military helicopter on 1 December, and one separate FIR infringement."
     ],
     "basis": "51e38879627b5688"
+  },
+  "N307": {
+    "slug": "2026-12-28-podkarpackie-air-warning-poland",
+    "headline": "Poland issues Podkarpackie warning; flights paused",
+    "description": "Poland issued a separate regional warning; both Lublin and Rzeszów airports temporarily paused flights. No foreign entry was established.",
+    "summary": [
+      "Poland issued a separate regional warning; both Lublin and Rzeszów airports temporarily paused flights. No foreign entry was established."
+    ],
+    "basis": "ecf8a07fbfb1a007"
+  },
+  "N308": {
+    "slug": "2026-12-28-lubelskie-first-evening-air-warning-poland",
+    "headline": "Poland issues Lubelskie warning; flights paused again",
+    "description": "Poland issued a separate regional warning; both Lublin and Rzeszów airports temporarily paused flights. No foreign entry was established.",
+    "summary": [
+      "Poland issued a separate regional warning; both Lublin and Rzeszów airports temporarily paused flights. No foreign entry was established."
+    ],
+    "basis": "a3ea0fac4842441b"
+  },
+  "N309": {
+    "slug": "2026-12-28-lubelskie-second-evening-air-warning-poland",
+    "headline": "Poland issues second evening Lubelskie warning",
+    "description": "Poland issued another regional warning after the earlier all-clear. It was cancelled; no foreign entry or further airport pause was established.",
+    "summary": [
+      "Poland issued another regional warning after the earlier all-clear. It was cancelled; no foreign entry or further airport pause was established."
+    ],
+    "basis": "16f3d9108cd9b011"
+  },
+  "N310": {
+    "slug": "2026-12-28-tulcea-overnight-ro-alert-valcove-romania",
+    "headline": "Tulcea overnight alert after unidentified contacts",
+    "description": "Northern Tulcea received an overnight warning after unidentified contacts in Ukrainian airspace. No Romanian entry was established.",
+    "summary": [
+      "Northern Tulcea received an overnight warning after unidentified contacts in Ukrainian airspace. No Romanian entry was established."
+    ],
+    "basis": "612420d00352e6c9"
+  },
+  "N311": {
+    "slug": "2026-12-29-tulcea-morning-ro-alert-snake-island-romania",
+    "headline": "Tulcea morning alert after new radar contact",
+    "description": "Northern and eastern Tulcea received a separate morning warning after a new radar contact. No Romanian entry was established.",
+    "summary": [
+      "Northern and eastern Tulcea received a separate morning warning after a new radar contact. No Romanian entry was established."
+    ],
+    "basis": "83bc4be735deed95"
+  },
+  "N312": {
+    "slug": "2026-03-14-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by suspected balloons",
+    "description": "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed.",
+    "summary": [
+      "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed."
+    ],
+    "basis": "09de82c3e3056af3"
+  },
+  "N313": {
+    "slug": "2026-03-22-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by suspected balloons",
+    "description": "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed.",
+    "summary": [
+      "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed."
+    ],
+    "basis": "5862e5cd1a4cafe8"
+  },
+  "N314": {
+    "slug": "2026-03-26-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by suspected balloons",
+    "description": "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed.",
+    "summary": [
+      "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed."
+    ],
+    "basis": "f134cdc83acfc5e4"
+  },
+  "N315": {
+    "slug": "2026-03-31-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by suspected balloons",
+    "description": "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed.",
+    "summary": [
+      "Vilnius Airport restricted flights after suspected smuggling balloons. Individual cross-border entry and military involvement remain unconfirmed."
+    ],
+    "basis": "bcfc1f8a43771d5e"
+  },
+  "N316": {
+    "slug": "2026-04-09-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by cross-border balloons",
+    "description": "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished.",
+    "summary": [
+      "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished."
+    ],
+    "basis": "ec8aa514cbbf0712"
+  },
+  "N317": {
+    "slug": "2026-05-13-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by cross-border balloons",
+    "description": "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished.",
+    "summary": [
+      "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished."
+    ],
+    "basis": "38f639c6a64e9a5a"
+  },
+  "N318": {
+    "slug": "2026-06-07-vilnius-airport-balloon-disruption-lithuania",
+    "headline": "Vilnius Airport disrupted by cross-border balloons",
+    "description": "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished.",
+    "summary": [
+      "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished."
+    ],
+    "basis": "7dfb045edc791b14"
   }
 }

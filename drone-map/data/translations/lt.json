@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Suomija identifikavo numuštą Rusijos sparnuotąją raketą",
-    "description": "Suomija nustatė, kad gruodžio 23 d. numuštas objektas buvo Rusijos sparnuotoji raketa. Rastos dalys išgabentos; ketinimai tebėra nežinomi.",
+    "headline": "Rusija pripažįsta raketos įskridimą į Suomiją",
+    "description": "Rusija pripažino, kad gruodžio 23 d. numušta sparnuotoji raketa buvo rusiška, ir nurodė gedimą. Suomijos tyrimas tęsiasi.",
     "summary": [
-      "Suomija nustatė, kad gruodžio 23 d. numuštas objektas buvo Rusijos sparnuotoji raketa. Rastos dalys išgabentos; ketinimai tebėra nežinomi."
+      "Rusija pripažino, kad gruodžio 23 d. numušta sparnuotoji raketa buvo rusiška, ir nurodė gedimą. Suomijos tyrimas tęsiasi."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulčos apskrityje paskelbtas RO-Alert aptikus neatpažintą oro taikinį",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Įtariamas Rusijos karinio lėktuvo įskridimas prie Porvoo",
-    "description": "Suomija tiria įtariamą vieno Rusijos karinio transporto lėktuvo su įgula įskridimą gruodžio 25 d. Išpuolis nepatvirtintas.",
+    "headline": "Rusija pripažįsta orlaivio įskridimą; Suomija tiria",
+    "description": "Rusija pripažino pilotuojamo orlaivio įskridimą. Suomija vis dar tiria įtariamą gruodžio 25 d. pažeidimą prie Porvoo; nurodytos datos skiriasi.",
     "summary": [
-      "Suomija tiria įtariamą vieno Rusijos karinio transporto lėktuvo su įgula įskridimą gruodžio 25 d. Išpuolis nepatvirtintas."
+      "Rusija pripažino pilotuojamo orlaivio įskridimą. Suomija vis dar tiria įtariamą gruodžio 25 d. pažeidimą prie Porvoo; nurodytos datos skiriasi."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Nukritęs dronas apgadino trijų Lenkijos ūkių langus",
@@ -3275,5 +3275,101 @@
       "Graikija pranešė, kad gruodžio 1 d. Turkijos karinis sraigtasparnis du kartus pažeidė nacionalinę oro erdvę, taip pat apie vieną atskirą FIR taisyklių pažeidimą."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Lenkija perspėja Pakarpatės regione; skrydžiai sustabdyti",
+    "description": "Lenkija paskelbė atskirą regioninį perspėjimą; Liublino ir Žešuvo oro uostai laikinai sustabdė skrydžius. Įskridimas iš užsienio nenustatytas.",
+    "summary": [
+      "Lenkija paskelbė atskirą regioninį perspėjimą; Liublino ir Žešuvo oro uostai laikinai sustabdė skrydžius. Įskridimas iš užsienio nenustatytas."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Lenkija perspėja Liublino regione; skrydžiai vėl sustabdyti",
+    "description": "Lenkija paskelbė atskirą regioninį perspėjimą; Liublino ir Žešuvo oro uostai laikinai sustabdė skrydžius. Įskridimas iš užsienio nenustatytas.",
+    "summary": [
+      "Lenkija paskelbė atskirą regioninį perspėjimą; Liublino ir Žešuvo oro uostai laikinai sustabdė skrydžius. Įskridimas iš užsienio nenustatytas."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Antras vakarinis perspėjimas Liublino regione",
+    "description": "Lenkija paskelbė dar vieną regioninį perspėjimą po ankstesnio atšaukimo. Jis atšauktas; įskridimas iš užsienio ar papildomas skrydžių sustabdymas nenustatytas.",
+    "summary": [
+      "Lenkija paskelbė dar vieną regioninį perspėjimą po ankstesnio atšaukimo. Jis atšauktas; įskridimas iš užsienio ar papildomas skrydžių sustabdymas nenustatytas."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Naktinis perspėjimas Tulčoje po neatpažintų kontaktų",
+    "description": "Šiaurinė Tulčos dalis gavo naktinį perspėjimą po neatpažintų kontaktų Ukrainos oro erdvėje. Įskridimas į Rumuniją nenustatytas.",
+    "summary": [
+      "Šiaurinė Tulčos dalis gavo naktinį perspėjimą po neatpažintų kontaktų Ukrainos oro erdvėje. Įskridimas į Rumuniją nenustatytas."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Rytinis perspėjimas Tulčoje po naujo radaro kontakto",
+    "description": "Šiaurinė ir rytinė Tulčos dalys gavo atskirą rytinį perspėjimą po naujo radaro kontakto. Įskridimas į Rumuniją nenustatytas.",
+    "summary": [
+      "Šiaurinė ir rytinė Tulčos dalys gavo atskirą rytinį perspėjimą po naujo radaro kontakto. Įskridimas į Rumuniją nenustatytas."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl įtariamų balionų",
+    "description": "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta.",
+    "summary": [
+      "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl sieną kirtusių balionų",
+    "description": "Lietuva patvirtino tarpvalstybinę balionų veiklą, sutrikdžiusią Vilniaus oro uosto darbą. Konkretūs operatoriai ir karinis tikslas nenustatyti.",
+    "summary": [
+      "Lietuva patvirtino tarpvalstybinę balionų veiklą, sutrikdžiusią Vilniaus oro uosto darbą. Konkretūs operatoriai ir karinis tikslas nenustatyti."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl įtariamų balionų",
+    "description": "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta.",
+    "summary": [
+      "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl įtariamų balionų",
+    "description": "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta.",
+    "summary": [
+      "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl įtariamų balionų",
+    "description": "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta.",
+    "summary": [
+      "Vilniaus oro uostas apribojo skrydžius dėl įtariamų kontrabandinių balionų. Atskirų sienos kirtimų ir karinio ryšio nepatvirtinta."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl sieną kirtusių balionų",
+    "description": "Lietuva patvirtino tarpvalstybinę balionų veiklą, sutrikdžiusią Vilniaus oro uosto darbą. Konkretūs operatoriai ir karinis tikslas nenustatyti.",
+    "summary": [
+      "Lietuva patvirtino tarpvalstybinę balionų veiklą, sutrikdžiusią Vilniaus oro uosto darbą. Konkretūs operatoriai ir karinis tikslas nenustatyti."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Vilniaus oro uosto veikla sutrikdyta dėl sieną kirtusių balionų",
+    "description": "Lietuva patvirtino tarpvalstybinę balionų veiklą, sutrikdžiusią Vilniaus oro uosto darbą. Konkretūs operatoriai ir karinis tikslas nenustatyti.",
+    "summary": [
+      "Lietuva patvirtino tarpvalstybinę balionų veiklą, sutrikdžiusią Vilniaus oro uosto darbą. Konkretūs operatoriai ir karinis tikslas nenustatyti."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

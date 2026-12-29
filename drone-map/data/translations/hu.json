@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finnország azonosította a lelőtt orosz robotrepülőgépet",
-    "description": "Finnország a december 23-án lelőtt objektumot orosz robotrepülőgépként azonosította. A megtalált alkatrészeket elszállították; a szándék továbbra is ismeretlen.",
+    "headline": "Oroszország elismeri a finnországi rakétabehatolást",
+    "description": "Oroszország elismerte, hogy a december 23-án lelőtt cirkálórakéta orosz volt, és meghibásodásra hivatkozott. A finn vizsgálat folytatódik.",
     "summary": [
-      "Finnország a december 23-án lelőtt objektumot orosz robotrepülőgépként azonosította. A megtalált alkatrészeket elszállították; a szándék továbbra is ismeretlen."
+      "Oroszország elismerte, hogy a december 23-án lelőtt cirkálórakéta orosz volt, és meghibásodásra hivatkozott. A finn vizsgálat folytatódik."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea RO-Alert figyelmeztetést kapott egy azonosítatlan légi cél észlelése után",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Feltételezett orosz katonai légtérsértés Porvoo partjainál",
-    "description": "Finnország vizsgálja egy orosz, személyzettel rendelkező katonai szállító repülőgép december 25-i feltételezett belépését. Támadást nem erősítettek meg.",
+    "headline": "Oroszország elismeri a repülőgép belépését; Finnország vizsgálódik",
+    "description": "Oroszország elismerte egy személyzettel ellátott repülőgép belépését. Finnország továbbra is vizsgálja a december 25-i feltételezett porvoói légtérsértést; a közölt dátumok eltérnek.",
     "summary": [
-      "Finnország vizsgálja egy orosz, személyzettel rendelkező katonai szállító repülőgép december 25-i feltételezett belépését. Támadást nem erősítettek meg."
+      "Oroszország elismerte egy személyzettel ellátott repülőgép belépését. Finnország továbbra is vizsgálja a december 25-i feltételezett porvoói légtérsértést; a közölt dátumok eltérnek."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Egy drón becsapódása három lengyel gazdaság ablakait rongálta meg",
@@ -3275,5 +3275,101 @@
       "Görögország december 1-jén egy török katonai helikopter két nemzeti légtérsértéséről, valamint egy különálló FIR-szabálysértésről számolt be."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Lengyel riasztás Podkarpackie régióban; járatok felfüggesztve",
+    "description": "Lengyelország külön regionális figyelmeztetést adott ki; Lublin és Rzeszów repülőtere átmenetileg felfüggesztette a járatokat. Külföldi belépést nem állapítottak meg.",
+    "summary": [
+      "Lengyelország külön regionális figyelmeztetést adott ki; Lublin és Rzeszów repülőtere átmenetileg felfüggesztette a járatokat. Külföldi belépést nem állapítottak meg."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Lengyel riasztás Lubelskie régióban; járatok ismét felfüggesztve",
+    "description": "Lengyelország külön regionális figyelmeztetést adott ki; Lublin és Rzeszów repülőtere átmenetileg felfüggesztette a járatokat. Külföldi belépést nem állapítottak meg.",
+    "summary": [
+      "Lengyelország külön regionális figyelmeztetést adott ki; Lublin és Rzeszów repülőtere átmenetileg felfüggesztette a járatokat. Külföldi belépést nem állapítottak meg."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Második esti lengyel figyelmeztetés Lubelskie régióban",
+    "description": "Lengyelország az előző feloldása után újabb regionális figyelmeztetést adott ki. Feloldották; külföldi belépést vagy újabb járatfelfüggesztést nem állapítottak meg.",
+    "summary": [
+      "Lengyelország az előző feloldása után újabb regionális figyelmeztetést adott ki. Feloldották; külföldi belépést vagy újabb járatfelfüggesztést nem állapítottak meg."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Éjszakai tulceai riasztás azonosítatlan észlelések után",
+    "description": "Tulcea északi része éjszakai figyelmeztetést kapott az ukrán légtérben észlelt azonosítatlan objektumok után. Romániai belépést nem állapítottak meg.",
+    "summary": [
+      "Tulcea északi része éjszakai figyelmeztetést kapott az ukrán légtérben észlelt azonosítatlan objektumok után. Romániai belépést nem állapítottak meg."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Reggeli tulceai riasztás új radarkontaktus után",
+    "description": "Tulcea északi és keleti része külön reggeli figyelmeztetést kapott új radarkontaktus után. Romániai belépést nem állapítottak meg.",
+    "summary": [
+      "Tulcea északi és keleti része külön reggeli figyelmeztetést kapott új radarkontaktus után. Romániai belépést nem állapítottak meg."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Vilniusi repülőtéri zavar feltételezett ballonok miatt",
+    "description": "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak.",
+    "summary": [
+      "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Vilniusi repülőtéri zavar határon átlépő ballonok miatt",
+    "description": "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak.",
+    "summary": [
+      "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Vilniusi repülőtéri zavar feltételezett ballonok miatt",
+    "description": "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak.",
+    "summary": [
+      "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Vilniusi repülőtéri zavar feltételezett ballonok miatt",
+    "description": "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak.",
+    "summary": [
+      "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Vilniusi repülőtéri zavar feltételezett ballonok miatt",
+    "description": "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak.",
+    "summary": [
+      "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Vilniusi repülőtéri zavar határon átlépő ballonok miatt",
+    "description": "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak.",
+    "summary": [
+      "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Vilniusi repülőtéri zavar határon átlépő ballonok miatt",
+    "description": "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak.",
+    "summary": [
+      "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finska identificirala oboreni ruski krstareći projektil",
-    "description": "Finska je identificirala objekt oboren 23. prosinca kao ruski krstareći projektil. Pronađeni dijelovi uklonjeni su; namjera ostaje nepoznata.",
+    "headline": "Rusija priznaje ulazak projektila u Finsku",
+    "description": "Rusija je priznala da je krstareći projektil oboren 23. prosinca bio ruski i navela kvar. Finska istraga se nastavlja.",
     "summary": [
-      "Finska je identificirala objekt oboren 23. prosinca kao ruski krstareći projektil. Pronađeni dijelovi uklonjeni su; namjera ostaje nepoznata."
+      "Rusija je priznala da je krstareći projektil oboren 23. prosinca bio ruski i navela kvar. Finska istraga se nastavlja."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea primila RO-Alert nakon otkrivanja neidentificiranog cilja u zraku",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Sumnja na povredu zračnog prostora ruskim vojnim zrakoplovom kod Porvooa",
-    "description": "Finska istražuje sumnju na ulazak jednog ruskog vojnog transportnog zrakoplova s posadom 25. prosinca. Napad nije potvrđen.",
+    "headline": "Rusija priznaje ulazak zrakoplova; Finska istražuje",
+    "description": "Rusija je priznala ulazak zrakoplova s posadom. Finska još istražuje sumnju na povredu kod Porvooa 25. prosinca; navedeni se datumi razlikuju.",
     "summary": [
-      "Finska istražuje sumnju na ulazak jednog ruskog vojnog transportnog zrakoplova s posadom 25. prosinca. Napad nije potvrđen."
+      "Rusija je priznala ulazak zrakoplova s posadom. Finska još istražuje sumnju na povredu kod Porvooa 25. prosinca; navedeni se datumi razlikuju."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Pad drona oštetio prozore na tri poljska gospodarstva",
@@ -3275,5 +3275,101 @@
       "Grčka je izvijestila o dvjema povredama nacionalnog zračnog prostora od strane turskog vojnog helikoptera 1. prosinca te o jednom zasebnom kršenju pravila FIR-a."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Poljska izdaje upozorenje u Podkarpackom; letovi obustavljeni",
+    "description": "Poljska je izdala zasebno regionalno upozorenje; zračne luke Lublin i Rzeszów privremeno su obustavile letove. Nije utvrđen strani ulazak.",
+    "summary": [
+      "Poljska je izdala zasebno regionalno upozorenje; zračne luke Lublin i Rzeszów privremeno su obustavile letove. Nije utvrđen strani ulazak."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Poljska izdaje upozorenje u Lubelskom; letovi ponovno obustavljeni",
+    "description": "Poljska je izdala zasebno regionalno upozorenje; zračne luke Lublin i Rzeszów privremeno su obustavile letove. Nije utvrđen strani ulazak.",
+    "summary": [
+      "Poljska je izdala zasebno regionalno upozorenje; zračne luke Lublin i Rzeszów privremeno su obustavile letove. Nije utvrđen strani ulazak."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Poljska izdaje drugo večernje upozorenje u Lubelskom",
+    "description": "Poljska je izdala novo regionalno upozorenje nakon prethodnog opoziva. Opozvano je; nije utvrđen strani ulazak ni nova obustava letova.",
+    "summary": [
+      "Poljska je izdala novo regionalno upozorenje nakon prethodnog opoziva. Opozvano je; nije utvrđen strani ulazak ni nova obustava letova."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Noćno upozorenje u Tulcei nakon neidentificiranih kontakata",
+    "description": "Sjeverna Tulcea dobila je noćno upozorenje nakon neidentificiranih kontakata u ukrajinskom zračnom prostoru. Ulazak u Rumunjsku nije utvrđen.",
+    "summary": [
+      "Sjeverna Tulcea dobila je noćno upozorenje nakon neidentificiranih kontakata u ukrajinskom zračnom prostoru. Ulazak u Rumunjsku nije utvrđen."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Jutarnje upozorenje u Tulcei nakon novog radarskog kontakta",
+    "description": "Sjeverna i istočna Tulcea dobile su zasebno jutarnje upozorenje nakon novog radarskog kontakta. Ulazak u Rumunjsku nije utvrđen.",
+    "summary": [
+      "Sjeverna i istočna Tulcea dobile su zasebno jutarnje upozorenje nakon novog radarskog kontakta. Ulazak u Rumunjsku nije utvrđen."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Zračna luka Vilnius ometena zbog sumnjivih balona",
+    "description": "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni.",
+    "summary": [
+      "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Zračna luka Vilnius ometena prekograničnim balonima",
+    "description": "Litva je potvrdila prekograničnu aktivnost balona koja je omela zračnu luku Vilnius. Pojedinačni operateri i vojna svrha nisu utvrđeni.",
+    "summary": [
+      "Litva je potvrdila prekograničnu aktivnost balona koja je omela zračnu luku Vilnius. Pojedinačni operateri i vojna svrha nisu utvrđeni."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Zračna luka Vilnius ometena zbog sumnjivih balona",
+    "description": "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni.",
+    "summary": [
+      "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Zračna luka Vilnius ometena zbog sumnjivih balona",
+    "description": "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni.",
+    "summary": [
+      "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Zračna luka Vilnius ometena zbog sumnjivih balona",
+    "description": "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni.",
+    "summary": [
+      "Zračna luka Vilnius ograničila je letove zbog sumnje na krijumčarske balone. Pojedinačni prekogranični ulasci i vojna umiješanost nisu potvrđeni."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Zračna luka Vilnius ometena prekograničnim balonima",
+    "description": "Litva je potvrdila prekograničnu aktivnost balona koja je omela zračnu luku Vilnius. Pojedinačni operateri i vojna svrha nisu utvrđeni.",
+    "summary": [
+      "Litva je potvrdila prekograničnu aktivnost balona koja je omela zračnu luku Vilnius. Pojedinačni operateri i vojna svrha nisu utvrđeni."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Zračna luka Vilnius ometena prekograničnim balonima",
+    "description": "Litva je potvrdila prekograničnu aktivnost balona koja je omela zračnu luku Vilnius. Pojedinačni operateri i vojna svrha nisu utvrđeni.",
+    "summary": [
+      "Litva je potvrdila prekograničnu aktivnost balona koja je omela zračnu luku Vilnius. Pojedinačni operateri i vojna svrha nisu utvrđeni."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

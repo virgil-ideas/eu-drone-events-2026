@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Aithníonn an Fhionlainn diúracán cúrsála Rúiseach a leagadh",
-    "description": "D’aithin an Fhionlainn an réad a leagadh an 23 Nollaig mar dhiúracán cúrsála Rúiseach. Baineadh na páirteanna a fuarthas; ní fios fós cén rún a bhí leis.",
+    "headline": "Admhaíonn an Rúis sárú diúracáin ar aerspás na Fionlainne",
+    "description": "D'admhaigh an Rúis gur diúracán cúrsála Rúiseach a leagadh anuas an 23 Nollaig agus mhaígh sí go raibh locht ann. Tá imscrúdú na Fionlainne ar siúl.",
     "summary": [
-      "D’aithin an Fhionlainn an réad a leagadh an 23 Nollaig mar dhiúracán cúrsála Rúiseach. Baineadh na páirteanna a fuarthas; ní fios fós cén rún a bhí leis."
+      "D'admhaigh an Rúis gur diúracán cúrsála Rúiseach a leagadh anuas an 23 Nollaig agus mhaígh sí go raibh locht ann. Tá imscrúdú na Fionlainne ar siúl."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Faigheann Tulcea foláireamh RO-Alert tar éis sprioc aeir neamhaitheanta a bhrath",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Ionradh amhrasta aerárthaigh mhíleata Rúisigh amach ó Porvoo",
-    "description": "Tá an Fhionlainn ag fiosrú iontráil amhrasta aerárthaigh iompair mhíleata Rúisigh amháin le criú an 25 Nollaig. Níor deimhníodh aon ionsaí.",
+    "headline": "Admhaíonn an Rúis iontráil aerárthaigh; tá an Fhionlainn ag fiosrú",
+    "description": "D'admhaigh an Rúis gur tháinig aerárthach le criú isteach. Tá an Fhionlainn fós ag fiosrú an tsáraithe amhrasta ag Porvoo an 25 Nollaig; tá na dátaí tuairiscithe éagsúil.",
     "summary": [
-      "Tá an Fhionlainn ag fiosrú iontráil amhrasta aerárthaigh iompair mhíleata Rúisigh amháin le criú an 25 Nollaig. Níor deimhníodh aon ionsaí."
+      "D'admhaigh an Rúis gur tháinig aerárthach le criú isteach. Tá an Fhionlainn fós ag fiosrú an tsáraithe amhrasta ag Porvoo an 25 Nollaig; tá na dátaí tuairiscithe éagsúil."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Déanann titim dróin damáiste d’fhuinneoga ar thrí fheirm Pholannacha",
@@ -3275,5 +3275,101 @@
       "Thuairiscigh an Ghréig dhá shárú ar an aerspás náisiúnta ag héileacaptar míleata Turcach an 1 Nollaig, agus sárú FIR amháin ar leith."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Rabhadh sa Pholainn i Podkarpackie; eitiltí curtha ar fionraí",
+    "description": "D'eisigh an Pholainn rabhadh réigiúnach ar leith; cuireadh eitiltí ar fionraí go sealadach ag aerfoirt Lublin agus Rzeszów. Níor deimhníodh iontráil eachtrach.",
+    "summary": [
+      "D'eisigh an Pholainn rabhadh réigiúnach ar leith; cuireadh eitiltí ar fionraí go sealadach ag aerfoirt Lublin agus Rzeszów. Níor deimhníodh iontráil eachtrach."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Rabhadh sa Pholainn i Lubelskie; eitiltí curtha ar fionraí arís",
+    "description": "D'eisigh an Pholainn rabhadh réigiúnach ar leith; cuireadh eitiltí ar fionraí go sealadach ag aerfoirt Lublin agus Rzeszów. Níor deimhníodh iontráil eachtrach.",
+    "summary": [
+      "D'eisigh an Pholainn rabhadh réigiúnach ar leith; cuireadh eitiltí ar fionraí go sealadach ag aerfoirt Lublin agus Rzeszów. Níor deimhníodh iontráil eachtrach."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "An dara rabhadh tráthnóna i Lubelskie",
+    "description": "D'eisigh an Pholainn rabhadh réigiúnach eile tar éis deireadh an rabhaidh roimhe. Cealaíodh é; níor deimhníodh iontráil eachtrach ná fionraí breise eitiltí.",
+    "summary": [
+      "D'eisigh an Pholainn rabhadh réigiúnach eile tar éis deireadh an rabhaidh roimhe. Cealaíodh é; níor deimhníodh iontráil eachtrach ná fionraí breise eitiltí."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Rabhadh oíche i Tulcea tar éis teagmhálacha neamhaitheanta",
+    "description": "Fuair tuaisceart Tulcea rabhadh oíche tar éis teagmhálacha neamhaitheanta in aerspás na hÚcráine. Níor deimhníodh iontráil sa Rómáin.",
+    "summary": [
+      "Fuair tuaisceart Tulcea rabhadh oíche tar éis teagmhálacha neamhaitheanta in aerspás na hÚcráine. Níor deimhníodh iontráil sa Rómáin."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Rabhadh maidine i Tulcea tar éis teagmháil radair nua",
+    "description": "Fuair tuaisceart agus oirthear Tulcea rabhadh maidine ar leith tar éis teagmháil radair nua. Níor deimhníodh iontráil sa Rómáin.",
+    "summary": [
+      "Fuair tuaisceart agus oirthear Tulcea rabhadh maidine ar leith tar éis teagmháil radair nua. Níor deimhníodh iontráil sa Rómáin."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún amhrasta",
+    "description": "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe.",
+    "summary": [
+      "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún trasteorann",
+    "description": "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata.",
+    "summary": [
+      "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún amhrasta",
+    "description": "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe.",
+    "summary": [
+      "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún amhrasta",
+    "description": "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe.",
+    "summary": [
+      "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún amhrasta",
+    "description": "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe.",
+    "summary": [
+      "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún trasteorann",
+    "description": "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata.",
+    "summary": [
+      "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún trasteorann",
+    "description": "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata.",
+    "summary": [
+      "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

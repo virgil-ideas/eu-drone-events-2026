@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlandia identifica el misil de crucero ruso derribado",
-    "description": "Finlandia identificó el objeto derribado el 23 de diciembre como un misil de crucero ruso. Se retiraron las piezas recuperadas; la intención sigue sin conocerse.",
+    "headline": "Rusia reconoce la incursión del misil en Finlandia",
+    "description": "Rusia reconoció que el misil de crucero derribado el 23 de diciembre era ruso y alegó un fallo. La investigación finlandesa continúa.",
     "summary": [
-      "Finlandia identificó el objeto derribado el 23 de diciembre como un misil de crucero ruso. Se retiraron las piezas recuperadas; la intención sigue sin conocerse."
+      "Rusia reconoció que el misil de crucero derribado el 23 de diciembre era ruso y alegó un fallo. La investigación finlandesa continúa."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea recibe una alerta RO-Alert tras detectarse un objetivo aéreo no identificado",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Presunta incursión de un avión militar ruso frente a Porvoo",
-    "description": "Finlandia investiga la presunta entrada de un avión de transporte militar ruso tripulado el 25 de diciembre. No se ha confirmado ningún ataque.",
+    "headline": "Rusia reconoce la entrada de una aeronave; Finlandia investiga",
+    "description": "Rusia reconoció la entrada de una aeronave tripulada. Finlandia sigue investigando la presunta violación del 25 de diciembre en Porvoo; las fechas comunicadas difieren.",
     "summary": [
-      "Finlandia investiga la presunta entrada de un avión de transporte militar ruso tripulado el 25 de diciembre. No se ha confirmado ningún ataque."
+      "Rusia reconoció la entrada de una aeronave tripulada. Finlandia sigue investigando la presunta violación del 25 de diciembre en Porvoo; las fechas comunicadas difieren."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "La caída de un dron daña ventanas de tres granjas polacas",
@@ -3275,5 +3275,101 @@
       "Grecia informó de dos violaciones de su espacio aéreo nacional por un helicóptero militar turco el 1 de diciembre y de una infracción distinta de la FIR."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polonia alerta en Podkarpackie; vuelos suspendidos",
+    "description": "Polonia emitió una alerta regional independiente; los aeropuertos de Lublin y Rzeszów suspendieron temporalmente vuelos. No se constató una entrada extranjera.",
+    "summary": [
+      "Polonia emitió una alerta regional independiente; los aeropuertos de Lublin y Rzeszów suspendieron temporalmente vuelos. No se constató una entrada extranjera."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polonia alerta en Lubelskie; vuelos suspendidos de nuevo",
+    "description": "Polonia emitió una alerta regional independiente; los aeropuertos de Lublin y Rzeszów suspendieron temporalmente vuelos. No se constató una entrada extranjera.",
+    "summary": [
+      "Polonia emitió una alerta regional independiente; los aeropuertos de Lublin y Rzeszów suspendieron temporalmente vuelos. No se constató una entrada extranjera."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Polonia emite la segunda alerta nocturna en Lubelskie",
+    "description": "Polonia emitió otra alerta regional tras la cancelación anterior. Se canceló; no se constató entrada extranjera ni otra suspensión de vuelos.",
+    "summary": [
+      "Polonia emitió otra alerta regional tras la cancelación anterior. Se canceló; no se constató entrada extranjera ni otra suspensión de vuelos."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Alerta nocturna en Tulcea tras contactos no identificados",
+    "description": "El norte de Tulcea recibió una alerta nocturna tras contactos no identificados en el espacio aéreo ucraniano. No se constató entrada en Rumanía.",
+    "summary": [
+      "El norte de Tulcea recibió una alerta nocturna tras contactos no identificados en el espacio aéreo ucraniano. No se constató entrada en Rumanía."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Alerta matinal en Tulcea tras un nuevo contacto radar",
+    "description": "El norte y este de Tulcea recibieron una alerta matinal independiente tras un nuevo contacto radar. No se constató entrada en Rumanía.",
+    "summary": [
+      "El norte y este de Tulcea recibieron una alerta matinal independiente tras un nuevo contacto radar. No se constató entrada en Rumanía."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Aeropuerto de Vilna afectado por presuntos globos",
+    "description": "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse.",
+    "summary": [
+      "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Aeropuerto de Vilna afectado por globos transfronterizos",
+    "description": "Lituania confirmó actividad transfronteriza de globos que perturbó el aeropuerto de Vilna. No se han determinado operadores individuales ni finalidad militar.",
+    "summary": [
+      "Lituania confirmó actividad transfronteriza de globos que perturbó el aeropuerto de Vilna. No se han determinado operadores individuales ni finalidad militar."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Aeropuerto de Vilna afectado por presuntos globos",
+    "description": "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse.",
+    "summary": [
+      "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Aeropuerto de Vilna afectado por presuntos globos",
+    "description": "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse.",
+    "summary": [
+      "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Aeropuerto de Vilna afectado por presuntos globos",
+    "description": "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse.",
+    "summary": [
+      "El aeropuerto de Vilna restringió vuelos por presuntos globos de contrabando. Las entradas transfronterizas individuales y la participación militar siguen sin confirmarse."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Aeropuerto de Vilna afectado por globos transfronterizos",
+    "description": "Lituania confirmó actividad transfronteriza de globos que perturbó el aeropuerto de Vilna. No se han determinado operadores individuales ni finalidad militar.",
+    "summary": [
+      "Lituania confirmó actividad transfronteriza de globos que perturbó el aeropuerto de Vilna. No se han determinado operadores individuales ni finalidad militar."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Aeropuerto de Vilna afectado por globos transfronterizos",
+    "description": "Lituania confirmó actividad transfronteriza de globos que perturbó el aeropuerto de Vilna. No se han determinado operadores individuales ni finalidad militar.",
+    "summary": [
+      "Lituania confirmó actividad transfronteriza de globos que perturbó el aeropuerto de Vilna. No se han determinado operadores individuales ni finalidad militar."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

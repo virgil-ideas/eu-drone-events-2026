@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finland identificerer nedskudt russisk krydsermissil",
-    "description": "Finland identificerede objektet, der blev skudt ned 23. december, som et russisk krydsermissil. De bjærgede dele blev fjernet; hensigten er fortsat ukendt.",
+    "headline": "Rusland erkender missilindtrængen i Finland",
+    "description": "Rusland erkendte ejerskabet af krydsermissilet, der blev skudt ned 23. december, og henviste til en fejl. Finlands undersøgelse fortsætter.",
     "summary": [
-      "Finland identificerede objektet, der blev skudt ned 23. december, som et russisk krydsermissil. De bjærgede dele blev fjernet; hensigten er fortsat ukendt."
+      "Rusland erkendte ejerskabet af krydsermissilet, der blev skudt ned 23. december, og henviste til en fejl. Finlands undersøgelse fortsætter."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea modtager RO-Alert efter detektion af uidentificeret luftmål",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Mistænkt russisk militærflys krænkelse af luftrummet ud for Porvoo",
-    "description": "Finland undersøger en mulig indtrængen den 25. december af ét russisk militært transportfly med besætning. Intet angreb er bekræftet.",
+    "headline": "Rusland erkender flyindtrængen; Finland undersøger",
+    "description": "Rusland erkendte, at et bemandet fly trængte ind. Finland undersøger stadig den formodede krænkelse ved Porvoo 25. december; de oplyste datoer er forskellige.",
     "summary": [
-      "Finland undersøger en mulig indtrængen den 25. december af ét russisk militært transportfly med besætning. Intet angreb er bekræftet."
+      "Rusland erkendte, at et bemandet fly trængte ind. Finland undersøger stadig den formodede krænkelse ved Porvoo 25. december; de oplyste datoer er forskellige."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Dronestyrt beskadiger vinduer på tre polske gårde",
@@ -3275,5 +3275,101 @@
       "Grækenland rapporterede to krænkelser af nationalt luftrum begået af en tyrkisk militærhelikopter 1. december og én særskilt FIR-overtrædelse."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polen varsler Podkarpackie; flyvninger indstillet",
+    "description": "Polen udsendte en særskilt regional advarsel; lufthavnene Lublin og Rzeszów indstillede midlertidigt flyvninger. Ingen udenlandsk indtrængen er fastslået.",
+    "summary": [
+      "Polen udsendte en særskilt regional advarsel; lufthavnene Lublin og Rzeszów indstillede midlertidigt flyvninger. Ingen udenlandsk indtrængen er fastslået."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polen varsler Lubelskie; flyvninger igen indstillet",
+    "description": "Polen udsendte en særskilt regional advarsel; lufthavnene Lublin og Rzeszów indstillede midlertidigt flyvninger. Ingen udenlandsk indtrængen er fastslået.",
+    "summary": [
+      "Polen udsendte en særskilt regional advarsel; lufthavnene Lublin og Rzeszów indstillede midlertidigt flyvninger. Ingen udenlandsk indtrængen er fastslået."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Polen udsender anden aftenadvarsel i Lubelskie",
+    "description": "Polen udsendte en ny regional advarsel efter den tidligere afblæsning. Den blev afblæst; ingen udenlandsk indtrængen eller yderligere flystop er fastslået.",
+    "summary": [
+      "Polen udsendte en ny regional advarsel efter den tidligere afblæsning. Den blev afblæst; ingen udenlandsk indtrængen eller yderligere flystop er fastslået."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Natlig advarsel i Tulcea efter uidentificerede kontakter",
+    "description": "Det nordlige Tulcea fik en natlig advarsel efter uidentificerede kontakter i ukrainsk luftrum. Indtrængen i Rumænien er ikke fastslået.",
+    "summary": [
+      "Det nordlige Tulcea fik en natlig advarsel efter uidentificerede kontakter i ukrainsk luftrum. Indtrængen i Rumænien er ikke fastslået."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Morgenadvarsel i Tulcea efter ny radarkontakt",
+    "description": "Det nordlige og østlige Tulcea fik en særskilt morgenadvarsel efter ny radarkontakt. Indtrængen i Rumænien er ikke fastslået.",
+    "summary": [
+      "Det nordlige og østlige Tulcea fik en særskilt morgenadvarsel efter ny radarkontakt. Indtrængen i Rumænien er ikke fastslået."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Vilnius lufthavn forstyrret af formodede balloner",
+    "description": "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede.",
+    "summary": [
+      "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Vilnius lufthavn forstyrret af grænseoverskridende balloner",
+    "description": "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået.",
+    "summary": [
+      "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Vilnius lufthavn forstyrret af formodede balloner",
+    "description": "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede.",
+    "summary": [
+      "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Vilnius lufthavn forstyrret af formodede balloner",
+    "description": "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede.",
+    "summary": [
+      "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Vilnius lufthavn forstyrret af formodede balloner",
+    "description": "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede.",
+    "summary": [
+      "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Vilnius lufthavn forstyrret af grænseoverskridende balloner",
+    "description": "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået.",
+    "summary": [
+      "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Vilnius lufthavn forstyrret af grænseoverskridende balloner",
+    "description": "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået.",
+    "summary": [
+      "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

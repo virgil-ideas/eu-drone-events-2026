@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finland identificeert neergehaalde Russische kruisraket",
-    "description": "Finland heeft het op 23 december neergehaalde object geïdentificeerd als een Russische kruisraket. Geborgen onderdelen zijn afgevoerd; de intentie blijft onbekend.",
+    "headline": "Rusland erkent binnendringen raket in Finland",
+    "description": "Rusland erkende dat de op 23 december neergeschoten kruisraket Russisch was en beriep zich op een defect. Het Finse onderzoek loopt door.",
     "summary": [
-      "Finland heeft het op 23 december neergehaalde object geïdentificeerd als een Russische kruisraket. Geborgen onderdelen zijn afgevoerd; de intentie blijft onbekend."
+      "Rusland erkende dat de op 23 december neergeschoten kruisraket Russisch was en beriep zich op een defect. Het Finse onderzoek loopt door."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea ontvangt RO-Alert na detectie van ongeïdentificeerd luchtdoel",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Vermoedelijke Russische militaire luchtruimschending bij Porvoo",
-    "description": "Finland onderzoekt de vermoedelijke binnendringing van één bemand Russisch militair transportvliegtuig op 25 december. Geen aanval bevestigd.",
+    "headline": "Rusland erkent binnendringen vliegtuig; Finland onderzoekt",
+    "description": "Rusland erkende dat een bemand vliegtuig binnenvloog. Finland onderzoekt nog de vermoedelijke schending bij Porvoo op 25 december; de gemelde data verschillen.",
     "summary": [
-      "Finland onderzoekt de vermoedelijke binnendringing van één bemand Russisch militair transportvliegtuig op 25 december. Geen aanval bevestigd."
+      "Rusland erkende dat een bemand vliegtuig binnenvloog. Finland onderzoekt nog de vermoedelijke schending bij Porvoo op 25 december; de gemelde data verschillen."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Dronecrash beschadigt ramen op drie Poolse boerderijen",
@@ -3275,5 +3275,101 @@
       "Griekenland meldde op 1 december twee schendingen van het nationale luchtruim door een Turkse militaire helikopter en één afzonderlijke inbreuk in het vluchtinformatiegebied (FIR)."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polen waarschuwt Podkarpackie; vluchten stilgelegd",
+    "description": "Polen gaf een afzonderlijke regionale waarschuwing; de luchthavens Lublin en Rzeszów legden vluchten tijdelijk stil. Buitenlandse binnendringing is niet vastgesteld.",
+    "summary": [
+      "Polen gaf een afzonderlijke regionale waarschuwing; de luchthavens Lublin en Rzeszów legden vluchten tijdelijk stil. Buitenlandse binnendringing is niet vastgesteld."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polen waarschuwt Lubelskie; vluchten opnieuw stilgelegd",
+    "description": "Polen gaf een afzonderlijke regionale waarschuwing; de luchthavens Lublin en Rzeszów legden vluchten tijdelijk stil. Buitenlandse binnendringing is niet vastgesteld.",
+    "summary": [
+      "Polen gaf een afzonderlijke regionale waarschuwing; de luchthavens Lublin en Rzeszów legden vluchten tijdelijk stil. Buitenlandse binnendringing is niet vastgesteld."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Tweede avondwaarschuwing in Lubelskie",
+    "description": "Polen gaf na de eerdere opheffing opnieuw een regionale waarschuwing. Die werd opgeheven; geen buitenlandse binnendringing of verdere vluchtstop vastgesteld.",
+    "summary": [
+      "Polen gaf na de eerdere opheffing opnieuw een regionale waarschuwing. Die werd opgeheven; geen buitenlandse binnendringing of verdere vluchtstop vastgesteld."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Nachtwaarschuwing in Tulcea na ongeïdentificeerde contacten",
+    "description": "Noord-Tulcea kreeg een nachtwaarschuwing na ongeïdentificeerde contacten in Oekraïens luchtruim. Geen binnendringing in Roemenië vastgesteld.",
+    "summary": [
+      "Noord-Tulcea kreeg een nachtwaarschuwing na ongeïdentificeerde contacten in Oekraïens luchtruim. Geen binnendringing in Roemenië vastgesteld."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Ochtendwaarschuwing in Tulcea na nieuw radarcontact",
+    "description": "Noord- en Oost-Tulcea kregen een afzonderlijke ochtendwaarschuwing na een nieuw radarcontact. Geen binnendringing in Roemenië vastgesteld.",
+    "summary": [
+      "Noord- en Oost-Tulcea kregen een afzonderlijke ochtendwaarschuwing na een nieuw radarcontact. Geen binnendringing in Roemenië vastgesteld."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Luchthaven Vilnius verstoord door vermoedelijke ballonnen",
+    "description": "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd.",
+    "summary": [
+      "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Luchthaven Vilnius verstoord door grensoverschrijdende ballonnen",
+    "description": "Litouwen bevestigde grensoverschrijdende ballonactiviteit die luchthaven Vilnius verstoorde. Individuele operators en militair doel zijn niet vastgesteld.",
+    "summary": [
+      "Litouwen bevestigde grensoverschrijdende ballonactiviteit die luchthaven Vilnius verstoorde. Individuele operators en militair doel zijn niet vastgesteld."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Luchthaven Vilnius verstoord door vermoedelijke ballonnen",
+    "description": "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd.",
+    "summary": [
+      "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Luchthaven Vilnius verstoord door vermoedelijke ballonnen",
+    "description": "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd.",
+    "summary": [
+      "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Luchthaven Vilnius verstoord door vermoedelijke ballonnen",
+    "description": "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd.",
+    "summary": [
+      "Luchthaven Vilnius beperkte vluchten vanwege vermoedelijke smokkelballonnen. Individuele grensoverschrijdingen en militaire betrokkenheid blijven onbevestigd."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Luchthaven Vilnius verstoord door grensoverschrijdende ballonnen",
+    "description": "Litouwen bevestigde grensoverschrijdende ballonactiviteit die luchthaven Vilnius verstoorde. Individuele operators en militair doel zijn niet vastgesteld.",
+    "summary": [
+      "Litouwen bevestigde grensoverschrijdende ballonactiviteit die luchthaven Vilnius verstoorde. Individuele operators en militair doel zijn niet vastgesteld."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Luchthaven Vilnius verstoord door grensoverschrijdende ballonnen",
+    "description": "Litouwen bevestigde grensoverschrijdende ballonactiviteit die luchthaven Vilnius verstoorde. Individuele operators en militair doel zijn niet vastgesteld.",
+    "summary": [
+      "Litouwen bevestigde grensoverschrijdende ballonactiviteit die luchthaven Vilnius verstoorde. Individuele operators en militair doel zijn niet vastgesteld."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }

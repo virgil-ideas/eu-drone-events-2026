@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Finlanda identifică racheta de croazieră rusească doborâtă",
-    "description": "Finlanda a identificat obiectul doborât pe 23 decembrie drept o rachetă de croazieră rusească. Componentele recuperate au fost ridicate; intenția rămâne necunoscută.",
+    "headline": "Rusia recunoaște incursiunea rachetei în Finlanda",
+    "description": "Rusia a recunoscut că racheta de croazieră doborâtă la 23 decembrie îi aparținea și a invocat o defecțiune. Ancheta Finlandei continuă.",
     "summary": [
-      "Finlanda a identificat obiectul doborât pe 23 decembrie drept o rachetă de croazieră rusească. Componentele recuperate au fost ridicate; intenția rămâne necunoscută."
+      "Rusia a recunoscut că racheta de croazieră doborâtă la 23 decembrie îi aparținea și a invocat o defecțiune. Ancheta Finlandei continuă."
     ],
-    "basis": "84d3139e683031e6"
+    "basis": "dc63af4faa714c10"
   },
   "N278": {
     "headline": "Tulcea a primit un mesaj RO-Alert după detectarea unei ținte aeriene neidentificate",
@@ -3093,12 +3093,12 @@
     "basis": "116fc2647f70f111"
   },
   "N284": {
-    "headline": "Presupusă incursiune a unui avion militar rusesc în largul Porvoo",
-    "description": "Finlanda investighează presupusa intrare a unui avion rusesc de transport militar cu echipaj, la 25 decembrie. Niciun atac confirmat.",
+    "headline": "Rusia recunoaște intrarea unei aeronave; Finlanda anchetează",
+    "description": "Rusia a recunoscut intrarea unei aeronave cu pilot. Finlanda încă anchetează presupusa încălcare din 25 decembrie la Porvoo; datele raportate diferă.",
     "summary": [
-      "Finlanda investighează presupusa intrare a unui avion rusesc de transport militar cu echipaj, la 25 decembrie. Niciun atac confirmat."
+      "Rusia a recunoscut intrarea unei aeronave cu pilot. Finlanda încă anchetează presupusa încălcare din 25 decembrie la Porvoo; datele raportate diferă."
     ],
-    "basis": "a59bec749625ac7b"
+    "basis": "46a0bc642e792218"
   },
   "N285": {
     "headline": "Prăbușirea unei drone sparge geamuri la trei ferme poloneze",
@@ -3275,5 +3275,101 @@
       "Grecia a raportat două încălcări ale spațiului aerian național de către un elicopter militar turcesc pe 1 decembrie și o încălcare FIR separată."
     ],
     "basis": "ff961e680d76e362"
+  },
+  "N307": {
+    "headline": "Polonia emite alertă în Podkarpackie; zboruri suspendate",
+    "description": "Polonia a emis o avertizare regională separată; aeroporturile Lublin și Rzeszów au suspendat temporar zborurile. Nu s-a confirmat o intrare străină.",
+    "summary": [
+      "Polonia a emis o avertizare regională separată; aeroporturile Lublin și Rzeszów au suspendat temporar zborurile. Nu s-a confirmat o intrare străină."
+    ],
+    "basis": "24185c64a622169a"
+  },
+  "N308": {
+    "headline": "Polonia emite alertă în Lubelskie; zboruri suspendate din nou",
+    "description": "Polonia a emis o avertizare regională separată; aeroporturile Lublin și Rzeszów au suspendat temporar zborurile. Nu s-a confirmat o intrare străină.",
+    "summary": [
+      "Polonia a emis o avertizare regională separată; aeroporturile Lublin și Rzeszów au suspendat temporar zborurile. Nu s-a confirmat o intrare străină."
+    ],
+    "basis": "b5b3e4fcc28e9d42"
+  },
+  "N309": {
+    "headline": "Polonia emite a doua alertă de seară în Lubelskie",
+    "description": "Polonia a emis o nouă alertă regională după cea încheiată anterior. A fost anulată; nu s-a confirmat o intrare străină sau o altă suspendare a zborurilor.",
+    "summary": [
+      "Polonia a emis o nouă alertă regională după cea încheiată anterior. A fost anulată; nu s-a confirmat o intrare străină sau o altă suspendare a zborurilor."
+    ],
+    "basis": "1f2a911c9ba7b1eb"
+  },
+  "N310": {
+    "headline": "Alertă nocturnă în Tulcea după contacte neidentificate",
+    "description": "Nordul județului Tulcea a primit o alertă nocturnă după contacte neidentificate în spațiul aerian ucrainean. Nu s-a confirmat o intrare în România.",
+    "summary": [
+      "Nordul județului Tulcea a primit o alertă nocturnă după contacte neidentificate în spațiul aerian ucrainean. Nu s-a confirmat o intrare în România."
+    ],
+    "basis": "8a6f382c84e47012"
+  },
+  "N311": {
+    "headline": "Alertă matinală în Tulcea după un nou contact radar",
+    "description": "Nordul și estul județului Tulcea au primit o alertă matinală separată după un nou contact radar. Nu s-a confirmat o intrare în România.",
+    "summary": [
+      "Nordul și estul județului Tulcea au primit o alertă matinală separată după un nou contact radar. Nu s-a confirmat o intrare în România."
+    ],
+    "basis": "f9238dcf2edfd93b"
+  },
+  "N312": {
+    "headline": "Aeroportul Vilnius afectat de baloane suspectate",
+    "description": "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate.",
+    "summary": [
+      "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N316": {
+    "headline": "Aeroportul Vilnius afectat de baloane transfrontaliere",
+    "description": "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți.",
+    "summary": [
+      "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N313": {
+    "headline": "Aeroportul Vilnius afectat de baloane suspectate",
+    "description": "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate.",
+    "summary": [
+      "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N314": {
+    "headline": "Aeroportul Vilnius afectat de baloane suspectate",
+    "description": "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate.",
+    "summary": [
+      "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N315": {
+    "headline": "Aeroportul Vilnius afectat de baloane suspectate",
+    "description": "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate.",
+    "summary": [
+      "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate."
+    ],
+    "basis": "524a53a33ee22411"
+  },
+  "N317": {
+    "headline": "Aeroportul Vilnius afectat de baloane transfrontaliere",
+    "description": "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți.",
+    "summary": [
+      "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
+  "N318": {
+    "headline": "Aeroportul Vilnius afectat de baloane transfrontaliere",
+    "description": "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți.",
+    "summary": [
+      "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți."
+    ],
+    "basis": "f679f667a7977c1c"
   }
 }
