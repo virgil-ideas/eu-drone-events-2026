@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Rusija priznava vdor rakete na Finsko",
-    "description": "Rusija je priznala, da je bila manevrirna raketa, sestreljena 23. decembra, ruska, in navedla okvaro. Finska preiskava se nadaljuje.",
+    "headline": "Finska in Rusija soglašata, da je bil vstop rakete nezakonit",
+    "description": "Finski in ruski mejni uradniki so soglašali, da je raketa nezakonito prečkala mejo. Rusija se je opravičila in navedla okvaro; finska preiskava se nadaljuje.",
     "summary": [
-      "Rusija je priznala, da je bila manevrirna raketa, sestreljena 23. decembra, ruska, in navedla okvaro. Finska preiskava se nadaljuje."
+      "Finski in ruski mejni uradniki so soglašali, da je raketa nezakonito prečkala mejo. Rusija se je opravičila in navedla okvaro; finska preiskava se nadaljuje."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea prejela opozorilo RO-Alert po zaznavi neidentificiranega zračnega cilja",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Padec drona poškodoval okna na treh poljskih kmetijah",
-    "description": "Poljska je potrdila padec drona 26. decembra. Tožilci poročajo o poškodovanih oknih na treh kmetijah in dokazih o eksploziji; poškodovanih ni bilo.",
+    "headline": "Poljska pripisuje padec drona v Miętkie-Kolonia Rusiji",
+    "description": "Poljski predsednik vlade je padec drona 26. decembra pripisal Rusiji. Tožilci so poročali o poškodovanih oknih na treh kmetijah; brez poškodovanih.",
     "summary": [
-      "Poljska je potrdila padec drona 26. decembra. Tožilci poročajo o poškodovanih oknih na treh kmetijah in dokazih o eksploziji; poškodovanih ni bilo."
+      "Poljski predsednik vlade je padec drona 26. decembra pripisal Rusiji. Tožilci so poročali o poškodovanih oknih na treh kmetijah; brez poškodovanih."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea prejela novo opozorilo RO-Alert 26. decembra",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Letališče Vilna ovirano zaradi čezmejnih balonov",
-    "description": "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni.",
-    "summary": [
-      "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Letališče Vilna ovirano zaradi domnevnih balonov",
     "description": "Letališče Vilna je omejilo lete zaradi domnevnih tihotapskih balonov. Posamezni prehodi meje in vojaška vpletenost ostajajo nepotrjeni.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Letališče Vilna ovirano zaradi čezmejnih balonov",
+    "description": "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni.",
+    "summary": [
+      "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Letališče Vilna ovirano zaradi čezmejnih balonov",
     "description": "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni.",
@@ -3371,5 +3371,125 @@
       "Litva je potrdila čezmejno dejavnost balonov, ki je ovirala letališče Vilna. Posamezni upravljavci in vojaški namen niso ugotovljeni."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Izdano je bilo javno opozorilo pred nevarnostjo iz zraka; ločen sprožilec in morebitni vstop v romunski zračni prostor ostajata nepotrjena.",
+    "summary": [
+      "Izdano je bilo javno opozorilo pred nevarnostjo iz zraka; ločen sprožilec in morebitni vstop v romunski zračni prostor ostajata nepotrjena."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena.",
+    "summary": [
+      "Po neidentificiranem radarskem stiku je bilo izdano javno opozorilo pred nevarnostjo iz zraka. Vstop v Romunijo in tip zrakoplova nista bila potrjena."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Egejsko morje · Letala s posadko · 2026-12-28",
+    "description": "Grška poročila pripisujejo 4 prijavljene kršitve nacionalnega zračnega prostora 2 turškima letaloma s posadko, s 3 ločenimi kršitvami FIR. UAV so zadevali le FIR.",
+    "summary": [
+      "Grška poročila pripisujejo 4 prijavljene kršitve nacionalnega zračnega prostora 2 turškima letaloma s posadko, s 3 ločenimi kršitvami FIR. UAV so zadevali le FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Egejsko morje · Dejavnost UAV · 2026-12-29",
+    "description": "Po grških poročilih: 5 turških UAV, 3 prijavljenih kršitev nacionalnega zračnega prostora in 8 ločenih kršitev FIR Atene.",
+    "summary": [
+      "Po grških poročilih: 5 turških UAV, 3 prijavljenih kršitev nacionalnega zračnega prostora in 8 ločenih kršitev FIR Atene."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Egejsko morje · Dejavnost UAV · 2026-12-30",
+    "description": "Po grških poročilih: 9 turških UAV, 12 prijavljenih kršitev nacionalnega zračnega prostora in 14 ločenih kršitev FIR Atene.",
+    "summary": [
+      "Po grških poročilih: 9 turških UAV, 12 prijavljenih kršitev nacionalnega zračnega prostora in 14 ločenih kršitev FIR Atene."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Pobiranje ostankov dronov",
+    "description": "Poročali so o ponavljajočem se pobiranju ostankov dronov na obali vzhodne Estonije. Verjetno ukrajinski izvor; natančni datumi in število neznani.",
+    "summary": [
+      "Poročali so o ponavljajočem se pobiranju ostankov dronov na obali vzhodne Estonije. Verjetno ukrajinski izvor; natančni datumi in število neznani."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Možno opažanje drona",
+    "description": "MApN je potrdil obstoj posnetka morebitnega drona pri Agighiolu. Udarec ob tla ali vstop iz tujine nista bila potrjena.",
+    "summary": [
+      "MApN je potrdil obstoj posnetka morebitnega drona pri Agighiolu. Udarec ob tla ali vstop iz tujine nista bila potrjena."
+    ],
+    "basis": "9332346578a56569"
   }
 }

@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Krievija atzīst raķetes ielidošanu Somijā",
-    "description": "Krievija atzina, ka 23. decembrī notriektā spārnotā raķete bija Krievijas, un norādīja uz kļūmi. Somijas izmeklēšana turpinās.",
+    "headline": "Somija un Krievija vienojas, ka raķetes iekļūšana bija nelikumīga",
+    "description": "Somijas un Krievijas robežapsardzības amatpersonas vienojās, ka raķete nelikumīgi šķērsoja robežu. Krievija atvainojās un norādīja uz kļūmi; Somijas izmeklēšana turpinās.",
     "summary": [
-      "Krievija atzina, ka 23. decembrī notriektā spārnotā raķete bija Krievijas, un norādīja uz kļūmi. Somijas izmeklēšana turpinās."
+      "Somijas un Krievijas robežapsardzības amatpersonas vienojās, ka raķete nelikumīgi šķērsoja robežu. Krievija atvainojās un norādīja uz kļūmi; Somijas izmeklēšana turpinās."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulčā izsludina RO-Alert pēc neidentificēta gaisa mērķa konstatēšanas",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Drona nokrišana sabojā logus trijās Polijas saimniecībās",
-    "description": "Polija apstiprināja drona nokrišanu 26. decembrī. Prokuratūra ziņo par logu bojājumiem trijās saimniecībās un sprādziena pazīmēm; cietušo nav.",
+    "headline": "Polija piedēvē Krievijai drona avāriju Miętkie-Kolonia",
+    "description": "Polijas premjerministrs piedēvēja Krievijai 26. decembra drona avāriju. Prokurori ziņoja par bojātiem logiem trijās saimniecībās; cietušo nav.",
     "summary": [
-      "Polija apstiprināja drona nokrišanu 26. decembrī. Prokuratūra ziņo par logu bojājumiem trijās saimniecībās un sprādziena pazīmēm; cietušo nav."
+      "Polijas premjerministrs piedēvēja Krievijai 26. decembra drona avāriju. Prokurori ziņoja par bojātiem logiem trijās saimniecībās; cietušo nav."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulčā 26. decembrī atkārtoti izziņots RO-Alert brīdinājums",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Viļņas lidostā traucējumi pārrobežu balonu dēļ",
-    "description": "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti.",
-    "summary": [
-      "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Viļņas lidostā traucējumi iespējamu balonu dēļ",
     "description": "Viļņas lidosta ierobežoja lidojumus iespējamu kontrabandas balonu dēļ. Atsevišķi robežšķērsojumi un militāra iesaiste nav apstiprināti.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Viļņas lidostā traucējumi pārrobežu balonu dēļ",
+    "description": "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti.",
+    "summary": [
+      "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Viļņas lidostā traucējumi pārrobežu balonu dēļ",
     "description": "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti.",
@@ -3371,5 +3371,125 @@
       "Lietuva apstiprināja pārrobežu balonu darbību, kas traucēja Viļņas lidostu. Atsevišķi operatori un militārais mērķis nav noskaidroti."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Izsludināts publisks gaisa apdraudējuma brīdinājums; tā atsevišķais iemesls un iespējama iekļūšana Rumānijas gaisa telpā nav apstiprināti.",
+    "summary": [
+      "Izsludināts publisks gaisa apdraudējuma brīdinājums; tā atsevišķais iemesls un iespējama iekļūšana Rumānijas gaisa telpā nav apstiprināti."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "summary": [
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Egejas jūra · Pilotējami gaisa kuģi · 2026-12-28",
+    "description": "Grieķu ziņojumi 4 ziņotos valsts gaisa telpas pārkāpumus piedēvē 2 Turcijas pilotējamiem gaisa kuģiem, ar 3 atsevišķiem FIR pārkāpumiem. UAV skāra tikai FIR.",
+    "summary": [
+      "Grieķu ziņojumi 4 ziņotos valsts gaisa telpas pārkāpumus piedēvē 2 Turcijas pilotējamiem gaisa kuģiem, ar 3 atsevišķiem FIR pārkāpumiem. UAV skāra tikai FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Egejas jūra · UAV aktivitāte · 2026-12-29",
+    "description": "Grieķu ziņojumi: 5 Turcijas UAV, 3 ziņoti valsts gaisa telpas pārkāpumi un 8 atsevišķi Atēnu FIR pārkāpumi.",
+    "summary": [
+      "Grieķu ziņojumi: 5 Turcijas UAV, 3 ziņoti valsts gaisa telpas pārkāpumi un 8 atsevišķi Atēnu FIR pārkāpumi."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Egejas jūra · UAV aktivitāte · 2026-12-30",
+    "description": "Grieķu ziņojumi: 9 Turcijas UAV, 12 ziņoti valsts gaisa telpas pārkāpumi un 14 atsevišķi Atēnu FIR pārkāpumi.",
+    "summary": [
+      "Grieķu ziņojumi: 9 Turcijas UAV, 12 ziņoti valsts gaisa telpas pārkāpumi un 14 atsevišķi Atēnu FIR pārkāpumi."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Dronu atlūzu savākšana",
+    "description": "Ziņots par atkārtotu dronu atlūzu savākšanu Austrumigaunijas piekrastē. Iespējama Ukrainas izcelsme; precīzi datumi un skaits nav zināmi.",
+    "summary": [
+      "Ziņots par atkārtotu dronu atlūzu savākšanu Austrumigaunijas piekrastē. Iespējama Ukrainas izcelsme; precīzi datumi un skaits nav zināmi."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Iespējams drona novērojums",
+    "description": "MApN atzina iespējama drona video pie Agighiol. Trieciens pret zemi vai iekļūšana no ārvalstīm nav apstiprināti.",
+    "summary": [
+      "MApN atzina iespējama drona video pie Agighiol. Trieciens pret zemi vai iekļūšana no ārvalstīm nav apstiprināti."
+    ],
+    "basis": "9332346578a56569"
   }
 }

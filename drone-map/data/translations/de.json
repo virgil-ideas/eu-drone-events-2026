@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Russland räumt Raketeneinflug nach Finnland ein",
-    "description": "Russland räumte ein, dass der am 23. Dezember abgeschossene Marschflugkörper russisch war, und erklärte dies mit einer Fehlfunktion. Finnland ermittelt weiter.",
+    "headline": "Finnland und Russland einig über illegalen Raketeneinflug",
+    "description": "Finnische und russische Grenzbeamte waren sich einig, dass die Rakete illegal einflog. Russland entschuldigte sich und nannte eine Störung; Finnlands Ermittlungen dauern an.",
     "summary": [
-      "Russland räumte ein, dass der am 23. Dezember abgeschossene Marschflugkörper russisch war, und erklärte dies mit einer Fehlfunktion. Finnland ermittelt weiter."
+      "Finnische und russische Grenzbeamte waren sich einig, dass die Rakete illegal einflog. Russland entschuldigte sich und nannte eine Störung; Finnlands Ermittlungen dauern an."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "RO-Alert für Tulcea nach Erfassung eines unidentifizierten Luftziels",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Drohnenabsturz beschädigt Fenster auf drei polnischen Höfen",
-    "description": "Polen bestätigte einen Drohnenabsturz am 26. Dezember. Die Staatsanwaltschaft berichtet von Fensterschäden auf drei Höfen und Hinweisen auf eine Explosion; keine Verletzten.",
+    "headline": "Polen schreibt Drohnenabsturz in Miętkie-Kolonia Russland zu",
+    "description": "Polens Ministerpräsident schrieb den Drohnenabsturz am 26. Dezember Russland zu. Die Staatsanwaltschaft meldete Fensterschäden an drei Höfen; keine Verletzten.",
     "summary": [
-      "Polen bestätigte einen Drohnenabsturz am 26. Dezember. Die Staatsanwaltschaft berichtet von Fensterschäden auf drei Höfen und Hinweisen auf eine Explosion; keine Verletzten."
+      "Polens Ministerpräsident schrieb den Drohnenabsturz am 26. Dezember Russland zu. Die Staatsanwaltschaft meldete Fensterschäden an drei Höfen; keine Verletzten."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea erhält am 26. Dezember erneut eine RO-Alert-Warnung",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Flughafen Vilnius durch grenzüberschreitende Ballons beeinträchtigt",
-    "description": "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt.",
-    "summary": [
-      "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Flughafen Vilnius durch mutmaßliche Ballons beeinträchtigt",
     "description": "Der Flughafen Vilnius schränkte Flüge wegen mutmaßlicher Schmuggelballons ein. Einzelne Grenzübertritte und militärische Beteiligung bleiben unbestätigt.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Flughafen Vilnius durch grenzüberschreitende Ballons beeinträchtigt",
+    "description": "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt.",
+    "summary": [
+      "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Flughafen Vilnius durch grenzüberschreitende Ballons beeinträchtigt",
     "description": "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt.",
@@ -3371,5 +3371,125 @@
       "Litauen bestätigte grenzüberschreitende Ballonaktivität, die den Flughafen Vilnius beeinträchtigte. Einzelne Betreiber und militärischer Zweck sind nicht festgestellt."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Eine öffentliche Luftwarnung wurde ausgegeben; ihr eigener Auslöser und ein Eindringen in rumänischen Luftraum bleiben unbestätigt.",
+    "summary": [
+      "Eine öffentliche Luftwarnung wurde ausgegeben; ihr eigener Auslöser und ein Eindringen in rumänischen Luftraum bleiben unbestätigt."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "summary": [
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Ägäis · Bemannte Flugzeuge · 2026-12-28",
+    "description": "Griechische Berichte führen 4 gemeldete Verletzungen des nationalen Luftraums auf 2 bemannte türkische Flugzeuge zurück, mit 3 separaten FIR-Verstößen. UAVs betrafen nur das FIR.",
+    "summary": [
+      "Griechische Berichte führen 4 gemeldete Verletzungen des nationalen Luftraums auf 2 bemannte türkische Flugzeuge zurück, mit 3 separaten FIR-Verstößen. UAVs betrafen nur das FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Ägäis · UAV-Aktivität · 2026-12-29",
+    "description": "Griechischen Berichten zufolge: 5 türkische UAVs, 3 gemeldete Verletzungen des nationalen Luftraums und 8 separate Verstöße im FIR Athen.",
+    "summary": [
+      "Griechischen Berichten zufolge: 5 türkische UAVs, 3 gemeldete Verletzungen des nationalen Luftraums und 8 separate Verstöße im FIR Athen."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Ägäis · UAV-Aktivität · 2026-12-30",
+    "description": "Griechischen Berichten zufolge: 9 türkische UAVs, 12 gemeldete Verletzungen des nationalen Luftraums und 14 separate Verstöße im FIR Athen.",
+    "summary": [
+      "Griechischen Berichten zufolge: 9 türkische UAVs, 12 gemeldete Verletzungen des nationalen Luftraums und 14 separate Verstöße im FIR Athen."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Funde von Drohnentrümmern",
+    "description": "Wiederholte Funde von Drohnentrümmern an der Küste Ostestlands wurden gemeldet. Vermutlich ukrainischer Ursprung; genaue Funddaten und Anzahl unbekannt.",
+    "summary": [
+      "Wiederholte Funde von Drohnentrümmern an der Küste Ostestlands wurden gemeldet. Vermutlich ukrainischer Ursprung; genaue Funddaten und Anzahl unbekannt."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Mögliche Drohnensichtung",
+    "description": "MApN bestätigte Aufnahmen einer möglichen Drohne bei Agighiol. Ein Bodeneinschlag oder ein Eindringen aus dem Ausland wurde nicht bestätigt.",
+    "summary": [
+      "MApN bestätigte Aufnahmen einer möglichen Drohne bei Agighiol. Ein Bodeneinschlag oder ein Eindringen aus dem Ausland wurde nicht bestätigt."
+    ],
+    "basis": "9332346578a56569"
   }
 }

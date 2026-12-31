@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Ir-Russja tirrikonoxxi l-inkursjoni tal-missila fil-Finlandja",
-    "description": "Ir-Russja rrikonoxxiet li l-missila tal-kruċiera mwaqqgħa fit-23 ta’ Diċembru kienet Russa u sostniet li kien hemm ħsara. L-investigazzjoni Finlandiża għadha għaddejja.",
+    "headline": "Il-Finlandja u r-Russja jaqblu li d-dħul tal-missila kien illegali",
+    "description": "Uffiċjali tal-fruntiera Finlandiżi u Russi qablu li l-missila qasmet il-fruntiera illegalment. Ir-Russja skużat ruħha u semmiet ħsara; l-investigazzjoni Finlandiża tkompli.",
     "summary": [
-      "Ir-Russja rrikonoxxiet li l-missila tal-kruċiera mwaqqgħa fit-23 ta’ Diċembru kienet Russa u sostniet li kien hemm ħsara. L-investigazzjoni Finlandiża għadha għaddejja."
+      "Uffiċjali tal-fruntiera Finlandiżi u Russi qablu li l-missila qasmet il-fruntiera illegalment. Ir-Russja skużat ruħha u semmiet ħsara; l-investigazzjoni Finlandiża tkompli."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea tirċievi RO-Alert wara li nstabet mira tal-ajru mhux identifikata",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Waqgħa ta’ dron tagħmel ħsara lit-twieqi ta’ tliet irziezet Pollakki",
-    "description": "Il-Polonja kkonfermat waqgħa ta’ dron fis-26 ta’ Diċembru. Il-prosekuturi jirrappurtaw ħsara fit-twieqi ta’ tliet irziezet u evidenza ta’ splużjoni; ma kien hemm ebda korriment.",
+    "headline": "Il-Polonja tattribwixxi l-waqgħa tad-drone f'Miętkie-Kolonia lir-Russja",
+    "description": "Il-Prim Ministru Pollakk attribwixxa l-waqgħa tad-drone tas-26 ta' Diċembru lir-Russja. Il-prosekuturi rrappurtaw ħsarat fit-twieqi ta' tliet irziezet; ħadd ma weġġa'.",
     "summary": [
-      "Il-Polonja kkonfermat waqgħa ta’ dron fis-26 ta’ Diċembru. Il-prosekuturi jirrappurtaw ħsara fit-twieqi ta’ tliet irziezet u evidenza ta’ splużjoni; ma kien hemm ebda korriment."
+      "Il-Prim Ministru Pollakk attribwixxa l-waqgħa tad-drone tas-26 ta' Diċembru lir-Russja. Il-prosekuturi rrappurtaw ħsarat fit-twieqi ta' tliet irziezet; ħadd ma weġġa'."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea rċeviet twissija RO-Alert oħra fis-26 ta’ Diċembru",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Ajruport ta’ Vilnius imfixkel minn bżieżaq transfruntiera",
-    "description": "Il-Litwanja kkonfermat attività ta’ bżieżaq transfruntiera li fixklet l-ajruport ta’ Vilnius. L-operaturi individwali u l-għan militari għadhom mhux stabbiliti.",
-    "summary": [
-      "Il-Litwanja kkonfermat attività ta’ bżieżaq transfruntiera li fixklet l-ajruport ta’ Vilnius. L-operaturi individwali u l-għan militari għadhom mhux stabbiliti."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Ajruport ta’ Vilnius imfixkel minn bżieżaq suspettati",
     "description": "L-ajruport ta’ Vilnius illimita t-titjiriet minħabba bżieżaq suspettati ta’ kuntrabandu. Il-qsim individwali tal-fruntiera u l-involviment militari għadhom mhux ikkonfermati.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Ajruport ta’ Vilnius imfixkel minn bżieżaq transfruntiera",
+    "description": "Il-Litwanja kkonfermat attività ta’ bżieżaq transfruntiera li fixklet l-ajruport ta’ Vilnius. L-operaturi individwali u l-għan militari għadhom mhux stabbiliti.",
+    "summary": [
+      "Il-Litwanja kkonfermat attività ta’ bżieżaq transfruntiera li fixklet l-ajruport ta’ Vilnius. L-operaturi individwali u l-għan militari għadhom mhux stabbiliti."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Ajruport ta’ Vilnius imfixkel minn bżieżaq transfruntiera",
     "description": "Il-Litwanja kkonfermat attività ta’ bżieżaq transfruntiera li fixklet l-ajruport ta’ Vilnius. L-operaturi individwali u l-għan militari għadhom mhux stabbiliti.",
@@ -3371,5 +3371,125 @@
       "Il-Litwanja kkonfermat attività ta’ bżieżaq transfruntiera li fixklet l-ajruport ta’ Vilnius. L-operaturi individwali u l-għan militari għadhom mhux stabbiliti."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru; il-kawża distinta tiegħu u kwalunkwe dħul fl-ispazju tal-ajru Rumen jibqgħu mhux ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru; il-kawża distinta tiegħu u kwalunkwe dħul fl-ispazju tal-ajru Rumen jibqgħu mhux ikkonfermati."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "summary": [
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Il-Baħar Eġew · Inġenji tal-ajru bl-ekwipaġġ · 2026-12-28",
+    "description": "Rapporti Griegi jattribwixxu 4 każijiet irrappurtati ta' ksur tal-ispazju tal-ajru nazzjonali lil 2 inġenji tal-ajru Torok bl-ekwipaġġ, bi 3 każijiet separati ta' ksur tal-FIR. L-UAVs kienu jinvolvu biss il-FIR.",
+    "summary": [
+      "Rapporti Griegi jattribwixxu 4 każijiet irrappurtati ta' ksur tal-ispazju tal-ajru nazzjonali lil 2 inġenji tal-ajru Torok bl-ekwipaġġ, bi 3 każijiet separati ta' ksur tal-FIR. L-UAVs kienu jinvolvu biss il-FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Il-Baħar Eġew · Attività ta' UAV · 2026-12-29",
+    "description": "Skont rapporti Griegi: 5 UAVs Torok, 3 ksur irrappurtat tal-ispazju tal-ajru nazzjonali u 8 ksur separat tal-FIR ta' Ateni.",
+    "summary": [
+      "Skont rapporti Griegi: 5 UAVs Torok, 3 ksur irrappurtat tal-ispazju tal-ajru nazzjonali u 8 ksur separat tal-FIR ta' Ateni."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Il-Baħar Eġew · Attività ta' UAV · 2026-12-30",
+    "description": "Skont rapporti Griegi: 9 UAVs Torok, 12 ksur irrappurtat tal-ispazju tal-ajru nazzjonali u 14 ksur separat tal-FIR ta' Ateni.",
+    "summary": [
+      "Skont rapporti Griegi: 9 UAVs Torok, 12 ksur irrappurtat tal-ispazju tal-ajru nazzjonali u 14 ksur separat tal-FIR ta' Ateni."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Irkupru ta' fdalijiet ta' drones",
+    "description": "Ġie rrappurtat irkupru ripetut ta' fdalijiet ta' drones fuq il-kosta tal-Lvant tal-Estonja. Oriġini Ukrena probabbli; id-dati eżatti u n-numru mhumiex magħrufa.",
+    "summary": [
+      "Ġie rrappurtat irkupru ripetut ta' fdalijiet ta' drones fuq il-kosta tal-Lvant tal-Estonja. Oriġini Ukrena probabbli; id-dati eżatti u n-numru mhumiex magħrufa."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Dehra possibbli ta' drone",
+    "description": "MApN irrikonoxxa filmat ta' drone possibbli qrib Agighiol. Ma ġie kkonfermat l-ebda impatt mal-art jew dħul minn barra.",
+    "summary": [
+      "MApN irrikonoxxa filmat ta' drone possibbli qrib Agighiol. Ma ġie kkonfermat l-ebda impatt mal-art jew dħul minn barra."
+    ],
+    "basis": "9332346578a56569"
   }
 }

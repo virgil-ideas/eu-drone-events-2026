@@ -15598,6 +15598,49 @@ window.DRONE_DATA = {
       "page": "events/2026-12-21-reported-aegean-uav-activity-greece/"
     },
     {
+      "id": "N332",
+      "title": "Saka–Vaivina coast · drone debris recoveries",
+      "recordClass": "event",
+      "recordType": "coastal_aerial_drone_recovery",
+      "startDate": "2026-12-21",
+      "dateLabel": "Approximately 21–27 December 2026",
+      "dateBasis": "ERR report 30 December describes repeated recoveries the preceding week; individual discovery dates and locations unavailable.",
+      "countries": "Estonia",
+      "location": "Coast between Saka and Vaivina, Ida-Viru County",
+      "status": "Reported repeated coastal drone-debris recoveries; probable Ukrainian origin",
+      "categories": "Coastal debris discovery and recovery",
+      "category": "recovery",
+      "stages": [
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 59.43,
+          "lng": 27.47,
+          "precision": "region",
+          "label": "Saka–Vaivina coastline — approximate regional reference"
+        }
+      ],
+      "positionNote": "Broad coastal reference, not a specific find, flight route or impact location.",
+      "vehicle": "Suspected aerial drone fragments; exact model and number of originating aircraft unidentified.",
+      "attribution": "ERR reports probable Ukrainian origin; local reporting refers to Ukrainian lettering on some fragments. No final technical attribution or original target established.",
+      "route": "Washed ashore; previous flight, fall location and drift unestablished.",
+      "circumstances": "ERR reports bomb-squad deployments almost daily in the preceding week to identify and recover debris from the coast between Saka and Vaivina.",
+      "payload": "Unknown; no specific explosive finding established.",
+      "impact": "No harm or damage reported.",
+      "response": "EOD specialists examined and retrieved debris; public warned not to handle suspicious objects.",
+      "uncertainty": "No individual recovery chronology, count, original crash date, verified airspace entry or common original aircraft established.",
+      "deduplication": "One regional discovery cluster for the reported week; not separate rows per fragment or deployment. Earlier northern Estonia recoveries are distinct historical reporting; no verified same original aircraft.",
+      "provenance": "ERR and named EOD specialist account directly read 31 December 2026.",
+      "classificationNote": "Reported debris recovery cluster, not a verified incursion or attack; probable origin remains attributed.",
+      "sourceReferences": "[U754][U754]",
+      "sources": [
+        "U754"
+      ],
+      "endDate": "2026-12-27",
+      "page": "events/2026-12-21-saka-vaivina-coastal-drone-debris-estonia/"
+    },
+    {
       "id": "N277",
       "title": "Pyhäjärvi · Russian cruise missile shot down",
       "recordClass": "event",
@@ -15626,17 +15669,17 @@ window.DRONE_DATA = {
       ],
       "positionNote": "Municipality reference, not an exact interception point, debris location or route.",
       "vehicle": "One Russian Kh-101 cruise missile (H-101 in the Finnish statement), officially identified by Finnish National Bureau of Investigation (KRP/NBI) on 27 December.",
-      "attribution": "Finnish NBI identified the object as a Russian cruise missile after joint site examination; original destination and intent unknown. On 28 December Putin acknowledged Russian origin and attributed entry to a technical malfunction, according to the Finnish presidency.",
+      "attribution": "Finnish NBI identified the object as a Russian cruise missile after joint site examination; original destination and intent unknown. On 28 December Putin acknowledged Russian origin and attributed entry to a technical malfunction, according to the Finnish presidency. On 29 December the border commissioners jointly found the crossing breached the bilateral border agreement. Russia acknowledged the missile and apologized; its commissioner cited a technical failure, not a concluded Finnish finding.",
       "route": "Cross-border entry reported; exact route not independently established.",
       "circumstances": "Finnish Defence Forces reported that one object crossed into Finnish airspace from Russia and was shot down.",
       "payload": "Not established.",
       "impact": "No injuries or damage established in the reviewed statements.",
-      "response": "Police located the object on 24 December. Authorities made it safe on 25 December; recovered components were removed on 26 December and the cordon lifted on 27 December. Oulu Police warned that fragments may remain. NBI and Border Guard investigations continue. An earlier Interior Ministry account said officials did not issue a general public danger bulletin during the original incident after the Defence Forces assessment. President Stubb demanded a full explanation and cooperation.",
+      "response": "Police located the object on 24 December. Authorities made it safe on 25 December; recovered components were removed on 26 December and the cordon lifted on 27 December. Oulu Police warned that fragments may remain. NBI and Border Guard investigations continue. An earlier Interior Ministry account said officials did not issue a general public danger bulletin during the original incident after the Defence Forces assessment. President Stubb demanded a full explanation and cooperation. The border authorities continue separate investigations and intend to meet again in the first half of January 2027.",
       "uncertainty": "The NBI identification of 27 December supersedes the 25 December very-likely assessment. Intended destination and deliberate targeting of Finland remain unestablished. Russia’s claimed malfunction is not a concluded Finnish finding.",
       "deduplication": "One confirmed airspace entry and shoot-down episode, distinct from E010 in Parikkala. Included in the drone register under its cruise-missile scope; no deliberate attack on Finland established.",
       "provenance": "Finnish Defence Forces briefing, police and Border Guard statements of 23–24 December; 25 December Finnish presidency and Nordic-Baltic joint statements directly reviewed. NBI identification and police response updates reviewed 28 December.",
       "classificationNote": "Purple marks the confirmed shoot-down. Modern cruise missiles count in this register’s reporting scope.",
-      "sourceReferences": "[U632][U632]; [U633][U633]; [U634][U634]; [U642][U642]; [U643][U643]; [U656][U656]; [U657][U657]; [U663][U663]; [U712][U712]; [U713][U713]; [U714][U714]; [U742][U742]",
+      "sourceReferences": "[U632][U632]; [U633][U633]; [U634][U634]; [U642][U642]; [U643][U643]; [U656][U656]; [U657][U657]; [U663][U663]; [U712][U712]; [U713][U713]; [U714][U714]; [U742][U742]; [U759][U759]",
       "sources": [
         "U632",
         "U633",
@@ -15649,7 +15692,8 @@ window.DRONE_DATA = {
         "U712",
         "U713",
         "U714",
-        "U742"
+        "U742",
+        "U759"
       ],
       "page": "events/2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland/"
     },
@@ -15928,7 +15972,7 @@ window.DRONE_DATA = {
       "dateBasis": "Occurrence date as reported by the cited authorities.",
       "countries": "Poland",
       "location": "Miętkie-Kolonia area, Lubelskie; Polish land",
-      "status": "Confirmed airspace entry and crash; likely Russian armed drone",
+      "status": "Confirmed entry and crash; Polish prime minister attributes drone to Russia",
       "categories": "Confirmed airspace entry; crash; reported explosion evidence; recovery",
       "category": "crash",
       "stages": [
@@ -15947,7 +15991,7 @@ window.DRONE_DATA = {
       ],
       "positionNote": "Broad locality or regional reference; not precise location or flight path.",
       "vehicle": "One drone, preliminarily assessed by the prosecutor as a Russian Geran-5; further forensic examination ongoing.",
-      "attribution": "Polish defence minister and prime minister assess the drone as likely Russian; military initially described it as Russian.",
+      "attribution": "Polish defence minister and prime minister assess the drone as likely Russian; military initially described it as Russian. On 29 December Prime Minister Tusk said Polish services had confirmed Russian origin, while Russia denied responsibility. He announced plans to send supporting evidence; delivery and independently assessed final findings remain unverified.",
       "route": "No independently established route.",
       "circumstances": "Polish authorities confirmed the entry and later located the fallen drone away from buildings. Preliminary cause assessment remains unverified.",
       "payload": "Prosecutors reported evidence of an explosive payload and possible detonation; laboratory analysis ongoing.",
@@ -15957,14 +16001,15 @@ window.DRONE_DATA = {
       "deduplication": "One dated occurrence; related reports and response stages are not additional incidents.",
       "provenance": "Cited official statements and reporting reviewed 27 December 2026. Updated on 28 December from 27 December prosecutor briefing.",
       "classificationNote": "One mapped incursion and crash with evidence indicating an explosion; not a confirmed deliberate attack.",
-      "sourceReferences": "[U678][U678]; [U679][U679]; [U680][U680]; [U681][U681]; [U715][U715]; [U716][U716]",
+      "sourceReferences": "[U678][U678]; [U679][U679]; [U680][U680]; [U681][U681]; [U715][U715]; [U716][U716]; [U760][U760]",
       "sources": [
         "U678",
         "U679",
         "U680",
         "U681",
         "U715",
-        "U716"
+        "U716",
+        "U760"
       ],
       "page": "events/2026-12-26-mietkie-kolonia-drone-crash-poland/"
     },
@@ -16363,6 +16408,51 @@ window.DRONE_DATA = {
       "page": "events/2026-12-28-tulcea-overnight-ro-alert-valcove-romania/"
     },
     {
+      "id": "N329",
+      "title": "Aegean · 28 December reported crewed aircraft activity",
+      "recordClass": "event",
+      "recordType": "reported_crewed_military_aircraft_incursion",
+      "startDate": "2026-12-28",
+      "dateLabel": "2026-12-28",
+      "dateBasis": "Local occurrence date in the dated Greek daily reporting.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean; Greek-claimed national airspace and Athens FIR.",
+      "status": "Greek-reported daily national-airspace violations",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "Two Turkish crewed ATR-72 aircraft; four UAVs were also reported in FIR only.",
+      "attribution": "Greek reporting attributes activity to Turkish military aircraft; Türkiye disputes aspects of Greek national airspace claims. Intent unestablished.",
+      "route": "Not established.",
+      "circumstances": "Greek reporting attributes all 4 claimed national-airspace violations to the 2 crewed aircraft, with 3 FIR infringements by those aircraft. Four UAVs accounted for 4 other FIR infringements and no reported national-airspace violations.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "Routine identification and interception reported; no shoot-down established.",
+      "uncertainty": "Greek-reported national-airspace claims, no independently established tracks. UAV FIR activity is not a confirmed territorial crossing.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Dated Greek reporting directly reviewed 31 December; original HNDGS table not independently accessible.",
+      "classificationNote": "One regional crewed-aircraft daily record; UAV FIR-only activity is non-additive context. Numeric FIR/UAV fields describe the included crewed component only.",
+      "reported_UAVs": 0,
+      "reported_airspace_violations": 4,
+      "reported_FIR_infractions": 3,
+      "sourceReferences": "[U755][U755]",
+      "sources": [
+        "U755"
+      ],
+      "page": "events/2026-12-28-aegean-crewed-aircraft-greece/"
+    },
+    {
       "id": "N311",
       "title": "Tulcea · morning warning",
       "recordClass": "event",
@@ -16403,6 +16493,567 @@ window.DRONE_DATA = {
         "U729"
       ],
       "page": "events/2026-12-29-tulcea-morning-ro-alert-snake-island-romania/"
+    },
+    {
+      "id": "N319",
+      "title": "Galați · RO-Alert 07:07",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-29",
+      "dateLabel": "2026-12-29",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Eastern Galați warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.45,
+          "lng": 28.05,
+          "precision": "region",
+          "label": "Galați warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "Unidentified radar contact in Ukrainian airspace near Vâlcove.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 07:07 EET; all-clear 08:28 EET. Romanian air-policing response reported.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U748][U748]; [U749][U749]",
+      "sources": [
+        "U748",
+        "U749"
+      ],
+      "page": "events/2026-12-29-galati-ro-alert-0707-romania/"
+    },
+    {
+      "id": "N320",
+      "title": "Tulcea–Galați · RO-Alert 09:34",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-29",
+      "dateLabel": "2026-12-29",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern/eastern Tulcea and eastern Galați warning areas",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        },
+        {
+          "lat": 45.45,
+          "lng": 28.05,
+          "precision": "region",
+          "label": "Galați warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "New unidentified radar contact east of Snake Island.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning. Both messages attributed to the same contact by MApN. Separate reported 07:46 Tulcea message has no independently established trigger.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "Tulcea RO-Alert 09:34 EET; Galați 09:53 EET. Romanian air-policing response reported; no verified all-clear.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U748][U748]; [U749][U749]",
+      "sources": [
+        "U748",
+        "U749"
+      ],
+      "page": "events/2026-12-29-tulcea-galati-ro-alert-0934-romania/"
+    },
+    {
+      "id": "N321",
+      "title": "Tulcea · RO-Alert 16:29",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-29",
+      "dateLabel": "2026-12-29",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "New unidentified radar contact north of Snake Island.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert at 16:29 EET; Romanian air-policing response; all-clear not established.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U750][U750]",
+      "sources": [
+        "U750"
+      ],
+      "page": "events/2026-12-29-tulcea-ro-alert-1629-romania/"
+    },
+    {
+      "id": "N330",
+      "title": "Aegean · 29 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-29",
+      "dateLabel": "2026-12-29",
+      "dateBasis": "Local occurrence date in the dated Greek daily reporting.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean; Greek-claimed national airspace and Athens FIR.",
+      "status": "Greek-reported daily national-airspace violations",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "5 Turkish UAVs reported; models unspecified.",
+      "attribution": "Greek reporting attributes activity to Turkish military aircraft; Türkiye disputes aspects of Greek national airspace claims. Intent unestablished.",
+      "route": "Not established.",
+      "circumstances": "Greek military figures relayed by press: 5 UAVs, 3 claimed national-airspace violations and 8 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "Routine identification and interception reported; no shoot-down established.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Dated Greek reporting directly reviewed 31 December; original HNDGS table not independently accessible.",
+      "classificationNote": "One daily regional record, not a count of individual confirmed attacks. FIR infringements differ from national airspace.",
+      "reported_UAVs": 5,
+      "reported_airspace_violations": 3,
+      "reported_FIR_infractions": 8,
+      "sourceReferences": "[U756][U756]",
+      "sources": [
+        "U756"
+      ],
+      "page": "events/2026-12-29-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N322",
+      "title": "Tulcea · RO-Alert 10:58",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern/eastern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "Unidentified radar contact east of Snake Island.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 10:58 EET; affected-area alerts ended at 12:51 EET. Air-policing response reported.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U751][U751]",
+      "sources": [
+        "U751"
+      ],
+      "page": "events/2026-12-30-tulcea-ro-alert-1058-romania/"
+    },
+    {
+      "id": "N323",
+      "title": "Botoșani · RO-Alert 11:09",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern Botoșani warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 48.05,
+          "lng": 26.65,
+          "precision": "region",
+          "label": "Northern Botoșani warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "New unidentified radar contact in Ukrainian airspace north of Darabani.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 11:09 EET; all-clear 11:23 EET.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U751][U751]",
+      "sources": [
+        "U751"
+      ],
+      "page": "events/2026-12-30-botosani-ro-alert-1109-romania/"
+    },
+    {
+      "id": "N324",
+      "title": "Galați · RO-Alert 11:09",
+      "recordClass": "candidate",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Southeastern Galați warning area",
+      "status": "Confirmed public warning; distinct trigger unresolved",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.45,
+          "lng": 28.05,
+          "precision": "region",
+          "label": "Galați warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "No separate radar contact specified for this message.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "A separate warning was issued; no distinct trigger was disclosed.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "MApN reports RO-Alert at 11:09 EET. Affected-area alerts ended 12:51 EET; no separate Galați all-clear or trigger established.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One documented warning record; repeated messages and responses are not additional physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Confirmed warning message; no distinct radar trigger or physical entry verified. Do not count as a separately verified trigger.",
+      "sourceReferences": "[U751][U751]",
+      "sources": [
+        "U751"
+      ],
+      "page": "events/2026-12-30-galati-ro-alert-1109-romania/"
+    },
+    {
+      "id": "N325",
+      "title": "Tulcea · RO-Alert 13:31",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Eastern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "Two new unidentified radar contacts east of Snake Island.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 13:31 EET; air-policing response. Later ministry update says preceding contacts disappeared outside national airspace; no separate all-clear found.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U751][U751]",
+      "sources": [
+        "U751"
+      ],
+      "page": "events/2026-12-30-tulcea-ro-alert-1331-romania/"
+    },
+    {
+      "id": "N326",
+      "title": "Tulcea · RO-Alert 15:39",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "New unidentified radar contact northeast of Snake Island.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 15:39 EET; all-clear 16:34 EET. Air-policing response reported.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U751][U751]",
+      "sources": [
+        "U751"
+      ],
+      "page": "events/2026-12-30-tulcea-ro-alert-1539-romania/"
+    },
+    {
+      "id": "N327",
+      "title": "Tulcea · RO-Alert 17:39",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "New unidentified radar contact northeast of Snake Island.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 17:39 EET; all-clear 18:24 EET. Air-policing response reported.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U751][U751]",
+      "sources": [
+        "U751"
+      ],
+      "page": "events/2026-12-30-tulcea-ro-alert-1739-romania/"
+    },
+    {
+      "id": "N328",
+      "title": "Tulcea · RO-Alert 21:31",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "New unidentified radar contact in Ukrainian airspace east of Vâlcove.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "Authorities documented a new unidentified radar contact and a public warning.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 21:31 EET; all-clear 22:02 EET. Air-policing response reported.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
+      "deduplication": "One separately triggered warning episode; repeated messages, recipients and responses are not separate physical incidents.",
+      "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U752][U752]",
+      "sources": [
+        "U752"
+      ],
+      "page": "events/2026-12-30-tulcea-ro-alert-2131-romania/"
+    },
+    {
+      "id": "N331",
+      "title": "Aegean · 30 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Local occurrence date in the dated Greek daily reporting.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean; Greek-claimed national airspace and Athens FIR.",
+      "status": "Greek-reported daily national-airspace violations",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "9 Turkish UAVs reported; models unspecified.",
+      "attribution": "Greek reporting attributes activity to Turkish military aircraft; Türkiye disputes aspects of Greek national airspace claims. Intent unestablished.",
+      "route": "Not established.",
+      "circumstances": "Greek military figures relayed by press: 9 UAVs, 12 claimed national-airspace violations and 14 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "Routine identification and interception reported; no shoot-down established.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Dated Greek reporting directly reviewed 31 December; original HNDGS table not independently accessible.",
+      "classificationNote": "One daily regional record, not a count of individual confirmed attacks. FIR infringements differ from national airspace.",
+      "reported_UAVs": 9,
+      "reported_airspace_violations": 12,
+      "reported_FIR_infractions": 14,
+      "sourceReferences": "[U757][U757]; [U758][U758]",
+      "sources": [
+        "U757",
+        "U758"
+      ],
+      "page": "events/2026-12-30-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N333",
+      "title": "Agighiol · possible drone sighting",
+      "recordClass": "candidate",
+      "recordType": "suspected_drone_sighting",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Date of MApN acknowledgement of citizen footage; exact sighting time not established.",
+      "countries": "Romania",
+      "location": "Agighiol, Tulcea County; broad locality reference",
+      "status": "Officially acknowledged possible drone sighting",
+      "categories": "Suspected drone sighting under investigation",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 45.03,
+          "lng": 28.88,
+          "precision": "region",
+          "label": "Agighiol — broad locality reference"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "Aerial vehicle filmed by citizen; possible drone, type unconfirmed.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "MApN acknowledged public footage of a possible UAV near Agighiol and said further checks would follow.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "Authorities are checking the report; no confirmed ground impact in the area as of the statement.",
+      "uncertainty": "No verified foreign origin, Romanian border crossing, operator, confirmed drone identification, ground impact or link to a particular radar contact.",
+      "deduplication": "One separately retained footage candidate, not an additional confirmed incursion or proven new physical object distinct from other reports.",
+      "provenance": "Primary MApN release 427 read on 31 December 2026.",
+      "classificationNote": "Candidate sighting; not confirmed entry or crash.",
+      "sourceReferences": "[U753][U753]",
+      "sources": [
+        "U753"
+      ],
+      "page": "events/2026-12-30-agighiol-possible-drone-sighting-romania/"
     }
   ],
   "excluded": [
@@ -16484,23 +17135,23 @@ window.DRONE_DATA = {
     },
     {
       "id": "A003",
-      "dateLabel": "2026 year to date; dashboard updated 2026-12-28",
-      "dateBasis": "Romanian MApN dashboard dated 28 December, read 29 December.",
+      "dateLabel": "2026 year to date; dashboard updated 2026-12-30",
+      "dateBasis": "Official dashboard dated 30 December, read 31 December.",
       "countries": "Romania",
       "location": "MApN official national dashboard; categories defined by the ministry",
       "status": "Official overlapping counters — NOT additive",
       "categories": "Near-border attacks; scrambles; unauthorized access; shoot-downs; fragments; separate mine counter",
-      "vehicle": "2026 dashboard: 139 near-border attacks; 123 situations involving aircraft scrambles; 43 unauthorized national air/maritime entries; 7 shoot-down situations; 44 drone/fragment cases; 2 naval mines.",
+      "vehicle": "2026 dashboard: 151 near-border attacks; 134 situations involving aircraft scrambles; 43 unauthorized national air/maritime entries; 7 shoot-down situations; 44 drone/fragment cases; 2 naval mines.",
       "attribution": "Different populations: nearby attacks, responses, airspace incidents and recoveries",
       "route": "Not an event-by-event route dataset",
-      "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase. The 20 December dashboard lists the updated 2026 values above; categories overlap and the dashboard does not independently establish any new dated event. The 20 December snapshot recorded 131 nearby attack situations and 117 aircraft-response situations; on 28 December these reached 139 and 123, with the other four counters unchanged. None establishes a new dated entry by itself.",
+      "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase. The 20 December dashboard lists the updated 2026 values above; categories overlap and the dashboard does not independently establish any new dated event. The 20 December snapshot recorded 131 nearby attack situations and 117 aircraft-response situations; on 28 December these reached 139 and 123, with the other four counters unchanged. None establishes a new dated entry by itself. On 29 December the ministry reported 13 warning messages and ten air-policing missions in its 26–29 December snapshot; not unique warning episodes or entries. On 30 December dashboard counters rose to 151 nearby attack and 134 aircraft-response situations, other four counters unchanged.",
       "payload": "Not reported",
       "impact": "Not reported",
       "response": "MApN operational/recovery categories.",
       "uncertainty": "Overlapping ministry-specific populations, not additive incident totals. Historical display discrepancy remains unresolved. Counter changes alone do not identify individual occurrences or operators.",
       "deduplication": "All categories overlap. Mine counter is not a drone count. Do not total counters or use them to replace the incident register.",
       "provenance": "A003 refreshed on 2026-10-19 against the MApN dashboard updated 17 October (U074). Earlier snapshots remain documented in the original research and Git history (S62, U016, U020 and U027). Current dashboard and bulletin 339 reviewed 21 October (U100–U101), retaining earlier snapshots as dated history. Current dashboard rechecked 24 October (U154); prior snapshots preserved. The 23 November Romanian and English dashboards were checked on 24 November; the 17 November snapshot remains in the source register. English dashboard dated 24 November read on 26 November; previous dated source entries retained. Romanian dashboard dated 2 December reviewed on 4 December.",
-      "sourceReferences": "[S62][S62]; [U016][U016]; [U020][U020]; [U026][U026]; [U027][U027]; [U074][U074]; [U100][U100]; [U101][U101]; [U154][U154]; [U270][U270]; [U280][U280]; [U290][U290]; [U307][U307]; [U322][U322]; [U377][U377]; [U451][U451]; [U489][U489]; [U541][U541]; [U641][U641]; [U747][U747]",
+      "sourceReferences": "[S62][S62]; [U016][U016]; [U020][U020]; [U026][U026]; [U027][U027]; [U074][U074]; [U100][U100]; [U101][U101]; [U154][U154]; [U270][U270]; [U280][U280]; [U290][U290]; [U307][U307]; [U322][U322]; [U377][U377]; [U451][U451]; [U489][U489]; [U541][U541]; [U641][U641]; [U747][U747]; [U761][U761]; [U762][U762]",
       "sources": [
         "S62",
         "U016",
@@ -16521,7 +17172,9 @@ window.DRONE_DATA = {
         "U489",
         "U541",
         "U641",
-        "U747"
+        "U747",
+        "U761",
+        "U762"
       ]
     },
     {
@@ -16809,6 +17462,21 @@ window.DRONE_DATA = {
       "sources": [
         "U698",
         "U699"
+      ]
+    },
+    {
+      "id": "NA017",
+      "dateLabel": "29 December 2026",
+      "countries": "Romania",
+      "status": "Non-additive transport disruption caused by air alerts in Ukraine",
+      "vehicle": "Isaccea–Orlivka ferry service",
+      "attribution": "Operator and Romanian Customs attributed interruption to air attacks or warnings in Ukraine; no Romanian penetration established.",
+      "uncertainty": "Operator report dates interruption 06:00, customs formal suspension 07:00 EET. No new terminal damage, verified reopening time, or causal link to a particular Romanian contact established.",
+      "deduplication": "Transport consequence only; not another warning episode, ship strike or incursion.",
+      "sourceReferences": "[U763][U763]; [U764][U764]",
+      "sources": [
+        "U763",
+        "U764"
       ]
     }
   ],
@@ -23633,6 +24301,142 @@ window.DRONE_DATA = {
       "url": "https://english.mapn.ro/index.php",
       "dateLabel": "2026-12-28",
       "audit": "Direct primary dashboard 139/123/43/7/44/2 for 2026, definitions non-additive."
+    },
+    "U748": {
+      "id": "U748",
+      "publisher": "Digi24, relaying MApN",
+      "title": "Radar contacts and separate warnings in Tulcea and Galați",
+      "url": "https://www.digi24.ro/stiri/actualitate/contact-radar-detectat-in-apropiere-de-insula-serpilor-igsu-a-emis-mesaj-ro-alert-pentru-judetul-tulcea-4098301",
+      "dateLabel": "2026-12-29",
+      "audit": "Read updated ministry relay; distinct triggers, 08:28 all-clear, two recipient areas of later contact."
+    },
+    "U749": {
+      "id": "U749",
+      "publisher": "AGERPRES, relaying MApN",
+      "title": "New radar contact and warnings for Tulcea and Galați",
+      "url": "https://agerpres.ro/social/2026/12/29/mapn-un-nou-contact-radar---detectat-la-est-de-insula-serpilor-ro-alert-in-judetele-tulcea-si-galati--1626070",
+      "dateLabel": "2026-12-29",
+      "audit": "Read actual ministry-attributed report; linked 09:34 and 09:53 warnings to new contact; 07:46 message trigger not specified."
+    },
+    "U750": {
+      "id": "U750",
+      "publisher": "Digi24, relaying MApN",
+      "title": "New 16:29 Tulcea air warning",
+      "url": "https://www.digi24.ro/stiri/actualitate/val-de-alerte-de-drona-in-romania-s-a-ajuns-la-zece-in-mai-putin-de-24-de-ore-4099209",
+      "dateLabel": "2026-12-29",
+      "audit": "Read quoted ministry statement: distinct new radar contact and warning, not confirmed entry."
+    },
+    "U751": {
+      "id": "U751",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Informație de presă no. 426 — 30 December warnings",
+      "url": "https://www.mapn.ro/cpresa/19535_informa%C8%9Bie-de-presa",
+      "dateLabel": "2026-12-30",
+      "audit": "Read primary update sequence through update 9; five distinct triggers; separate Galați message without a specified trigger. Distinct from release 428."
+    },
+    "U752": {
+      "id": "U752",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Informație de presă no. 428 — evening warning",
+      "url": "https://www.mapn.ro/cpresa/19537_informatie-de-presa",
+      "dateLabel": "2026-12-30",
+      "audit": "Read primary notice and subsequent all-clear: separate evening warning after Ukrainian-airspace contact."
+    },
+    "U753": {
+      "id": "U753",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Informație de presă no. 427 — Agighiol possible aerial vehicle",
+      "url": "https://www.mapn.ro/cpresa/19536_Informa%C8%9Bie-de-pres%C4%83",
+      "dateLabel": "2026-12-30",
+      "audit": "Primary acknowledges citizen footage as possible drone; no confirmed ground impact; checks pending."
+    },
+    "U754": {
+      "id": "U754",
+      "publisher": "ERR / Aktuaalne kaamera",
+      "title": "Drone debris continues to wash up on Estonia’s beaches",
+      "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+      "dateLabel": "2026-12-30",
+      "audit": "Read actual report, named bomb squad specialist and regional recovery cluster. Previous week interpreted as 21–27 Dec, exact dates/count unresolved; probable origin not forensic verification."
+    },
+    "U755": {
+      "id": "U755",
+      "publisher": "Veteranos",
+      "title": "Turkish ATR-72 and UAV activity in Aegean on 28 December",
+      "url": "https://veteranos.gr/anevazei-tin-entasi-i-tourkia-sto-aigaio-11-paravaseis-kai-paraviaseis-me-atr-72-kai-uav/",
+      "dateLabel": "2026-12-28",
+      "audit": "Read detailed dated tally: all four claimed national-airspace violations attributed to crewed aircraft, UAV FIR-only; distinct measures."
+    },
+    "U756": {
+      "id": "U756",
+      "publisher": "Veteranos",
+      "title": "Five UAVs in the Aegean on 29 December",
+      "url": "https://veteranos.gr/epimenei-stis-prokliseis-i-tourkia-pente-uav-me-11-paravaseis-kai-paraviaseis-sto-aigaio/",
+      "dateLabel": "2026-12-29",
+      "audit": "Read dated table: five UAVs, three claimed national violations and eight FIR infringements."
+    },
+    "U757": {
+      "id": "U757",
+      "publisher": "Naftemporiki via Notos News",
+      "title": "Aegean activity by nine Turkish UAVs on Wednesday",
+      "url": "https://www.notosnews.gr/article/aigaio-mparaz-paravaseon-kai-paraviaseon-apo-9-toyrkika-drones-tin-tetarti",
+      "dateLabel": "2026-12-30",
+      "audit": "Read republication of HNDGS-attributed tally; primary Greek archive inaccessible."
+    },
+    "U758": {
+      "id": "U758",
+      "publisher": "Voice News",
+      "title": "Turkish UAV activity in Aegean on Wednesday",
+      "url": "https://voicenews.gr/baraz-paraviaseon-apo-tourkika-uav-sto-aigaio-tin-tetarti/",
+      "dateLabel": "2026-12-31",
+      "audit": "Read detailed HNDGS-attributed account; nine UAVs, 12 claimed national violations, 14 FIR infringements; same daily figures, not independent tracks."
+    },
+    "U759": {
+      "id": "U759",
+      "publisher": "Finnish Border Guard via ePressi",
+      "title": "Finnish and Russian border commissioners met on 29 December",
+      "url": "https://www.epressi.com/tiedotteet/turvallisuus/suomen-ja-venajan-rajavaltuutetut-tapasivat-tiistaina-29.12.2026..html?c=Laki",
+      "dateLabel": "2026-12-29",
+      "audit": "Direct issuer statement; joint border-agreement finding, Russian acknowledgement and apology, Russian malfunction explanation not concluded Finnish finding; investigations continue."
+    },
+    "U760": {
+      "id": "U760",
+      "publisher": "Wirtualna Polska, quoting Prime Minister Donald Tusk",
+      "title": "Poland says services have confirmed Russian origin of crashed drone",
+      "url": "https://wiadomosci.wp.pl/polska-ma-dowody-tusk-o-rosyjskim-dronie-pod-hrubieszowem-7366831842060768a",
+      "dateLabel": "2026-12-29",
+      "audit": "Actual ministerial statement relay; Polish official attribution, Russian denial, planned evidence sharing; no independent lab result or intended target established."
+    },
+    "U761": {
+      "id": "U761",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Official drone and sea mine incident dashboard",
+      "url": "https://www.mapn.ro/",
+      "dateLabel": "2026-12-30",
+      "audit": "Read dated 30 Dec primary table: 151/134/43/7/44/2 for 2026; non-additive categories, not an individual event count."
+    },
+    "U762": {
+      "id": "U762",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Informație de presă no. 425 — warning and air-policing snapshot",
+      "url": "https://www.mapn.ro/cpresa/19534_informa%C8%9Bie-de-presa",
+      "dateLabel": "2026-12-29",
+      "audit": "Direct ministry release: 26–29 Dec snapshot ten air-policing missions and 13 messages, not unique episodes or entries."
+    },
+    "U763": {
+      "id": "U763",
+      "publisher": "AGERPRES",
+      "title": "Isaccea–Orlivka ferry temporarily suspended",
+      "url": "https://agerpres.ro/social/2026/12/29/tulcea-trecerea-dunarii-cu-bacul-intre-isaccea-si-orlivka-suspendata-temporar--1626157",
+      "dateLabel": "2026-12-29",
+      "audit": "Read field report of ferry interruption affecting civilians, not evidence of a Romanian incursion."
+    },
+    "U764": {
+      "id": "U764",
+      "publisher": "Ziarul Amprenta, relaying Romanian Customs",
+      "title": "Isaccea–Orlivka ferry suspended due to Ukrainian air alerts",
+      "url": "https://ziarulamprenta.ro/stirile-zilei/circulatia-bacului-in-punctul-de-trecere-a-frontierei-isaccea-orlivka-suspendata-iata-motivul/615228/",
+      "dateLabel": "2026-12-29",
+      "audit": "Directly read attributed customs notice; official crossing suspension from 07:00 EET, operator report 06:00, no reopening established in these sources."
     }
   },
   "sourceGroups": {
@@ -23849,7 +24653,7 @@ window.DRONE_DATA = {
       }
     ]
   },
-  "cutoff": "2026-12-29",
+  "cutoff": "2026-12-30",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

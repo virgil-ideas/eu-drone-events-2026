@@ -6819,5 +6819,141 @@
     "url": "https://english.mapn.ro/index.php",
     "dateLabel": "2026-12-28",
     "audit": "Direct primary dashboard 139/123/43/7/44/2 for 2026, definitions non-additive."
+  },
+  "U748": {
+    "id": "U748",
+    "publisher": "Digi24, relaying MApN",
+    "title": "Radar contacts and separate warnings in Tulcea and Galați",
+    "url": "https://www.digi24.ro/stiri/actualitate/contact-radar-detectat-in-apropiere-de-insula-serpilor-igsu-a-emis-mesaj-ro-alert-pentru-judetul-tulcea-4098301",
+    "dateLabel": "2026-12-29",
+    "audit": "Read updated ministry relay; distinct triggers, 08:28 all-clear, two recipient areas of later contact."
+  },
+  "U749": {
+    "id": "U749",
+    "publisher": "AGERPRES, relaying MApN",
+    "title": "New radar contact and warnings for Tulcea and Galați",
+    "url": "https://agerpres.ro/social/2026/12/29/mapn-un-nou-contact-radar---detectat-la-est-de-insula-serpilor-ro-alert-in-judetele-tulcea-si-galati--1626070",
+    "dateLabel": "2026-12-29",
+    "audit": "Read actual ministry-attributed report; linked 09:34 and 09:53 warnings to new contact; 07:46 message trigger not specified."
+  },
+  "U750": {
+    "id": "U750",
+    "publisher": "Digi24, relaying MApN",
+    "title": "New 16:29 Tulcea air warning",
+    "url": "https://www.digi24.ro/stiri/actualitate/val-de-alerte-de-drona-in-romania-s-a-ajuns-la-zece-in-mai-putin-de-24-de-ore-4099209",
+    "dateLabel": "2026-12-29",
+    "audit": "Read quoted ministry statement: distinct new radar contact and warning, not confirmed entry."
+  },
+  "U751": {
+    "id": "U751",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Informație de presă no. 426 — 30 December warnings",
+    "url": "https://www.mapn.ro/cpresa/19535_informa%C8%9Bie-de-presa",
+    "dateLabel": "2026-12-30",
+    "audit": "Read primary update sequence through update 9; five distinct triggers; separate Galați message without a specified trigger. Distinct from release 428."
+  },
+  "U752": {
+    "id": "U752",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Informație de presă no. 428 — evening warning",
+    "url": "https://www.mapn.ro/cpresa/19537_informatie-de-presa",
+    "dateLabel": "2026-12-30",
+    "audit": "Read primary notice and subsequent all-clear: separate evening warning after Ukrainian-airspace contact."
+  },
+  "U753": {
+    "id": "U753",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Informație de presă no. 427 — Agighiol possible aerial vehicle",
+    "url": "https://www.mapn.ro/cpresa/19536_Informa%C8%9Bie-de-pres%C4%83",
+    "dateLabel": "2026-12-30",
+    "audit": "Primary acknowledges citizen footage as possible drone; no confirmed ground impact; checks pending."
+  },
+  "U754": {
+    "id": "U754",
+    "publisher": "ERR / Aktuaalne kaamera",
+    "title": "Drone debris continues to wash up on Estonia’s beaches",
+    "url": "https://news.err.ee/1610236735/drone-debris-continues-to-wash-up-on-estonia-s-beaches",
+    "dateLabel": "2026-12-30",
+    "audit": "Read actual report, named bomb squad specialist and regional recovery cluster. Previous week interpreted as 21–27 Dec, exact dates/count unresolved; probable origin not forensic verification."
+  },
+  "U755": {
+    "id": "U755",
+    "publisher": "Veteranos",
+    "title": "Turkish ATR-72 and UAV activity in Aegean on 28 December",
+    "url": "https://veteranos.gr/anevazei-tin-entasi-i-tourkia-sto-aigaio-11-paravaseis-kai-paraviaseis-me-atr-72-kai-uav/",
+    "dateLabel": "2026-12-28",
+    "audit": "Read detailed dated tally: all four claimed national-airspace violations attributed to crewed aircraft, UAV FIR-only; distinct measures."
+  },
+  "U756": {
+    "id": "U756",
+    "publisher": "Veteranos",
+    "title": "Five UAVs in the Aegean on 29 December",
+    "url": "https://veteranos.gr/epimenei-stis-prokliseis-i-tourkia-pente-uav-me-11-paravaseis-kai-paraviaseis-sto-aigaio/",
+    "dateLabel": "2026-12-29",
+    "audit": "Read dated table: five UAVs, three claimed national violations and eight FIR infringements."
+  },
+  "U757": {
+    "id": "U757",
+    "publisher": "Naftemporiki via Notos News",
+    "title": "Aegean activity by nine Turkish UAVs on Wednesday",
+    "url": "https://www.notosnews.gr/article/aigaio-mparaz-paravaseon-kai-paraviaseon-apo-9-toyrkika-drones-tin-tetarti",
+    "dateLabel": "2026-12-30",
+    "audit": "Read republication of HNDGS-attributed tally; primary Greek archive inaccessible."
+  },
+  "U758": {
+    "id": "U758",
+    "publisher": "Voice News",
+    "title": "Turkish UAV activity in Aegean on Wednesday",
+    "url": "https://voicenews.gr/baraz-paraviaseon-apo-tourkika-uav-sto-aigaio-tin-tetarti/",
+    "dateLabel": "2026-12-31",
+    "audit": "Read detailed HNDGS-attributed account; nine UAVs, 12 claimed national violations, 14 FIR infringements; same daily figures, not independent tracks."
+  },
+  "U759": {
+    "id": "U759",
+    "publisher": "Finnish Border Guard via ePressi",
+    "title": "Finnish and Russian border commissioners met on 29 December",
+    "url": "https://www.epressi.com/tiedotteet/turvallisuus/suomen-ja-venajan-rajavaltuutetut-tapasivat-tiistaina-29.12.2026..html?c=Laki",
+    "dateLabel": "2026-12-29",
+    "audit": "Direct issuer statement; joint border-agreement finding, Russian acknowledgement and apology, Russian malfunction explanation not concluded Finnish finding; investigations continue."
+  },
+  "U760": {
+    "id": "U760",
+    "publisher": "Wirtualna Polska, quoting Prime Minister Donald Tusk",
+    "title": "Poland says services have confirmed Russian origin of crashed drone",
+    "url": "https://wiadomosci.wp.pl/polska-ma-dowody-tusk-o-rosyjskim-dronie-pod-hrubieszowem-7366831842060768a",
+    "dateLabel": "2026-12-29",
+    "audit": "Actual ministerial statement relay; Polish official attribution, Russian denial, planned evidence sharing; no independent lab result or intended target established."
+  },
+  "U761": {
+    "id": "U761",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Official drone and sea mine incident dashboard",
+    "url": "https://www.mapn.ro/",
+    "dateLabel": "2026-12-30",
+    "audit": "Read dated 30 Dec primary table: 151/134/43/7/44/2 for 2026; non-additive categories, not an individual event count."
+  },
+  "U762": {
+    "id": "U762",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Informație de presă no. 425 — warning and air-policing snapshot",
+    "url": "https://www.mapn.ro/cpresa/19534_informa%C8%9Bie-de-presa",
+    "dateLabel": "2026-12-29",
+    "audit": "Direct ministry release: 26–29 Dec snapshot ten air-policing missions and 13 messages, not unique episodes or entries."
+  },
+  "U763": {
+    "id": "U763",
+    "publisher": "AGERPRES",
+    "title": "Isaccea–Orlivka ferry temporarily suspended",
+    "url": "https://agerpres.ro/social/2026/12/29/tulcea-trecerea-dunarii-cu-bacul-intre-isaccea-si-orlivka-suspendata-temporar--1626157",
+    "dateLabel": "2026-12-29",
+    "audit": "Read field report of ferry interruption affecting civilians, not evidence of a Romanian incursion."
+  },
+  "U764": {
+    "id": "U764",
+    "publisher": "Ziarul Amprenta, relaying Romanian Customs",
+    "title": "Isaccea–Orlivka ferry suspended due to Ukrainian air alerts",
+    "url": "https://ziarulamprenta.ro/stirile-zilei/circulatia-bacului-in-punctul-de-trecere-a-frontierei-isaccea-orlivka-suspendata-iata-motivul/615228/",
+    "dateLabel": "2026-12-29",
+    "audit": "Directly read attributed customs notice; official crossing suspension from 07:00 EET, operator report 06:00, no reopening established in these sources."
   }
 }

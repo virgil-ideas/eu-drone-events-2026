@@ -279,3 +279,15 @@ Editorial review is still required for those decisions.
 ## Latest research coverage
 
 The 15 November review is a partial EU27 public-source check for 11–15 November with at least 72 hours of overlap. The earlier Saturday retrospective remains documented in watchlist.md. Inclusive cutoff is 15 November because one selected alert ended after midnight; this does not certify exhaustive coverage. Greek and other gaps remain open. Records include candidates, selected alerts and offshore context, not confirmed-attack totals.
+
+### Civil-protection aircraft warning scope (31 December 2026)
+
+Documented public air-warning episodes for suspected foreign aircraft of any type
+(UAVs, balloons, cruise missiles, crewed aircraft or unidentified aerial objects)
+qualify as warning records even without established national-airspace penetration.
+Keep them separate from confirmed crossings and attacks. Group messages covering
+multiple recipient areas when a common trigger is documented. When a distinct
+trigger is unresolved, retain the documented warning as a candidate, not an
+additional confirmed physical occurrence. Broad warned-area markers do not locate
+an aircraft or establish its path. Ordinary lawful domestic aviation and unrelated
+safety alerts remain outside scope.

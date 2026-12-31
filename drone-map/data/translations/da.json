@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Rusland erkender missilindtrængen i Finland",
-    "description": "Rusland erkendte ejerskabet af krydsermissilet, der blev skudt ned 23. december, og henviste til en fejl. Finlands undersøgelse fortsætter.",
+    "headline": "Finland og Rusland enige om ulovlig missilindtrængen",
+    "description": "Finske og russiske grænsemyndigheder var enige om, at missilet krydsede grænsen ulovligt. Rusland undskyldte og henviste til en fejl; Finlands undersøgelse fortsætter.",
     "summary": [
-      "Rusland erkendte ejerskabet af krydsermissilet, der blev skudt ned 23. december, og henviste til en fejl. Finlands undersøgelse fortsætter."
+      "Finske og russiske grænsemyndigheder var enige om, at missilet krydsede grænsen ulovligt. Rusland undskyldte og henviste til en fejl; Finlands undersøgelse fortsætter."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea modtager RO-Alert efter detektion af uidentificeret luftmål",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Dronestyrt beskadiger vinduer på tre polske gårde",
-    "description": "Polen bekræftede et dronestyrt 26. december. Anklagemyndigheden rapporterer vinduesskader på tre gårde og tegn på en eksplosion; ingen tilskadekomne.",
+    "headline": "Polen tilskriver Rusland dronestyrtet i Miętkie-Kolonia",
+    "description": "Polens premierminister tilskrev Rusland dronestyrtet den 26. december. Anklagere rapporterede vinduesskader på tre landbrug; ingen tilskadekomne.",
     "summary": [
-      "Polen bekræftede et dronestyrt 26. december. Anklagemyndigheden rapporterer vinduesskader på tre gårde og tegn på en eksplosion; ingen tilskadekomne."
+      "Polens premierminister tilskrev Rusland dronestyrtet den 26. december. Anklagere rapporterede vinduesskader på tre landbrug; ingen tilskadekomne."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea modtog endnu en RO-Alert-advarsel den 26. december",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Vilnius lufthavn forstyrret af grænseoverskridende balloner",
-    "description": "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået.",
-    "summary": [
-      "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Vilnius lufthavn forstyrret af formodede balloner",
     "description": "Vilnius lufthavn begrænsede flyvninger efter formodede smuglerballoner. Individuelle grænsepassager og militær deltagelse er ubekræftede.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Vilnius lufthavn forstyrret af grænseoverskridende balloner",
+    "description": "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået.",
+    "summary": [
+      "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Vilnius lufthavn forstyrret af grænseoverskridende balloner",
     "description": "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået.",
@@ -3371,5 +3371,125 @@
       "Litauen bekræftede grænseoverskridende ballonaktivitet, der forstyrrede Vilnius lufthavn. Individuelle operatører og militært formål er ikke fastslået."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel; den særskilte udløsende årsag og enhver indtrængen i rumænsk luftrum er ubekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel; den særskilte udløsende årsag og enhver indtrængen i rumænsk luftrum er ubekræftet."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "summary": [
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Det Ægæiske Hav · Bemandede fly · 2026-12-28",
+    "description": "Græske rapporter tilskriver 4 påståede krænkelser af nationalt luftrum til 2 bemandede tyrkiske fly, med 3 separate FIR-overtrædelser. UAV-aktiviteten vedrørte kun FIR.",
+    "summary": [
+      "Græske rapporter tilskriver 4 påståede krænkelser af nationalt luftrum til 2 bemandede tyrkiske fly, med 3 separate FIR-overtrædelser. UAV-aktiviteten vedrørte kun FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Det Ægæiske Hav · UAV-aktivitet · 2026-12-29",
+    "description": "Græske rapporter: 5 tyrkiske UAV'er, 3 påståede krænkelser af nationalt luftrum og 8 separate overtrædelser i Athen FIR.",
+    "summary": [
+      "Græske rapporter: 5 tyrkiske UAV'er, 3 påståede krænkelser af nationalt luftrum og 8 separate overtrædelser i Athen FIR."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Det Ægæiske Hav · UAV-aktivitet · 2026-12-30",
+    "description": "Græske rapporter: 9 tyrkiske UAV'er, 12 påståede krænkelser af nationalt luftrum og 14 separate overtrædelser i Athen FIR.",
+    "summary": [
+      "Græske rapporter: 9 tyrkiske UAV'er, 12 påståede krænkelser af nationalt luftrum og 14 separate overtrædelser i Athen FIR."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Fund af dronerester",
+    "description": "Gentagne fund af dronerester på kysten i det østlige Estland blev rapporteret. Sandsynligvis ukrainsk oprindelse; præcise datoer og antal ukendte.",
+    "summary": [
+      "Gentagne fund af dronerester på kysten i det østlige Estland blev rapporteret. Sandsynligvis ukrainsk oprindelse; præcise datoer og antal ukendte."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Mulig droneobservation",
+    "description": "MApN bekræftede, at der findes optagelser af en mulig drone nær Agighiol. Intet nedslag eller indtrængen fra udlandet blev bekræftet.",
+    "summary": [
+      "MApN bekræftede, at der findes optagelser af en mulig drone nær Agighiol. Intet nedslag eller indtrængen fra udlandet blev bekræftet."
+    ],
+    "basis": "9332346578a56569"
   }
 }

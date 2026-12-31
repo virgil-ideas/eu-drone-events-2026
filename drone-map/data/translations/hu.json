@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Oroszország elismeri a finnországi rakétabehatolást",
-    "description": "Oroszország elismerte, hogy a december 23-án lelőtt cirkálórakéta orosz volt, és meghibásodásra hivatkozott. A finn vizsgálat folytatódik.",
+    "headline": "Finnország és Oroszország egyetért a rakéta jogellenes belépéséről",
+    "description": "A finn és orosz határőrizeti tisztviselők egyetértettek abban, hogy a rakéta jogellenesen lépte át a határt. Oroszország bocsánatot kért és hibára hivatkozott; a finn vizsgálat folytatódik.",
     "summary": [
-      "Oroszország elismerte, hogy a december 23-án lelőtt cirkálórakéta orosz volt, és meghibásodásra hivatkozott. A finn vizsgálat folytatódik."
+      "A finn és orosz határőrizeti tisztviselők egyetértettek abban, hogy a rakéta jogellenesen lépte át a határt. Oroszország bocsánatot kért és hibára hivatkozott; a finn vizsgálat folytatódik."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea RO-Alert figyelmeztetést kapott egy azonosítatlan légi cél észlelése után",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Egy drón becsapódása három lengyel gazdaság ablakait rongálta meg",
-    "description": "Lengyelország megerősítette a december 26-i drónbecsapódást. Az ügyészség három gazdaság ablakainak sérüléséről és robbanás nyomairól számolt be; sérülés nem történt.",
+    "headline": "Lengyelország Oroszországnak tulajdonítja a Miętkie-Kolonia-i drónbalesetet",
+    "description": "A lengyel miniszterelnök Oroszországnak tulajdonította a december 26-i drónbalesetet. Az ügyészek három gazdaság ablakainak sérüléséről számoltak be; sérültek nincsenek.",
     "summary": [
-      "Lengyelország megerősítette a december 26-i drónbecsapódást. Az ügyészség három gazdaság ablakainak sérüléséről és robbanás nyomairól számolt be; sérülés nem történt."
+      "A lengyel miniszterelnök Oroszországnak tulajdonította a december 26-i drónbalesetet. Az ügyészek három gazdaság ablakainak sérüléséről számoltak be; sérültek nincsenek."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea újabb RO-Alert riasztást kapott december 26-án",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Vilniusi repülőtéri zavar határon átlépő ballonok miatt",
-    "description": "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak.",
-    "summary": [
-      "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Vilniusi repülőtéri zavar feltételezett ballonok miatt",
     "description": "A vilniusi repülőtér korlátozta a járatokat feltételezett csempészballonok miatt. Egyedi határátlépések és katonai érintettség nem igazoltak.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Vilniusi repülőtéri zavar határon átlépő ballonok miatt",
+    "description": "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak.",
+    "summary": [
+      "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Vilniusi repülőtéri zavar határon átlépő ballonok miatt",
     "description": "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak.",
@@ -3371,5 +3371,125 @@
       "Litvánia megerősítette a vilniusi repülőteret zavaró, határokon átnyúló ballontevékenységet. Az egyedi üzemeltetők és katonai cél nem megállapítottak."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Nyilvános légiriadót adtak ki; annak külön kiváltó oka és a román légtérbe való esetleges belépés nem igazolt.",
+    "summary": [
+      "Nyilvános légiriadót adtak ki; annak külön kiváltó oka és a román légtérbe való esetleges belépés nem igazolt."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg.",
+    "summary": [
+      "Azonosítatlan radarkontaktus után nyilvános légiriadót adtak ki. Sem a Romániába való belépést, sem a légi jármű típusát nem erősítették meg."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Égei-tenger · Személyzettel ellátott repülőgépek · 2026-12-28",
+    "description": "A görög jelentések 4 jelentett nemzeti légtérsértést 2 török, személyzettel ellátott repülőgépnek tulajdonítanak, 3 külön FIR-szabálysértéssel. Az UAV-k csak a FIR-t érintették.",
+    "summary": [
+      "A görög jelentések 4 jelentett nemzeti légtérsértést 2 török, személyzettel ellátott repülőgépnek tulajdonítanak, 3 külön FIR-szabálysértéssel. Az UAV-k csak a FIR-t érintették."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Égei-tenger · UAV-tevékenység · 2026-12-29",
+    "description": "Görög jelentések szerint: 5 török UAV, 3 jelentett nemzeti légtérsértés és 8 különálló athéni FIR-szabálysértés.",
+    "summary": [
+      "Görög jelentések szerint: 5 török UAV, 3 jelentett nemzeti légtérsértés és 8 különálló athéni FIR-szabálysértés."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Égei-tenger · UAV-tevékenység · 2026-12-30",
+    "description": "Görög jelentések szerint: 9 török UAV, 12 jelentett nemzeti légtérsértés és 14 különálló athéni FIR-szabálysértés.",
+    "summary": [
+      "Görög jelentések szerint: 9 török UAV, 12 jelentett nemzeti légtérsértés és 14 különálló athéni FIR-szabálysértés."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Drónroncsok begyűjtése",
+    "description": "Kelet-Észtország partjain ismételt drónroncs-begyűjtésekről számoltak be. Valószínű ukrán eredet; a pontos dátumok és darabszám ismeretlenek.",
+    "summary": [
+      "Kelet-Észtország partjain ismételt drónroncs-begyűjtésekről számoltak be. Valószínű ukrán eredet; a pontos dátumok és darabszám ismeretlenek."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Lehetséges drónészlelés",
+    "description": "A MApN elismerte, hogy Agighiol közelében egy lehetséges drónról felvétel készült. Földbecsapódást vagy külföldről való belépést nem erősítettek meg.",
+    "summary": [
+      "A MApN elismerte, hogy Agighiol közelében egy lehetséges drónról felvétel készült. Földbecsapódást vagy külföldről való belépést nem erősítettek meg."
+    ],
+    "basis": "9332346578a56569"
   }
 }

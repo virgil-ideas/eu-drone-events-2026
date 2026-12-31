@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Venemaa tunnistab raketi sisenemist Soome",
-    "description": "Venemaa tunnistas, et 23. detsembril alla tulistatud tiibrakett oli Vene päritolu, ning väitis riket. Soome uurimine jätkub.",
+    "headline": "Soome ja Venemaa nõustuvad, et rakett sisenes ebaseaduslikult",
+    "description": "Soome ja Venemaa piirivalveametnikud nõustusid, et rakett ületas piiri ebaseaduslikult. Venemaa vabandas ja viitas rikkele; Soome uurimine jätkub.",
     "summary": [
-      "Venemaa tunnistas, et 23. detsembril alla tulistatud tiibrakett oli Vene päritolu, ning väitis riket. Soome uurimine jätkub."
+      "Soome ja Venemaa piirivalveametnikud nõustusid, et rakett ületas piiri ebaseaduslikult. Venemaa vabandas ja viitas rikkele; Soome uurimine jätkub."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea sai RO-Alerti pärast tuvastamata õhusihtmärgi avastamist",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Drooni allakukkumine kahjustas Poolas kolme talu aknaid",
-    "description": "Poola kinnitas drooni allakukkumist 26. detsembril. Prokuratuuri teatel said kolmes talus aknad kahjustada ja leiti plahvatusele viitavaid tõendeid; vigastatuid ei olnud.",
+    "headline": "Poola omistab Miętkie-Kolonia drooniõnnetuse Venemaale",
+    "description": "Poola peaminister omistas 26. detsembri drooniõnnetuse Venemaale. Prokurörid teatasid kolme talu aknakahjustustest; vigastatuid ei olnud.",
     "summary": [
-      "Poola kinnitas drooni allakukkumist 26. detsembril. Prokuratuuri teatel said kolmes talus aknad kahjustada ja leiti plahvatusele viitavaid tõendeid; vigastatuid ei olnud."
+      "Poola peaminister omistas 26. detsembri drooniõnnetuse Venemaale. Prokurörid teatasid kolme talu aknakahjustustest; vigastatuid ei olnud."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea sai 26. detsembril uue RO-Alerti hoiatuse",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Vilniuse lennujaama häirisid piiriülesed õhupallid",
-    "description": "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud.",
-    "summary": [
-      "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Vilniuse lennujaama häirisid arvatavad õhupallid",
     "description": "Vilniuse lennujaam piiras lende arvatavate salakaubapallide tõttu. Üksikute piiriületuste ja sõjalise seotuse kinnitus puudub.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Vilniuse lennujaama häirisid piiriülesed õhupallid",
+    "description": "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud.",
+    "summary": [
+      "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Vilniuse lennujaama häirisid piiriülesed õhupallid",
     "description": "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud.",
@@ -3371,5 +3371,125 @@
       "Leedu kinnitas Vilniuse lennujaama tööd häirinud piiriülest õhupallide tegevust. Üksikuid käitajaid ja sõjalist eesmärki ei ole kindlaks tehtud."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Anti avalik õhuohuhoiatus; selle eraldi põhjus ja võimalik sisenemine Rumeenia õhuruumi on kinnitamata.",
+    "summary": [
+      "Anti avalik õhuohuhoiatus; selle eraldi põhjus ja võimalik sisenemine Rumeenia õhuruumi on kinnitamata."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "summary": [
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Egeuse meri · Mehitatud õhusõidukid · 2026-12-28",
+    "description": "Kreeka teadete järgi põhjustasid 2 Türgi mehitatud õhusõidukit 4 väidetavat riikliku õhuruumi rikkumist ja 3 eraldi FIR-i rikkumist. UAV-de tegevus puudutas üksnes FIR-i.",
+    "summary": [
+      "Kreeka teadete järgi põhjustasid 2 Türgi mehitatud õhusõidukit 4 väidetavat riikliku õhuruumi rikkumist ja 3 eraldi FIR-i rikkumist. UAV-de tegevus puudutas üksnes FIR-i."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Egeuse meri · UAV-de tegevus · 2026-12-29",
+    "description": "Kreeka teadete järgi: 5 Türgi UAV-d, 3 väidetavat riikliku õhuruumi rikkumist ja 8 eraldi Ateena FIR-i rikkumist.",
+    "summary": [
+      "Kreeka teadete järgi: 5 Türgi UAV-d, 3 väidetavat riikliku õhuruumi rikkumist ja 8 eraldi Ateena FIR-i rikkumist."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Egeuse meri · UAV-de tegevus · 2026-12-30",
+    "description": "Kreeka teadete järgi: 9 Türgi UAV-d, 12 väidetavat riikliku õhuruumi rikkumist ja 14 eraldi Ateena FIR-i rikkumist.",
+    "summary": [
+      "Kreeka teadete järgi: 9 Türgi UAV-d, 12 väidetavat riikliku õhuruumi rikkumist ja 14 eraldi Ateena FIR-i rikkumist."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Droonirusude kogumine",
+    "description": "Ida-Eesti rannikul teatati korduvast droonirusude kogumisest. Tõenäoline Ukraina päritolu; täpsed leiukuupäevad ja arv teadmata.",
+    "summary": [
+      "Ida-Eesti rannikul teatati korduvast droonirusude kogumisest. Tõenäoline Ukraina päritolu; täpsed leiukuupäevad ja arv teadmata."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Võimalik droonivaatlus",
+    "description": "MApN kinnitas, et Agighioli lähedal filmiti võimalikku drooni. Maapinnale kukkumist ega välismaalt sisenemist ei kinnitatud.",
+    "summary": [
+      "MApN kinnitas, et Agighioli lähedal filmiti võimalikku drooni. Maapinnale kukkumist ega välismaalt sisenemist ei kinnitatud."
+    ],
+    "basis": "9332346578a56569"
   }
 }

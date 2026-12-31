@@ -3327,12 +3327,12 @@
   },
   "N277": {
     "slug": "2026-12-23-pyhajarvi-unidentified-aerial-object-shot-down-finland",
-    "headline": "Russia acknowledges Finnish missile incursion",
-    "description": "Russia acknowledged the cruise missile shot down on 23 December and claimed a malfunction. Finland’s investigation continues.",
+    "headline": "Finland and Russia agree missile entry was unlawful",
+    "description": "Finnish and Russian border officials agreed the missile crossed unlawfully. Russia apologized and cited a fault; Finland’s investigation continues.",
     "summary": [
-      "Russia acknowledged the cruise missile shot down on 23 December and claimed a malfunction. Finland’s investigation continues."
+      "Finnish and Russian border officials agreed the missile crossed unlawfully. Russia apologized and cited a fault; Finland’s investigation continues."
     ],
-    "basis": "4a515f9411ff123c"
+    "basis": "b97f9eae0e637fb5"
   },
   "N278": {
     "slug": "2026-12-23-tulcea-ro-alert-unidentified-aerial-target-romania",
@@ -3404,12 +3404,12 @@
   },
   "N285": {
     "slug": "2026-12-26-mietkie-kolonia-drone-crash-poland",
-    "headline": "Drone crash damages windows at three Polish farms",
-    "description": "Poland confirmed a drone crash on 26 December. Prosecutors report window damage at three farms and evidence of an explosion; no injuries.",
+    "headline": "Poland attributes Miętkie-Kolonia drone crash to Russia",
+    "description": "Poland’s prime minister attributed the 26 December drone crash to Russia. Prosecutors reported window damage at three farms; no injuries.",
     "summary": [
-      "Poland confirmed a drone crash on 26 December. Prosecutors report window damage at three farms and evidence of an explosion; no injuries."
+      "Poland’s prime minister attributed the 26 December drone crash to Russia. Prosecutors reported window damage at three farms; no injuries."
     ],
-    "basis": "77475cfbfe274018"
+    "basis": "ed84f5d35bd5b59f"
   },
   "N286": {
     "slug": "2026-12-26-tulcea-ro-alert-unidentified-radar-contact-romania",
@@ -3707,5 +3707,140 @@
       "Lithuania confirmed cross-border balloon activity that disrupted Vilnius Airport. Individual operators and military purpose remain unestablished."
     ],
     "basis": "7dfb045edc791b14"
+  },
+  "N319": {
+    "slug": "2026-12-29-galati-ro-alert-0707-romania",
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "fa9875a0bb79455f"
+  },
+  "N320": {
+    "slug": "2026-12-29-tulcea-galati-ro-alert-0934-romania",
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "e86b0f1ceb457579"
+  },
+  "N321": {
+    "slug": "2026-12-29-tulcea-ro-alert-1629-romania",
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "04423d8a2961068e"
+  },
+  "N322": {
+    "slug": "2026-12-30-tulcea-ro-alert-1058-romania",
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "9a2aceee55fd511b"
+  },
+  "N323": {
+    "slug": "2026-12-30-botosani-ro-alert-1109-romania",
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "b847e6a2cbd9cced"
+  },
+  "N324": {
+    "slug": "2026-12-30-galati-ro-alert-1109-romania",
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "A public air warning was issued; its separate trigger and any Romanian airspace entry remain unconfirmed.",
+    "summary": [
+      "A public air warning was issued; its separate trigger and any Romanian airspace entry remain unconfirmed."
+    ],
+    "basis": "3af12738d5648b8c"
+  },
+  "N325": {
+    "slug": "2026-12-30-tulcea-ro-alert-1331-romania",
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "60e8451d5d765aa7"
+  },
+  "N326": {
+    "slug": "2026-12-30-tulcea-ro-alert-1539-romania",
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "862a201dd8390e7b"
+  },
+  "N327": {
+    "slug": "2026-12-30-tulcea-ro-alert-1739-romania",
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "dee14b2b9cb7c35d"
+  },
+  "N328": {
+    "slug": "2026-12-30-tulcea-ro-alert-2131-romania",
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "26d1eff5070c4d30"
+  },
+  "N329": {
+    "slug": "2026-12-28-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-12-28",
+    "description": "Greek reporting attributes 4 claimed national-airspace violations to 2 crewed Turkish aircraft, with 3 separate FIR infringements. UAVs were FIR-only.",
+    "summary": [
+      "Greek reporting attributes 4 claimed national-airspace violations to 2 crewed Turkish aircraft, with 3 separate FIR infringements. UAVs were FIR-only."
+    ],
+    "basis": "5b890abea44e9b81"
+  },
+  "N330": {
+    "slug": "2026-12-29-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-12-29",
+    "description": "Greek reporting: 5 Turkish UAVs, 3 claimed national-airspace violations and 8 separate Athens FIR infringements.",
+    "summary": [
+      "Greek reporting: 5 Turkish UAVs, 3 claimed national-airspace violations and 8 separate Athens FIR infringements."
+    ],
+    "basis": "806992cc3a9838e2"
+  },
+  "N331": {
+    "slug": "2026-12-30-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-12-30",
+    "description": "Greek reporting: 9 Turkish UAVs, 12 claimed national-airspace violations and 14 separate Athens FIR infringements.",
+    "summary": [
+      "Greek reporting: 9 Turkish UAVs, 12 claimed national-airspace violations and 14 separate Athens FIR infringements."
+    ],
+    "basis": "aba8ad0517094dbe"
+  },
+  "N332": {
+    "slug": "2026-12-21-saka-vaivina-coastal-drone-debris-estonia",
+    "headline": "Saka–Vaivina · drone debris recoveries",
+    "description": "Repeated coastal drone-debris recoveries were reported in eastern Estonia. Probable Ukrainian origin; exact recovery dates and count unknown.",
+    "summary": [
+      "Repeated coastal drone-debris recoveries were reported in eastern Estonia. Probable Ukrainian origin; exact recovery dates and count unknown."
+    ],
+    "basis": "e34764db831a0da6"
+  },
+  "N333": {
+    "slug": "2026-12-30-agighiol-possible-drone-sighting-romania",
+    "headline": "Agighiol · possible drone sighting",
+    "description": "MApN acknowledged footage of a possible drone near Agighiol. No ground impact or foreign entry was confirmed.",
+    "summary": [
+      "MApN acknowledged footage of a possible drone near Agighiol. No ground impact or foreign entry was confirmed."
+    ],
+    "basis": "c7f54eee33f879c1"
   }
 }

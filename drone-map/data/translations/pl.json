@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Rosja przyznaje wtargnięcie pocisku do Finlandii",
-    "description": "Rosja przyznała, że pocisk manewrujący zestrzelony 23 grudnia był rosyjski, i powołała się na awarię. Fińskie dochodzenie trwa.",
+    "headline": "Finlandia i Rosja zgodne co do nielegalnego wlotu pocisku",
+    "description": "Fińscy i rosyjscy funkcjonariusze graniczni zgodzili się, że pocisk nielegalnie przekroczył granicę. Rosja przeprosiła i wskazała usterkę; fińskie śledztwo trwa.",
     "summary": [
-      "Rosja przyznała, że pocisk manewrujący zestrzelony 23 grudnia był rosyjski, i powołała się na awarię. Fińskie dochodzenie trwa."
+      "Fińscy i rosyjscy funkcjonariusze graniczni zgodzili się, że pocisk nielegalnie przekroczył granicę. Rosja przeprosiła i wskazała usterkę; fińskie śledztwo trwa."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcza otrzymuje RO-Alert po wykryciu niezidentyfikowanego celu powietrznego",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Upadek drona uszkodził okna w trzech polskich gospodarstwach",
-    "description": "Polska potwierdziła upadek drona 26 grudnia. Prokuratura informuje o uszkodzeniach okien w trzech gospodarstwach i śladach wybuchu; brak rannych.",
+    "headline": "Polska przypisuje Rosji upadek drona w Miętkie-Kolonia",
+    "description": "Polski premier przypisał Rosji upadek drona 26 grudnia. Prokuratorzy zgłosili uszkodzenia okien w trzech gospodarstwach; bez rannych.",
     "summary": [
-      "Polska potwierdziła upadek drona 26 grudnia. Prokuratura informuje o uszkodzeniach okien w trzech gospodarstwach i śladach wybuchu; brak rannych."
+      "Polski premier przypisał Rosji upadek drona 26 grudnia. Prokuratorzy zgłosili uszkodzenia okien w trzech gospodarstwach; bez rannych."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcza otrzymała kolejny RO-Alert 26 grudnia",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Zakłócenia na lotnisku w Wilnie z powodu balonów transgranicznych",
-    "description": "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego.",
-    "summary": [
-      "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Zakłócenia na lotnisku w Wilnie z powodu podejrzanych balonów",
     "description": "Lotnisko w Wilnie ograniczyło loty z powodu podejrzewanych balonów przemytniczych. Poszczególne przekroczenia granicy i udział wojskowy nie są potwierdzone.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Zakłócenia na lotnisku w Wilnie z powodu balonów transgranicznych",
+    "description": "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego.",
+    "summary": [
+      "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Zakłócenia na lotnisku w Wilnie z powodu balonów transgranicznych",
     "description": "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego.",
@@ -3371,5 +3371,125 @@
       "Litwa potwierdziła transgraniczną aktywność balonów, która zakłóciła pracę lotniska w Wilnie. Nie ustalono indywidualnych operatorów ani celu wojskowego."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Wydano publiczne ostrzeżenie o zagrożeniu z powietrza; jego odrębna przyczyna i ewentualny wlot w rumuńską przestrzeń powietrzną pozostają niepotwierdzone.",
+    "summary": [
+      "Wydano publiczne ostrzeżenie o zagrożeniu z powietrza; jego odrębna przyczyna i ewentualny wlot w rumuńską przestrzeń powietrzną pozostają niepotwierdzone."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego.",
+    "summary": [
+      "Po niezidentyfikowanym kontakcie radarowym wydano publiczne ostrzeżenie o zagrożeniu z powietrza. Nie potwierdzono wlotu do Rumunii ani typu statku powietrznego."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Morze Egejskie · Załogowe statki powietrzne · 2026-12-28",
+    "description": "Greckie doniesienia przypisują 4 zgłoszone naruszenia krajowej przestrzeni powietrznej 2 tureckim załogowym statkom powietrznym, przy 3 odrębnych naruszeniach FIR. UAV dotyczyły wyłącznie FIR.",
+    "summary": [
+      "Greckie doniesienia przypisują 4 zgłoszone naruszenia krajowej przestrzeni powietrznej 2 tureckim załogowym statkom powietrznym, przy 3 odrębnych naruszeniach FIR. UAV dotyczyły wyłącznie FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Morze Egejskie · Aktywność UAV · 2026-12-29",
+    "description": "Według greckich doniesień: 5 tureckich UAV, 3 zgłoszonych naruszeń krajowej przestrzeni powietrznej i 8 odrębnych naruszeń FIR Ateny.",
+    "summary": [
+      "Według greckich doniesień: 5 tureckich UAV, 3 zgłoszonych naruszeń krajowej przestrzeni powietrznej i 8 odrębnych naruszeń FIR Ateny."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Morze Egejskie · Aktywność UAV · 2026-12-30",
+    "description": "Według greckich doniesień: 9 tureckich UAV, 12 zgłoszonych naruszeń krajowej przestrzeni powietrznej i 14 odrębnych naruszeń FIR Ateny.",
+    "summary": [
+      "Według greckich doniesień: 9 tureckich UAV, 12 zgłoszonych naruszeń krajowej przestrzeni powietrznej i 14 odrębnych naruszeń FIR Ateny."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Odzyskiwanie szczątków dronów",
+    "description": "Doniesiono o wielokrotnym zbieraniu szczątków dronów na wybrzeżu wschodniej Estonii. Prawdopodobne pochodzenie ukraińskie; dokładne daty i liczba nieznane.",
+    "summary": [
+      "Doniesiono o wielokrotnym zbieraniu szczątków dronów na wybrzeżu wschodniej Estonii. Prawdopodobne pochodzenie ukraińskie; dokładne daty i liczba nieznane."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Możliwa obserwacja drona",
+    "description": "MApN potwierdziło istnienie nagrania możliwego drona w pobliżu Agighiol. Nie potwierdzono uderzenia w ziemię ani wlotu z zagranicy.",
+    "summary": [
+      "MApN potwierdziło istnienie nagrania możliwego drona w pobliżu Agighiol. Nie potwierdzono uderzenia w ziemię ani wlotu z zagranicy."
+    ],
+    "basis": "9332346578a56569"
   }
 }

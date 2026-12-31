@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "La Russia riconosce l’incursione del missile in Finlandia",
-    "description": "La Russia ha riconosciuto che il missile da crociera abbattuto il 23 dicembre era russo e ha invocato un guasto. L’indagine finlandese continua.",
+    "headline": "Finlandia e Russia concordano sull'ingresso illegale del missile",
+    "description": "Le autorità di frontiera finlandesi e russe hanno concordato che il missile ha attraversato illegalmente il confine. La Russia si è scusata e ha citato un guasto; l'indagine finlandese continua.",
     "summary": [
-      "La Russia ha riconosciuto che il missile da crociera abbattuto il 23 dicembre era russo e ha invocato un guasto. L’indagine finlandese continua."
+      "Le autorità di frontiera finlandesi e russe hanno concordato che il missile ha attraversato illegalmente il confine. La Russia si è scusata e ha citato un guasto; l'indagine finlandese continua."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea riceve un RO-Alert dopo il rilevamento di un bersaglio aereo non identificato",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "La caduta di un drone danneggia le finestre di tre aziende agricole polacche",
-    "description": "La Polonia ha confermato la caduta di un drone il 26 dicembre. La procura riferisce danni alle finestre di tre aziende agricole e indizi di un'esplosione; nessun ferito.",
+    "headline": "La Polonia attribuisce alla Russia la caduta del drone a Miętkie-Kolonia",
+    "description": "Il premier polacco ha attribuito alla Russia la caduta del drone del 26 dicembre. I procuratori hanno segnalato finestre danneggiate in tre aziende agricole; nessun ferito.",
     "summary": [
-      "La Polonia ha confermato la caduta di un drone il 26 dicembre. La procura riferisce danni alle finestre di tre aziende agricole e indizi di un'esplosione; nessun ferito."
+      "Il premier polacco ha attribuito alla Russia la caduta del drone del 26 dicembre. I procuratori hanno segnalato finestre danneggiate in tre aziende agricole; nessun ferito."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Un altro RO-Alert a Tulcea il 26 dicembre",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Disagi all’aeroporto di Vilnius per palloni transfrontalieri",
-    "description": "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati.",
-    "summary": [
-      "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Disagi all’aeroporto di Vilnius per presunti palloni",
     "description": "L’aeroporto di Vilnius ha limitato i voli per presunti palloni di contrabbando. I singoli attraversamenti del confine e il coinvolgimento militare restano non confermati.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Disagi all’aeroporto di Vilnius per palloni transfrontalieri",
+    "description": "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati.",
+    "summary": [
+      "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Disagi all’aeroporto di Vilnius per palloni transfrontalieri",
     "description": "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati.",
@@ -3371,5 +3371,125 @@
       "La Lituania ha confermato l’attività transfrontaliera di palloni che ha perturbato l’aeroporto di Vilnius. Singoli operatori e finalità militare non sono accertati."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "È stato emesso un allarme aereo pubblico; la causa specifica e un eventuale ingresso nello spazio aereo romeno restano non confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico; la causa specifica e un eventuale ingresso nello spazio aereo romeno restano non confermati."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati.",
+    "summary": [
+      "È stato emesso un allarme aereo pubblico dopo un contatto radar non identificato. Né l'ingresso in Romania né il tipo di velivolo sono stati confermati."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Mar Egeo · Aerei con equipaggio · 2026-12-28",
+    "description": "I rapporti greci attribuiscono 4 presunte violazioni dello spazio aereo nazionale a 2 aerei turchi con equipaggio, con 3 infrazioni FIR separate. Gli UAV riguardavano solo il FIR.",
+    "summary": [
+      "I rapporti greci attribuiscono 4 presunte violazioni dello spazio aereo nazionale a 2 aerei turchi con equipaggio, con 3 infrazioni FIR separate. Gli UAV riguardavano solo il FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Mar Egeo · Attività UAV · 2026-12-29",
+    "description": "Secondo i rapporti greci: 5 UAV turchi, 3 presunte violazioni dello spazio aereo nazionale e 8 infrazioni separate nel FIR di Atene.",
+    "summary": [
+      "Secondo i rapporti greci: 5 UAV turchi, 3 presunte violazioni dello spazio aereo nazionale e 8 infrazioni separate nel FIR di Atene."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Mar Egeo · Attività UAV · 2026-12-30",
+    "description": "Secondo i rapporti greci: 9 UAV turchi, 12 presunte violazioni dello spazio aereo nazionale e 14 infrazioni separate nel FIR di Atene.",
+    "summary": [
+      "Secondo i rapporti greci: 9 UAV turchi, 12 presunte violazioni dello spazio aereo nazionale e 14 infrazioni separate nel FIR di Atene."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Recuperi di detriti di droni",
+    "description": "Sono stati segnalati ripetuti recuperi di detriti di droni sulla costa dell'Estonia orientale. Probabile origine ucraina; date esatte e numero ignoti.",
+    "summary": [
+      "Sono stati segnalati ripetuti recuperi di detriti di droni sulla costa dell'Estonia orientale. Probabile origine ucraina; date esatte e numero ignoti."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Possibile avvistamento di drone",
+    "description": "Il MApN ha riconosciuto l'esistenza di immagini di un possibile drone vicino ad Agighiol. Nessun impatto al suolo o ingresso dall'estero confermato.",
+    "summary": [
+      "Il MApN ha riconosciuto l'esistenza di immagini di un possibile drone vicino ad Agighiol. Nessun impatto al suolo o ingresso dall'estero confermato."
+    ],
+    "basis": "9332346578a56569"
   }
 }

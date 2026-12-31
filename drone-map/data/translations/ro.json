@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Rusia recunoaște incursiunea rachetei în Finlanda",
-    "description": "Rusia a recunoscut că racheta de croazieră doborâtă la 23 decembrie îi aparținea și a invocat o defecțiune. Ancheta Finlandei continuă.",
+    "headline": "Finlanda și Rusia sunt de acord că intrarea rachetei a fost ilegală",
+    "description": "Oficialii de frontieră finlandezi și ruși au convenit că racheta a traversat ilegal frontiera. Rusia și-a cerut scuze și a invocat o defecțiune; ancheta finlandeză continuă.",
     "summary": [
-      "Rusia a recunoscut că racheta de croazieră doborâtă la 23 decembrie îi aparținea și a invocat o defecțiune. Ancheta Finlandei continuă."
+      "Oficialii de frontieră finlandezi și ruși au convenit că racheta a traversat ilegal frontiera. Rusia și-a cerut scuze și a invocat o defecțiune; ancheta finlandeză continuă."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulcea a primit un mesaj RO-Alert după detectarea unei ținte aeriene neidentificate",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Prăbușirea unei drone sparge geamuri la trei ferme poloneze",
-    "description": "Polonia a confirmat prăbușirea unei drone pe 26 decembrie. Procurorii raportează geamuri avariate la trei ferme și indicii ale unei explozii; fără răniți.",
+    "headline": "Polonia atribuie Rusiei prăbușirea dronei din Miętkie-Kolonia",
+    "description": "Premierul polonez a atribuit Rusiei prăbușirea dronei din 26 decembrie. Procurorii au raportat avarii la ferestrele a trei ferme; fără răniți.",
     "summary": [
-      "Polonia a confirmat prăbușirea unei drone pe 26 decembrie. Procurorii raportează geamuri avariate la trei ferme și indicii ale unei explozii; fără răniți."
+      "Premierul polonez a atribuit Rusiei prăbușirea dronei din 26 decembrie. Procurorii au raportat avarii la ferestrele a trei ferme; fără răniți."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea primește încă un RO-Alert pe 26 decembrie",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Aeroportul Vilnius afectat de baloane transfrontaliere",
-    "description": "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți.",
-    "summary": [
-      "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Aeroportul Vilnius afectat de baloane suspectate",
     "description": "Aeroportul Vilnius a restricționat zborurile din cauza unor posibile baloane de contrabandă. Intrările transfrontaliere individuale și implicarea militară rămân neconfirmate.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Aeroportul Vilnius afectat de baloane transfrontaliere",
+    "description": "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți.",
+    "summary": [
+      "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Aeroportul Vilnius afectat de baloane transfrontaliere",
     "description": "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți.",
@@ -3371,5 +3371,125 @@
       "Lituania a confirmat activitatea transfrontalieră a baloanelor care a perturbat aeroportul Vilnius. Operatorii individuali și scopul militar nu sunt stabiliți."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian; declanșatorul distinct și orice intrare în spațiul aerian românesc rămân neconfirmate.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian; declanșatorul distinct și orice intrare în spațiul aerian românesc rămân neconfirmate."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei.",
+    "summary": [
+      "A fost emisă o avertizare publică de pericol aerian după un contact radar neidentificat. Nu s-au confirmat intrarea în România sau tipul aeronavei."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Marea Egee · Aeronave cu echipaj · 2026-12-28",
+    "description": "Relatările elene atribuie 4 încălcări raportate ale spațiului aerian național la 2 aeronave turcești cu echipaj, cu 3 abateri FIR distincte. UAV-urile au vizat doar FIR.",
+    "summary": [
+      "Relatările elene atribuie 4 încălcări raportate ale spațiului aerian național la 2 aeronave turcești cu echipaj, cu 3 abateri FIR distincte. UAV-urile au vizat doar FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Marea Egee · Activitate UAV · 2026-12-29",
+    "description": "Conform relatărilor elene: 5 UAV-uri turcești, 3 încălcări raportate ale spațiului aerian național și 8 abateri distincte în FIR Atena.",
+    "summary": [
+      "Conform relatărilor elene: 5 UAV-uri turcești, 3 încălcări raportate ale spațiului aerian național și 8 abateri distincte în FIR Atena."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Marea Egee · Activitate UAV · 2026-12-30",
+    "description": "Conform relatărilor elene: 9 UAV-uri turcești, 12 încălcări raportate ale spațiului aerian național și 14 abateri distincte în FIR Atena.",
+    "summary": [
+      "Conform relatărilor elene: 9 UAV-uri turcești, 12 încălcări raportate ale spațiului aerian național și 14 abateri distincte în FIR Atena."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Recuperări de resturi de drone",
+    "description": "Au fost raportate recuperări repetate de resturi de drone pe litoralul estic al Estoniei. Origine probabil ucraineană; datele exacte și numărul necunoscute.",
+    "summary": [
+      "Au fost raportate recuperări repetate de resturi de drone pe litoralul estic al Estoniei. Origine probabil ucraineană; datele exacte și numărul necunoscute."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Posibilă observare a unei drone",
+    "description": "MApN a confirmat existența imaginilor cu o posibilă dronă lângă Agighiol. Nu s-au confirmat impactul cu solul sau intrarea din străinătate.",
+    "summary": [
+      "MApN a confirmat existența imaginilor cu o posibilă dronă lângă Agighiol. Nu s-au confirmat impactul cu solul sau intrarea din străinătate."
+    ],
+    "basis": "9332346578a56569"
   }
 }

@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Admhaíonn an Rúis sárú diúracáin ar aerspás na Fionlainne",
-    "description": "D'admhaigh an Rúis gur diúracán cúrsála Rúiseach a leagadh anuas an 23 Nollaig agus mhaígh sí go raibh locht ann. Tá imscrúdú na Fionlainne ar siúl.",
+    "headline": "Aontaíonn an Fhionlainn agus an Rúis gur tháinig an diúracán isteach go neamhdhleathach",
+    "description": "D'aontaigh oifigigh teorann na Fionlainne agus na Rúise gur thrasnaigh an diúracán an teorainn go neamhdhleathach. Ghabh an Rúis leithscéal agus luaigh locht; leanann fiosrúchán na Fionlainne ar aghaidh.",
     "summary": [
-      "D'admhaigh an Rúis gur diúracán cúrsála Rúiseach a leagadh anuas an 23 Nollaig agus mhaígh sí go raibh locht ann. Tá imscrúdú na Fionlainne ar siúl."
+      "D'aontaigh oifigigh teorann na Fionlainne agus na Rúise gur thrasnaigh an diúracán an teorainn go neamhdhleathach. Ghabh an Rúis leithscéal agus luaigh locht; leanann fiosrúchán na Fionlainne ar aghaidh."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Faigheann Tulcea foláireamh RO-Alert tar éis sprioc aeir neamhaitheanta a bhrath",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Déanann titim dróin damáiste d’fhuinneoga ar thrí fheirm Pholannacha",
-    "description": "Dheimhnigh an Pholainn gur thit drón an 26 Nollaig. Tuairiscíonn ionchúisitheoirí damáiste d’fhuinneoga ar thrí fheirm agus fianaise ar phléascadh; níor gortaíodh aon duine.",
+    "headline": "Cuireann an Pholainn titim dróin i Miętkie-Kolonia i leith na Rúise",
+    "description": "Chuir príomh-aire na Polainne titim an dróin an 26 Nollaig i leith na Rúise. Thuairiscigh ionchúisitheoirí damáiste d'fhuinneoga ar thrí fheirm; gan ghortú.",
     "summary": [
-      "Dheimhnigh an Pholainn gur thit drón an 26 Nollaig. Tuairiscíonn ionchúisitheoirí damáiste d’fhuinneoga ar thrí fheirm agus fianaise ar phléascadh; níor gortaíodh aon duine."
+      "Chuir príomh-aire na Polainne titim an dróin an 26 Nollaig i leith na Rúise. Thuairiscigh ionchúisitheoirí damáiste d'fhuinneoga ar thrí fheirm; gan ghortú."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Faigheann Tulcea rabhadh RO-Alert eile an 26 Nollaig",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Cur isteach ar aerfort Vilnius de bharr balún trasteorann",
-    "description": "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata.",
-    "summary": [
-      "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Cur isteach ar aerfort Vilnius de bharr balún amhrasta",
     "description": "Chuir aerfort Vilnius srian ar eitiltí de bharr balúin smuigléireachta amhrasta. Níl trasnuithe aonair teorann ná baint mhíleata deimhnithe.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Cur isteach ar aerfort Vilnius de bharr balún trasteorann",
+    "description": "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata.",
+    "summary": [
+      "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Cur isteach ar aerfort Vilnius de bharr balún trasteorann",
     "description": "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata.",
@@ -3371,5 +3371,125 @@
       "Dheimhnigh an Liotuáin gníomhaíocht balún trasteorann a chuir isteach ar aerfort Vilnius. Níor sainaithníodh oibreoirí aonair ná cuspóir míleata."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Eisíodh foláireamh poiblí aeir; níl an chúis ar leith ná aon dul isteach in aerspás na Rómáine deimhnithe.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir; níl an chúis ar leith ná aon dul isteach in aerspás na Rómáine deimhnithe."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh.",
+    "summary": [
+      "Eisíodh foláireamh poiblí aeir tar éis teagmháil radair neamhaitheanta. Níor deimhníodh dul isteach sa Rómáin ná cineál an aerárthaigh."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "An Mhuir Aeigéach · Aerárthaí le criú · 2026-12-28",
+    "description": "Cuireann tuairiscí na Gréige 4 shárú líomhnaithe ar aerspás náisiúnta i leith 2 aerárthach Tuircis le criú, le 3 shárú FIR ar leith. Níor bhain na UAVanna ach leis an FIR.",
+    "summary": [
+      "Cuireann tuairiscí na Gréige 4 shárú líomhnaithe ar aerspás náisiúnta i leith 2 aerárthach Tuircis le criú, le 3 shárú FIR ar leith. Níor bhain na UAVanna ach leis an FIR."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "An Mhuir Aeigéach · Gníomhaíocht UAV · 2026-12-29",
+    "description": "De réir tuairiscí na Gréige: 5 UAV Tuircis, 3 sárú líomhnaithe ar an aerspás náisiúnta agus 8 sárú ar leith ar FIR na hAithne.",
+    "summary": [
+      "De réir tuairiscí na Gréige: 5 UAV Tuircis, 3 sárú líomhnaithe ar an aerspás náisiúnta agus 8 sárú ar leith ar FIR na hAithne."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "An Mhuir Aeigéach · Gníomhaíocht UAV · 2026-12-30",
+    "description": "De réir tuairiscí na Gréige: 9 UAV Tuircis, 12 sárú líomhnaithe ar an aerspás náisiúnta agus 14 sárú ar leith ar FIR na hAithne.",
+    "summary": [
+      "De réir tuairiscí na Gréige: 9 UAV Tuircis, 12 sárú líomhnaithe ar an aerspás náisiúnta agus 14 sárú ar leith ar FIR na hAithne."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Bailiú smionagair drón",
+    "description": "Tuairiscíodh bailiú arís agus arís eile smionagair drón ar chósta oirthear na hEastóine. Bunús Úcránach dóchúil; dátaí beachta agus líon anaithnid.",
+    "summary": [
+      "Tuairiscíodh bailiú arís agus arís eile smionagair drón ar chósta oirthear na hEastóine. Bunús Úcránach dóchúil; dátaí beachta agus líon anaithnid."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Drón féideartha feicthe",
+    "description": "D'admhaigh MApN go raibh físeán de dhrón féideartha gar do Agighiol ann. Níor deimhníodh bualadh talún ná teacht isteach ón gcoigríoch.",
+    "summary": [
+      "D'admhaigh MApN go raibh físeán de dhrón féideartha gar do Agighiol ann. Níor deimhníodh bualadh talún ná teacht isteach ón gcoigríoch."
+    ],
+    "basis": "9332346578a56569"
   }
 }

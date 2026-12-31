@@ -3032,12 +3032,12 @@
     "basis": "b30194209d9802a0"
   },
   "N277": {
-    "headline": "Venäjä myöntää ohjuksen ilmatilaloukkauksen Suomessa",
-    "description": "Venäjä myönsi 23. joulukuuta alas ammutun risteilyohjuksen venäläiseksi ja vetosi tekniseen vikaan. Suomen tutkinta jatkuu.",
+    "headline": "Suomi ja Venäjä yhtä mieltä ohjuksen laittomasta rajanylityksestä",
+    "description": "Suomen ja Venäjän rajaviranomaiset totesivat yhdessä ohjuksen ylittäneen rajan laittomasti. Venäjä pyysi anteeksi ja vetosi vikaan; Suomen tutkinta jatkuu.",
     "summary": [
-      "Venäjä myönsi 23. joulukuuta alas ammutun risteilyohjuksen venäläiseksi ja vetosi tekniseen vikaan. Suomen tutkinta jatkuu."
+      "Suomen ja Venäjän rajaviranomaiset totesivat yhdessä ohjuksen ylittäneen rajan laittomasti. Venäjä pyysi anteeksi ja vetosi vikaan; Suomen tutkinta jatkuu."
     ],
-    "basis": "dc63af4faa714c10"
+    "basis": "e3ab0dbf3e749eb9"
   },
   "N278": {
     "headline": "Tulceassa RO-Alert tunnistamattoman ilmamaalin havaitsemisen jälkeen",
@@ -3101,12 +3101,12 @@
     "basis": "46a0bc642e792218"
   },
   "N285": {
-    "headline": "Droonin putoaminen vaurioitti kolmen puolalaisen maatilan ikkunoita",
-    "description": "Puola vahvisti droonin putoamisen 26. joulukuuta. Syyttäjät kertovat kolmen maatilan ikkunavaurioista ja räjähdykseen viittaavista todisteista; henkilövahinkoja ei ollut.",
+    "headline": "Puola katsoo Venäjän olevan Miętkie-Kolonian drooniturman takana",
+    "description": "Puolan pääministeri katsoi 26. joulukuuta tapahtuneen drooniturman olevan Venäjän vastuulla. Syyttäjät raportoivat ikkunavaurioista kolmella maatilalla; ei loukkaantuneita.",
     "summary": [
-      "Puola vahvisti droonin putoamisen 26. joulukuuta. Syyttäjät kertovat kolmen maatilan ikkunavaurioista ja räjähdykseen viittaavista todisteista; henkilövahinkoja ei ollut."
+      "Puolan pääministeri katsoi 26. joulukuuta tapahtuneen drooniturman olevan Venäjän vastuulla. Syyttäjät raportoivat ikkunavaurioista kolmella maatilalla; ei loukkaantuneita."
     ],
-    "basis": "a75dfb9bffb540fc"
+    "basis": "f0861fd95557973b"
   },
   "N286": {
     "headline": "Tulcea sai jälleen RO-Alert-varoituksen 26. joulukuuta",
@@ -3324,14 +3324,6 @@
     ],
     "basis": "524a53a33ee22411"
   },
-  "N316": {
-    "headline": "Vilnan lentoaseman häiriö rajat ylittäneiden ilmapallojen vuoksi",
-    "description": "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu.",
-    "summary": [
-      "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu."
-    ],
-    "basis": "f679f667a7977c1c"
-  },
   "N313": {
     "headline": "Vilnan lentoaseman häiriö epäiltyjen ilmapallojen vuoksi",
     "description": "Vilnan lentoasema rajoitti lentoja epäiltyjen salakuljetuspallojen vuoksi. Yksittäiset rajanylitykset ja sotilaallinen osallisuus ovat vahvistamatta.",
@@ -3356,6 +3348,14 @@
     ],
     "basis": "524a53a33ee22411"
   },
+  "N316": {
+    "headline": "Vilnan lentoaseman häiriö rajat ylittäneiden ilmapallojen vuoksi",
+    "description": "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu.",
+    "summary": [
+      "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu."
+    ],
+    "basis": "f679f667a7977c1c"
+  },
   "N317": {
     "headline": "Vilnan lentoaseman häiriö rajat ylittäneiden ilmapallojen vuoksi",
     "description": "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu.",
@@ -3371,5 +3371,125 @@
       "Liettua vahvisti rajat ylittävän ilmapallotoiminnan häirinneen Vilnan lentoasemaa. Yksittäisiä toimijoita ja sotilaallista tarkoitusta ei ole osoitettu."
     ],
     "basis": "f679f667a7977c1c"
+  },
+  "N319": {
+    "headline": "Galați · RO-Alert 07:07 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "9c6c507f07b7474e"
+  },
+  "N320": {
+    "headline": "Tulcea–Galați · RO-Alert 09:34 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "42063a0cd32918a2"
+  },
+  "N321": {
+    "headline": "Tulcea · RO-Alert 16:29 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "e6be488a5f3035b8"
+  },
+  "N322": {
+    "headline": "Tulcea · RO-Alert 10:58 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "f41cb6037374340f"
+  },
+  "N323": {
+    "headline": "Botoșani · RO-Alert 11:09 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "8468cd5e02c04c96"
+  },
+  "N324": {
+    "headline": "Galați · RO-Alert 11:09 EET",
+    "description": "Julkinen ilmavaaravaroitus annettiin; sen erillinen aiheuttaja ja mahdollinen tunkeutuminen Romanian ilmatilaan ovat vahvistamatta.",
+    "summary": [
+      "Julkinen ilmavaaravaroitus annettiin; sen erillinen aiheuttaja ja mahdollinen tunkeutuminen Romanian ilmatilaan ovat vahvistamatta."
+    ],
+    "basis": "0ea7b0a7ed422276"
+  },
+  "N325": {
+    "headline": "Tulcea · RO-Alert 13:31 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "d721379ddc144587"
+  },
+  "N326": {
+    "headline": "Tulcea · RO-Alert 15:39 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "747240193680b458"
+  },
+  "N327": {
+    "headline": "Tulcea · RO-Alert 17:39 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "8b0e130c28c28224"
+  },
+  "N328": {
+    "headline": "Tulcea · RO-Alert 21:31 EET",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "summary": [
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+    ],
+    "basis": "79d9fe1e84eb3b9e"
+  },
+  "N329": {
+    "headline": "Egeanmeri · Miehitetyt ilma-alukset · 2026-12-28",
+    "description": "Kreikkalaisraportit liittävät 4 ilmoitettua kansallisen ilmatilan loukkausta 2 turkkilaiseen miehitettyyn ilma-alukseen sekä 3 erillistä FIR-rikkomusta. UAV:t koskivat vain FIR:iä.",
+    "summary": [
+      "Kreikkalaisraportit liittävät 4 ilmoitettua kansallisen ilmatilan loukkausta 2 turkkilaiseen miehitettyyn ilma-alukseen sekä 3 erillistä FIR-rikkomusta. UAV:t koskivat vain FIR:iä."
+    ],
+    "basis": "650319ca1785d7bb"
+  },
+  "N330": {
+    "headline": "Egeanmeri · UAV-toiminta · 2026-12-29",
+    "description": "Kreikkalaisraporttien mukaan 5 turkkilaista UAV:ta, 3 ilmoitettua kansallisen ilmatilan loukkausta ja 8 erillistä Ateenan FIR-rikkomusta.",
+    "summary": [
+      "Kreikkalaisraporttien mukaan 5 turkkilaista UAV:ta, 3 ilmoitettua kansallisen ilmatilan loukkausta ja 8 erillistä Ateenan FIR-rikkomusta."
+    ],
+    "basis": "e79a8335dcc060bc"
+  },
+  "N331": {
+    "headline": "Egeanmeri · UAV-toiminta · 2026-12-30",
+    "description": "Kreikkalaisraporttien mukaan 9 turkkilaista UAV:ta, 12 ilmoitettua kansallisen ilmatilan loukkausta ja 14 erillistä Ateenan FIR-rikkomusta.",
+    "summary": [
+      "Kreikkalaisraporttien mukaan 9 turkkilaista UAV:ta, 12 ilmoitettua kansallisen ilmatilan loukkausta ja 14 erillistä Ateenan FIR-rikkomusta."
+    ],
+    "basis": "2dd27dbba540b40e"
+  },
+  "N332": {
+    "headline": "Saka–Vaivina · Droonin osien talteenotto",
+    "description": "Itä-Viron rannikolla raportoitiin toistuvista droonin osien talteenotoista. Todennäköisesti ukrainalaista alkuperää; tarkat päivät ja määrä tuntemattomia.",
+    "summary": [
+      "Itä-Viron rannikolla raportoitiin toistuvista droonin osien talteenotoista. Todennäköisesti ukrainalaista alkuperää; tarkat päivät ja määrä tuntemattomia."
+    ],
+    "basis": "975ce2ec94b90ac2"
+  },
+  "N333": {
+    "headline": "Agighiol · Mahdollinen droonihavainto",
+    "description": "MApN vahvisti, että Agighiolin lähellä kuvatusta mahdollisesta droonista on tallenne. Maahantörmäystä tai ulkomailta tunkeutumista ei vahvistettu.",
+    "summary": [
+      "MApN vahvisti, että Agighiolin lähellä kuvatusta mahdollisesta droonista on tallenne. Maahantörmäystä tai ulkomailta tunkeutumista ei vahvistettu."
+    ],
+    "basis": "9332346578a56569"
   }
 }
