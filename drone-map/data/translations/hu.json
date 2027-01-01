@@ -3491,5 +3491,37 @@
       "A MApN elismerte, hogy Agighiol közelében egy lehetséges drónról felvétel készült. Földbecsapódást vagy külföldről való belépést nem erősítettek meg."
     ],
     "basis": "9332346578a56569"
+  },
+  "N334": {
+    "headline": "Égei-tenger · UAV-tevékenység · 2026-12-31",
+    "description": "Görög jelentések szerint: 8 török UAV, 6 jelentett nemzeti légtérsértés és 13 különálló athéni FIR-szabálysértés.",
+    "summary": [
+      "Görög jelentések szerint: 8 török UAV, 6 jelentett nemzeti légtérsértés és 13 különálló athéni FIR-szabálysértés."
+    ],
+    "basis": "3b84e9a1e958aeef"
+  },
+  "N335": {
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "Regionális légiveszély-riasztást adtak ki; a lublini repülőtér átmenetileg felfüggesztette a járatokat. Külföldről történő belépést nem állapítottak meg.",
+    "summary": [
+      "Regionális légiveszély-riasztást adtak ki; a lublini repülőtér átmenetileg felfüggesztette a járatokat. Külföldről történő belépést nem állapítottak meg."
+    ],
+    "basis": "2d3b439a139843ec"
+  },
+  "N336": {
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "Lengyelország az előző feloldása után újabb regionális figyelmeztetést adott ki. Feloldották; külföldi belépést vagy újabb járatfelfüggesztést nem állapítottak meg.",
+    "summary": [
+      "Lengyelország az előző feloldása után újabb regionális figyelmeztetést adott ki. Feloldották; külföldi belépést vagy újabb járatfelfüggesztést nem állapítottak meg."
+    ],
+    "basis": "de698fe093101405"
+  },
+  "N337": {
+    "headline": "Kalvi–Turbuneeme · Drónroncsok begyűjtése",
+    "description": "Észak-Észtország partjain ismételt drónroncs-begyűjtésekről számoltak be. Valószínű ukrán eredet; a pontos dátumok és darabszám ismeretlenek.",
+    "summary": [
+      "Észak-Észtország partjain ismételt drónroncs-begyűjtésekről számoltak be. Valószínű ukrán eredet; a pontos dátumok és darabszám ismeretlenek."
+    ],
+    "basis": "e8f57979ccf23261"
   }
 }

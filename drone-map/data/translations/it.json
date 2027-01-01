@@ -3491,5 +3491,37 @@
       "Il MApN ha riconosciuto l'esistenza di immagini di un possibile drone vicino ad Agighiol. Nessun impatto al suolo o ingresso dall'estero confermato."
     ],
     "basis": "9332346578a56569"
+  },
+  "N334": {
+    "headline": "Mar Egeo · Attività UAV · 2026-12-31",
+    "description": "Secondo i rapporti greci: 8 UAV turchi, 6 presunte violazioni dello spazio aereo nazionale e 13 infrazioni separate nel FIR di Atene.",
+    "summary": [
+      "Secondo i rapporti greci: 8 UAV turchi, 6 presunte violazioni dello spazio aereo nazionale e 13 infrazioni separate nel FIR di Atene."
+    ],
+    "basis": "3b84e9a1e958aeef"
+  },
+  "N335": {
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "È stata emessa un'allerta aerea regionale; l'aeroporto di Lublin ha sospeso temporaneamente i voli. Non è stato accertato alcun ingresso dall'estero.",
+    "summary": [
+      "È stata emessa un'allerta aerea regionale; l'aeroporto di Lublin ha sospeso temporaneamente i voli. Non è stato accertato alcun ingresso dall'estero."
+    ],
+    "basis": "2d3b439a139843ec"
+  },
+  "N336": {
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "La Polonia ha emesso una nuova allerta regionale dopo la cessazione della precedente. È stata revocata; non sono stati accertati ingressi stranieri o ulteriori sospensioni dei voli.",
+    "summary": [
+      "La Polonia ha emesso una nuova allerta regionale dopo la cessazione della precedente. È stata revocata; non sono stati accertati ingressi stranieri o ulteriori sospensioni dei voli."
+    ],
+    "basis": "de698fe093101405"
+  },
+  "N337": {
+    "headline": "Kalvi–Turbuneeme · Recuperi di detriti di droni",
+    "description": "Sono stati segnalati ripetuti recuperi di detriti di droni sulla costa dell'Estonia settentrionale. Probabile origine ucraina; date esatte e numero ignoti.",
+    "summary": [
+      "Sono stati segnalati ripetuti recuperi di detriti di droni sulla costa dell'Estonia settentrionale. Probabile origine ucraina; date esatte e numero ignoti."
+    ],
+    "basis": "e8f57979ccf23261"
   }
 }

@@ -6955,5 +6955,117 @@
     "url": "https://ziarulamprenta.ro/stirile-zilei/circulatia-bacului-in-punctul-de-trecere-a-frontierei-isaccea-orlivka-suspendata-iata-motivul/615228/",
     "dateLabel": "2026-12-29",
     "audit": "Directly read attributed customs notice; official crossing suspension from 07:00 EET, operator report 06:00, no reopening established in these sources."
+  },
+  "U765": {
+    "id": "U765",
+    "publisher": "Veteranos",
+    "title": "31 December Aegean daily UAV activity",
+    "url": "https://veteranos.gr/i-tourkia-kleinei-to-2026-me-nees-prokliseis-sto-aigaio-8-uav-13-paravaseis-6-paraviaseis/",
+    "dateLabel": "2026-12-31",
+    "audit": "Full daily breakdown directly read; eight UAVs and eight aircraft total, 13 FIR infringements, six claimed national-airspace violations, no engagements. Primary HNDGS table unavailable."
+  },
+  "U766": {
+    "id": "U766",
+    "publisher": "Ta Nea",
+    "title": "2026 Greek military activity review and 31 December figures",
+    "url": "https://www.tanea.gr/2026/12/31/politics/ekriktiki-anodos-ton-tourkikon-prokliseon-sto-aigaio-to-2026-me-nees-aixmes-erntogan-ypodexetai-i-agkyra-to-2027/",
+    "dateLabel": "2026-12-31",
+    "audit": "Directly read dated daily figures, matching Veteranos; both may relay same military data. Annual mixed-aircraft figures are not added."
+  },
+  "U767": {
+    "id": "U767",
+    "publisher": "Government Security Centre (RCB)",
+    "title": "30 December air attack warning concerning western Ukraine",
+    "url": "https://www.gov.pl/web/rcb/alert-rcb---zmasowany-atak-z-powietrza-na-terenie-ukrainy-3012",
+    "dateLabel": "2026-12-30",
+    "audit": "Indexed official notice confirms both provinces; full page inaccessible on 1 January; direct dated press relays read."
+  },
+  "U768": {
+    "id": "U768",
+    "publisher": "Onet",
+    "title": "Polish military response and RCB alerts on 30 December",
+    "url": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-polskie-wojsko-reaguje-rozeslano-alerty-rcb/szwg809",
+    "dateLabel": "2026-12-30",
+    "audit": "Directly read, morning warning at 09:44 CET and cancellation 10:25; quoted defence command and PANSA pause of Lublin Airport."
+  },
+  "U769": {
+    "id": "U769",
+    "publisher": "Radio Lublin",
+    "title": "RCB warnings in Lubelskie and Podkarpackie cancelled",
+    "url": "https://radio.lublin.pl/2026/12/alert-rcb-dla-wojewodztwa-lubelskiego-i-podkarpackiego/",
+    "dateLabel": "2026-12-30",
+    "audit": "Directly read morning warning and all-clear; Lublin Airport resumption by 10:30; renewed warning reported 13:36 and all-clear by 13:53. Update times not necessarily exact SMS delivery."
+  },
+  "U770": {
+    "id": "U770",
+    "publisher": "ERR",
+    "title": "Debris from suspected Ukrainian drone found on Estonian beach",
+    "url": "https://news.err.ee/1609993798/debris-from-suspected-ukrainian-drone-found-on-estonian-beach",
+    "dateLabel": "2026-04-12",
+    "audit": "Directly reviewed during historical research; KAPO reports washed-ashore wing and further fragments, no local crash established."
+  },
+  "U771": {
+    "id": "U771",
+    "publisher": "ERR",
+    "title": "More Ukrainian drone debris found on Estonia’s northern coast",
+    "url": "https://news.err.ee/1610004358/more-ukrainian-drone-debris-found-on-estonia-s-northern-coast",
+    "dateLabel": "2026-04-23",
+    "audit": "Directly read named KAPO spokesperson: 11 locations previous week, multiple pieces at some; likely Ukrainian, washed ashore, associated aircraft did not enter Estonian airspace."
+  },
+  "U772": {
+    "id": "U772",
+    "publisher": "ERR / Vahur Lauri",
+    "title": "Suureliiva coastal recovery reporting",
+    "url": "https://www.err.ee/1610006095/galerii-suureliiva-rannas-on-masuudireostus",
+    "dateLabel": "2026-04-24",
+    "audit": "Directly read four local find occasions, rescue handover; exact dates and overlap with 11 sites unknown. Separate oil pollution."
+  },
+  "U773": {
+    "id": "U773",
+    "publisher": "ERR / Vahur Lauri",
+    "title": "Northern coast cleanup and Altja debris report",
+    "url": "https://www.err.ee/1610006653/pohjaranniku-masuudireostuse-koristamine-jatkub-uuel-nadalal",
+    "dateLabel": "2026-04-26",
+    "audit": "Directly read Environmental Board inspector report of two debris pieces at Altja to be notified to Rescue Board; actual collection not established."
+  },
+  "U774": {
+    "id": "U774",
+    "publisher": "ERR / Sergei Stepanov",
+    "title": "Drone fragments increasingly found on Ida-Viru coast",
+    "url": "https://rus.err.ee/1610236504/na-morskom-poberezhe-ida-virumaa-vse-chawe-nahodjat-oblomki-bespilotnikov",
+    "dateLabel": "2026-12-29",
+    "audit": "Direct original-language report: five bomb-squad callouts preceding week; examined fragments safe; some rescue boat use. Callouts not aircraft or separate crash counts."
+  },
+  "U775": {
+    "id": "U775",
+    "publisher": "Viața Liberă",
+    "title": "Galați receives another RO-Alert at midday",
+    "url": "https://www.viata-libera.ro/eveniment/266682-o-nou-mesaj-ro-alert,-primit-de-galateni-la-pranz",
+    "dateLabel": "2026-12-30",
+    "audit": "Direct local report of 12:16 EET warning; trigger and relationship to 11:09 message unresolved."
+  },
+  "U776": {
+    "id": "U776",
+    "publisher": "DCNews",
+    "title": "30 December air warning live updates",
+    "url": "https://www.dcnews.ro/alerte-aeriene-romania-ro-alert-emis-nordul-judetului_1105944.html",
+    "dateLabel": "2026-12-30",
+    "audit": "Direct article reports 12:16 EET Galați message; no separate trigger established."
+  },
+  "U777": {
+    "id": "U777",
+    "publisher": "Lublin112",
+    "title": "Renewed 30 December RCB warning",
+    "url": "https://www.lublin112.pl/kolejny-alert-rcb-na-lubelszczyznie-rosja-ponownie-atakuje-ukraine/",
+    "dateLabel": "2026-12-30",
+    "audit": "Direct local report: SMS receipt from 13:34 CET, all-clear reported by 13:52; no Polish entry reported."
+  },
+  "U778": {
+    "id": "U778",
+    "publisher": "Polskie Radio Rzeszów",
+    "title": "Second air warning for two provinces",
+    "url": "https://radio.rzeszow.pl/386785/rosyjskie-ataki-na-ukraine-alerty-dla-wojewodztw-podkarpackiego-i-lubelskiego/",
+    "dateLabel": "2026-12-30",
+    "audit": "Direct report confirms renewed warning about 13:30 after morning cancellation, all-clear reported by 13:56."
   }
 }

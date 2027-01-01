@@ -3491,5 +3491,37 @@
       "MApN kinnitas, et Agighioli lähedal filmiti võimalikku drooni. Maapinnale kukkumist ega välismaalt sisenemist ei kinnitatud."
     ],
     "basis": "9332346578a56569"
+  },
+  "N334": {
+    "headline": "Egeuse meri · UAV-de tegevus · 2026-12-31",
+    "description": "Kreeka teadete järgi: 8 Türgi UAV-d, 6 väidetavat riikliku õhuruumi rikkumist ja 13 eraldi Ateena FIR-i rikkumist.",
+    "summary": [
+      "Kreeka teadete järgi: 8 Türgi UAV-d, 6 väidetavat riikliku õhuruumi rikkumist ja 13 eraldi Ateena FIR-i rikkumist."
+    ],
+    "basis": "3b84e9a1e958aeef"
+  },
+  "N335": {
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "Anti piirkondlik õhuohu hoiatus; Lublini lennujaam peatas ajutiselt lennud. Välismaalt sisenemist ei tuvastatud.",
+    "summary": [
+      "Anti piirkondlik õhuohu hoiatus; Lublini lennujaam peatas ajutiselt lennud. Välismaalt sisenemist ei tuvastatud."
+    ],
+    "basis": "2d3b439a139843ec"
+  },
+  "N336": {
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "Poola andis pärast varasema hoiatuse lõpetamist uue piirkondliku hoiatuse. See lõpetati; välisriigist sisenemist ega uut lennuseisakut ei tuvastatud.",
+    "summary": [
+      "Poola andis pärast varasema hoiatuse lõpetamist uue piirkondliku hoiatuse. See lõpetati; välisriigist sisenemist ega uut lennuseisakut ei tuvastatud."
+    ],
+    "basis": "de698fe093101405"
+  },
+  "N337": {
+    "headline": "Kalvi–Turbuneeme · Droonirusude kogumine",
+    "description": "Põhja-Eesti rannikul teatati korduvast droonirusude kogumisest. Tõenäoline Ukraina päritolu; täpsed leiukuupäevad ja arv teadmata.",
+    "summary": [
+      "Põhja-Eesti rannikul teatati korduvast droonirusude kogumisest. Tõenäoline Ukraina päritolu; täpsed leiukuupäevad ja arv teadmata."
+    ],
+    "basis": "e8f57979ccf23261"
   }
 }

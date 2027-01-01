@@ -1410,6 +1410,52 @@ window.DRONE_DATA = {
       "page": "events/2026-04-11-ukrainian-uav-recovery-iitti-finland/"
     },
     {
+      "id": "N337",
+      "title": "Kalvi–Turbuneeme · northern coast drone debris",
+      "recordClass": "event",
+      "recordType": "coastal_aerial_drone_recovery",
+      "startDate": "2026-04-12",
+      "dateLabel": "12–19 April 2026 (approx.; later reporting 24–26 April)",
+      "dateBasis": "First named find 12 April, Turbuneeme 16 April, KAPO 23 April statement refers to preceding week; subsequent reports do not provide exact dates.",
+      "countries": "Estonia",
+      "location": "Northern Estonia coast, Kalvi and Turbuneeme; later reports near Vainupea and Altja",
+      "status": "Reported coastal drone-debris discoveries; presumed Ukrainian origin; no associated airspace entry according to KAPO",
+      "categories": "Coastal debris discovery and recovery",
+      "category": "recovery",
+      "stages": [
+        "recovery"
+      ],
+      "positions": [
+        {
+          "lat": 59.49,
+          "lng": 26.31,
+          "precision": "region",
+          "label": "Northern Estonia coast — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad coastal reference, not a specific find, flight route or impact location.",
+      "vehicle": "Drone debris; number of original aircraft and exact type unestablished.",
+      "attribution": "KAPO assessed likely Ukrainian origin; no conclusive individual attribution or intended target.",
+      "route": "Washed ashore; KAPO says associated aircraft did not enter Estonian airspace.",
+      "circumstances": "KAPO spokesperson reported 11 discovery sites in the preceding week as of 23 April, with several pieces at some sites. Kalvi and Turbuneeme were named. Later ERR reports four find occasions at Suureliiva and two pieces at Altja; overlap unknown.",
+      "payload": "Not established.",
+      "impact": "No harm or damage reported.",
+      "response": "Fragments from Suureliiva reportedly recovered and taken to specialists; Altja pieces were to be notified to Rescue Board, collection unconfirmed.",
+      "uncertainty": "No individual recovery chronology, count of original aircraft, or confirmed local crash. Overlap of sites, occasions and pieces unresolved.",
+      "deduplication": "One historical regional recovery cluster; do not sum 11 sites, four occasions and two pieces. Separate oil pollution and December N332.",
+      "provenance": "Original ERR reporting and KAPO attributed accounts directly reviewed 31 December and 1 January.",
+      "classificationNote": "Recovery-only cluster; no associated Estonian airspace entry reported by KAPO, not a confirmed attack.",
+      "sourceReferences": "[U770][U770]; [U771][U771]; [U772][U772]; [U773][U773]",
+      "sources": [
+        "U770",
+        "U771",
+        "U772",
+        "U773"
+      ],
+      "endDate": "2026-04-19",
+      "page": "events/2026-04-12-northern-coastal-drone-debris-estonia/"
+    },
+    {
       "id": "N167",
       "title": "Chilia Veche · overnight unidentified target entry",
       "recordClass": "candidate",
@@ -15625,17 +15671,18 @@ window.DRONE_DATA = {
       "vehicle": "Suspected aerial drone fragments; exact model and number of originating aircraft unidentified.",
       "attribution": "ERR reports probable Ukrainian origin; local reporting refers to Ukrainian lettering on some fragments. No final technical attribution or original target established.",
       "route": "Washed ashore; previous flight, fall location and drift unestablished.",
-      "circumstances": "ERR reports bomb-squad deployments almost daily in the preceding week to identify and recover debris from the coast between Saka and Vaivina.",
+      "circumstances": "ERR reports five bomb-squad callouts in the preceding week along the Saka–Vaivina coast; individual pieces and original aircraft count unknown.",
       "payload": "Unknown; no specific explosive finding established.",
       "impact": "No harm or damage reported.",
-      "response": "EOD specialists examined and retrieved debris; public warned not to handle suspicious objects.",
+      "response": "EOD specialists examined and retrieved debris, sometimes using rescue boats; examined fragments were safe. Public warned not to handle suspicious objects.",
       "uncertainty": "No individual recovery chronology, count, original crash date, verified airspace entry or common original aircraft established.",
       "deduplication": "One regional discovery cluster for the reported week; not separate rows per fragment or deployment. Earlier northern Estonia recoveries are distinct historical reporting; no verified same original aircraft.",
       "provenance": "ERR and named EOD specialist account directly read 31 December 2026.",
       "classificationNote": "Reported debris recovery cluster, not a verified incursion or attack; probable origin remains attributed.",
-      "sourceReferences": "[U754][U754]",
+      "sourceReferences": "[U754][U754]; [U774][U774]",
       "sources": [
-        "U754"
+        "U754",
+        "U774"
       ],
       "endDate": "2026-12-27",
       "page": "events/2026-12-21-saka-vaivina-coastal-drone-debris-estonia/"
@@ -16788,14 +16835,16 @@ window.DRONE_DATA = {
       "circumstances": "A separate warning was issued; no distinct trigger was disclosed.",
       "payload": "Not established.",
       "impact": "Public warning; no confirmed harm or damage.",
-      "response": "MApN reports RO-Alert at 11:09 EET. Affected-area alerts ended 12:51 EET; no separate Galați all-clear or trigger established.",
+      "response": "MApN reports RO-Alert at 11:09 EET. Affected-area alerts ended 12:51 EET; no separate Galați all-clear or trigger established. Local press separately reports a 12:16 EET Galați message; whether repeated or separately triggered is unresolved.",
       "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. Separate warnings do not establish distinct physical objects.",
       "deduplication": "One documented warning record; repeated messages and responses are not additional physical incidents.",
       "provenance": "Official statements and cited reporting reviewed 31 December 2026.",
       "classificationNote": "Confirmed warning message; no distinct radar trigger or physical entry verified. Do not count as a separately verified trigger.",
-      "sourceReferences": "[U751][U751]",
+      "sourceReferences": "[U751][U751]; [U775][U775]; [U776][U776]",
       "sources": [
-        "U751"
+        "U751",
+        "U775",
+        "U776"
       ],
       "page": "events/2026-12-30-galati-ro-alert-1109-romania/"
     },
@@ -17054,6 +17103,153 @@ window.DRONE_DATA = {
         "U753"
       ],
       "page": "events/2026-12-30-agighiol-possible-drone-sighting-romania/"
+    },
+    {
+      "id": "N335",
+      "title": "Lubelskie and Podkarpackie · morning warning",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Occurrence dated by the source-reported local start date.",
+      "countries": "Poland",
+      "location": "Parts of Lubelskie and Podkarpackie; broad recipient areas",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 51.15,
+          "lng": 22.7,
+          "precision": "region",
+          "label": "Lubelskie warning area"
+        },
+        {
+          "lat": 49.99,
+          "lng": 22.03,
+          "precision": "region",
+          "label": "Podkarpackie warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "No identified aircraft in Polish national airspace.",
+      "attribution": "RCB cited Russian air attacks in Ukraine; no Polish entry established by the reviewed sources.",
+      "route": "No independently established route.",
+      "circumstances": "One morning precautionary air warning concerning Russian air attacks in western Ukraine; two recipient provinces, not two incidents.",
+      "payload": "Not established.",
+      "impact": "Lublin Airport temporarily suspended operations and resumed; passenger impact and exact pause duration unknown.",
+      "response": "RCB warning around 09:44 CET; all-clear at 10:25 CET. PANSA reported Lublin operations resumed by 10:30.",
+      "uncertainty": "No verified foreign entry or individual object; warning timing does not establish airport pause duration or number of affected passengers.",
+      "deduplication": "One dated episode; updates, repeated messages and response stages are not additional incidents.",
+      "provenance": "Official indexed notice and directly read dated press relays reviewed 1 January 2027.",
+      "classificationNote": "Selected warning only; no confirmed airspace entry.",
+      "sourceReferences": "[U767][U767]; [U768][U768]; [U769][U769]",
+      "sources": [
+        "U767",
+        "U768",
+        "U769"
+      ],
+      "page": "events/2026-12-30-lubelskie-podkarpackie-morning-air-warning-poland/"
+    },
+    {
+      "id": "N336",
+      "title": "Lubelskie and Podkarpackie · renewed warning",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2026-12-30",
+      "dateLabel": "2026-12-30",
+      "dateBasis": "Occurrence dated by the source-reported local start date.",
+      "countries": "Poland",
+      "location": "Parts of Lubelskie and Podkarpackie; broad recipient areas",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 51.15,
+          "lng": 22.7,
+          "precision": "region",
+          "label": "Lubelskie warning area"
+        },
+        {
+          "lat": 49.99,
+          "lng": 22.03,
+          "precision": "region",
+          "label": "Podkarpackie warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "No identified aircraft in Polish national airspace.",
+      "attribution": "RCB cited Russian air attacks in Ukraine; no Polish entry established by the reviewed sources.",
+      "route": "No independently established route.",
+      "circumstances": "One afternoon precautionary air warning concerning Russian air attacks in western Ukraine; two recipient provinces, not two incidents.",
+      "payload": "Not established.",
+      "impact": "Public warning; no additional airport suspension or damage established.",
+      "response": "Renewed RCB warning received from about 13:34 CET, after morning cancellation; all-clear reported by 13:52 CET (local report update).",
+      "uncertainty": "No verified foreign entry or individual object; warning timing does not establish airport pause duration or number of affected passengers.",
+      "deduplication": "One dated episode; updates, repeated messages and response stages are not additional incidents.",
+      "provenance": "Official indexed notice and directly read dated press relays reviewed 1 January 2027.",
+      "classificationNote": "Selected warning only; no confirmed airspace entry.",
+      "sourceReferences": "[U767][U767]; [U769][U769]; [U777][U777]; [U778][U778]",
+      "sources": [
+        "U767",
+        "U769",
+        "U777",
+        "U778"
+      ],
+      "page": "events/2026-12-30-lubelskie-podkarpackie-renewed-air-warning-poland/"
+    },
+    {
+      "id": "N334",
+      "title": "Aegean · 31 December reported UAV activity",
+      "recordClass": "event",
+      "recordType": "reported_foreign_uav_activity",
+      "startDate": "2026-12-31",
+      "dateLabel": "2026-12-31",
+      "dateBasis": "Local occurrence date in the dated Greek daily reporting.",
+      "countries": "Greece",
+      "location": "Northeastern, central and southeastern Aegean; Greek-claimed national airspace and Athens FIR.",
+      "status": "Greek-reported daily national-airspace violations",
+      "categories": "Reported national-airspace violations and separate Athens FIR infringements",
+      "category": "flight",
+      "stages": [
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 38.15,
+          "lng": 25.55,
+          "precision": "region",
+          "label": "Aegean — broad regional reference"
+        }
+      ],
+      "positionNote": "Broad reference, not an exact crossing location or flight path.",
+      "vehicle": "8 Turkish UAVs reported; models unspecified. No crewed aircraft listed in this daily breakdown.",
+      "attribution": "Greek reporting attributes activity to Turkish military aircraft; Türkiye disputes aspects of Greek national airspace claims. Intent unestablished.",
+      "route": "Not established.",
+      "circumstances": "Greek military figures relayed by two press outlets: 8 UAVs, 6 claimed national-airspace violations and 13 separate Athens FIR infringements.",
+      "payload": "Not established.",
+      "impact": "No harm reported in the reviewed coverage.",
+      "response": "Routine identification and interception reported; no engagements or shoot-down reported.",
+      "uncertainty": "No independently verified tracks, exact crossing locations or intent. Daily published figures are not a count of individual attacks.",
+      "deduplication": "One regional daily record; do not add or turn the reported figures into separate mapped incidents.",
+      "provenance": "Dated Veteranos and Ta Nea reporting directly reviewed 1 January 2027; primary HNDGS table not independently accessible.",
+      "classificationNote": "One daily regional record, not a count of individual confirmed attacks. FIR infringements differ from national airspace.",
+      "reported_UAVs": 8,
+      "reported_airspace_violations": 6,
+      "reported_FIR_infractions": 13,
+      "sourceReferences": "[U765][U765]; [U766][U766]",
+      "sources": [
+        "U765",
+        "U766"
+      ],
+      "page": "events/2026-12-31-reported-aegean-uav-activity-greece/"
     }
   ],
   "excluded": [
@@ -24437,6 +24633,118 @@ window.DRONE_DATA = {
       "url": "https://ziarulamprenta.ro/stirile-zilei/circulatia-bacului-in-punctul-de-trecere-a-frontierei-isaccea-orlivka-suspendata-iata-motivul/615228/",
       "dateLabel": "2026-12-29",
       "audit": "Directly read attributed customs notice; official crossing suspension from 07:00 EET, operator report 06:00, no reopening established in these sources."
+    },
+    "U765": {
+      "id": "U765",
+      "publisher": "Veteranos",
+      "title": "31 December Aegean daily UAV activity",
+      "url": "https://veteranos.gr/i-tourkia-kleinei-to-2026-me-nees-prokliseis-sto-aigaio-8-uav-13-paravaseis-6-paraviaseis/",
+      "dateLabel": "2026-12-31",
+      "audit": "Full daily breakdown directly read; eight UAVs and eight aircraft total, 13 FIR infringements, six claimed national-airspace violations, no engagements. Primary HNDGS table unavailable."
+    },
+    "U766": {
+      "id": "U766",
+      "publisher": "Ta Nea",
+      "title": "2026 Greek military activity review and 31 December figures",
+      "url": "https://www.tanea.gr/2026/12/31/politics/ekriktiki-anodos-ton-tourkikon-prokliseon-sto-aigaio-to-2026-me-nees-aixmes-erntogan-ypodexetai-i-agkyra-to-2027/",
+      "dateLabel": "2026-12-31",
+      "audit": "Directly read dated daily figures, matching Veteranos; both may relay same military data. Annual mixed-aircraft figures are not added."
+    },
+    "U767": {
+      "id": "U767",
+      "publisher": "Government Security Centre (RCB)",
+      "title": "30 December air attack warning concerning western Ukraine",
+      "url": "https://www.gov.pl/web/rcb/alert-rcb---zmasowany-atak-z-powietrza-na-terenie-ukrainy-3012",
+      "dateLabel": "2026-12-30",
+      "audit": "Indexed official notice confirms both provinces; full page inaccessible on 1 January; direct dated press relays read."
+    },
+    "U768": {
+      "id": "U768",
+      "publisher": "Onet",
+      "title": "Polish military response and RCB alerts on 30 December",
+      "url": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-polskie-wojsko-reaguje-rozeslano-alerty-rcb/szwg809",
+      "dateLabel": "2026-12-30",
+      "audit": "Directly read, morning warning at 09:44 CET and cancellation 10:25; quoted defence command and PANSA pause of Lublin Airport."
+    },
+    "U769": {
+      "id": "U769",
+      "publisher": "Radio Lublin",
+      "title": "RCB warnings in Lubelskie and Podkarpackie cancelled",
+      "url": "https://radio.lublin.pl/2026/12/alert-rcb-dla-wojewodztwa-lubelskiego-i-podkarpackiego/",
+      "dateLabel": "2026-12-30",
+      "audit": "Directly read morning warning and all-clear; Lublin Airport resumption by 10:30; renewed warning reported 13:36 and all-clear by 13:53. Update times not necessarily exact SMS delivery."
+    },
+    "U770": {
+      "id": "U770",
+      "publisher": "ERR",
+      "title": "Debris from suspected Ukrainian drone found on Estonian beach",
+      "url": "https://news.err.ee/1609993798/debris-from-suspected-ukrainian-drone-found-on-estonian-beach",
+      "dateLabel": "2026-04-12",
+      "audit": "Directly reviewed during historical research; KAPO reports washed-ashore wing and further fragments, no local crash established."
+    },
+    "U771": {
+      "id": "U771",
+      "publisher": "ERR",
+      "title": "More Ukrainian drone debris found on Estonia’s northern coast",
+      "url": "https://news.err.ee/1610004358/more-ukrainian-drone-debris-found-on-estonia-s-northern-coast",
+      "dateLabel": "2026-04-23",
+      "audit": "Directly read named KAPO spokesperson: 11 locations previous week, multiple pieces at some; likely Ukrainian, washed ashore, associated aircraft did not enter Estonian airspace."
+    },
+    "U772": {
+      "id": "U772",
+      "publisher": "ERR / Vahur Lauri",
+      "title": "Suureliiva coastal recovery reporting",
+      "url": "https://www.err.ee/1610006095/galerii-suureliiva-rannas-on-masuudireostus",
+      "dateLabel": "2026-04-24",
+      "audit": "Directly read four local find occasions, rescue handover; exact dates and overlap with 11 sites unknown. Separate oil pollution."
+    },
+    "U773": {
+      "id": "U773",
+      "publisher": "ERR / Vahur Lauri",
+      "title": "Northern coast cleanup and Altja debris report",
+      "url": "https://www.err.ee/1610006653/pohjaranniku-masuudireostuse-koristamine-jatkub-uuel-nadalal",
+      "dateLabel": "2026-04-26",
+      "audit": "Directly read Environmental Board inspector report of two debris pieces at Altja to be notified to Rescue Board; actual collection not established."
+    },
+    "U774": {
+      "id": "U774",
+      "publisher": "ERR / Sergei Stepanov",
+      "title": "Drone fragments increasingly found on Ida-Viru coast",
+      "url": "https://rus.err.ee/1610236504/na-morskom-poberezhe-ida-virumaa-vse-chawe-nahodjat-oblomki-bespilotnikov",
+      "dateLabel": "2026-12-29",
+      "audit": "Direct original-language report: five bomb-squad callouts preceding week; examined fragments safe; some rescue boat use. Callouts not aircraft or separate crash counts."
+    },
+    "U775": {
+      "id": "U775",
+      "publisher": "Viața Liberă",
+      "title": "Galați receives another RO-Alert at midday",
+      "url": "https://www.viata-libera.ro/eveniment/266682-o-nou-mesaj-ro-alert,-primit-de-galateni-la-pranz",
+      "dateLabel": "2026-12-30",
+      "audit": "Direct local report of 12:16 EET warning; trigger and relationship to 11:09 message unresolved."
+    },
+    "U776": {
+      "id": "U776",
+      "publisher": "DCNews",
+      "title": "30 December air warning live updates",
+      "url": "https://www.dcnews.ro/alerte-aeriene-romania-ro-alert-emis-nordul-judetului_1105944.html",
+      "dateLabel": "2026-12-30",
+      "audit": "Direct article reports 12:16 EET Galați message; no separate trigger established."
+    },
+    "U777": {
+      "id": "U777",
+      "publisher": "Lublin112",
+      "title": "Renewed 30 December RCB warning",
+      "url": "https://www.lublin112.pl/kolejny-alert-rcb-na-lubelszczyznie-rosja-ponownie-atakuje-ukraine/",
+      "dateLabel": "2026-12-30",
+      "audit": "Direct local report: SMS receipt from 13:34 CET, all-clear reported by 13:52; no Polish entry reported."
+    },
+    "U778": {
+      "id": "U778",
+      "publisher": "Polskie Radio Rzeszów",
+      "title": "Second air warning for two provinces",
+      "url": "https://radio.rzeszow.pl/386785/rosyjskie-ataki-na-ukraine-alerty-dla-wojewodztw-podkarpackiego-i-lubelskiego/",
+      "dateLabel": "2026-12-30",
+      "audit": "Direct report confirms renewed warning about 13:30 after morning cancellation, all-clear reported by 13:56."
     }
   },
   "sourceGroups": {
@@ -24653,7 +24961,7 @@ window.DRONE_DATA = {
       }
     ]
   },
-  "cutoff": "2026-12-30",
+  "cutoff": "2026-12-31",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

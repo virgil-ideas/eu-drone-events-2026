@@ -3760,7 +3760,7 @@
     "summary": [
       "A public air warning was issued; its separate trigger and any Romanian airspace entry remain unconfirmed."
     ],
-    "basis": "3af12738d5648b8c"
+    "basis": "911a8fd990b879a9"
   },
   "N325": {
     "slug": "2026-12-30-tulcea-ro-alert-1331-romania",
@@ -3832,7 +3832,7 @@
     "summary": [
       "Repeated coastal drone-debris recoveries were reported in eastern Estonia. Probable Ukrainian origin; exact recovery dates and count unknown."
     ],
-    "basis": "e34764db831a0da6"
+    "basis": "69305c083e1cb47e"
   },
   "N333": {
     "slug": "2026-12-30-agighiol-possible-drone-sighting-romania",
@@ -3842,5 +3842,41 @@
       "MApN acknowledged footage of a possible drone near Agighiol. No ground impact or foreign entry was confirmed."
     ],
     "basis": "c7f54eee33f879c1"
+  },
+  "N334": {
+    "slug": "2026-12-31-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-12-31",
+    "description": "Greek reporting: 8 Turkish UAVs, 6 claimed national-airspace violations and 13 separate Athens FIR infringements.",
+    "summary": [
+      "Greek reporting: 8 Turkish UAVs, 6 claimed national-airspace violations and 13 separate Athens FIR infringements."
+    ],
+    "basis": "90b2b6e63e3601ed"
+  },
+  "N335": {
+    "slug": "2026-12-30-lubelskie-podkarpackie-morning-air-warning-poland",
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "A regional air warning was issued; Lublin Airport temporarily paused flights. No foreign entry was established.",
+    "summary": [
+      "A regional air warning was issued; Lublin Airport temporarily paused flights. No foreign entry was established."
+    ],
+    "basis": "93506791ebbc5039"
+  },
+  "N336": {
+    "slug": "2026-12-30-lubelskie-podkarpackie-renewed-air-warning-poland",
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "Poland issued another regional warning after the earlier all-clear. It was cancelled; no foreign entry or further airport pause was established.",
+    "summary": [
+      "Poland issued another regional warning after the earlier all-clear. It was cancelled; no foreign entry or further airport pause was established."
+    ],
+    "basis": "4ffda056be464e05"
+  },
+  "N337": {
+    "slug": "2026-04-12-northern-coastal-drone-debris-estonia",
+    "headline": "Kalvi–Turbuneeme · drone debris recoveries",
+    "description": "Repeated coastal drone-debris recoveries were reported in northern Estonia. Probable Ukrainian origin; exact recovery dates and count unknown.",
+    "summary": [
+      "Repeated coastal drone-debris recoveries were reported in northern Estonia. Probable Ukrainian origin; exact recovery dates and count unknown."
+    ],
+    "basis": "cab5257f6eb9d13c"
   }
 }

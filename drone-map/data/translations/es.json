@@ -3491,5 +3491,37 @@
       "El MApN reconoció imágenes de un posible dron cerca de Agighiol. No se confirmó impacto en tierra ni entrada desde el extranjero."
     ],
     "basis": "9332346578a56569"
+  },
+  "N334": {
+    "headline": "Mar Egeo · Actividad de UAV · 2026-12-31",
+    "description": "Según informes griegos: 8 UAV turcos, 6 supuestas violaciones del espacio aéreo nacional y 13 infracciones separadas en el FIR de Atenas.",
+    "summary": [
+      "Según informes griegos: 8 UAV turcos, 6 supuestas violaciones del espacio aéreo nacional y 13 infracciones separadas en el FIR de Atenas."
+    ],
+    "basis": "3b84e9a1e958aeef"
+  },
+  "N335": {
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "Se emitió una alerta aérea regional; el aeropuerto de Lublin suspendió temporalmente los vuelos. No se estableció ninguna entrada desde el extranjero.",
+    "summary": [
+      "Se emitió una alerta aérea regional; el aeropuerto de Lublin suspendió temporalmente los vuelos. No se estableció ninguna entrada desde el extranjero."
+    ],
+    "basis": "2d3b439a139843ec"
+  },
+  "N336": {
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "Polonia emitió otra alerta regional tras la cancelación anterior. Se canceló; no se constató entrada extranjera ni otra suspensión de vuelos.",
+    "summary": [
+      "Polonia emitió otra alerta regional tras la cancelación anterior. Se canceló; no se constató entrada extranjera ni otra suspensión de vuelos."
+    ],
+    "basis": "de698fe093101405"
+  },
+  "N337": {
+    "headline": "Kalvi–Turbuneeme · Recuperación de restos de drones",
+    "description": "Se comunicaron recuperaciones repetidas de restos de drones en la costa septentrional de Estonia. Probable origen ucraniano; fechas exactas y cantidad desconocidas.",
+    "summary": [
+      "Se comunicaron recuperaciones repetidas de restos de drones en la costa septentrional de Estonia. Probable origen ucraniano; fechas exactas y cantidad desconocidas."
+    ],
+    "basis": "e8f57979ccf23261"
   }
 }

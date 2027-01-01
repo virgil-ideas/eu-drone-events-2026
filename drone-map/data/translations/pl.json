@@ -3491,5 +3491,37 @@
       "MApN potwierdziło istnienie nagrania możliwego drona w pobliżu Agighiol. Nie potwierdzono uderzenia w ziemię ani wlotu z zagranicy."
     ],
     "basis": "9332346578a56569"
+  },
+  "N334": {
+    "headline": "Morze Egejskie · Aktywność UAV · 2026-12-31",
+    "description": "Według greckich doniesień: 8 tureckich UAV, 6 zgłoszonych naruszeń krajowej przestrzeni powietrznej i 13 odrębnych naruszeń FIR Ateny.",
+    "summary": [
+      "Według greckich doniesień: 8 tureckich UAV, 6 zgłoszonych naruszeń krajowej przestrzeni powietrznej i 13 odrębnych naruszeń FIR Ateny."
+    ],
+    "basis": "3b84e9a1e958aeef"
+  },
+  "N335": {
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "Wydano regionalny alert o zagrożeniu z powietrza; lotnisko w Lublinie czasowo wstrzymało loty. Nie stwierdzono wlotu z zagranicy.",
+    "summary": [
+      "Wydano regionalny alert o zagrożeniu z powietrza; lotnisko w Lublinie czasowo wstrzymało loty. Nie stwierdzono wlotu z zagranicy."
+    ],
+    "basis": "2d3b439a139843ec"
+  },
+  "N336": {
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "Polska wydała kolejny alert regionalny po odwołaniu poprzedniego. Został odwołany; nie stwierdzono wlotu z zagranicy ani kolejnego wstrzymania lotów.",
+    "summary": [
+      "Polska wydała kolejny alert regionalny po odwołaniu poprzedniego. Został odwołany; nie stwierdzono wlotu z zagranicy ani kolejnego wstrzymania lotów."
+    ],
+    "basis": "de698fe093101405"
+  },
+  "N337": {
+    "headline": "Kalvi–Turbuneeme · Odzyskiwanie szczątków dronów",
+    "description": "Doniesiono o wielokrotnym zbieraniu szczątków dronów na wybrzeżu północnej Estonii. Prawdopodobne pochodzenie ukraińskie; dokładne daty i liczba nieznane.",
+    "summary": [
+      "Doniesiono o wielokrotnym zbieraniu szczątków dronów na wybrzeżu północnej Estonii. Prawdopodobne pochodzenie ukraińskie; dokładne daty i liczba nieznane."
+    ],
+    "basis": "e8f57979ccf23261"
   }
 }

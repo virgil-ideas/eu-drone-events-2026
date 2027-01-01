@@ -3491,5 +3491,37 @@
       "MApN vahvisti, että Agighiolin lähellä kuvatusta mahdollisesta droonista on tallenne. Maahantörmäystä tai ulkomailta tunkeutumista ei vahvistettu."
     ],
     "basis": "9332346578a56569"
+  },
+  "N334": {
+    "headline": "Egeanmeri · UAV-toiminta · 2026-12-31",
+    "description": "Kreikkalaisraporttien mukaan 8 turkkilaista UAV:ta, 6 ilmoitettua kansallisen ilmatilan loukkausta ja 13 erillistä Ateenan FIR-rikkomusta.",
+    "summary": [
+      "Kreikkalaisraporttien mukaan 8 turkkilaista UAV:ta, 6 ilmoitettua kansallisen ilmatilan loukkausta ja 13 erillistä Ateenan FIR-rikkomusta."
+    ],
+    "basis": "3b84e9a1e958aeef"
+  },
+  "N335": {
+    "headline": "Lubelskie · Podkarpackie · RCB 09:44 CET",
+    "description": "Alueellinen ilmavaaravaroitus annettiin; Lublinin lentoasema keskeytti lennot tilapäisesti. Ulkomailta saapumista ei todettu.",
+    "summary": [
+      "Alueellinen ilmavaaravaroitus annettiin; Lublinin lentoasema keskeytti lennot tilapäisesti. Ulkomailta saapumista ei todettu."
+    ],
+    "basis": "2d3b439a139843ec"
+  },
+  "N336": {
+    "headline": "Lubelskie · Podkarpackie · RCB 13:34 CET",
+    "description": "Puola antoi uuden alueellisen varoituksen aiemman päätyttyä. Se peruttiin; ulkomaista ilmatilaan tuloa tai uutta lentojen keskeytystä ei osoitettu.",
+    "summary": [
+      "Puola antoi uuden alueellisen varoituksen aiemman päätyttyä. Se peruttiin; ulkomaista ilmatilaan tuloa tai uutta lentojen keskeytystä ei osoitettu."
+    ],
+    "basis": "de698fe093101405"
+  },
+  "N337": {
+    "headline": "Kalvi–Turbuneeme · Droonin osien talteenotto",
+    "description": "Pohjois-Viron rannikolla raportoitiin toistuvista droonin osien talteenotoista. Todennäköisesti ukrainalaista alkuperää; tarkat päivät ja määrä tuntemattomia.",
+    "summary": [
+      "Pohjois-Viron rannikolla raportoitiin toistuvista droonin osien talteenotoista. Todennäköisesti ukrainalaista alkuperää; tarkat päivät ja määrä tuntemattomia."
+    ],
+    "basis": "e8f57979ccf23261"
   }
 }
