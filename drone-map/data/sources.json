@@ -7291,5 +7291,29 @@
     "url": "https://www.mapn.ro/cpresa/19540_%C8%9Ainta-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral",
     "dateLabel": "2027-01-02",
     "audit": "Original ministry bulletin directly read 2 January; confirms entry of an aerial target into national airspace and shoot-down near Plauru that afternoon. Type, origin, operator, intent, harm and recovery are not specified."
+  },
+  "U807": {
+    "id": "U807",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Press information no. 3 of 2027 — drone shot down near Plauru (update)",
+    "url": "https://www.mapn.ro/cpresa/19541_update-drona-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral",
+    "dateLabel": "2027-01-02",
+    "audit": "Original updated bulletin directly read on 2 January. Identifies the aerial target from bulletin no. 2 as a drone and attributes the shoot-down to deployed French forces. Northern Tulcea warning and all-clear linked to this episode; model, origin, operator, intent, harm and recovery not specified."
+  },
+  "U808": {
+    "id": "U808",
+    "publisher": "News.ro (ISU and MApN statements)",
+    "title": "Aerial target shot down near Plauru; public warnings in Tulcea",
+    "url": "https://www.news.ro/eveniment/mapn-tinta-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral-in-zona-localitatii-plauru-judetul-tulcea-1922404602002027011423112603",
+    "dateLabel": "2027-01-02",
+    "audit": "Read 2 January. Reports an additional eastern Tulcea notice at 14:06 EET, citing ISU; no separate trigger established. Repeats initial ministry statement, not independent evidence of a separate shoot-down."
+  },
+  "U809": {
+    "id": "U809",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Official drone and naval-mine incident dashboard — updated afternoon snapshot",
+    "url": "https://www.mapn.ro/index.php",
+    "dateLabel": "2027-01-02",
+    "audit": "Directly read afternoon 2 January update: 2027 displayed two near-border attack situations, two aircraft-response situations, one unauthorized entry and one shoot-down, zero fragment and mine cases. 2026 values unchanged; 2025 nine unauthorized entry situations. Overlapping categories; do not infer new dated events or count individual aircraft from totals."
   }
 }

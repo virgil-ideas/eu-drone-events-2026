@@ -4138,15 +4138,15 @@
     "summary": [
       "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed. The warning ended at 09:22 EET."
     ],
-    "basis": "02cab479a73df9eb"
+    "basis": "2f540710657ebf0b"
   },
   "N367": {
     "slug": "2027-01-02-plauru-unidentified-aerial-object-shot-down-romania",
-    "headline": "Plauru · Unidentified aerial object shot down",
-    "description": "Romania’s Defence Ministry confirmed an aerial object entered national airspace and was shot down near Plauru. Its type and origin remain unknown.",
+    "headline": "Plauru · Drone shot down",
+    "description": "Romania’s Defence Ministry confirmed a drone entered national airspace and was shot down near Plauru by French forces. Its model and origin remain unknown.",
     "summary": [
-      "Romania’s Defence Ministry confirmed an aerial object entered national airspace and was shot down near Plauru. Its type and origin remain unknown."
+      "Romania’s Defence Ministry confirmed a drone entered national airspace and was shot down near Plauru by French forces. Its model and origin remain unknown."
     ],
-    "basis": "2e3000dceb022e67"
+    "basis": "8a4fb0e35372b363"
   }
 }
