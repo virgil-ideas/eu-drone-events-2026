@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Une alerte aérienne publique a été émise après un contact radar non identifié. Ni l'entrée en Roumanie ni le type d'aéronef n'ont été confirmés.",
+    "description": "Une alerte aérienne publique a été émise après un contact radar non identifié. Ni l'entrée en Roumanie ni le type d'aéronef n'ont été confirmés. L’alerte a pris fin à 09:22 EET.",
     "summary": [
-      "Une alerte aérienne publique a été émise après un contact radar non identifié. Ni l'entrée en Roumanie ni le type d'aéronef n'ont été confirmés."
+      "Une alerte aérienne publique a été émise après un contact radar non identifié. Ni l'entrée en Roumanie ni le type d'aéronef n'ont été confirmés. L’alerte a pris fin à 09:22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Objet aérien non identifié abattu",
+    "description": "Le ministère roumain de la Défense a confirmé qu’un objet aérien est entré dans l’espace aérien national et a été abattu près de Plauru. Son type et son origine restent inconnus.",
+    "summary": [
+      "Le ministère roumain de la Défense a confirmé qu’un objet aérien est entré dans l’espace aérien national et a été abattu près de Plauru. Son type et son origine restent inconnus."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

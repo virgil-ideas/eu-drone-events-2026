@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti.",
+    "description": "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti. Brīdinājums beidzās plkst. 09:22 EET.",
     "summary": [
-      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti."
+      "Pēc neidentificēta radara kontakta izsludināts publisks gaisa apdraudējuma brīdinājums. Iekļūšana Rumānijā un gaisa kuģa tips nav apstiprināti. Brīdinājums beidzās plkst. 09:22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Notriekts neidentificēts gaisa objekts",
+    "description": "Rumānijas Aizsardzības ministrija apstiprināja, ka gaisa objekts ielidoja valsts gaisa telpā un tika notriekts netālu no Plauru. Tā veids un izcelsme joprojām nav zināmi.",
+    "summary": [
+      "Rumānijas Aizsardzības ministrija apstiprināja, ka gaisa objekts ielidoja valsts gaisa telpā un tika notriekts netālu no Plauru. Tā veids un izcelsme joprojām nav zināmi."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

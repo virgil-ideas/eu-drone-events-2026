@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud.",
+    "description": "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud. Hoiatus lõppes kell 09.22 EET.",
     "summary": [
-      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud."
+      "Pärast tuvastamata radarikontakti anti avalik õhuohuhoiatus. Rumeeniasse sisenemist ega õhusõiduki tüüpi ei kinnitatud. Hoiatus lõppes kell 09.22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Tuvastamata õhuobjekt tulistati alla",
+    "description": "Rumeenia kaitseministeerium kinnitas, et õhuobjekt sisenes riigi õhuruumi ja tulistati Plauru lähedal alla. Selle tüüp ja päritolu on endiselt teadmata.",
+    "summary": [
+      "Rumeenia kaitseministeerium kinnitas, et õhuobjekt sisenes riigi õhuruumi ja tulistati Plauru lähedal alla. Selle tüüp ja päritolu on endiselt teadmata."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

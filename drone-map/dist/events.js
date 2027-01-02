@@ -18556,16 +18556,61 @@ window.DRONE_DATA = {
       "circumstances": "MApN documented an unidentified radar contact in Ukrainian airspace and a civil-protection warning for northern Tulcea. The separately reported Romanian air-policing aircraft were responders, not the unidentified contact.",
       "payload": "Not established.",
       "impact": "Public warning; no confirmed harm or damage.",
-      "response": "RO-Alert 07:57 EET; Romanian air-policing response reported. No all-clear time located in the sources reviewed.",
-      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. The alert end time remains unverified; this does not establish an ongoing warning.",
-      "deduplication": "One separately triggered warning episode, distinct from N328 on 30 December; recipient messages and responders do not constitute separate object entries.",
-      "provenance": "Original MApN release no. 1 of 2027 directly reviewed after the morning check on 2 January.",
+      "response": "RO-Alert 07:57 EET; Romanian air-policing response reported. The ministry later confirmed the warning ended at 09:22 EET.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery from the morning contact. A separately reported afternoon entry and shoot-down near Plauru (N367) is not established to involve the same object.",
+      "deduplication": "One separately triggered morning warning episode, distinct from N328 on 30 December and the later reported entry and shoot-down N367. Recipient messages and responders do not constitute separate object entries.",
+      "provenance": "Original MApN release no. 1 of 2027 directly reviewed after the morning check on 2 January; official all-clear update reviewed the same day.",
       "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
-      "sourceReferences": "[U804][U804]",
+      "sourceReferences": "[U804][U804]; [U806][U806]",
       "sources": [
-        "U804"
+        "U804",
+        "U806"
       ],
       "page": "events/2027-01-02-tulcea-ro-alert-0757-romania/"
+    },
+    {
+      "id": "N367",
+      "title": "Plauru · Unidentified aerial object shot down",
+      "recordClass": "event",
+      "recordType": "reported_airspace_incursion",
+      "startDate": "2027-01-02",
+      "dateLabel": "2 January 2027",
+      "dateBasis": "Romanian local date of the confirmed afternoon entry and shoot-down; the precise entry time was not reported.",
+      "countries": "Romania",
+      "location": "Plauru area, Tulcea County, Romanian national airspace. Exact interception or debris site not supplied.",
+      "status": "Officially confirmed airspace entry and shoot-down; aerial object unidentified.",
+      "categories": "Confirmed airspace entry; shoot-down of unidentified aerial object",
+      "category": "shotdown",
+      "stages": [
+        "shotdown",
+        "flight"
+      ],
+      "positions": [
+        {
+          "lat": 45.33,
+          "lng": 28.8,
+          "precision": "region",
+          "label": "Plauru area — approximate locality reference"
+        }
+      ],
+      "positionNote": "Broad locality reference only, not the exact entry, interception or impact point or a flight path.",
+      "vehicle": "One unidentified aerial target; specific aircraft, drone or missile identity not established.",
+      "attribution": "Origin, operator, purpose and intended target unknown.",
+      "route": "Confirmed entry into national airspace; launch location, direction of approach and full path not established.",
+      "circumstances": "Romania’s Defence Ministry confirmed that one aerial target entered national airspace and was shot down near Plauru in the afternoon.",
+      "payload": "Unknown.",
+      "impact": "The ministry confirmed the shoot-down. Damage, casualties and debris recovery were not specified.",
+      "response": "Romanian air defence shot down the aerial target. The ministry said monitoring continued and further details would follow.",
+      "uncertainty": "The occurrence and national-airspace entry are officially confirmed, but the object type, origin, intent and operator are unknown. No confirmed deliberate attack on Romania or link to the morning radar contact. No recovered wreckage established in the initial bulletin.",
+      "deduplication": "One confirmed entry and shoot-down. Separate from the morning warning N366, which ended before the afternoon incident; neither record establishes that the two contacts were the same object.",
+      "provenance": "Romanian Defence Ministry press release no. 2 of 2027 directly reviewed on 2 January.",
+      "classificationNote": "Purple marks the officially confirmed shoot-down after national-airspace entry. It does not establish a drone identification, foreign-state attribution or deliberate attack.",
+      "sourceReferences": "[U806][U806]; [U804][U804]",
+      "sources": [
+        "U806",
+        "U804"
+      ],
+      "page": "events/2027-01-02-plauru-unidentified-aerial-object-shot-down-romania/"
     }
   ],
   "excluded": [
@@ -26269,7 +26314,7 @@ window.DRONE_DATA = {
       "title": "Press information no. 1 of 2027 — north Tulcea warning",
       "url": "https://www.mapn.ro/cpresa/19539_informatie-de-presa",
       "dateLabel": "2027-01-02",
-      "audit": "Direct official bulletin read 2 January: one unidentified radar contact reported in Ukrainian airspace; one public warning for northern Tulcea. Romanian aircraft responded. No confirmed entry or end time."
+      "audit": "Direct official bulletin read 2 January, including later update: one unidentified radar contact reported in Ukrainian airspace; one public warning for northern Tulcea. Romanian aircraft responded. No confirmed morning entry; warning ended at 09:22 EET."
     },
     "U805": {
       "id": "U805",
@@ -26278,6 +26323,14 @@ window.DRONE_DATA = {
       "url": "https://www.mapn.ro/",
       "dateLabel": "2027-01-02",
       "audit": "Direct dashboard read 2 January: 2026 151/134/43/7/44/2; 2027 1/0/0/0/0/0. Non-additive, response tally may lag separate bulletin."
+    },
+    "U806": {
+      "id": "U806",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Press information no. 2 of 2027 — aerial target shot down near Plauru",
+      "url": "https://www.mapn.ro/cpresa/19540_%C8%9Ainta-aeriana-doborata-de-un-sistem-de-aparare-antiaeriana-mistral",
+      "dateLabel": "2027-01-02",
+      "audit": "Original ministry bulletin directly read 2 January; confirms entry of an aerial target into national airspace and shoot-down near Plauru that afternoon. Type, origin, operator, intent, harm and recovery are not specified."
     }
   },
   "sourceGroups": {

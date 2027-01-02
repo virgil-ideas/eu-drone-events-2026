@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati.",
+    "description": "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati. It-twissija ntemmet fid-09:22 EET.",
     "summary": [
-      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati."
+      "Inħareġ avviż pubbliku ta' periklu mill-ajru wara kuntatt tar-radar mhux identifikat. La d-dħul fir-Rumanija u lanqas it-tip ta' inġenju tal-ajru ma ġew ikkonfermati. It-twissija ntemmet fid-09:22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Twaqqa’ oġġett mill-ajru mhux identifikat",
+    "description": "Il-Ministeru tad-Difiża tar-Rumanija kkonferma li oġġett mill-ajru daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ qrib Plauru. It-tip u l-oriġini tiegħu għadhom mhux magħrufa.",
+    "summary": [
+      "Il-Ministeru tad-Difiża tar-Rumanija kkonferma li oġġett mill-ajru daħal fl-ispazju tal-ajru nazzjonali u twaqqa’ qrib Plauru. It-tip u l-oriġini tiegħu għadhom mhux magħrufa."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

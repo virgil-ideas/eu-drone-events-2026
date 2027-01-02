@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt.",
+    "description": "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt. Die Warnung endete um 09:22 Uhr EET.",
     "summary": [
-      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt."
+      "Nach einem unbekannten Radarkontakt wurde eine öffentliche Luftwarnung ausgegeben. Ein Eindringen in Rumänien oder der Luftfahrzeugtyp wurde nicht bestätigt. Die Warnung endete um 09:22 Uhr EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Unidentifiziertes Flugobjekt abgeschossen",
+    "description": "Rumäniens Verteidigungsministerium bestätigte, dass ein Flugobjekt in den nationalen Luftraum eindrang und nahe Plauru abgeschossen wurde. Typ und Herkunft bleiben unbekannt.",
+    "summary": [
+      "Rumäniens Verteidigungsministerium bestätigte, dass ein Flugobjekt in den nationalen Luftraum eindrang und nahe Plauru abgeschossen wurde. Typ und Herkunft bleiben unbekannt."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

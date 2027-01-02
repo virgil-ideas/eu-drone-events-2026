@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet.",
+    "description": "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet. Varslingen ophørte kl. 09.22 EET.",
     "summary": [
-      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet."
+      "Der blev udsendt et offentligt luftvarsel efter en uidentificeret radarkontakt. Hverken indtrængen i Rumænien eller luftfartøjets type blev bekræftet. Varslingen ophørte kl. 09.22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Uidentificeret luftobjekt skudt ned",
+    "description": "Rumæniens forsvarsministerium bekræftede, at et luftobjekt trængte ind i landets luftrum og blev skudt ned nær Plauru. Typen og oprindelsen er fortsat ukendt.",
+    "summary": [
+      "Rumæniens forsvarsministerium bekræftede, at et luftobjekt trængte ind i landets luftrum og blev skudt ned nær Plauru. Typen og oprindelsen er fortsat ukendt."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

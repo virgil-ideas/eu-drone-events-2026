@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Nakon neidentificiranog radarskog kontakta izdano je javno upozorenje na zračnu opasnost. Ulazak u Rumunjsku ni vrsta letjelice nisu potvrđeni.",
+    "description": "Nakon neidentificiranog radarskog kontakta izdano je javno upozorenje na zračnu opasnost. Ulazak u Rumunjsku ni vrsta letjelice nisu potvrđeni. Upozorenje je završilo u 09:22 EET.",
     "summary": [
-      "Nakon neidentificiranog radarskog kontakta izdano je javno upozorenje na zračnu opasnost. Ulazak u Rumunjsku ni vrsta letjelice nisu potvrđeni."
+      "Nakon neidentificiranog radarskog kontakta izdano je javno upozorenje na zračnu opasnost. Ulazak u Rumunjsku ni vrsta letjelice nisu potvrđeni. Upozorenje je završilo u 09:22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Oboren neidentificirani objekt u zraku",
+    "description": "Rumunjsko ministarstvo obrane potvrdilo je da je objekt u zraku ušao u nacionalni zračni prostor i oboren u blizini mjesta Plauru. Njegova vrsta i podrijetlo ostaju nepoznati.",
+    "summary": [
+      "Rumunjsko ministarstvo obrane potvrdilo je da je objekt u zraku ušao u nacionalni zračni prostor i oboren u blizini mjesta Plauru. Njegova vrsta i podrijetlo ostaju nepoznati."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

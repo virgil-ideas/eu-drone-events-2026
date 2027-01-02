@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Na een onbekend radarcontact werd een openbare luchtwaarschuwing uitgegeven. Binnendringen in Roemenië noch het type luchtvaartuig werd bevestigd.",
+    "description": "Na een onbekend radarcontact werd een openbare luchtwaarschuwing uitgegeven. Binnendringen in Roemenië noch het type luchtvaartuig werd bevestigd. De waarschuwing eindigde om 09:22 EET.",
     "summary": [
-      "Na een onbekend radarcontact werd een openbare luchtwaarschuwing uitgegeven. Binnendringen in Roemenië noch het type luchtvaartuig werd bevestigd."
+      "Na een onbekend radarcontact werd een openbare luchtwaarschuwing uitgegeven. Binnendringen in Roemenië noch het type luchtvaartuig werd bevestigd. De waarschuwing eindigde om 09:22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Ongeïdentificeerd luchtobject neergeschoten",
+    "description": "Het Roemeense ministerie van Defensie bevestigde dat een luchtobject het nationale luchtruim binnendrong en nabij Plauru werd neergeschoten. Het type en de herkomst blijven onbekend.",
+    "summary": [
+      "Het Roemeense ministerie van Defensie bevestigde dat een luchtobject het nationale luchtruim binnendrong en nabij Plauru werd neergeschoten. Het type en de herkomst blijven onbekend."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

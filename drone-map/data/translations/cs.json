@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Po neidentifikovaném radarovém kontaktu bylo vydáno veřejné varování před vzdušným nebezpečím. Vstup do Rumunska ani typ letadla nebyly potvrzeny.",
+    "description": "Po neidentifikovaném radarovém kontaktu bylo vydáno veřejné varování před vzdušným nebezpečím. Vstup do Rumunska ani typ letadla nebyly potvrzeny. Výstraha skončila v 09:22 EET.",
     "summary": [
-      "Po neidentifikovaném radarovém kontaktu bylo vydáno veřejné varování před vzdušným nebezpečím. Vstup do Rumunska ani typ letadla nebyly potvrzeny."
+      "Po neidentifikovaném radarovém kontaktu bylo vydáno veřejné varování před vzdušným nebezpečím. Vstup do Rumunska ani typ letadla nebyly potvrzeny. Výstraha skončila v 09:22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Sestřelen neidentifikovaný vzdušný objekt",
+    "description": "Rumunské ministerstvo obrany potvrdilo, že vzdušný objekt vstoupil do národního vzdušného prostoru a byl sestřelen poblíž Plauru. Jeho typ a původ zůstávají neznámé.",
+    "summary": [
+      "Rumunské ministerstvo obrany potvrdilo, že vzdušný objekt vstoupil do národního vzdušného prostoru a byl sestřelen poblíž Plauru. Jeho typ a původ zůstávají neznámé."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }

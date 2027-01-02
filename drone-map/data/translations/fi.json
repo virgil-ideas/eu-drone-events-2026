@@ -3750,10 +3750,18 @@
   },
   "N366": {
     "headline": "Tulcea · RO-Alert 07:57 EET",
-    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu.",
+    "description": "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu. Varoitus päättyi klo 09.22 EET.",
     "summary": [
-      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu."
+      "Tunnistamattoman tutkakontaktin jälkeen annettiin julkinen ilmavaaravaroitus. Romaniaan tunkeutumista tai ilma-aluksen tyyppiä ei vahvistettu. Varoitus päättyi klo 09.22 EET."
     ],
-    "basis": "6857996eafaff209"
+    "basis": "63e4f3c886cd25b2"
+  },
+  "N367": {
+    "headline": "Plauru · Tunnistamaton ilmassa liikkunut kohde ammuttiin alas",
+    "description": "Romanian puolustusministeriö vahvisti, että ilmassa liikkunut kohde saapui maan ilmatilaan ja ammuttiin alas Plaurun lähellä. Sen tyyppi ja alkuperä ovat yhä tuntemattomia.",
+    "summary": [
+      "Romanian puolustusministeriö vahvisti, että ilmassa liikkunut kohde saapui maan ilmatilaan ja ammuttiin alas Plaurun lähellä. Sen tyyppi ja alkuperä ovat yhä tuntemattomia."
+    ],
+    "basis": "c772d25233032f8b"
   }
 }
