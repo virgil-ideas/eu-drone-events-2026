@@ -7267,5 +7267,21 @@
     "url": "https://www.polskieradio.pl/395/7784/artykul/3648893,poland-says-balloons-from-belarus-entered-its-airspace-overnight",
     "dateLabel": "2026-02-17",
     "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U804": {
+    "id": "U804",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Press information no. 1 of 2027 — north Tulcea warning",
+    "url": "https://www.mapn.ro/cpresa/19539_informatie-de-presa",
+    "dateLabel": "2027-01-02",
+    "audit": "Direct official bulletin read 2 January: one unidentified radar contact reported in Ukrainian airspace; one public warning for northern Tulcea. Romanian aircraft responded. No confirmed entry or end time."
+  },
+  "U805": {
+    "id": "U805",
+    "publisher": "Romanian Ministry of National Defence",
+    "title": "Official drone and sea mine incident dashboard",
+    "url": "https://www.mapn.ro/",
+    "dateLabel": "2027-01-02",
+    "audit": "Direct dashboard read 2 January: 2026 151/134/43/7/44/2; 2027 1/0/0/0/0/0. Non-additive, response tally may lag separate bulletin."
   }
 }

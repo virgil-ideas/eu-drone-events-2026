@@ -18168,5 +18168,46 @@
     ],
     "reviewedOn": "2027-01-02",
     "endDate": "2026-02-17"
+  },
+  {
+    "id": "N366",
+    "title": "Tulcea · RO-Alert 07:57",
+    "recordClass": "event",
+    "recordType": "civil_protection_air_alert",
+    "startDate": "2027-01-02",
+    "dateLabel": "2027-01-02",
+    "dateBasis": "Local date of the documented public warning.",
+    "countries": "Romania",
+    "location": "Northern Tulcea warning area",
+    "status": "Confirmed warning; entry and object identity unconfirmed",
+    "categories": "Civil-protection warning / precautionary response",
+    "category": "alert",
+    "stages": [
+      "alert"
+    ],
+    "positions": [
+      {
+        "lat": 45.17,
+        "lng": 29.3,
+        "precision": "region",
+        "label": "Tulcea warning area"
+      }
+    ],
+    "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+    "vehicle": "One unidentified radar contact reported in Ukrainian airspace; aircraft type unresolved.",
+    "attribution": "Origin, operator and intent unknown.",
+    "route": "No independently established route.",
+    "circumstances": "MApN documented an unidentified radar contact in Ukrainian airspace and a civil-protection warning for northern Tulcea. The separately reported Romanian air-policing aircraft were responders, not the unidentified contact.",
+    "payload": "Not established.",
+    "impact": "Public warning; no confirmed harm or damage.",
+    "response": "RO-Alert 07:57 EET; Romanian air-policing response reported. No all-clear time located in the sources reviewed.",
+    "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. The alert end time remains unverified; this does not establish an ongoing warning.",
+    "deduplication": "One separately triggered warning episode, distinct from N328 on 30 December; recipient messages and responders do not constitute separate object entries.",
+    "provenance": "Original MApN release no. 1 of 2027 directly reviewed after the morning check on 2 January.",
+    "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+    "sources": [
+      "U804"
+    ],
+    "reviewedOn": "2027-01-02"
   }
 ]

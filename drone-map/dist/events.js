@@ -18524,6 +18524,48 @@ window.DRONE_DATA = {
         "U766"
       ],
       "page": "events/2026-12-31-reported-aegean-uav-activity-greece/"
+    },
+    {
+      "id": "N366",
+      "title": "Tulcea · RO-Alert 07:57",
+      "recordClass": "event",
+      "recordType": "civil_protection_air_alert",
+      "startDate": "2027-01-02",
+      "dateLabel": "2027-01-02",
+      "dateBasis": "Local date of the documented public warning.",
+      "countries": "Romania",
+      "location": "Northern Tulcea warning area",
+      "status": "Confirmed warning; entry and object identity unconfirmed",
+      "categories": "Civil-protection warning / precautionary response",
+      "category": "alert",
+      "stages": [
+        "alert"
+      ],
+      "positions": [
+        {
+          "lat": 45.17,
+          "lng": 29.3,
+          "precision": "region",
+          "label": "Tulcea warning area"
+        }
+      ],
+      "positionNote": "Broad locality or regional reference; not a precise object position or flight path.",
+      "vehicle": "One unidentified radar contact reported in Ukrainian airspace; aircraft type unresolved.",
+      "attribution": "Origin, operator and intent unknown.",
+      "route": "No independently established route.",
+      "circumstances": "MApN documented an unidentified radar contact in Ukrainian airspace and a civil-protection warning for northern Tulcea. The separately reported Romanian air-policing aircraft were responders, not the unidentified contact.",
+      "payload": "Not established.",
+      "impact": "Public warning; no confirmed harm or damage.",
+      "response": "RO-Alert 07:57 EET; Romanian air-policing response reported. No all-clear time located in the sources reviewed.",
+      "uncertainty": "No confirmed Romanian airspace entry, object identification, engagement or recovery. The alert end time remains unverified; this does not establish an ongoing warning.",
+      "deduplication": "One separately triggered warning episode, distinct from N328 on 30 December; recipient messages and responders do not constitute separate object entries.",
+      "provenance": "Original MApN release no. 1 of 2027 directly reviewed after the morning check on 2 January.",
+      "classificationNote": "Civil-protection warning only; not a confirmed incursion.",
+      "sourceReferences": "[U804][U804]",
+      "sources": [
+        "U804"
+      ],
+      "page": "events/2027-01-02-tulcea-ro-alert-0757-romania/"
     }
   ],
   "excluded": [
@@ -18605,23 +18647,23 @@ window.DRONE_DATA = {
     },
     {
       "id": "A003",
-      "dateLabel": "2026 year to date; dashboard updated 2026-12-30",
-      "dateBasis": "Official dashboard dated 30 December, read 31 December.",
+      "dateLabel": "2026 full year; 2027 year to date; dashboard updated 2027-01-02",
+      "dateBasis": "Official dashboard dated and read 2 January 2027.",
       "countries": "Romania",
       "location": "MApN official national dashboard; categories defined by the ministry",
       "status": "Official overlapping counters — NOT additive",
       "categories": "Near-border attacks; scrambles; unauthorized access; shoot-downs; fragments; separate mine counter",
-      "vehicle": "2026 dashboard: 151 near-border attacks; 134 situations involving aircraft scrambles; 43 unauthorized national air/maritime entries; 7 shoot-down situations; 44 drone/fragment cases; 2 naval mines.",
+      "vehicle": "2026 dashboard: 151 near-border attacks; 134 situations involving aircraft scrambles; 43 unauthorized national air/maritime entries; 7 shoot-down situations; 44 drone/fragment cases; 2 naval mines. 2027 snapshot: 1 near-border attack situation and zero in the other five displayed categories.",
       "attribution": "Different populations: nearby attacks, responses, airspace incidents and recoveries",
       "route": "Not an event-by-event route dataset",
-      "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase. The 20 December dashboard lists the updated 2026 values above; categories overlap and the dashboard does not independently establish any new dated event. The 20 December snapshot recorded 131 nearby attack situations and 117 aircraft-response situations; on 28 December these reached 139 and 123, with the other four counters unchanged. None establishes a new dated entry by itself. On 29 December the ministry reported 13 warning messages and ten air-policing missions in its 26–29 December snapshot; not unique warning episodes or entries. On 30 December dashboard counters rose to 151 nearby attack and 134 aircraft-response situations, other four counters unchanged.",
+      "circumstances": "Current official snapshot retained separately from the research chronology. On 5 October the dashboard reported 85 nearby attacks, 67 aircraft-response incidents, 30 unauthorized entries and 4 shot-down drones. The identification/recovery counter was 42 on 24 September, 43 on 29 September and 44 on 2, 5 and 17 October. Counter changes alone do not identify individual events; N095 separately records the confirmed 17 October interception. The 4–5 October Vâlcove alert involved no detected Romanian airspace entry and is excluded from the map (U026). The prior 21 October review recorded a display of 39 near-border attacks, differing from the previously recorded 97; no explanation or event-level reconciliation is supplied. The other listed 2026 counters are unchanged. The 21 October 03:34–04:02 Tulcea alert explicitly reported no national-airspace entry (U101). On 24 October, both the current table and cards show 98 near-border attacks. This supersedes the prior recorded 39 display, without explaining that discrepancy or identifying a new occurrence. Other counters remain unchanged. On 10 November, the dashboard dated 9 November shows 109 near-border attacks, 88 aircraft-response incidents and 39 unauthorized entries for 2026; other listed counters remain unchanged. These supersede the earlier snapshot without independently reconstructing individual events. On 12 November, the dashboard dated 11 November shows 111 near-border attacks and 90 aircraft-response incidents for 2026; other counters are unchanged. These counters do not independently establish new dated occurrences. On 13 November, the dashboard dated 12 November shows 112 near-border attacks and 91 aircraft-response incidents for 2026; the other counters remain unchanged. These overlapping totals do not independently establish new occurrences. On 15 November the dashboard dated 14 November shows 114 near-border attacks and 93 aircraft-response incidents; other counters unchanged. No individual event is inferred from these totals. On 16 November the dashboard dated 15 November shows 117 near-border attacks and 95 aircraft-response incidents; remaining 2026 counters are unchanged. These overlapping totals do not identify new individual occurrences. On 18 November the dashboard dated 17 November shows 118 nearby attacks and 96 aircraft-response incidents; the other 2026 counters remain unchanged. No individual occurrence is inferred. The 23 November dashboard reports 121 near-border attacks and 99 situations involving aircraft scrambles in 2026; all other 2026 counters listed above remain unchanged. The 99 counts situations, not individual aircraft. No dated incident is inferred from the changes. The 24 November dashboard reports 123 near-border attacks and 101 situations involving aircraft scrambles in 2026. The four other 2026 counters did not change. No additional occurrence is inferred. The 2 December dashboard reports 124 attacks on targets in Ukraine near Romania’s border that prompted Romanian monitoring or response. Its other five 2026 counters are unchanged. The dashboard does not identify a dated occurrence for the increase. The 20 December dashboard lists the updated 2026 values above; categories overlap and the dashboard does not independently establish any new dated event. The 20 December snapshot recorded 131 nearby attack situations and 117 aircraft-response situations; on 28 December these reached 139 and 123, with the other four counters unchanged. None establishes a new dated entry by itself. On 29 December the ministry reported 13 warning messages and ten air-policing missions in its 26–29 December snapshot; not unique warning episodes or entries. On 30 December dashboard counters rose to 151 nearby attack and 134 aircraft-response situations, other four counters unchanged. The dashboard dated 2 January 2027 repeats the final displayed 2026 values and lists one near-border attack situation in 2027, zero unauthorized entries and zero in the remaining categories. Its aircraft-response counter is zero even though separate bulletin no. 1 describes a response; dashboard timing and counting rules have not been reconciled. The 43 unauthorized 2026 entries are not the register’s warning count.",
       "payload": "Not reported",
       "impact": "Not reported",
       "response": "MApN operational/recovery categories.",
       "uncertainty": "Overlapping ministry-specific populations, not additive incident totals. Historical display discrepancy remains unresolved. Counter changes alone do not identify individual occurrences or operators.",
       "deduplication": "All categories overlap. Mine counter is not a drone count. Do not total counters or use them to replace the incident register.",
-      "provenance": "A003 refreshed on 2026-10-19 against the MApN dashboard updated 17 October (U074). Earlier snapshots remain documented in the original research and Git history (S62, U016, U020 and U027). Current dashboard and bulletin 339 reviewed 21 October (U100–U101), retaining earlier snapshots as dated history. Current dashboard rechecked 24 October (U154); prior snapshots preserved. The 23 November Romanian and English dashboards were checked on 24 November; the 17 November snapshot remains in the source register. English dashboard dated 24 November read on 26 November; previous dated source entries retained. Romanian dashboard dated 2 December reviewed on 4 December.",
-      "sourceReferences": "[S62][S62]; [U016][U016]; [U020][U020]; [U026][U026]; [U027][U027]; [U074][U074]; [U100][U100]; [U101][U101]; [U154][U154]; [U270][U270]; [U280][U280]; [U290][U290]; [U307][U307]; [U322][U322]; [U377][U377]; [U451][U451]; [U489][U489]; [U541][U541]; [U641][U641]; [U747][U747]; [U761][U761]; [U762][U762]",
+      "provenance": "A003 refreshed on 2026-10-19 against the MApN dashboard updated 17 October (U074). Earlier snapshots remain documented in the original research and Git history (S62, U016, U020 and U027). Current dashboard and bulletin 339 reviewed 21 October (U100–U101), retaining earlier snapshots as dated history. Current dashboard rechecked 24 October (U154); prior snapshots preserved. The 23 November Romanian and English dashboards were checked on 24 November; the 17 November snapshot remains in the source register. English dashboard dated 24 November read on 26 November; previous dated source entries retained. Romanian dashboard dated 2 December reviewed on 4 December. Direct 2 January 2027 dashboard reviewed; historical snapshots unchanged.",
+      "sourceReferences": "[S62][S62]; [U016][U016]; [U020][U020]; [U026][U026]; [U027][U027]; [U074][U074]; [U100][U100]; [U101][U101]; [U154][U154]; [U270][U270]; [U280][U280]; [U290][U290]; [U307][U307]; [U322][U322]; [U377][U377]; [U451][U451]; [U489][U489]; [U541][U541]; [U641][U641]; [U747][U747]; [U761][U761]; [U762][U762]; [U805][U805]",
       "sources": [
         "S62",
         "U016",
@@ -18644,7 +18686,8 @@ window.DRONE_DATA = {
         "U641",
         "U747",
         "U761",
-        "U762"
+        "U762",
+        "U805"
       ]
     },
     {
@@ -26219,6 +26262,22 @@ window.DRONE_DATA = {
       "url": "https://www.polskieradio.pl/395/7784/artykul/3648893,poland-says-balloons-from-belarus-entered-its-airspace-overnight",
       "dateLabel": "2026-02-17",
       "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+    },
+    "U804": {
+      "id": "U804",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Press information no. 1 of 2027 — north Tulcea warning",
+      "url": "https://www.mapn.ro/cpresa/19539_informatie-de-presa",
+      "dateLabel": "2027-01-02",
+      "audit": "Direct official bulletin read 2 January: one unidentified radar contact reported in Ukrainian airspace; one public warning for northern Tulcea. Romanian aircraft responded. No confirmed entry or end time."
+    },
+    "U805": {
+      "id": "U805",
+      "publisher": "Romanian Ministry of National Defence",
+      "title": "Official drone and sea mine incident dashboard",
+      "url": "https://www.mapn.ro/",
+      "dateLabel": "2027-01-02",
+      "audit": "Direct dashboard read 2 January: 2026 151/134/43/7/44/2; 2027 1/0/0/0/0/0. Non-additive, response tally may lag separate bulletin."
     }
   },
   "sourceGroups": {
@@ -26435,7 +26494,7 @@ window.DRONE_DATA = {
       }
     ]
   },
-  "cutoff": "2026-12-31",
+  "cutoff": "2027-01-02",
   "sourceFiles": [
     "eu_foreign_drone_events_2026_consolidated.md",
     "eu_foreign_drone_events_2026_final_update_deduped.md"

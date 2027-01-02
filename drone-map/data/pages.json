@@ -4130,5 +4130,14 @@
       "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
     ],
     "basis": "3430203d1415aca9"
+  },
+  "N366": {
+    "slug": "2027-01-02-tulcea-ro-alert-0757-romania",
+    "headline": "Tulcea · RO-Alert 07:57 EET",
+    "description": "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed.",
+    "summary": [
+      "A public air warning was issued after an unidentified radar contact. No Romanian entry or aircraft type was confirmed."
+    ],
+    "basis": "cc994f5be2a65c80"
   }
 }
