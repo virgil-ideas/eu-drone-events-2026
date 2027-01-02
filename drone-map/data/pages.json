@@ -435,7 +435,7 @@
       "Germany told the OSCE that surveillance footage showed the collision and subsequent crash. There was no explosion. A separate object observed during a flight remains unidentified.",
       "Germany attributed the operation to people acting on behalf of Russian state agencies. Russia denied responsibility."
     ],
-    "basis": "b6fa28a4e922e41e"
+    "basis": "5290a41df60c459b"
   },
   "E041": {
     "slug": "2026-08-07-drones-sighted-military-base-western-germany",
@@ -1189,7 +1189,7 @@
       "The Greek account identified the drone as Turkish and presented the overflight as an airspace violation; the track has not been independently verified. The same account reported a formation of manned F-16s over Ro, which is not a drone incident. For the whole day it listed five UAVs among ten aircraft, with 13 flight information region (FIR) infringements and seven airspace violations by mixed aircraft; how many of these involved drones was not specified.",
       "No impact or casualties were reported, and the account did not describe a specific response to the Zourafa overflight."
     ],
-    "basis": "2d65b23fc15d642b"
+    "basis": "a4c52b48506af3a2"
   },
   "N059": {
     "slug": "2026-09-21-smuggling-drone-burns-antaniskes-lithuania",
@@ -2325,7 +2325,7 @@
       "Philippine authorities had reported two injured crew recovering after treatment. The Manila Times, citing the Philippine Department of Migrant Workers, reported the airport send-off in Varna for the 19 Filipino crew on 25 November. Two groups were expected to reach Manila on 26 November, Philippines time; their arrival was not independently confirmed at this review. This does not establish the vessel’s final condition or the original cause.",
       "In interviews published by POLITICO on 2 December, crew members said they believed four maritime drones hit GAS HUSKY. The accounts do not confirm the cause or identify an operator."
     ],
-    "basis": "4cd79bfb5b60933a"
+    "basis": "8dc2dc563098069f"
   },
   "N179": {
     "slug": "2026-11-17-aegean-reported-turkish-uav-activity-greece",
@@ -3409,7 +3409,7 @@
     "summary": [
       "Poland’s prime minister attributed the 26 December drone crash to Russia. Prosecutors reported window damage at three farms; no injuries."
     ],
-    "basis": "ed84f5d35bd5b59f"
+    "basis": "bc85e66483b51a61"
   },
   "N286": {
     "slug": "2026-12-26-tulcea-ro-alert-unidentified-radar-contact-romania",
@@ -3878,5 +3878,257 @@
       "Repeated coastal drone-debris recoveries were reported in northern Estonia. Probable Ukrainian origin; exact recovery dates and count unknown."
     ],
     "basis": "cab5257f6eb9d13c"
+  },
+  "N338": {
+    "slug": "2026-08-06-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-08-06",
+    "description": "Greek military reporting: Turkish UAVs: 5; claimed national-airspace violations: 10; separate Athens FIR infringements: 8.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 5; claimed national-airspace violations: 10; separate Athens FIR infringements: 8."
+    ],
+    "basis": "6da413886930ce7f"
+  },
+  "N339": {
+    "slug": "2026-08-06-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-08-06",
+    "description": "Greek military reporting: Turkish crewed aircraft: 3; claimed national-airspace violations: 7; separate Athens FIR infringements: 2.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 3; claimed national-airspace violations: 7; separate Athens FIR infringements: 2."
+    ],
+    "basis": "9f516fd5cd2d5177"
+  },
+  "N340": {
+    "slug": "2026-08-12-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-08-12",
+    "description": "Greek military reporting: Turkish UAVs: 3; claimed national-airspace violations: 1; separate Athens FIR infringements: 5.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 3; claimed national-airspace violations: 1; separate Athens FIR infringements: 5."
+    ],
+    "basis": "030daf3e8c12807e"
+  },
+  "N341": {
+    "slug": "2026-08-12-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-08-12",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 1.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 1."
+    ],
+    "basis": "2ed58b9c1e3fdfc2"
+  },
+  "N342": {
+    "slug": "2026-08-17-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-08-17",
+    "description": "Greek military reporting: Turkish UAVs: 3; claimed national-airspace violations: 6; separate Athens FIR infringements: 5.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 3; claimed national-airspace violations: 6; separate Athens FIR infringements: 5."
+    ],
+    "basis": "088245062f3cd342"
+  },
+  "N343": {
+    "slug": "2026-08-17-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-08-17",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 1.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 1."
+    ],
+    "basis": "8e50107cf16280c8"
+  },
+  "N344": {
+    "slug": "2026-08-18-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-08-18",
+    "description": "Greek military reporting: Turkish UAVs: 4; claimed national-airspace violations: 17; separate Athens FIR infringements: 9. Archive totals differ.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 4; claimed national-airspace violations: 17; separate Athens FIR infringements: 9. Archive totals differ."
+    ],
+    "basis": "893d85684db542ba"
+  },
+  "N345": {
+    "slug": "2026-08-18-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-08-18",
+    "description": "Greek military reporting: Turkish crewed aircraft: 7; claimed national-airspace violations: 8; separate Athens FIR infringements: 3. Archive totals differ.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 7; claimed national-airspace violations: 8; separate Athens FIR infringements: 3. Archive totals differ."
+    ],
+    "basis": "9399e1137f6a84e2"
+  },
+  "N346": {
+    "slug": "2026-09-02-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-09-02",
+    "description": "Greek military reporting: Turkish UAVs: 4; claimed national-airspace violations: 5; separate Athens FIR infringements: 5.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 4; claimed national-airspace violations: 5; separate Athens FIR infringements: 5."
+    ],
+    "basis": "f47622411ef2d37a"
+  },
+  "N347": {
+    "slug": "2026-09-02-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-09-02",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 1.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 1."
+    ],
+    "basis": "7063a1f699278d43"
+  },
+  "N348": {
+    "slug": "2026-09-10-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-09-10",
+    "description": "Greek military reporting: Turkish UAVs: 4; claimed national-airspace violations: 2; separate Athens FIR infringements: 7.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 4; claimed national-airspace violations: 2; separate Athens FIR infringements: 7."
+    ],
+    "basis": "6eb28627521f3b01"
+  },
+  "N349": {
+    "slug": "2026-09-10-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-09-10",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 7; separate Athens FIR infringements: 1.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 7; separate Athens FIR infringements: 1."
+    ],
+    "basis": "2878cc96adc45ead"
+  },
+  "N350": {
+    "slug": "2026-08-31-reported-aegean-uav-activity-greece",
+    "headline": "Aegean · UAV activity · 2026-08-31",
+    "description": "Greek military reporting: Turkish UAVs: 3; claimed national-airspace violations: 2; separate Athens FIR infringements: 3. Archive totals differ.",
+    "summary": [
+      "Greek military reporting: Turkish UAVs: 3; claimed national-airspace violations: 2; separate Athens FIR infringements: 3. Archive totals differ."
+    ],
+    "basis": "e27f446850c1921d"
+  },
+  "N351": {
+    "slug": "2026-08-26-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-08-26",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 7; separate Athens FIR infringements: 1.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 7; separate Athens FIR infringements: 1."
+    ],
+    "basis": "51cf85603c94eb03"
+  },
+  "N352": {
+    "slug": "2026-09-30-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-09-30",
+    "description": "Greek military reporting: Turkish crewed aircraft: 3; claimed national-airspace violations: 5; separate Athens FIR infringements: 2.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 3; claimed national-airspace violations: 5; separate Athens FIR infringements: 2."
+    ],
+    "basis": "18b97f3eae1f318c"
+  },
+  "N353": {
+    "slug": "2026-10-05-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-10-05",
+    "description": "Greek military reporting: Turkish crewed aircraft: 2; claimed national-airspace violations: 2; separate Athens FIR infringements: 1.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 2; claimed national-airspace violations: 2; separate Athens FIR infringements: 1."
+    ],
+    "basis": "4a11f8f91ad01ac5"
+  },
+  "N354": {
+    "slug": "2026-10-06-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-10-06",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 2.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 6; separate Athens FIR infringements: 2."
+    ],
+    "basis": "37dfe152dc72eabd"
+  },
+  "N355": {
+    "slug": "2026-10-20-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-10-20",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 5; separate Athens FIR infringements: 2.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 5; separate Athens FIR infringements: 2."
+    ],
+    "basis": "75eab21c94f81840"
+  },
+  "N356": {
+    "slug": "2026-10-21-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-10-21",
+    "description": "Greek military reporting: Turkish crewed aircraft: 6; claimed national-airspace violations: 5; separate Athens FIR infringements: 2.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 6; claimed national-airspace violations: 5; separate Athens FIR infringements: 2."
+    ],
+    "basis": "cbc9c4a992fe35a5"
+  },
+  "N357": {
+    "slug": "2026-11-18-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-11-18",
+    "description": "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 4; separate Athens FIR infringements: 2.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 1; claimed national-airspace violations: 4; separate Athens FIR infringements: 2."
+    ],
+    "basis": "32bed64fe7329669"
+  },
+  "N358": {
+    "slug": "2026-09-11-reported-aegean-crewed-aircraft-greece",
+    "headline": "Aegean · crewed aircraft · 2026-09-11",
+    "description": "Greek military reporting: Turkish crewed aircraft: 6; claimed national-airspace violations: 10; separate Athens FIR infringements: 3.",
+    "summary": [
+      "Greek military reporting: Turkish crewed aircraft: 6; claimed national-airspace violations: 10; separate Athens FIR infringements: 3."
+    ],
+    "basis": "362fc260904ab8c1"
+  },
+  "N359": {
+    "slug": "2026-09-18-reported-ro-crewed-aircraft-overflight-greece",
+    "headline": "Ro · reported crewed aircraft overflight",
+    "description": "Greek reporting: two Turkish crewed aircraft over Ro islet. Independent tracks and intent remain unestablished.",
+    "summary": [
+      "Greek reporting: two Turkish crewed aircraft over Ro islet. Independent tracks and intent remain unestablished."
+    ],
+    "basis": "d881e1a71c71ca57"
+  },
+  "N360": {
+    "slug": "2026-01-30-reported-balloon-entries-poland",
+    "headline": "Poland · reported balloon entries · 2026-01-30",
+    "description": "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed.",
+    "summary": [
+      "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
+    ],
+    "basis": "e1c058f39af44abd"
+  },
+  "N361": {
+    "slug": "2026-01-31-reported-balloon-entries-poland",
+    "headline": "Poland · reported balloon entries · 2026-01-31",
+    "description": "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed.",
+    "summary": [
+      "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
+    ],
+    "basis": "69b265cce6d272a8"
+  },
+  "N362": {
+    "slug": "2026-02-01-reported-balloon-entries-poland",
+    "headline": "Poland · reported balloon entries · 2026-02-01",
+    "description": "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed.",
+    "summary": [
+      "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
+    ],
+    "basis": "7aa34e6cefcebca1"
+  },
+  "N363": {
+    "slug": "2026-02-08-reported-balloon-entries-poland",
+    "headline": "Poland · reported balloon entries · 2026-02-08",
+    "description": "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed.",
+    "summary": [
+      "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
+    ],
+    "basis": "429b4eda6e721a5d"
+  },
+  "N364": {
+    "slug": "2026-02-15-reported-balloon-entries-poland",
+    "headline": "Poland · reported balloon entries · 2026-02-15",
+    "description": "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed.",
+    "summary": [
+      "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
+    ],
+    "basis": "98ebc291d6421581"
+  },
+  "N365": {
+    "slug": "2026-02-16-reported-balloon-entries-poland",
+    "headline": "Poland · reported balloon entries · 2026-02-16",
+    "description": "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed.",
+    "summary": [
+      "Polish authorities reported overnight entries from Belarus; objects assessed as balloons. Exact number, operators and intent are unconfirmed."
+    ],
+    "basis": "3430203d1415aca9"
   }
 }

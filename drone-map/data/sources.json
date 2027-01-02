@@ -7067,5 +7067,205 @@
     "url": "https://radio.rzeszow.pl/386785/rosyjskie-ataki-na-ukraine-alerty-dla-wojewodztw-podkarpackiego-i-lubelskiego/",
     "dateLabel": "2026-12-30",
     "audit": "Direct report confirms renewed warning about 13:30 after morning cancellation, all-clear reported by 13:56."
+  },
+  "U779": {
+    "id": "U779",
+    "publisher": "OnAlert",
+    "title": "Greek military daily figures, 6 August",
+    "url": "https://www.onalert.gr/ellinotourkika/eikoniki-aeromaxia-me-oplismena-tourkika-f-16-sto-aigaio-10-paravaseis-kai-17-paraviaseis-o-apologismos/812659/",
+    "dateLabel": "2026-08-06",
+    "audit": "Explicit split: UAV 5/10/8; crewed pair and ATR account for 7 national and 2 FIR; one simulated encounter. ATR-52 printed by this outlet."
+  },
+  "U780": {
+    "id": "U780",
+    "publisher": "Aftodioikisi",
+    "title": "Daily airspace figures reported on 7 August",
+    "url": "https://www.aftodioikisi.gr/politiki/epikindyni-klimakosi-sto-aigaio-mparaz-paraviaseon-amp-me-oplismena-f16-apo-toyrkika-machitika/",
+    "dateLabel": "2026-08-07",
+    "audit": "Same 6 August split, ATR-72 named. Publication the following day."
+  },
+  "U781": {
+    "id": "U781",
+    "publisher": "OnAlert",
+    "title": "Greek daily table, 12 August",
+    "url": "https://www.onalert.gr/ellinotourkika/paraviaseis-kai-paravaseis-sto-aigaio-apo-tourkiko-kataskopeytiko-aeroskafos-kai-drones/813584/",
+    "dateLabel": "2026-08-12",
+    "audit": "Full table separates ATR-72 6 national/1 FIR and UAV 1 national/5 FIR."
+  },
+  "U782": {
+    "id": "U782",
+    "publisher": "Militaire",
+    "title": "Greek daily table, 17 August",
+    "url": "https://www.militaire.gr/neo-mparaz-toyrkikon-paraviaseon-sto-aigaio/",
+    "dateLabel": "2026-08-17",
+    "audit": "GEETHA table separates crewed 6 national/1 FIR and UAV 6 national/5 FIR."
+  },
+  "U783": {
+    "id": "U783",
+    "publisher": "OnAlert",
+    "title": "Greek daily table, 18 August",
+    "url": "https://www.onalert.gr/ellinotourkika/mparaz-tourkikon-paraviaseon-sto-aigaio-apo-oplismena-f-16-kai-uav/814412/",
+    "dateLabel": "2026-08-18",
+    "audit": "Full daily split: fighters 8 national/3 FIR, UAVs 17/9, CN-235 FIR only. One engagement in fighter component. Archive combined FIR differs."
+  },
+  "U784": {
+    "id": "U784",
+    "publisher": "Eleftheros Typos",
+    "title": "Greek daily table, 2 September",
+    "url": "https://www.eleftherostypos.gr/ellada/kathimerines-pleon-oi-tourkikes-prokliseis-nees-paraviaseis-sto-aigaio-apo-tourkika-aeroskafi",
+    "dateLabel": "2026-09-02",
+    "audit": "Full Greek military table: crewed 6 national/1 FIR; UAV 5 national/5 FIR."
+  },
+  "U785": {
+    "id": "U785",
+    "publisher": "Cretalive",
+    "title": "Defence Ministry daily figures, 2 September",
+    "url": "https://www.cretalive.gr/kosmos/mparaz-parabiaseon-apo-toyrkika-aeroskafi-kai-drone-sto-aigaio",
+    "dateLabel": "2026-09-02",
+    "audit": "Reproduces the same official daily table; not an independent track confirmation."
+  },
+  "U786": {
+    "id": "U786",
+    "publisher": "OnAlert",
+    "title": "Greek daily table, 10 September",
+    "url": "https://www.onalert.gr/ellinotourkika/aigaio-9-paraviaseis-tou-enaeriou-xorou-ekanan-tourkika-drones-kai-ena-atr-72/818630/",
+    "dateLabel": "2026-09-10",
+    "audit": "Full table distinguishes ATR-72 7 national/1 FIR and UAV 2 national/7 FIR."
+  },
+  "U787": {
+    "id": "U787",
+    "publisher": "OnAlert",
+    "title": "Greek daily table, 11 September",
+    "url": "https://www.onalert.gr/ellinotourkika/dyo-emplokes-sto-aigaio-me-oplismena-tourkika-f-16-pou-ekanan-deka-paraviaseis/818913/",
+    "dateLabel": "2026-09-11",
+    "audit": "Full Greek military table assigns all ten national claims to crewed aircraft; UAVs FIR only; two simulated encounters."
+  },
+  "U788": {
+    "id": "U788",
+    "publisher": "CNN Greece",
+    "title": "Greek-reported overflights at Ro and Zourafa",
+    "url": "https://www.cnn.gr/ellada/story/552984/nea-proklisi-apo-tin-agkyra-yperptiseis-oplismenon-tourkikon-maxitikon-pano-apo-ti-ro",
+    "dateLabel": "2026-09-18",
+    "audit": "Daily report distinguishes crewed overflight of Ro from UAV overflight of Zourafa; no independent tracks."
+  },
+  "U789": {
+    "id": "U789",
+    "publisher": "iEidiseis",
+    "title": "Reported overflights of Ro and Zourafa",
+    "url": "https://www.ieidiseis.gr/ellada/869802/nea-toyrkiki-proklisi-sto-aigaio-yperptiseis-se-ro-kai-zourafa-me-f-16-kai-uav/",
+    "dateLabel": "2026-09-18",
+    "audit": "Explicit two Turkish fighters over Ro, separate from UAV at Zourafa."
+  },
+  "U790": {
+    "id": "U790",
+    "publisher": "Wirtualna Polska",
+    "title": "Lublin prosecutor on the Miętkie-Kolonia investigation",
+    "url": "https://wiadomosci.wp.pl/putin-wypiera-sie-rosyjskiego-drona-jest-reakcja-polskiej-prokuratury-7366840064645536a",
+    "dateLabel": "2026-12-29",
+    "audit": "Direct interview with prosecutor Marcin Kozak: electronics sent for analysis, no final finding on deliberate targeting."
+  },
+  "U791": {
+    "id": "U791",
+    "publisher": "Radio Lublin / PAP",
+    "title": "Foreign Ministry says protest note delivered to Russia",
+    "url": "https://radio.lublin.pl/2026/12/rzecznik-msz-przekazalismy-rosji-note-protestacyjna-w-zwiazku-z-naruszeniem-polskiej-przestrzeni-powietrznej/",
+    "dateLabel": "2026-12-31",
+    "audit": "Named MFA spokesperson confirms protest delivery; original note and attachments not independently examined."
+  },
+  "U792": {
+    "id": "U792",
+    "publisher": "Radio Lublin",
+    "title": "Mircze offers help to affected residents",
+    "url": "https://radio.lublin.pl/2026/12/gmina-mircze-oferuje-pomoc-mieszkancom-poszkodowanym-po-upadku-rosyjskiego-drona-2/",
+    "dateLabel": "2026-12-28",
+    "audit": "Named commune head reports three properties affected, insurance and offer of help; no repair or payout established."
+  },
+  "U793": {
+    "id": "U793",
+    "publisher": "Stealth Maritime Corporation",
+    "title": "Manager statement on GAS HUSKY",
+    "url": "https://www.stealth.gr/",
+    "dateLabel": "2026-11-17",
+    "audit": "Dated original manager statement directly read 1 January 2027; confirms vessel struck in Bulgarian EEZ and crew rescue, not weapon or final condition. Homepage mutable; retain dated Naftemporiki relay."
+  },
+  "U794": {
+    "id": "U794",
+    "publisher": "dpa / Süddeutsche Zeitung",
+    "title": "Airport chief discusses August incident and subsequent response",
+    "url": "https://www.sueddeutsche.de/wirtschaft/nach-sprengstoffdrohnenfund-flughafen-chef-gefahr-erst-im-nachhinein-realisiert-dpa.urn-newsml-dpa-com-20090101-261230-930-217630",
+    "dateLabel": "2026-12-30",
+    "audit": "Named airport chief reports added detection measures and temporary suspension of visitor tours; no proven effectiveness or restart date."
+  },
+  "U795": {
+    "id": "U795",
+    "publisher": "Polskie Radio 24",
+    "title": "Objects from Belarus enter Poland",
+    "url": "https://polskieradio24.pl/artykul/3641545,obiekty-znad-bialorusi-wlecialy-do-polski-wojsko-wydalo-komunikat",
+    "dateLabel": "2026-01-31",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U796": {
+    "id": "U796",
+    "publisher": "PAP / Bielsk.eu",
+    "title": "Cross-border balloon-like objects and airspace restriction",
+    "url": "https://bielsk.eu/podlaskie/56518-kolejne-przemytnicze-balony-wlacialy-do-polski-z-bialorusi-byly-ograniczenia-w-wykorzystaniu-przestrzeni-powietrznej-nad-wojewodztwem-podlaskim",
+    "dateLabel": "2026-01-31",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U797": {
+    "id": "U797",
+    "publisher": "Defence24",
+    "title": "Another overnight entry from Belarus",
+    "url": "https://defence24.pl/polityka-obronna/kolejne-bialoruskie-balony-nad-polska",
+    "dateLabel": "2026-02-01",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U798": {
+    "id": "U798",
+    "publisher": "RMF24",
+    "title": "Military radars detect additional objects in Polish airspace",
+    "url": "https://www.rmf24.pl/fakty/polska/news-wojskowe-radary-wykryly-kolejne-obiekty-w-polskiej-przestrze,nId,8063441",
+    "dateLabel": "2026-02-02",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U799": {
+    "id": "U799",
+    "publisher": "AP / CityNews",
+    "title": "Balloons cross from Belarus for a third night",
+    "url": "https://halifax.citynews.ca/2026/02/02/balloons-from-belarus-cross-into-polish-airspace-for-a-third-night/",
+    "dateLabel": "2026-02-02",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U800": {
+    "id": "U800",
+    "publisher": "Radio Białystok",
+    "title": "Objects from Belarus reported in Podlasie",
+    "url": "https://www.radio.bialystok.pl/wiadomosci/index/id/258125",
+    "dateLabel": "2026-02-09",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U801": {
+    "id": "U801",
+    "publisher": "Polska Zbrojna",
+    "title": "Border balloon activity",
+    "url": "https://www.polska-zbrojna.pl/home/articleshow/45684?t=Nie-tylko-przemyt-takze-ataki-hybrydowe",
+    "dateLabel": "2026-02-09",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U802": {
+    "id": "U802",
+    "publisher": "Polskie Radio 24",
+    "title": "Objects enter Poland from Belarus",
+    "url": "https://polskieradio24.pl/artykul/3648323,do-polski-wlecialy-obiekty-z-bialorusi-wojsko-wydalo-komunikat",
+    "dateLabel": "2026-02-16",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
+  },
+  "U803": {
+    "id": "U803",
+    "publisher": "Polskie Radio",
+    "title": "Poland reports overnight balloon entries from Belarus",
+    "url": "https://www.polskieradio.pl/395/7784/artykul/3648893,poland-says-balloons-from-belarus-entered-its-airspace-overnight",
+    "dateLabel": "2026-02-17",
+    "audit": "Contemporaneous attributed Polish authority reporting reviewed 29 December 2026; one overnight episode, no exact object count or confirmed individual operator."
   }
 }
